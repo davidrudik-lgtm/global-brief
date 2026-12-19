@@ -2,49 +2,44 @@
   "date": "2026-12-18",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-19T12:06:58.552Z",
-  "candidateCount": 117,
-  "clusterCount": 107,
+  "updatedAt": "2026-12-19T12:43:56.721Z",
+  "candidateCount": 128,
+  "clusterCount": 118,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-daifl",
+      "id": "gb-87afxu",
       "category": "finance",
-      "titleZh": "日本央行将利率上调至31年高位，暗示随着日元风险加剧将进一步加息",
-      "originalTitle": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount",
-      "primaryLang": "en",
+      "titleZh": "国际观察丨三次加息后欧元区通胀与增长走向何方",
+      "originalTitle": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+      "primaryLang": "zh",
       "summaryZh": "继上周五采取行动后，政策利率升至 1.5%，创 31 年来新高",
       "summaryOriginal": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+      "primarySource": "新华网",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmRlb3ZWdmhXdm9UZE9RN1hHLTVXdWtFSlJFeGVWaWhMVnpyTkQwS3F0MVd6b3R0Y0V6WlI4TGExLUxuRjFFdEhrcmgwLTlBU1VoclFmQVRQUFJzUGZwaE50RnR6dENtQnd6R2RPNXdKQkVjZE5pOVR1cW9wUkZ1MVgxQjdiWTRuZ0VrQlFHdk1kQzlVRjRvNDl3?oc=5",
       "publishedAt": "2026-12-18T09:38:35.000Z",
       "day": "2026-12-18",
-      "impactScore": 86,
-      "heatScore": 96,
-      "compositeScore": 90,
-      "sourceCount": 4,
-      "crossLang": false,
+      "impactScore": 95,
+      "heatScore": 98,
+      "compositeScore": 96,
+      "sourceCount": 5,
+      "crossLang": true,
       "isOfficial": false,
       "impactReasons": [
         "一线权威信源首发",
         "央行/系统性政策信号",
         "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区",
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "4 家独立信源印证",
+        "5 家独立信源印证",
+        "中英文信源共振",
         "近 8 小时动态",
         "多频道头条推荐"
       ],
       "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
-          "publishedAt": "2026-12-17T21:02:00.000Z",
-          "isOfficial": false
-        },
         {
           "name": "FT",
           "lang": "en",
@@ -60,14 +55,28 @@
           "isOfficial": false
         },
         {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+          "publishedAt": "2026-12-17T21:02:00.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "BBC",
           "lang": "en",
           "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-18T08:12:12.000Z",
           "isOfficial": false
+        },
+        {
+          "name": "新华网",
+          "lang": "zh",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmRlb3ZWdmhXdm9UZE9RN1hHLTVXdWtFSlJFeGVWaWhMVnpyTkQwS3F0MVd6b3R0Y0V6WlI4TGExLUxuRjFFdEhrcmgwLTlBU1VoclFmQVRQUFJzUGZwaE50RnR6dENtQnd6R2RPNXdKQkVjZE5pOVR1cW9wUkZ1MVgxQjdiWTRuZ0VrQlFHdk1kQzlVRjRvNDl3?oc=5",
+          "publishedAt": "2026-12-18T09:07:42.000Z",
+          "isOfficial": false
         }
       ],
-      "translationStatus": "translated"
+      "translationStatus": "native"
     },
     {
       "id": "gb-wrdbzz",
@@ -82,8 +91,8 @@
       "publishedAt": "2026-12-18T09:00:00.000Z",
       "day": "2026-12-18",
       "impactScore": 79,
-      "heatScore": 51,
-      "compositeScore": 68,
+      "heatScore": 46,
+      "compositeScore": 66,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": true,
@@ -94,8 +103,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -103,6 +111,42 @@
           "lang": "en",
           "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
           "publishedAt": "2026-12-18T09:00:00.000Z",
+          "isOfficial": true
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-xfrhsp",
+      "category": "finance",
+      "titleZh": "国际清算银行董事会主席法比奥·帕内塔就确认巴勃罗·埃尔南德斯·德科斯担任欧洲央行行长发表声明",
+      "originalTitle": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
+      "primaryLang": "en",
+      "summaryZh": "欧洲理事会已确认任命巴勃罗·埃尔南德斯·德科斯为欧洲中央银行（ECB）下一任行长。",
+      "summaryOriginal": "The European Council has confirmed the appointment of Pablo Hernández de Cos as the next President of the European Central Bank (ECB).",
+      "primarySource": "BIS",
+      "primaryUrl": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "day": "2026-12-18",
+      "impactScore": 72,
+      "heatScore": 42,
+      "compositeScore": 60,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": true,
+      "impactReasons": [
+        "央行或官方一手公告",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "BIS",
+          "lang": "en",
+          "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
+          "publishedAt": "2026-12-18T00:00:00.000Z",
           "isOfficial": true
         }
       ],
@@ -153,80 +197,6 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-xfrhsp",
-      "category": "finance",
-      "titleZh": "国际清算银行董事会主席法比奥·帕内塔就确认巴勃罗·埃尔南德斯·德科斯担任欧洲央行行长发表声明",
-      "originalTitle": "Statement from Fabio Panetta, Chair of the BIS Board, on the confirmation of Pablo Hernández de Cos as European Central Bank President",
-      "primaryLang": "en",
-      "summaryZh": "欧洲理事会已确认任命巴勃罗·埃尔南德斯·德科斯为欧洲中央银行（ECB）下一任行长。",
-      "summaryOriginal": "The European Council has confirmed the appointment of Pablo Hernández de Cos as the next President of the European Central Bank (ECB).",
-      "primarySource": "BIS",
-      "primaryUrl": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "day": "2026-12-18",
-      "impactScore": 71,
-      "heatScore": 42,
-      "compositeScore": 59,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": true,
-      "impactReasons": [
-        "央行或官方一手公告",
-        "央行/系统性政策信号"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "BIS",
-          "lang": "en",
-          "url": "https://www.bis.org/media-releases/20261218-statement-fabio-panetta-chair-bis-board-confirmation-pablo-hernandez-de-cos-european-central",
-          "publishedAt": "2026-12-18T00:00:00.000Z",
-          "isOfficial": true
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-8jhxf3",
-      "category": "politics",
-      "titleZh": "乌克兰在美国谈判的假期停火前一周袭击了克里米亚大桥",
-      "originalTitle": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-      "publishedAt": "2026-12-18T07:13:00.000Z",
-      "day": "2026-12-18",
-      "impactScore": 67,
-      "heatScore": 47,
-      "compositeScore": 59,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-          "publishedAt": "2026-12-18T07:13:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
       "id": "gb-15jylrh",
       "category": "politics",
       "titleZh": "日本推进战后最大规模军事扩张，动员工业界和民众为持久冲突做准备，中国表示坚决反对",
@@ -238,9 +208,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261218-%E6%97%A5%E6%9C%AC%E6%8E%A8%E8%BF%9B%E6%88%98%E5%90%8E%E6%9C%80%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%86%9B%E4%BA%8B%E6%89%A9%E5%BC%A0%EF%BC%8C%E5%8A%A8%E5%91%98%E5%B7%A5%E4%B8%9A%E7%95%8C%E5%92%8C%E6%B0%91%E4%BC%97%E4%B8%BA%E6%8C%81%E4%B9%85%E5%86%B2%E7%AA%81%E5%81%9A%E5%87%86%E5%A4%87%EF%BC%8C%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9",
       "publishedAt": "2026-12-18T15:30:40.000Z",
       "day": "2026-12-18",
-      "impactScore": 60,
+      "impactScore": 63,
       "heatScore": 50,
-      "compositeScore": 56,
+      "compositeScore": 58,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -302,128 +272,6 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-1pepyrq",
-      "category": "finance",
-      "titleZh": "国际观察丨三次加息后欧元区通胀与增长走向何方",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "新华网",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmRlb3ZWdmhXdm9UZE9RN1hHLTVXdWtFSlJFeGVWaWhMVnpyTkQwS3F0MVd6b3R0Y0V6WlI4TGExLUxuRjFFdEhrcmgwLTlBU1VoclFmQVRQUFJzUGZwaE50RnR6dENtQnd6R2RPNXdKQkVjZE5pOVR1cW9wUkZ1MVgxQjdiWTRuZ0VrQlFHdk1kQzlVRjRvNDl3?oc=5",
-      "publishedAt": "2026-12-18T09:07:42.000Z",
-      "day": "2026-12-18",
-      "impactScore": 57,
-      "heatScore": 51,
-      "compositeScore": 55,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "新华网",
-          "lang": "zh",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmRlb3ZWdmhXdm9UZE9RN1hHLTVXdWtFSlJFeGVWaWhMVnpyTkQwS3F0MVd6b3R0Y0V6WlI4TGExLUxuRjFFdEhrcmgwLTlBU1VoclFmQVRQUFJzUGZwaE50RnR6dENtQnd6R2RPNXdKQkVjZE5pOVR1cW9wUkZ1MVgxQjdiWTRuZ0VrQlFHdk1kQzlVRjRvNDl3?oc=5",
-          "publishedAt": "2026-12-18T09:07:42.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native"
-    },
-    {
-      "id": "gb-62hqye",
-      "category": "finance",
-      "titleZh": "欧洲央行管理委员会做出的决定（除了设定利率的决定之外）",
-      "originalTitle": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "primaryLang": "en",
-      "summaryZh": "世界主要央行正在应对高能源价格，高能源价格有可能引发更广泛的通胀。",
-      "summaryOriginal": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
-      "primarySource": "欧洲央行 ECB",
-      "primaryUrl": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-      "publishedAt": "2026-12-18T14:00:00.000Z",
-      "day": "2026-12-18",
-      "impactScore": 42,
-      "heatScore": 75,
-      "compositeScore": 55,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": true,
-      "impactReasons": [
-        "常规行政/监管公告",
-        "央行/系统性政策信号"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "欧洲央行 ECB",
-          "lang": "en",
-          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-          "publishedAt": "2026-12-18T14:00:00.000Z",
-          "isOfficial": true
-        },
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-          "publishedAt": "2026-12-17T19:06:38.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-bume72",
-      "category": "politics",
-      "titleZh": "美国大使表示，特朗普可能推迟对加拿大汽车征收 50% 的关税",
-      "originalTitle": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDFKd1paZXJKVW1SUUVoQWJFcDlEN0EwRG9YcjJYVE1ZQk92VU9QTk1yelVqWC11MUxQWFRnS20wUF9tRWxsclptYThSc041VTdvQzZCNmtyN1Zfdktyb1BNS2VwWE50SEctTGV0cUl2MkxwMGVYUmUzQjhUel9SN25ualJRN1JLNXdEc2M3REhQVnJ4enlVSVBrc3d2TkJGWVQ1a0ZieGh5eFJtYVN0dXdmSFRaZWVwSTBUM2k2UQ?oc=5",
-      "publishedAt": "2026-12-17T22:04:00.000Z",
-      "day": "2026-12-18",
-      "impactScore": 60,
-      "heatScore": 44,
-      "compositeScore": 54,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "主权财政/关税与贸易",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeDFKd1paZXJKVW1SUUVoQWJFcDlEN0EwRG9YcjJYVE1ZQk92VU9QTk1yelVqWC11MUxQWFRnS20wUF9tRWxsclptYThSc041VTdvQzZCNmtyN1Zfdktyb1BNS2VwWE50SEctTGV0cUl2MkxwMGVYUmUzQjhUel9SN25ualJRN1JLNXdEc2M3REhQVnJ4enlVSVBrc3d2TkJGWVQ1a0ZieGh5eFJtYVN0dXdmSFRaZWVwSTBUM2k2UQ?oc=5",
-          "publishedAt": "2026-12-17T22:04:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
       "id": "gb-1hux2t5",
       "category": "finance",
       "titleZh": "芝加哥联储古尔斯比警告人工智能正在构成“危险”的通胀威胁",
@@ -435,9 +283,9 @@
       "primaryUrl": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
       "publishedAt": "2026-12-17T19:40:59.000Z",
       "day": "2026-12-18",
-      "impactScore": 62,
+      "impactScore": 65,
       "heatScore": 39,
-      "compositeScore": 53,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -459,6 +307,119 @@
         }
       ],
       "translationStatus": "translated"
+    },
+    {
+      "id": "gb-8jhxf3",
+      "category": "politics",
+      "titleZh": "乌克兰在美国谈判的假期停火前一周袭击了克里米亚大桥",
+      "originalTitle": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
+      "publishedAt": "2026-12-18T07:13:00.000Z",
+      "day": "2026-12-18",
+      "impactScore": 62,
+      "heatScore": 42,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
+          "publishedAt": "2026-12-18T07:13:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-5picsj",
+      "category": "politics",
+      "titleZh": "日本政府决定新的安保三文件 中国是前所未有的最大战略挑战",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "日本政府于日本时间18日下午召开临时内阁会议，决定了新的三份安保相关文件。关于此次将三份文件的修订时间较原计划提前一年的原因，政府解释称，国际形势的不透明性和不确定性持续加剧，国际秩序面临严峻挑战，日本必须采取措施，坚决维护国家利益。此次修订的焦点之一——无核三原则，在文件中被表述为“作为政策方针予以坚持”。政府最初曾考虑重新阐述“不允许核武器进入日本”的原则，并加以修订，但最终决定不予写入。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261218-%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E5%86%B3%E5%AE%9A%E6%96%B0%E7%9A%84%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6-%E4%B8%AD%E5%9B%BD%E6%98%AF%E5%89%8D%E6%89%80%E6%9C%AA%E6%9C%89%E7%9A%84%E6%9C%80%E5%A4%A7%E6%88%98%E7%95%A5%E6%8C%91%E6%88%98",
+      "publishedAt": "2026-12-18T11:03:40.000Z",
+      "day": "2026-12-18",
+      "impactScore": 59,
+      "heatScore": 46,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261218-%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E5%86%B3%E5%AE%9A%E6%96%B0%E7%9A%84%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6-%E4%B8%AD%E5%9B%BD%E6%98%AF%E5%89%8D%E6%89%80%E6%9C%AA%E6%9C%89%E7%9A%84%E6%9C%80%E5%A4%A7%E6%88%98%E7%95%A5%E6%8C%91%E6%88%98",
+          "publishedAt": "2026-12-18T11:03:40.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-1h3bt26",
+      "category": "politics",
+      "titleZh": "“强烈危机感” ：日本修订防务战略 大幅增加国防预算",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "日本政府周五宣布，出于对安全局势的“强烈危机感”，批准修订其国家安全战略。 新版文件仍将中国列为“最大战略挑战”，将大幅增加防卫开支，研究是否引进核动力潜艇。不过有专家质疑，日本在未通过外交手段修复对华关系的情况下，大幅增加防卫开支是否合理。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E5%BC%BA%E7%83%88%E5%8D%B1%E6%9C%BA%E6%84%9F-%EF%BC%9A%E6%97%A5%E6%9C%AC%E4%BF%AE%E8%AE%A2%E9%98%B2%E5%8A%A1%E6%88%98%E7%95%A5-%E5%A4%A7%E5%B9%85%E5%A2%9E%E5%8A%A0%E5%9B%BD%E9%98%B2%E9%A2%84%E7%AE%97/a-80262001?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-18T12:36:00.000Z",
+      "day": "2026-12-18",
+      "impactScore": 57,
+      "heatScore": 50,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E5%BC%BA%E7%83%88%E5%8D%B1%E6%9C%BA%E6%84%9F-%EF%BC%9A%E6%97%A5%E6%9C%AC%E4%BF%AE%E8%AE%A2%E9%98%B2%E5%8A%A1%E6%88%98%E7%95%A5-%E5%A4%A7%E5%B9%85%E5%A2%9E%E5%8A%A0%E5%9B%BD%E9%98%B2%E9%A2%84%E7%AE%97/a-80262001?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-18T12:36:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
     },
     {
       "id": "gb-oevhbg",
@@ -499,117 +460,48 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-1h3bt26",
-      "category": "politics",
-      "titleZh": "“强烈危机感” ：日本修订防务战略 大幅增加国防预算",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "日本政府周五宣布，出于对安全局势的“强烈危机感”，批准修订其国家安全战略。 新版文件仍将中国列为“最大战略挑战”，将大幅增加防卫开支，研究是否引进核动力潜艇。不过有专家质疑，日本在未通过外交手段修复对华关系的情况下，大幅增加防卫开支是否合理。",
-      "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E5%BC%BA%E7%83%88%E5%8D%B1%E6%9C%BA%E6%84%9F-%EF%BC%9A%E6%97%A5%E6%9C%AC%E4%BF%AE%E8%AE%A2%E9%98%B2%E5%8A%A1%E6%88%98%E7%95%A5-%E5%A4%A7%E5%B9%85%E5%A2%9E%E5%8A%A0%E5%9B%BD%E9%98%B2%E9%A2%84%E7%AE%97/a-80262001?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-18T12:36:00.000Z",
+      "id": "gb-62hqye",
+      "category": "finance",
+      "titleZh": "欧洲央行管理委员会做出的决定（除了设定利率的决定之外）",
+      "originalTitle": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "primaryLang": "en",
+      "summaryZh": "世界主要央行正在应对高能源价格，高能源价格有可能引发更广泛的通胀。",
+      "summaryOriginal": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+      "primarySource": "欧洲央行 ECB",
+      "primaryUrl": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
       "day": "2026-12-18",
-      "impactScore": 55,
-      "heatScore": 50,
+      "impactScore": 42,
+      "heatScore": 70,
       "compositeScore": 53,
-      "sourceCount": 1,
+      "sourceCount": 2,
       "crossLang": false,
-      "isOfficial": false,
+      "isOfficial": true,
       "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "牵涉 2 个主要经济体/热点地区"
+        "常规行政/监管公告",
+        "央行/系统性政策信号"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
+        "2 家独立信源印证",
         "近 3 小时最新进展"
       ],
       "sources": [
         {
-          "name": "DW中文",
-          "lang": "zh",
-          "url": "https://www.dw.com/zh/%E5%BC%BA%E7%83%88%E5%8D%B1%E6%9C%BA%E6%84%9F-%EF%BC%9A%E6%97%A5%E6%9C%AC%E4%BF%AE%E8%AE%A2%E9%98%B2%E5%8A%A1%E6%88%98%E7%95%A5-%E5%A4%A7%E5%B9%85%E5%A2%9E%E5%8A%A0%E5%9B%BD%E9%98%B2%E9%A2%84%E7%AE%97/a-80262001?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-18T12:36:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native"
-    },
-    {
-      "id": "gb-1ymhgsz",
-      "category": "politics",
-      "titleZh": "乌克兰总统泽连斯基表示欧洲本周的反应就像战争第一天",
-      "originalTitle": "Ukraine's Zelenskiy says European response this week was like first day of the war",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
-      "publishedAt": "2026-12-17T23:02:00.000Z",
-      "day": "2026-12-18",
-      "impactScore": 57,
-      "heatScore": 44,
-      "compositeScore": 52,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
+          "name": "欧洲央行 ECB",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
-          "publishedAt": "2026-12-17T23:02:00.000Z",
+          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+          "publishedAt": "2026-12-18T14:00:00.000Z",
+          "isOfficial": true
+        },
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
+          "publishedAt": "2026-12-17T19:06:38.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated"
-    },
-    {
-      "id": "gb-5picsj",
-      "category": "politics",
-      "titleZh": "日本政府决定新的安保三文件 中国是前所未有的最大战略挑战",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "日本政府于日本时间18日下午召开临时内阁会议，决定了新的三份安保相关文件。关于此次将三份文件的修订时间较原计划提前一年的原因，政府解释称，国际形势的不透明性和不确定性持续加剧，国际秩序面临严峻挑战，日本必须采取措施，坚决维护国家利益。此次修订的焦点之一——无核三原则，在文件中被表述为“作为政策方针予以坚持”。政府最初曾考虑重新阐述“不允许核武器进入日本”的原则，并加以修订，但最终决定不予写入。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261218-%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E5%86%B3%E5%AE%9A%E6%96%B0%E7%9A%84%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6-%E4%B8%AD%E5%9B%BD%E6%98%AF%E5%89%8D%E6%89%80%E6%9C%AA%E6%9C%89%E7%9A%84%E6%9C%80%E5%A4%A7%E6%88%98%E7%95%A5%E6%8C%91%E6%88%98",
-      "publishedAt": "2026-12-18T11:03:40.000Z",
-      "day": "2026-12-18",
-      "impactScore": 56,
-      "heatScore": 46,
-      "compositeScore": 52,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261218-%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E5%86%B3%E5%AE%9A%E6%96%B0%E7%9A%84%E5%AE%89%E4%BF%9D%E4%B8%89%E6%96%87%E4%BB%B6-%E4%B8%AD%E5%9B%BD%E6%98%AF%E5%89%8D%E6%89%80%E6%9C%AA%E6%9C%89%E7%9A%84%E6%9C%80%E5%A4%A7%E6%88%98%E7%95%A5%E6%8C%91%E6%88%98",
-          "publishedAt": "2026-12-18T11:03:40.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native"
     },
     {
       "id": "gb-1k2turx",
@@ -623,8 +515,8 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaWd0QzV4UzU1Ql9OcFpQT3FJVXpfY3dFR0UtamVKV08ycm44bmJVVFA0UTl3aUZObDJPXzBQZzdkU3dMb2JSVzk1MUhGM09iakVXcldFdUJuQlZ6c0huZHdiVlZkMllvZWFMbG9MUElFM0k1em51VWZUVmNzSGh1OFNta0RURUk2MTJER1JSdWJnQTV5aEV6MnVGbWNpbG1TdU9B?oc=5",
       "publishedAt": "2026-12-18T03:32:40.000Z",
       "day": "2026-12-18",
-      "impactScore": 55,
-      "heatScore": 47,
+      "impactScore": 58,
+      "heatScore": 42,
       "compositeScore": 52,
       "sourceCount": 1,
       "crossLang": false,
@@ -635,8 +527,7 @@
         "全球峰会/选举与政局"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -644,6 +535,43 @@
           "lang": "en",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaWd0QzV4UzU1Ql9OcFpQT3FJVXpfY3dFR0UtamVKV08ycm44bmJVVFA0UTl3aUZObDJPXzBQZzdkU3dMb2JSVzk1MUhGM09iakVXcldFdUJuQlZ6c0huZHdiVlZkMllvZWFMbG9MUElFM0k1em51VWZUVmNzSGh1OFNta0RURUk2MTJER1JSdWJnQTV5aEV6MnVGbWNpbG1TdU9B?oc=5",
           "publishedAt": "2026-12-18T03:32:40.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1s6nz0h",
+      "category": "politics",
+      "titleZh": "美国议员投票禁止中国汽车销售直至2042年",
+      "originalTitle": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "primaryLang": "en",
+      "summaryZh": "这项措施主要是象征性的，因为由于高关税，中国汽车已经在美国被有效禁止。",
+      "summaryOriginal": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T16:30:26.000Z",
+      "day": "2026-12-18",
+      "impactScore": 59,
+      "heatScore": 39,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-17T16:30:26.000Z",
           "isOfficial": false
         }
       ],
@@ -661,9 +589,9 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByS3c4elJBUG9JVWVrbnhTLUlHejFuV0FlaFowWm1sRG1xS2kwZGlCU2FuOF9mR093MGtwQ05HeWNvdWRfZXhlS0U1Z05pdmVMZTh4MjhIOA?oc=5",
       "publishedAt": "2026-12-18T14:05:59.000Z",
       "day": "2026-12-18",
-      "impactScore": 46,
-      "heatScore": 55,
-      "compositeScore": 50,
+      "impactScore": 51,
+      "heatScore": 50,
+      "compositeScore": 51,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -673,8 +601,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -688,15 +615,89 @@
       "translationStatus": "native"
     },
     {
-      "id": "gb-1r6bkcz",
+      "id": "gb-19sr0ep",
+      "category": "politics",
+      "titleZh": "俄军费开支超原计划54％，升至GDP8%，普京依旧要求实现对乌军事目标",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "俄罗斯2026年的军事开支进一步攀升。根据俄罗斯国防部长安德烈·别洛乌索夫12月17日在年度高级军事将领会议上公布的数据，路透社做了计算，指出俄罗斯今年军费开支预计达到18.6万亿卢布，约合2080亿欧元，占俄罗斯国内生产总值的8%。这一数字明显高于年初预算，超出原定计划约的54%。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261218-%E4%BF%84%E5%86%9B%E8%B4%B9%E5%BC%80%E6%94%AF%E8%B6%85%E5%8E%9F%E8%AE%A1%E5%88%9254%EF%BC%85%EF%BC%8C%E5%8D%87%E8%87%B3gdp8-%EF%BC%8C%E6%99%AE%E4%BA%AC%E4%BE%9D%E6%97%A7%E8%A6%81%E6%B1%82%E5%AE%9E%E7%8E%B0%E5%AF%B9%E4%B9%8C%E5%86%9B%E4%BA%8B%E7%9B%AE%E6%A0%87",
+      "publishedAt": "2026-12-18T12:48:53.000Z",
+      "day": "2026-12-18",
+      "impactScore": 51,
+      "heatScore": 50,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261218-%E4%BF%84%E5%86%9B%E8%B4%B9%E5%BC%80%E6%94%AF%E8%B6%85%E5%8E%9F%E8%AE%A1%E5%88%9254%EF%BC%85%EF%BC%8C%E5%8D%87%E8%87%B3gdp8-%EF%BC%8C%E6%99%AE%E4%BA%AC%E4%BE%9D%E6%97%A7%E8%A6%81%E6%B1%82%E5%AE%9E%E7%8E%B0%E5%AF%B9%E4%B9%8C%E5%86%9B%E4%BA%8B%E7%9B%AE%E6%A0%87",
+          "publishedAt": "2026-12-18T12:48:53.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-1p1w3ly",
       "category": "finance",
-      "titleZh": "参议员批评霍华德·卢特尼克 (Howard Lutnick) 谈英伟达、芯片和中国",
-      "originalTitle": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+      "titleZh": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
+      "summaryOriginal": "",
+      "primarySource": "纽约时报中文",
+      "primaryUrl": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
+      "publishedAt": "2026-12-18T02:19:34.000Z",
+      "day": "2026-12-18",
+      "impactScore": 50,
+      "heatScore": 42,
+      "compositeScore": 47,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "纽约时报中文",
+          "lang": "zh",
+          "url": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
+          "publishedAt": "2026-12-18T02:19:34.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-2zowiz",
+      "category": "finance",
+      "titleZh": "Lutnick 因 Nvidia 芯片销往中国而将责任归咎于 Bessent 和除他自己之外的所有人",
+      "originalTitle": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
       "primaryLang": "en",
-      "summaryZh": "周四，商务部长霍华德·卢特尼克 (Howard Lutnick) 因对待英伟达及其部门监管的技术销售的方式而面临参议院的质询。",
-      "summaryOriginal": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+      "summaryZh": "商务部长霍华德·卢特尼克表示，财政部长斯科特·贝森特对出口管制黑名单的处理是“错误的”。",
+      "summaryOriginal": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
       "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+      "primaryUrl": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
       "publishedAt": "2026-12-17T23:09:06.000Z",
       "day": "2026-12-18",
       "impactScore": 50,
@@ -735,8 +736,8 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1g2eFp3b09FNXk5YjJEbHFrd1p2LXpVYm9EanRfWkdiVndIYnI1RTRUX3lrQ3BLOTBjdkhST1E4Uy1PajZVRDFmbkt2ZERfaC01QmMwTWx0ZlFNamJIMHV6Ry12TWFwZFlfRDBQQzRuVVhQcWlqVlFQTDRJd01Md3lJN3FZZ282SDJ6MmpjV29VZnRLRTJEdDRCWGhNSjZ4ZVpBcDRZX2xyZE1jNXhHODVfSUFZZXNza3c5QXlGOWU3U0RLS1Z6MVk1OEp4T3g1VkJGSUtILUc5dUxGUmoteQ?oc=5",
       "publishedAt": "2026-12-18T10:36:42.000Z",
       "day": "2026-12-18",
-      "impactScore": 39,
-      "heatScore": 51,
+      "impactScore": 42,
+      "heatScore": 46,
       "compositeScore": 44,
       "sourceCount": 1,
       "crossLang": false,
@@ -747,8 +748,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -762,16 +762,16 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-1vbk6jr",
+      "id": "gb-zfnio",
       "category": "finance",
-      "titleZh": "文件显示：英伟达要求AI云服务商审查其客户的客户",
+      "titleZh": "工业经济平稳增长 高端制造支撑明显",
       "originalTitle": "",
       "primaryLang": "zh",
       "summaryZh": "",
       "summaryOriginal": "",
-      "primarySource": "Sohu",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWm9xTTRXVVdkeFZibC02cHRIN3RtcXJ3SmNwZHdjNHU2dmVPTEk0d3lvbFhtdFpselpkejgwVVVjNEZSZ1ktS0RtWklLTWZxZFp2SjJiZnJ0bVFjaVdPTjM2bFlfZ19vbzNCMkpuXzVzbmNrYXhBLW1jTjRzY3FaS0hIZnRHdjlValFkQw?oc=5",
-      "publishedAt": "2026-12-18T14:49:39.000Z",
+      "primarySource": "凤凰网",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YZl83LUJ0bGpVNDg1WUlzeHhhV2VQNXU3aFVnQVRlN3BNRzIzQ2xRSUloOWtncHI1aTRQOTBYUTViQU56bEVZVUViZFg?oc=5",
+      "publishedAt": "2026-12-18T12:37:54.000Z",
       "day": "2026-12-18",
       "impactScore": 36,
       "heatScore": 55,
@@ -789,10 +789,10 @@
       ],
       "sources": [
         {
-          "name": "Sohu",
+          "name": "凤凰网",
           "lang": "zh",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWm9xTTRXVVdkeFZibC02cHRIN3RtcXJ3SmNwZHdjNHU2dmVPTEk0d3lvbFhtdFpselpkejgwVVVjNEZSZ1ktS0RtWklLTWZxZFp2SjJiZnJ0bVFjaVdPTjM2bFlfZ19vbzNCMkpuXzVzbmNrYXhBLW1jTjRzY3FaS0hIZnRHdjlValFkQw?oc=5",
-          "publishedAt": "2026-12-18T14:49:39.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YZl83LUJ0bGpVNDg1WUlzeHhhV2VQNXU3aFVnQVRlN3BNRzIzQ2xRSUloOWtncHI1aTRQOTBYUTViQU56bEVZVUViZFg?oc=5",
+          "publishedAt": "2026-12-18T12:37:54.000Z",
           "isOfficial": false
         }
       ],

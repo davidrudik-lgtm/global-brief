@@ -2,9 +2,9 @@
   "date": "2026-12-17",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-19T12:06:58.552Z",
-  "candidateCount": 30,
-  "clusterCount": 28,
+  "updatedAt": "2026-12-19T12:43:56.721Z",
+  "candidateCount": 43,
+  "clusterCount": 41,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -20,16 +20,15 @@
       "primaryUrl": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "publishedAt": "2026-12-17T14:48:00.000Z",
       "day": "2026-12-17",
-      "impactScore": 89,
+      "impactScore": 77,
       "heatScore": 80,
-      "compositeScore": 85,
+      "compositeScore": 78,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": true,
       "impactReasons": [
         "央行或官方一手公告",
-        "央行/系统性政策信号",
-        "重大地缘/战争与条约"
+        "央行/系统性政策信号"
       ],
       "heatReasons": [
         "2 家独立信源印证",
@@ -140,7 +139,7 @@
       "primaryUrl": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T13:43:08.000Z",
       "day": "2026-12-17",
-      "impactScore": 53,
+      "impactScore": 54,
       "heatScore": 50,
       "compositeScore": 52,
       "sourceCount": 1,
@@ -177,9 +176,9 @@
       "primaryUrl": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T00:01:02.000Z",
       "day": "2026-12-17",
-      "impactScore": 49,
+      "impactScore": 50,
       "heatScore": 42,
-      "compositeScore": 46,
+      "compositeScore": 47,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -239,6 +238,152 @@
       "translationStatus": "translated"
     },
     {
+      "id": "gb-1v5znus",
+      "category": "politics",
+      "titleZh": "每周时事分析：中美在缓和经济竞争中博弈",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "曹辛：G20峰会中最重要的中美两国在试图缓和与管理两国间的经济和高科技领域竞争，但目前尚未见到实质性成果，这可能需要进一步博弈。",
+      "summaryOriginal": "",
+      "primarySource": "FT中文网",
+      "primaryUrl": "https://www.ftchinese.com/story/9cbcb970-d826-43aa-b3ca-dea9bc12efb2",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "day": "2026-12-17",
+      "impactScore": 46,
+      "heatScore": 44,
+      "compositeScore": 45,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT中文网",
+          "lang": "zh",
+          "url": "https://www.ftchinese.com/story/9cbcb970-d826-43aa-b3ca-dea9bc12efb2",
+          "publishedAt": "2026-12-16T16:00:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-u982ue",
+      "category": "politics",
+      "titleZh": "G20透视：三种治理模式，一场全球竞争，谁将塑造人工智能的未来规则？",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "杜毓斌：从佛罗里达的多拉尔到明年冬天的曼彻斯特，英国能否凭借“自愿护栏”与“务实斡旋”弥合中美欧之间的深层裂痕，仍是巨大的未知数。",
+      "summaryOriginal": "",
+      "primarySource": "FT中文网",
+      "primaryUrl": "https://www.ftchinese.com/story/ebab797c-6f22-45d7-83ed-b031f23abdfa",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "day": "2026-12-17",
+      "impactScore": 46,
+      "heatScore": 44,
+      "compositeScore": 45,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT中文网",
+          "lang": "zh",
+          "url": "https://www.ftchinese.com/story/ebab797c-6f22-45d7-83ed-b031f23abdfa",
+          "publishedAt": "2026-12-16T16:00:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-1fw20es",
+      "category": "politics",
+      "titleZh": "英国外交官呼吁联合国发布有关阿联酋在苏丹内战中所扮演角色的报告",
+      "originalTitle": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+      "primaryLang": "en",
+      "summaryZh": "延迟报告声称阿拉伯联合酋长国武装派别和雇佣军无视联合国武器禁运英国驻纽约联合国代表团正在敦促紧急出版一份由联合国武器专家编写的报告，该报告声称阿拉伯联合酋长国无视联合国武器禁运，一直在苏丹内战中武装派系和雇佣军。该报告于八月完成，并且......",
+      "summaryOriginal": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo. The report was completed in August and…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "publishedAt": "2026-12-16T16:31:39.000Z",
+      "day": "2026-12-17",
+      "impactScore": 48,
+      "heatScore": 39,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+          "publishedAt": "2026-12-16T16:31:39.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1obmpfd",
+      "category": "politics",
+      "titleZh": "中国模式威胁全球经济？习近平以自由贸易捍卫者自居",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中国听取了西方对中国出口激增的怨言，但明确表示无意迎合其要求。面对中国模式导致全球经济失衡的指责，习近平将自己塑造为自由贸易捍卫者，督促批评者让市场来决定。 Kenny Holston/The New York Times 周二，中国国家主席习近平与特朗普总统在后者位于佛罗里达州的度假村出席二十国集团领导人峰会。习近平主张，他对中国经济发展的愿景与其他国家的计划可以“并行不悖”。",
+      "summaryOriginal": "",
+      "primarySource": "纽约时报中文",
+      "primaryUrl": "https://cn.nytimes.com/business/20261217/china-trade-exports-g20/",
+      "publishedAt": "2026-12-17T01:56:10.000Z",
+      "day": "2026-12-17",
+      "impactScore": 45,
+      "heatScore": 42,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "纽约时报中文",
+          "lang": "zh",
+          "url": "https://cn.nytimes.com/business/20261217/china-trade-exports-g20/",
+          "publishedAt": "2026-12-17T01:56:10.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
       "id": "gb-1dq6zs2",
       "category": "politics",
       "titleZh": "卡尼从 G20 峰会归来表示“没有人能告诉我们该做什么”",
@@ -275,111 +420,37 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-mnnrmz",
+      "id": "gb-gc6qiz",
       "category": "politics",
-      "titleZh": "安迪·伯纳姆表示英国将在 2030 年前废除未经选举产生的上议院",
-      "originalTitle": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030",
+      "titleZh": "穆塞韦尼的儿子呼吁废除乌干达严厉的反同性恋法律",
+      "originalTitle": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
       "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc25sVV9LbU5oUmE1YXVmdnotRTRKbjBHd2ZWYTRoSlk2eFRwejIxVTNIRHdiMHFiVy1HSGNTbFcyZmxRVHpFd0otcXdSXy1Nd05rLWlwVnlRQUxCMUdMdWphM3I5VmRjckNpUF82ZGVBZGd2OFZMR25JS2dNZ3hkdXRsNUpqUEtkSGQ2YmdSVDBRQQ?oc=5",
-      "publishedAt": "2026-12-17T15:47:00.000Z",
+      "summaryZh": "穆胡齐·凯内鲁加巴将军说，耶稣告诉他取消立法，但批评者说，这反映了总统的野心。乌干达陆军参谋长和潜在的总统候选人呼吁废除该国有争议的反同性恋法，这让批评者和支持者都感到惊讶。乌干达专制总统约韦里·穆塞韦尼 (Yoweri Museveni) 52 岁的儿子穆胡齐·凯内鲁加巴 (Muhoozi Kainerugaba) 将军在一系列言论中发表了上述言论……",
+      "summaryOriginal": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+      "publishedAt": "2026-12-17T09:45:09.000Z",
       "day": "2026-12-17",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "impactScore": 41,
+      "heatScore": 46,
+      "compositeScore": 43,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发"
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
-          "name": "AP News",
+          "name": "Guardian",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc25sVV9LbU5oUmE1YXVmdnotRTRKbjBHd2ZWYTRoSlk2eFRwejIxVTNIRHdiMHFiVy1HSGNTbFcyZmxRVHpFd0otcXdSXy1Nd05rLWlwVnlRQUxCMUdMdWphM3I5VmRjckNpUF82ZGVBZGd2OFZMR25JS2dNZ3hkdXRsNUpqUEtkSGQ2YmdSVDBRQQ?oc=5",
-          "publishedAt": "2026-12-17T15:47:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-1q19nvf",
-      "category": "politics",
-      "titleZh": "菲律宾参议员因财富不明而罢免副总统萨拉·杜特尔特 (Sara Duterte)",
-      "originalTitle": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-      "publishedAt": "2026-12-17T14:30:00.000Z",
-      "day": "2026-12-17",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-          "publishedAt": "2026-12-17T14:30:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-1xsqwlh",
-      "category": "finance",
-      "titleZh": "英国央行出人意料地决定维持利率不变",
-      "originalTitle": "In surprise decision, Bank of England opts to keep interest rates on hold",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUTF2eUMwcHF4ZFVqSllmQ2FjMzlwNDVGWDd3Sjc5dVkwUjFfOWU5b2xYejQzQnM5N0o5Yy1uN3JXcXdZT2NCR25CekZOS1A4enJKcnNmN3Y5dWY3dUJUNlJIa215bUE3a3JkblFVZkdrNHVDWTVqRDNvR1YyZmlHMkpDM1VKMHRmazRpbGJuYTNpNExEdG1kNU5fa1JqTVc4bGREcGlSbHROZGVn?oc=5",
-      "publishedAt": "2026-12-17T12:54:00.000Z",
-      "day": "2026-12-17",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUTF2eUMwcHF4ZFVqSllmQ2FjMzlwNDVGWDd3Sjc5dVkwUjFfOWU5b2xYejQzQnM5N0o5Yy1uN3JXcXdZT2NCR25CekZOS1A4enJKcnNmN3Y5dWY3dUJUNlJIa215bUE3a3JkblFVZkdrNHVDWTVqRDNvR1YyZmlHMkpDM1VKMHRmazRpbGJuYTNpNExEdG1kNU5fa1JqTVc4bGREcGlSbHROZGVn?oc=5",
-          "publishedAt": "2026-12-17T12:54:00.000Z",
+          "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+          "publishedAt": "2026-12-17T09:45:09.000Z",
           "isOfficial": false
         }
       ],
@@ -397,7 +468,7 @@
       "primaryUrl": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-17T15:34:08.000Z",
       "day": "2026-12-17",
-      "impactScore": 36,
+      "impactScore": 37,
       "heatScore": 50,
       "compositeScore": 42,
       "sourceCount": 1,
@@ -421,6 +492,43 @@
         }
       ],
       "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1ajovzf",
+      "category": "politics",
+      "titleZh": "德语媒体：中美博弈正是欧洲的机会",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "《商报》评论认为，在内需疲软以及中美冲突不断加剧的大背景下，欧洲市场对北京而言比以往任何时候都更有吸引力，这也使欧洲在与中国的博弈中变得更为主动。《莱茵邮报》称，欧印自由贸易协定的签署是让欧洲经济摆脱中美夹击的圣诞厚礼。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%8D%9A%E5%BC%88%E6%AD%A3%E6%98%AF%E6%AC%A7%E6%B4%B2%E7%9A%84%E6%9C%BA%E4%BC%9A/a-80255031?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-17T14:07:00.000Z",
+      "day": "2026-12-17",
+      "impactScore": 37,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%8D%9A%E5%BC%88%E6%AD%A3%E6%98%AF%E6%AC%A7%E6%B4%B2%E7%9A%84%E6%9C%BA%E4%BC%9A/a-80255031?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-17T14:07:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
     },
     {
       "id": "gb-1enpozm",
@@ -453,42 +561,6 @@
           "lang": "en",
           "url": "https://www.nytimes.com/2026/12/17/business/christine-lagarde-ecb-gender-women.html",
           "publishedAt": "2026-12-17T15:06:04.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-y43lia",
-      "category": "politics",
-      "titleZh": "特朗普和平委员会与埃及签署培训新加沙警察部队的协议",
-      "originalTitle": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-      "primaryLang": "en",
-      "summaryZh": "在以色列总理加迪·艾森科特将本杰明·内塔尼亚胡赶下台后，和平委员会官员对与以色列总理加迪·艾森科特就巴勒斯坦飞地计划进行合作持乐观态度。",
-      "summaryOriginal": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-      "publishedAt": "2026-12-17T15:03:20.000Z",
-      "day": "2026-12-17",
-      "impactScore": 36,
-      "heatScore": 50,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-          "publishedAt": "2026-12-17T15:03:20.000Z",
           "isOfficial": false
         }
       ],
@@ -531,56 +603,19 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-1ajovzf",
-      "category": "politics",
-      "titleZh": "德语媒体：中美博弈正是欧洲的机会",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "《商报》评论认为，在内需疲软以及中美冲突不断加剧的大背景下，欧洲市场对北京而言比以往任何时候都更有吸引力，这也使欧洲在与中国的博弈中变得更为主动。《莱茵邮报》称，欧印自由贸易协定的签署是让欧洲经济摆脱中美夹击的圣诞厚礼。",
+      "id": "gb-1xsqwlh",
+      "category": "finance",
+      "titleZh": "英国央行出人意料地决定维持利率不变",
+      "originalTitle": "In surprise decision, Bank of England opts to keep interest rates on hold",
+      "primaryLang": "en",
+      "summaryZh": "",
       "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%8D%9A%E5%BC%88%E6%AD%A3%E6%98%AF%E6%AC%A7%E6%B4%B2%E7%9A%84%E6%9C%BA%E4%BC%9A/a-80255031?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-17T14:07:00.000Z",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUTF2eUMwcHF4ZFVqSllmQ2FjMzlwNDVGWDd3Sjc5dVkwUjFfOWU5b2xYejQzQnM5N0o5Yy1uN3JXcXdZT2NCR25CekZOS1A4enJKcnNmN3Y5dWY3dUJUNlJIa215bUE3a3JkblFVZkdrNHVDWTVqRDNvR1YyZmlHMkpDM1VKMHRmazRpbGJuYTNpNExEdG1kNU5fa1JqTVc4bGREcGlSbHROZGVn?oc=5",
+      "publishedAt": "2026-12-17T12:54:00.000Z",
       "day": "2026-12-17",
       "impactScore": 36,
       "heatScore": 50,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "DW中文",
-          "lang": "zh",
-          "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E4%B8%AD%E7%BE%8E%E5%8D%9A%E5%BC%88%E6%AD%A3%E6%98%AF%E6%AC%A7%E6%B4%B2%E7%9A%84%E6%9C%BA%E4%BC%9A/a-80255031?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-17T14:07:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native"
-    },
-    {
-      "id": "gb-1dxa6ah",
-      "category": "politics",
-      "titleZh": "观看：特朗普在最后一刻否决爱泼斯坦法案的时刻被宣读给众议院",
-      "originalTitle": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-      "primaryLang": "en",
-      "summaryZh": "总统在一封信中宣布了否决权，该法案定于周三成为法律前 20 分钟。",
-      "summaryOriginal": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T07:52:54.000Z",
-      "day": "2026-12-17",
-      "impactScore": 36,
-      "heatScore": 51,
       "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
@@ -590,15 +625,86 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
-          "name": "BBC",
+          "name": "AP News",
           "lang": "en",
-          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-17T07:52:54.000Z",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUTF2eUMwcHF4ZFVqSllmQ2FjMzlwNDVGWDd3Sjc5dVkwUjFfOWU5b2xYejQzQnM5N0o5Yy1uN3JXcXdZT2NCR25CekZOS1A4enJKcnNmN3Y5dWY3dUJUNlJIa215bUE3a3JkblFVZkdrNHVDWTVqRDNvR1YyZmlHMkpDM1VKMHRmazRpbGJuYTNpNExEdG1kNU5fa1JqTVc4bGREcGlSbHROZGVn?oc=5",
+          "publishedAt": "2026-12-17T12:54:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-ax0yof",
+      "category": "finance",
+      "titleZh": "银行业创纪录的连跌使该行业陷入熊市。两大忧虑困扰行业",
+      "originalTitle": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "primaryLang": "en",
+      "summaryZh": "由于投资者权衡美国国债收益率曲线趋平和网络安全风险，截至周二收盘，两只银行 ETF 连续 12 个交易日下跌。",
+      "summaryOriginal": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "publishedAt": "2026-12-16T22:44:02.000Z",
+      "day": "2026-12-17",
+      "impactScore": 42,
+      "heatScore": 39,
+      "compositeScore": 41,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+          "publishedAt": "2026-12-16T22:44:02.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1wwg6o6",
+      "category": "finance",
+      "titleZh": "被解雇的苹果员工设立了员工拥有的“天才吧”服务",
+      "originalTitle": "Fired Apple employees set up worker-owned ‘Genius Bar’ service",
+      "primaryLang": "en",
+      "summaryZh": "马里兰州的商店是第一个成立工会的，苹果关闭商店后，工人们决定呆在一起。在这家科技巨头的第一家商店加入工会后失去工作的苹果前员工正在成立一家与该公司的“Genius Bar”维修服务竞争的公司。该工人合作社将被称为 Acore，参考了工会的名称“苹果组织零售员工联盟”，预计将于 2027 年初在…",
+      "summaryOriginal": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together Former Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” repair service. The worker co-op is to be called Acore, a reference to the union’s name, Apple Coalition of Organized Retail Employees, and is expected to open in early 2027 in…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+      "publishedAt": "2026-12-17T12:00:38.000Z",
+      "day": "2026-12-17",
+      "impactScore": 36,
+      "heatScore": 46,
+      "compositeScore": 40,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+          "publishedAt": "2026-12-17T12:00:38.000Z",
           "isOfficial": false
         }
       ],
@@ -635,115 +741,6 @@
           "lang": "en",
           "url": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
           "publishedAt": "2026-12-17T10:04:30.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-cnz2t0",
-      "category": "finance",
-      "titleZh": "印度人以家族黄金为抵押借款",
-      "originalTitle": "Indians are borrowing against their family gold",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Economist",
-      "primaryUrl": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
-      "publishedAt": "2026-12-17T09:35:00.000Z",
-      "day": "2026-12-17",
-      "impactScore": 36,
-      "heatScore": 46,
-      "compositeScore": 40,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "Economist",
-          "lang": "en",
-          "url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
-          "publishedAt": "2026-12-17T09:35:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-1g4jd44",
-      "category": "politics",
-      "titleZh": "莫迪的大型贸易协议可能使印度成为 2 万亿美元的出口强国",
-      "originalTitle": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-      "primaryLang": "en",
-      "summaryZh": "新德里一直在积极努力使印度经济转向出口，使其摆脱国内消费拉动的增长。",
-      "summaryOriginal": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-      "publishedAt": "2026-12-17T08:56:23.000Z",
-      "day": "2026-12-17",
-      "impactScore": 36,
-      "heatScore": 46,
-      "compositeScore": 40,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-          "publishedAt": "2026-12-17T08:56:23.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-ax0yof",
-      "category": "finance",
-      "titleZh": "银行业创纪录的连跌使该行业陷入熊市。两大忧虑困扰行业",
-      "originalTitle": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "primaryLang": "en",
-      "summaryZh": "由于投资者权衡美国国债收益率曲线趋平和网络安全风险，截至周二收盘，两只银行 ETF 连续 12 个交易日下跌。",
-      "summaryOriginal": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "publishedAt": "2026-12-16T22:44:02.000Z",
-      "day": "2026-12-17",
-      "impactScore": 39,
-      "heatScore": 39,
-      "compositeScore": 39,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-          "publishedAt": "2026-12-16T22:44:02.000Z",
           "isOfficial": false
         }
       ],

@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-19T12:06:58.552Z",
+  "updatedAt": "2026-12-19T12:43:56.721Z",
   "edition": "evening",
   "editionLabel": "晚报",
   "timezone": "Asia/Shanghai",
@@ -8,7 +8,7 @@
     "impact": 0.6,
     "heat": 0.4
   },
-  "activeFeedCount": 24,
+  "activeFeedCount": 29,
   "totalFeedCount": 29,
   "activeSources": [
     "美联储",
@@ -22,7 +22,11 @@
     "CNBC",
     "MarketWatch",
     "BBC",
+    "Guardian",
     "Al Jazeera",
+    "FT中文网",
+    "纽约时报中文",
+    "BBC中文",
     "联合早报",
     "DW中文",
     "RFI中文",
@@ -157,11 +161,46 @@
       "count": 22
     },
     {
+      "id": "guardian-business",
+      "name": "Guardian",
+      "lang": "en",
+      "tier": 2,
+      "count": 19
+    },
+    {
+      "id": "guardian-world",
+      "name": "Guardian",
+      "lang": "en",
+      "tier": 2,
+      "count": 45
+    },
+    {
       "id": "aljazeera",
       "name": "Al Jazeera",
       "lang": "en",
       "tier": 2,
       "count": 25
+    },
+    {
+      "id": "ft-chinese",
+      "name": "FT中文网",
+      "lang": "zh",
+      "tier": 1,
+      "count": 20
+    },
+    {
+      "id": "nyt-chinese",
+      "name": "纽约时报中文",
+      "lang": "zh",
+      "tier": 1,
+      "count": 20
+    },
+    {
+      "id": "bbc-chinese",
+      "name": "BBC中文",
+      "lang": "zh",
+      "tier": 2,
+      "count": 38
     },
     {
       "id": "zaobao-gn",
@@ -189,7 +228,7 @@
       "name": "中文财经",
       "lang": "zh",
       "tier": 2,
-      "count": 54
+      "count": 53
     },
     {
       "id": "gn-zh-world",
@@ -207,7 +246,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "特朗普在峰会上就贸易逆差和部队费用问题向韩国施压"
+      "leadTitle": "独家：资深议员表示，美国参议院将调查特朗普如何带领美国发动伊朗战争"
     },
     {
       "date": "2026-12-18",
@@ -216,7 +255,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "日本央行将利率上调至31年高位，暗示随着日元风险加剧将进一步加息"
+      "leadTitle": "国际观察丨三次加息后欧元区通胀与增长走向何方"
     },
     {
       "date": "2026-12-17",

@@ -2,32 +2,78 @@
   "date": "2026-12-19",
   "edition": "evening",
   "editionLabel": "晚报",
-  "updatedAt": "2026-12-19T12:06:58.552Z",
-  "candidateCount": 142,
-  "clusterCount": 134,
+  "updatedAt": "2026-12-19T12:43:56.721Z",
+  "candidateCount": 161,
+  "clusterCount": 151,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-146fa0q",
+      "id": "gb-1kf5svo",
+      "category": "politics",
+      "titleZh": "独家：资深议员表示，美国参议院将调查特朗普如何带领美国发动伊朗战争",
+      "originalTitle": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+      "primaryLang": "en",
+      "summaryZh": "库恩斯表示，他预计将就战争的起源举行听证会，并称这场冲突是特朗普政府未能与长期伙伴合作的一个例子。",
+      "summaryOriginal": "Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "publishedAt": "2026-12-19T12:20:21.000Z",
+      "day": "2026-12-19",
+      "impactScore": 72,
+      "heatScore": 80,
+      "compositeScore": 75,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+          "publishedAt": "2026-12-19T11:57:14.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
+          "publishedAt": "2026-12-19T12:20:21.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1a5a3nc",
       "category": "politics",
       "titleZh": "特朗普在峰会上就贸易逆差和部队费用问题向韩国施压",
       "originalTitle": "Trump presses South Korea on trade gap, troop costs at summit",
       "primaryLang": "en",
       "summaryZh": "特朗普总统威胁称，除非首尔为驻韩美军支付更多费用并消除对美贸易顺差，否则将从韩国撤军。",
       "summaryOriginal": "President Trump threatened to withdraw U.S. troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the U.S.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
       "publishedAt": "2026-12-19T10:50:35.000Z",
       "day": "2026-12-19",
-      "impactScore": 59,
+      "impactScore": 54,
       "heatScore": 92,
-      "compositeScore": 72,
+      "compositeScore": 69,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "全球峰会/选举与政局"
       ],
       "heatReasons": [
@@ -36,13 +82,6 @@
         "多频道头条推荐"
       ],
       "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
-          "publishedAt": "2026-12-19T05:28:19.000Z",
-          "isOfficial": false
-        },
         {
           "name": "CNBC",
           "lang": "en",
@@ -55,6 +94,13 @@
           "lang": "en",
           "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
           "publishedAt": "2026-12-19T08:55:02.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+          "publishedAt": "2026-12-19T05:28:19.000Z",
           "isOfficial": false
         }
       ],
@@ -72,8 +118,8 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261218-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%EF%BC%8C%E6%9B%B4%E6%98%AF%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E9%83%A8%E6%94%BF%E6%B2%BB%E5%8A%9B%E9%87%8F%E9%87%8D%E6%96%B0%E5%88%86%E9%85%8D%E7%9A%84%E4%BF%A1%E5%8F%B7",
       "publishedAt": "2026-12-18T23:51:52.000Z",
       "day": "2026-12-19",
-      "impactScore": 59,
-      "heatScore": 67,
+      "impactScore": 62,
+      "heatScore": 62,
       "compositeScore": 62,
       "sourceCount": 2,
       "crossLang": false,
@@ -84,8 +130,7 @@
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "频道要闻推荐"
+        "2 家独立信源印证"
       ],
       "sources": [
         {
@@ -106,6 +151,83 @@
       "translationStatus": "native"
     },
     {
+      "id": "gb-1k8xcqq",
+      "category": "politics",
+      "titleZh": "日本3企业被美国列入贸易黑名单 严格限制进口美国技术与制品",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国商务部18日宣布，将包括3家日本企业在内的共47家经营实体列入出口管制名单，实施事实上相当于禁运的出口限制。理由是这些企业涉嫌参与先进半导体外流等活动。它们将被加入被视为对美国国家安全构成威胁的企业名单——“实体清单”（Entity List）。此举被认为是美国加强对华出口管制措施的一部分，背景是围绕美国半导体巨头英伟达（NVIDIA）发生的相关问题。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261219-%E6%97%A5%E6%9C%AC3%E4%BC%81%E4%B8%9A%E8%A2%AB%E7%BE%8E%E5%9B%BD%E5%88%97%E5%85%A5%E8%B4%B8%E6%98%93%E9%BB%91%E5%90%8D%E5%8D%95-%E4%B8%A5%E6%A0%BC%E9%99%90%E5%88%B6%E8%BF%9B%E5%8F%A3%E7%BE%8E%E5%9B%BD%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%88%B6%E5%93%81",
+      "publishedAt": "2026-12-19T09:21:24.000Z",
+      "day": "2026-12-19",
+      "impactScore": 70,
+      "heatScore": 46,
+      "compositeScore": 60,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261219-%E6%97%A5%E6%9C%AC3%E4%BC%81%E4%B8%9A%E8%A2%AB%E7%BE%8E%E5%9B%BD%E5%88%97%E5%85%A5%E8%B4%B8%E6%98%93%E9%BB%91%E5%90%8D%E5%8D%95-%E4%B8%A5%E6%A0%BC%E9%99%90%E5%88%B6%E8%BF%9B%E5%8F%A3%E7%BE%8E%E5%9B%BD%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%88%B6%E5%93%81",
+          "publishedAt": "2026-12-19T09:21:24.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-1sq3wak",
+      "category": "finance",
+      "titleZh": "纽约联储主席威廉姆斯表示，人工智能驱动的通胀可能需要更高的利率",
+      "originalTitle": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "primaryLang": "en",
+      "summaryZh": "威廉姆斯在接受 CNBC 现场采访时表示，人工智能正在创造经济需求，从而推高价格。",
+      "summaryOriginal": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "publishedAt": "2026-12-18T19:54:20.000Z",
+      "day": "2026-12-19",
+      "impactScore": 65,
+      "heatScore": 49,
+      "compositeScore": 59,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+          "publishedAt": "2026-12-18T19:54:20.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
       "id": "gb-3db6xx",
       "category": "politics",
       "titleZh": "美国参议院通过农业法案，将两党立法送到特朗普办公桌上",
@@ -117,14 +239,14 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEpxejRqaC1lRVRHOXNCd1ZRdGNjMmxKTDRyYi1fSHRPQzZrSHBuSnRCUlFDV2hrWjNzaERWMWR4V2swNnJZLWR3VjRIN0ZWT0NlRzR4NS1rYVJ4ODR4eG5aOU5HeUxrbU11bWdyUHBDNkowVmhfMFBDZWhyWXBjN0ozSzNxdGxNQld1VDBBYWdXWjFweHBrNmdfTGVuYkRjMk80ZVczbVFZTnVpdjJOSW1XTFVWbGZxaF9LYUUtYw?oc=5",
       "publishedAt": "2026-12-18T23:51:43.000Z",
       "day": "2026-12-19",
-      "impactScore": 55,
+      "impactScore": 50,
       "heatScore": 72,
-      "compositeScore": 62,
+      "compositeScore": 59,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "全球峰会/选举与政局"
       ],
       "heatReasons": [
@@ -150,318 +272,6 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-mxadz9",
-      "category": "politics",
-      "titleZh": "乌克兰前司令扎卢日内辞去驻英国大使职务",
-      "originalTitle": "Former Ukrainian commander Zaluzhnyi resigns as ambassador to Britain",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTHBFY1hCSDJZdXl3THIxTW51eXJBbE14ZDFVLXVFQzgzTTF2UndvUGNPWmpXbGdXNG9mYnhZdVJmYjhOWEFsX2hLUTdWM1B4RzRFblAtQVd3Y1NkSXVSQ1JsZnI0azhGVjJ2ZjBYU1psVk9PMzk4WXFMNGFodVkwZGZuOHkzV0JnVjRUa0hfUU0wcEMzd0E1eTViWXpVNHBIUF9BWjA5UU9BVURhUUhvckZVMHkyNmdLRE9iMUJpMA?oc=5",
-      "publishedAt": "2026-12-19T10:31:34.000Z",
-      "day": "2026-12-19",
-      "impactScore": 50,
-      "heatScore": 80,
-      "compositeScore": 62,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTHBFY1hCSDJZdXl3THIxTW51eXJBbE14ZDFVLXVFQzgzTTF2UndvUGNPWmpXbGdXNG9mYnhZdVJmYjhOWEFsX2hLUTdWM1B4RzRFblAtQVd3Y1NkSXVSQ1JsZnI0azhGVjJ2ZjBYU1psVk9PMzk4WXFMNGFodVkwZGZuOHkzV0JnVjRUa0hfUU0wcEMzd0E1eTViWXpVNHBIUF9BWjA5UU9BVURhUUhvckZVMHkyNmdLRE9iMUJpMA?oc=5",
-          "publishedAt": "2026-12-18T23:12:34.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "联合早报",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHFnYXBKU3pOXzVUZ1FUQ210ZGpJN0lqMVVpQjhXclhCYzQ3eDMwNk14aXNoZEtpZnlkb05pdHRhMlBjejhSQTkwVkI0MExvNEh0NjZXeFlVM3ZGcXB6QmN2OGtKeFB6dzZRcXpUSkVQU1RHUnZnQzQ0Qk5yUFpqX0c2Y3ZaMUhyR1NzcTRrSFZGcmtpNHZSdlZXQTE?oc=5",
-          "publishedAt": "2026-12-19T10:31:34.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-1sadf01",
-      "category": "finance",
-      "titleZh": "消息人士称，欧洲央行政策制定者因通胀预测上升而发生争执",
-      "originalTitle": "ECB policymakers sparred over higher inflation projections, sources say",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
-      "publishedAt": "2026-12-18T16:15:02.000Z",
-      "day": "2026-12-19",
-      "impactScore": 70,
-      "heatScore": 44,
-      "compositeScore": 60,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "央行/系统性政策信号",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
-          "publishedAt": "2026-12-18T16:15:02.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-1mokujh",
-      "category": "finance",
-      "titleZh": "凯文·沃什 (Kevin Warsh) 对抗通胀的斗争对华尔街来说意味着“严厉的爱”",
-      "originalTitle": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-      "primaryLang": "en",
-      "summaryZh": "美联储主席已表明他已准备好应对通货膨胀，即使这会激怒华尔街和唐纳德·特朗普",
-      "summaryOriginal": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9",
-      "publishedAt": "2026-12-18T20:44:52.000Z",
-      "day": "2026-12-19",
-      "impactScore": 68,
-      "heatScore": 47,
-      "compositeScore": 60,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "央行/系统性政策信号",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9",
-          "publishedAt": "2026-12-18T20:44:52.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-1k8xcqq",
-      "category": "politics",
-      "titleZh": "日本3企业被美国列入贸易黑名单 严格限制进口美国技术与制品",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "美国商务部18日宣布，将包括3家日本企业在内的共47家经营实体列入出口管制名单，实施事实上相当于禁运的出口限制。理由是这些企业涉嫌参与先进半导体外流等活动。它们将被加入被视为对美国国家安全构成威胁的企业名单——“实体清单”（Entity List）。此举被认为是美国加强对华出口管制措施的一部分，背景是围绕美国半导体巨头英伟达（NVIDIA）发生的相关问题。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261219-%E6%97%A5%E6%9C%AC3%E4%BC%81%E4%B8%9A%E8%A2%AB%E7%BE%8E%E5%9B%BD%E5%88%97%E5%85%A5%E8%B4%B8%E6%98%93%E9%BB%91%E5%90%8D%E5%8D%95-%E4%B8%A5%E6%A0%BC%E9%99%90%E5%88%B6%E8%BF%9B%E5%8F%A3%E7%BE%8E%E5%9B%BD%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%88%B6%E5%93%81",
-      "publishedAt": "2026-12-19T09:21:24.000Z",
-      "day": "2026-12-19",
-      "impactScore": 67,
-      "heatScore": 50,
-      "compositeScore": 60,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "主权财政/关税与贸易",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261219-%E6%97%A5%E6%9C%AC3%E4%BC%81%E4%B8%9A%E8%A2%AB%E7%BE%8E%E5%9B%BD%E5%88%97%E5%85%A5%E8%B4%B8%E6%98%93%E9%BB%91%E5%90%8D%E5%8D%95-%E4%B8%A5%E6%A0%BC%E9%99%90%E5%88%B6%E8%BF%9B%E5%8F%A3%E7%BE%8E%E5%9B%BD%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%88%B6%E5%93%81",
-          "publishedAt": "2026-12-19T09:21:24.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native"
-    },
-    {
-      "id": "gb-1sq3wak",
-      "category": "finance",
-      "titleZh": "纽约联储主席威廉姆斯表示，人工智能驱动的通胀可能需要更高的利率",
-      "originalTitle": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "primaryLang": "en",
-      "summaryZh": "威廉姆斯在接受 CNBC 现场采访时表示，人工智能正在创造经济需求，从而推高价格。",
-      "summaryOriginal": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "publishedAt": "2026-12-18T19:54:20.000Z",
-      "day": "2026-12-19",
-      "impactScore": 62,
-      "heatScore": 49,
-      "compositeScore": 57,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-          "publishedAt": "2026-12-18T19:54:20.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-ifmcb5",
-      "category": "politics",
-      "titleZh": "美国财政部取消对六家公司和九艘油轮的制裁",
-      "originalTitle": "US Treasury lifts sanctions on six companies and nine tankers",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
-      "publishedAt": "2026-12-19T09:17:43.000Z",
-      "day": "2026-12-19",
-      "impactScore": 57,
-      "heatScore": 55,
-      "compositeScore": 56,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
-          "publishedAt": "2026-12-19T09:17:43.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-bq5hia",
-      "category": "politics",
-      "titleZh": "法国通过大选前预算，避免市场反弹",
-      "originalTitle": "France adopts pre-election budget, warding off market backlash",
-      "primaryLang": "en",
-      "summaryZh": "总理的少数派政府在同意更慷慨的国家养老金后通过了国民议会的信任投票",
-      "summaryOriginal": "Prime minister’s minority government survives confidence votes in the National Assembly after agreeing to more generous state pensions",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94",
-      "publishedAt": "2026-12-18T21:17:08.000Z",
-      "day": "2026-12-19",
-      "impactScore": 61,
-      "heatScore": 47,
-      "compositeScore": 55,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "主权财政/关税与贸易",
-        "全球峰会/选举与政局"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94",
-          "publishedAt": "2026-12-18T21:17:08.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-1mmbao8",
-      "category": "politics",
-      "titleZh": "诉讼试图撤销特朗普将安大略湖更名为“美国湖”的决定",
-      "originalTitle": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "primaryLang": "en",
-      "summaryZh": "更改安大略湖名称的命令是在与加拿大的紧张关系加剧之际发布的，特朗普在其第二任期内与加拿大发动了贸易战。",
-      "summaryOriginal": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-      "publishedAt": "2026-12-18T21:47:27.000Z",
-      "day": "2026-12-19",
-      "impactScore": 60,
-      "heatScore": 47,
-      "compositeScore": 55,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-          "publishedAt": "2026-12-18T21:47:27.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
       "id": "gb-fsd3lc",
       "category": "politics",
       "titleZh": "特朗普称台湾芯片“中国制造” 台湾外交部：错误论述",
@@ -473,9 +283,9 @@
       "primaryUrl": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%B0%E6%B9%BE%E8%8A%AF%E7%89%87-%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E5%8F%B0%E6%B9%BE%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E9%94%99%E8%AF%AF%E8%AE%BA%E8%BF%B0/a-80265754?maca=chi-rss-chi-all-1127-xml-mrss",
       "publishedAt": "2026-12-19T10:15:00.000Z",
       "day": "2026-12-19",
-      "impactScore": 59,
+      "impactScore": 61,
       "heatScore": 50,
-      "compositeScore": 55,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -500,44 +310,74 @@
       "translationStatus": "native"
     },
     {
-      "id": "gb-1vpmvt6",
-      "category": "politics",
-      "titleZh": "剑桥大学校长因“严重不当行为”指控辞去职务",
-      "originalTitle": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
+      "id": "gb-1mokujh",
+      "category": "finance",
+      "titleZh": "凯文·沃什 (Kevin Warsh) 对抗通胀的斗争对华尔街来说意味着“严厉的爱”",
+      "originalTitle": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
       "primaryLang": "en",
-      "summaryZh": "克里斯·史密斯勋爵因 2018 年彭布罗克学院发生的事件而接受调查",
-      "summaryOriginal": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5",
-      "publishedAt": "2026-12-19T08:52:44.000Z",
+      "summaryZh": "美联储主席已表明他已准备好应对通货膨胀，即使这会激怒华尔街和唐纳德·特朗普",
+      "summaryOriginal": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9",
+      "publishedAt": "2026-12-18T20:44:52.000Z",
       "day": "2026-12-19",
-      "impactScore": 40,
-      "heatScore": 76,
-      "compositeScore": 54,
-      "sourceCount": 2,
+      "impactScore": 65,
+      "heatScore": 42,
+      "compositeScore": 56,
+      "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发"
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "主权财政/关税与贸易"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "多频道头条推荐"
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9",
+          "publishedAt": "2026-12-18T20:44:52.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1sadf01",
+      "category": "finance",
+      "titleZh": "消息人士称，欧洲央行政策制定者因通胀预测上升而发生争执",
+      "originalTitle": "ECB policymakers sparred over higher inflation projections, sources say",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
+      "publishedAt": "2026-12-18T16:15:02.000Z",
+      "day": "2026-12-19",
+      "impactScore": 65,
+      "heatScore": 39,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
       ],
       "sources": [
         {
           "name": "Reuters",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5",
-          "publishedAt": "2026-12-19T08:52:44.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8",
-          "publishedAt": "2026-12-18T22:25:29.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
+          "publishedAt": "2026-12-18T16:15:02.000Z",
           "isOfficial": false
         }
       ],
@@ -555,9 +395,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E9%9D%A2%E5%AF%B9%E6%9C%80%E5%A4%A7%E6%8C%91%E6%88%98%E4%B8%AD%E5%9B%BD-%E6%97%A5%E6%9C%AC%E5%BC%BA%E5%8C%96%E5%9B%BD%E5%AE%89%E6%88%98%E7%95%A5%E5%BA%94%E5%AF%B9",
       "publishedAt": "2026-12-18T22:53:25.000Z",
       "day": "2026-12-19",
-      "impactScore": 61,
+      "impactScore": 64,
       "heatScore": 42,
-      "compositeScore": 53,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -582,26 +422,145 @@
       "translationStatus": "native"
     },
     {
-      "id": "gb-5ggz0l",
-      "category": "finance",
-      "titleZh": "鹰派美联储令投资者保持警惕，金价将连续第二周下跌",
-      "originalTitle": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
+      "id": "gb-1mmbao8",
+      "category": "politics",
+      "titleZh": "诉讼试图撤销特朗普将安大略湖更名为“美国湖”的决定",
+      "originalTitle": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "primaryLang": "en",
+      "summaryZh": "更改安大略湖名称的命令是在与加拿大的紧张关系加剧之际发布的，特朗普在其第二任期内与加拿大发动了贸易战。",
+      "summaryOriginal": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "publishedAt": "2026-12-18T21:47:27.000Z",
+      "day": "2026-12-19",
+      "impactScore": 63,
+      "heatScore": 42,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+          "publishedAt": "2026-12-18T21:47:27.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1sfmwmu",
+      "category": "politics",
+      "titleZh": "乌克兰前司令扎卢日内辞去驻英国大使职务",
+      "originalTitle": "Former Ukrainian commander Zaluzhnyi resigns as ambassador to Britain",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "联合早报",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHFnYXBKU3pOXzVUZ1FUQ210ZGpJN0lqMVVpQjhXclhCYzQ3eDMwNk14aXNoZEtpZnlkb05pdHRhMlBjejhSQTkwVkI0MExvNEh0NjZXeFlVM3ZGcXB6QmN2OGtKeFB6dzZRcXpUSkVQU1RHUnZnQzQ0Qk5yUFpqX0c2Y3ZaMUhyR1NzcTRrSFZGcmtpNHZSdlZXQTE?oc=5",
+      "publishedAt": "2026-12-19T10:31:34.000Z",
+      "day": "2026-12-19",
+      "impactScore": 36,
+      "heatScore": 80,
+      "compositeScore": 54,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "联合早报",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHFnYXBKU3pOXzVUZ1FUQ210ZGpJN0lqMVVpQjhXclhCYzQ3eDMwNk14aXNoZEtpZnlkb05pdHRhMlBjejhSQTkwVkI0MExvNEh0NjZXeFlVM3ZGcXB6QmN2OGtKeFB6dzZRcXpUSkVQU1RHUnZnQzQ0Qk5yUFpqX0c2Y3ZaMUhyR1NzcTRrSFZGcmtpNHZSdlZXQTE?oc=5",
+          "publishedAt": "2026-12-19T10:31:34.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTHBFY1hCSDJZdXl3THIxTW51eXJBbE14ZDFVLXVFQzgzTTF2UndvUGNPWmpXbGdXNG9mYnhZdVJmYjhOWEFsX2hLUTdWM1B4RzRFblAtQVd3Y1NkSXVSQ1JsZnI0azhGVjJ2ZjBYU1psVk9PMzk4WXFMNGFodVkwZGZuOHkzV0JnVjRUa0hfUU0wcEMzd0E1eTViWXpVNHBIUF9BWjA5UU9BVURhUUhvckZVMHkyNmdLRE9iMUJpMA?oc=5",
+          "publishedAt": "2026-12-18T23:12:34.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1zu69h",
+      "category": "politics",
+      "titleZh": "饱受抗议和财政危机困扰的法国获得选举年预算",
+      "originalTitle": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "primaryLang": "en",
+      "summaryZh": "总理塞巴斯蒂安·勒科尔努在周五的几次不信任投票中幸存下来，确保了预算的通过。下一次测试将于周六进行，并计划举行更多抗议活动。",
+      "summaryOriginal": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "publishedAt": "2026-12-19T05:01:06.000Z",
+      "day": "2026-12-19",
+      "impactScore": 58,
+      "heatScore": 46,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+          "publishedAt": "2026-12-19T05:01:06.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-81cbhd",
+      "category": "politics",
+      "titleZh": "“提供的是工作，而不是战争”：东南亚人被俄罗斯欺骗而卷入战斗",
+      "originalTitle": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
       "primaryLang": "en",
       "summaryZh": "",
       "summaryOriginal": "",
       "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-      "publishedAt": "2026-12-18T19:21:40.000Z",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+      "publishedAt": "2026-12-19T02:15:49.000Z",
       "day": "2026-12-19",
-      "impactScore": 59,
-      "heatScore": 44,
+      "impactScore": 57,
+      "heatScore": 47,
       "compositeScore": 53,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "一线权威信源首发",
-        "央行/系统性政策信号"
+        "重大地缘/战争与条约"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -611,8 +570,81 @@
         {
           "name": "Reuters",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-          "publishedAt": "2026-12-18T19:21:40.000Z",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+          "publishedAt": "2026-12-19T02:15:49.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-xzumhb",
+      "category": "finance",
+      "titleZh": "熊园：财政“余钱”有望创历史新高",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "网易新闻客户端",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4Ri05VlFhcTZpOGdGTjY0Q0YxYjFGS3lpaHQ1V3htZlQ4Y3Y0VGpPb1I0b2RIRWxWX2l6NlNMY3RIbnF1N1lNY3VPekUyTWE3eUxsWEZQTjUzck1H?oc=5",
+      "publishedAt": "2026-12-19T03:10:00.000Z",
+      "day": "2026-12-19",
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "网易新闻客户端",
+          "lang": "zh",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4Ri05VlFhcTZpOGdGTjY0Q0YxYjFGS3lpaHQ1V3htZlQ4Y3Y0VGpPb1I0b2RIRWxWX2l6NlNMY3RIbnF1N1lNY3VPekUyTWE3eUxsWEZQTjUzck1H?oc=5",
+          "publishedAt": "2026-12-19T03:10:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-1smcb5q",
+      "category": "finance",
+      "titleZh": "特朗普表示他希望美联储库克下台，哈塞特正在准备报告",
+      "originalTitle": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+      "primaryLang": "en",
+      "summaryZh": "总统将“很快”收到一份报告，其中包含关于是否罢免美联储理事丽莎·库克的建议。",
+      "summaryOriginal": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
+      "publishedAt": "2026-12-19T00:10:18.000Z",
+      "day": "2026-12-19",
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
+          "publishedAt": "2026-12-19T00:10:18.000Z",
           "isOfficial": false
         }
       ],
@@ -655,20 +687,20 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-1smcb5q",
+      "id": "gb-5ggz0l",
       "category": "finance",
-      "titleZh": "特朗普表示他希望美联储库克下台，哈塞特正在准备报告",
-      "originalTitle": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+      "titleZh": "鹰派美联储令投资者保持警惕，金价将连续第二周下跌",
+      "originalTitle": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
       "primaryLang": "en",
-      "summaryZh": "总统将“很快”收到一份报告，其中包含关于是否罢免美联储理事丽莎·库克的建议。",
-      "summaryOriginal": "The president will \"sometime soon\" will receive a report with a recommendation on whether to remove the Federal Reserve Governor Lisa Cook.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
-      "publishedAt": "2026-12-19T00:10:18.000Z",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+      "publishedAt": "2026-12-18T19:21:40.000Z",
       "day": "2026-12-19",
-      "impactScore": 51,
-      "heatScore": 47,
-      "compositeScore": 49,
+      "impactScore": 54,
+      "heatScore": 39,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -677,95 +709,56 @@
         "央行/系统性政策信号"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
-          "name": "CNBC",
+          "name": "Reuters",
           "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/18/trump-says-he-wants-feds-lisa-cook-out-as-hassett-prepares-report.html",
-          "publishedAt": "2026-12-19T00:10:18.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+          "publishedAt": "2026-12-18T19:21:40.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated"
     },
     {
-      "id": "gb-xzumhb",
+      "id": "gb-1y4ehnn",
       "category": "finance",
-      "titleZh": "熊园：财政“余钱”有望创历史新高",
+      "titleZh": "国际观察丨预算案涉险“过关” 法国财政困局难解",
       "originalTitle": "",
       "primaryLang": "zh",
       "summaryZh": "",
       "summaryOriginal": "",
-      "primarySource": "网易新闻客户端",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4Ri05VlFhcTZpOGdGTjY0Q0YxYjFGS3lpaHQ1V3htZlQ4Y3Y0VGpPb1I0b2RIRWxWX2l6NlNMY3RIbnF1N1lNY3VPekUyTWE3eUxsWEZQTjUzck1H?oc=5",
-      "publishedAt": "2026-12-19T03:10:00.000Z",
+      "primarySource": "新华网",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QMXRaYm9WWmxLSzRvNThsS085QVQ0b2RxZ29tTW9jRHZFdFZPcXFkWkZOQkdwaldEZEQ1bzFIYXI4SFNGVXJ4ejFfV1lYb1lLZERyY1NIWVdubVVkTXpna190dTNnUGdCYS10dEs2amhZWXIyZnc4R29zTmJ2VGc?oc=5",
+      "publishedAt": "2026-12-19T12:19:54.000Z",
       "day": "2026-12-19",
-      "impactScore": 49,
-      "heatScore": 47,
-      "compositeScore": 48,
+      "impactScore": 42,
+      "heatScore": 55,
+      "compositeScore": 47,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "核心市场与重大并购"
+        "主权财政/关税与贸易"
       ],
       "heatReasons": [
         "单一首发信源追踪",
+        "近 3 小时最新进展",
         "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "网易新闻客户端",
+          "name": "新华网",
           "lang": "zh",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4Ri05VlFhcTZpOGdGTjY0Q0YxYjFGS3lpaHQ1V3htZlQ4Y3Y0VGpPb1I0b2RIRWxWX2l6NlNMY3RIbnF1N1lNY3VPekUyTWE3eUxsWEZQTjUzck1H?oc=5",
-          "publishedAt": "2026-12-19T03:10:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QMXRaYm9WWmxLSzRvNThsS085QVQ0b2RxZ29tTW9jRHZFdFZPcXFkWkZOQkdwaldEZEQ1bzFIYXI4SFNGVXJ4ejFfV1lYb1lLZERyY1NIWVdubVVkTXpna190dTNnUGdCYS10dEs2amhZWXIyZnc4R29zTmJ2VGc?oc=5",
+          "publishedAt": "2026-12-19T12:19:54.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native"
-    },
-    {
-      "id": "gb-enag4i",
-      "category": "finance",
-      "titleZh": "IPO市场的“圣诞颂歌”消息",
-      "originalTitle": "Tidings from ‘A Christmas Carol’ for the IPO market",
-      "primaryLang": "en",
-      "summaryZh": "上市的两个核心目标——提供流动性和扩大所有权——越来越分离",
-      "summaryOriginal": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
-      "publishedAt": "2026-12-19T05:00:41.000Z",
-      "day": "2026-12-19",
-      "impactScore": 46,
-      "heatScore": 51,
-      "compositeScore": 48,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "核心市场与重大并购"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
-          "publishedAt": "2026-12-19T05:00:41.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
     },
     {
       "id": "gb-1a0nlut",
@@ -779,8 +772,8 @@
       "primaryUrl": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
       "publishedAt": "2026-12-18T22:13:40.000Z",
       "day": "2026-12-19",
-      "impactScore": 46,
-      "heatScore": 47,
+      "impactScore": 49,
+      "heatScore": 42,
       "compositeScore": 46,
       "sourceCount": 1,
       "crossLang": false,
@@ -791,8 +784,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
