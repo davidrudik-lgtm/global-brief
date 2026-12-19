@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#1D3557"/>
+  <rect x="0" y="0" width="64" height="8" rx="4" fill="#9E1B24"/>
+  <text x="32" y="45" text-anchor="middle" font-family="Songti SC, STSong, Georgia, serif" font-size="34" font-weight="700" fill="#FCF9F4">前</text>
+</svg>

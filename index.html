@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F6EFE6">
+  <meta name="format-detection" content="telephone=no">
+  <title>全球前沿简报 — 每日财经与政治一手前沿</title>
+  <meta name="description" content="聚合美联储、欧洲央行、Reuters、FT、BBC、联合早报等全球一手信源，按影响力 60% 与热度 40% 综合评估，早晚更新，支持最近三天回看。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="全球前沿简报 — 每日财经与政治一手前沿">
+  <meta property="og:description" content="全球一手财经与政治新闻，综合评估影响力与热度，每天早晚更新，支持最近三天回看。">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="masthead" aria-label="刊头">
+      <div class="masthead-top">
+        <div class="brand-group">
+          <h1 class="brand-title">全球前沿简报</h1>
+          <p class="brand-subtitle">全球财经与政治一手前沿</p>
+        </div>
+        <div class="edition-stamp" id="edition-stamp" aria-live="polite">
+          <span class="edition-date" id="edition-date">载入中…</span>
+          <span class="edition-meta" id="edition-meta">北京时间 UTC+8</span>
+        </div>
+      </div>
+
+      <nav class="day-tabs" id="day-tabs" role="tablist" aria-label="最近三天归档">
+        <!-- Populated by app.js -->
+      </nav>
+    </header>
+
+    <section class="control-strip" aria-label="筛选与排序">
+      <div class="control-row">
+        <div class="category-tabs" id="category-tabs" role="tablist" aria-label="分类筛选">
+          <button type="button" role="tab" class="cat-tab is-active" data-category="all" aria-selected="true">
+            全部 <span class="tab-count" id="count-all"></span>
+          </button>
+          <button type="button" role="tab" class="cat-tab" data-category="finance" aria-selected="false">
+            财经 <span class="tab-count" id="count-finance"></span>
+          </button>
+          <button type="button" role="tab" class="cat-tab" data-category="politics" aria-selected="false">
+            政治 <span class="tab-count" id="count-politics"></span>
+          </button>
+        </div>
+
+        <div class="sort-pills" id="sort-pills" role="group" aria-label="排序方式">
+          <button type="button" class="sort-pill is-active" data-sort="composite">综合</button>
+          <button type="button" class="sort-pill" data-sort="impact">影响</button>
+          <button type="button" class="sort-pill" data-sort="heat">热度</button>
+          <button type="button" class="sort-pill" data-sort="time">时间</button>
+        </div>
+      </div>
+    </section>
+
+    <main id="content" class="content" tabindex="-1">
+      <div class="loading-state" id="loading-state" role="status">
+        <div class="skeleton-hero"></div>
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line short"></div>
+        <div class="skeleton-line"></div>
+      </div>
+    </main>
+
+    <footer class="colophon" id="colophon">
+      <p class="colophon-line">
+        <strong>评估方式：</strong>综合分 = 影响力 60%（信源权威度、央行/政策/地缘外溢信号与量化幅度）+ 热度 40%（独立信源印证数、中英共振与时效）。
+      </p>
+      <p class="colophon-line" id="colophon-schedule">
+        北京时间每日约 07:30（晨报）与 19:30（晚报）自动更新，滚动保留最近 3 天归档。
+      </p>
+      <details class="source-disclosure" id="source-disclosure">
+        <summary>信源说明与当前活跃源</summary>
+        <p class="source-note">英文条目提供自动中文参考译文与原文对照；如遇翻译服务限流，将保留英文原文。点击任意条目可先在站内查看摘要与全部印证来源，再选择跳转一手原文。</p>
+        <div class="source-chips" id="active-sources"></div>
+      </details>
+    </footer>
+  </div>
+
+  <!-- In-app detail drawer (WeChat-friendly bottom sheet / desktop modal) -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden>
+    <div
+      class="drawer-sheet"
+      id="drawer-sheet"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+      tabindex="-1"
+    >
+      <div class="drawer-handle" aria-hidden="true"></div>
+      <div class="drawer-header">
+        <div class="drawer-header-meta" id="drawer-meta"></div>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="关闭详情">×</button>
+      </div>
+      <div class="drawer-body" id="drawer-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

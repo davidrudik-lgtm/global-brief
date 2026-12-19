@@ -1,0 +1,15 @@
+{
+  "name": "global-brief",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "全球前沿简报 — 零 API Key 的全球财经与政治一手前沿日报（支持最近 3 天回看，面向手机微信阅读）",
+  "scripts": {
+    "fetch": "node scripts/fetch-news.mjs",
+    "test": "node --test scripts/scoring.test.mjs",
+    "serve": "npx --yes http-server . -p 4173 -c-1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

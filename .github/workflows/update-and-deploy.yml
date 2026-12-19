@@ -1,0 +1,74 @@
+name: Update Daily Brief & Deploy Pages
+
+on:
+  schedule:
+    # 北京时间 07:30（UTC 23:30）晨报
+    - cron: "30 23 * * *"
+    # 北京时间 19:30（UTC 11:30）晚报
+    - cron: "30 11 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "README.md"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "global-brief-pages"
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch latest news & rebuild 3-day archive
+        if: github.event_name != 'push'
+        run: node scripts/fetch-news.mjs
+
+      - name: Commit updated data snapshot
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "global-brief-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update brief $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase --autostash origin main || true
+            git push
+          else
+            echo "No data changes to commit."
+          fi
+
+      - name: Prepare static site bundle
+        run: |
+          rm -rf _site
+          mkdir -p _site/assets _site/data
+          cp index.html styles.css app.js .nojekyll _site/
+          cp -r assets/. _site/assets/
+          cp -r data/. _site/data/
+          rm -rf _site/data/cache
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

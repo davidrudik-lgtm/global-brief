@@ -1,0 +1,231 @@
+{
+  "app": "全球前沿简报",
+  "updatedAt": "2026-12-19T12:06:58.552Z",
+  "edition": "evening",
+  "editionLabel": "晚报",
+  "timezone": "Asia/Shanghai",
+  "weights": {
+    "impact": 0.6,
+    "heat": 0.4
+  },
+  "activeFeedCount": 24,
+  "totalFeedCount": 29,
+  "activeSources": [
+    "美联储",
+    "欧洲央行 ECB",
+    "BIS",
+    "Reuters",
+    "AP",
+    "FT",
+    "Economist",
+    "NYT",
+    "CNBC",
+    "MarketWatch",
+    "BBC",
+    "Al Jazeera",
+    "联合早报",
+    "DW中文",
+    "RFI中文",
+    "中文财经",
+    "中文国际"
+  ],
+  "feeds": [
+    {
+      "id": "fed-monetary",
+      "name": "美联储",
+      "lang": "en",
+      "tier": 1,
+      "count": 15
+    },
+    {
+      "id": "fed-all",
+      "name": "美联储",
+      "lang": "en",
+      "tier": 1,
+      "count": 20
+    },
+    {
+      "id": "ecb-press",
+      "name": "欧洲央行 ECB",
+      "lang": "en",
+      "tier": 1,
+      "count": 15
+    },
+    {
+      "id": "bis-press",
+      "name": "BIS",
+      "lang": "en",
+      "tier": 1,
+      "count": 7
+    },
+    {
+      "id": "reuters-gn",
+      "name": "Reuters",
+      "lang": "en",
+      "tier": 1,
+      "count": 100
+    },
+    {
+      "id": "ap-gn",
+      "name": "AP",
+      "lang": "en",
+      "tier": 1,
+      "count": 100
+    },
+    {
+      "id": "ft-markets",
+      "name": "FT",
+      "lang": "en",
+      "tier": 1,
+      "count": 25
+    },
+    {
+      "id": "ft-world",
+      "name": "FT",
+      "lang": "en",
+      "tier": 1,
+      "count": 25
+    },
+    {
+      "id": "economist-finance",
+      "name": "Economist",
+      "lang": "en",
+      "tier": 1,
+      "count": 300
+    },
+    {
+      "id": "economist-intl",
+      "name": "Economist",
+      "lang": "en",
+      "tier": 1,
+      "count": 300
+    },
+    {
+      "id": "nyt-business",
+      "name": "NYT",
+      "lang": "en",
+      "tier": 1,
+      "count": 49
+    },
+    {
+      "id": "nyt-world",
+      "name": "NYT",
+      "lang": "en",
+      "tier": 1,
+      "count": 57
+    },
+    {
+      "id": "cnbc-top",
+      "name": "CNBC",
+      "lang": "en",
+      "tier": 2,
+      "count": 30
+    },
+    {
+      "id": "cnbc-finance",
+      "name": "CNBC",
+      "lang": "en",
+      "tier": 2,
+      "count": 30
+    },
+    {
+      "id": "cnbc-world",
+      "name": "CNBC",
+      "lang": "en",
+      "tier": 2,
+      "count": 30
+    },
+    {
+      "id": "marketwatch-top",
+      "name": "MarketWatch",
+      "lang": "en",
+      "tier": 2,
+      "count": 10
+    },
+    {
+      "id": "bbc-business",
+      "name": "BBC",
+      "lang": "en",
+      "tier": 2,
+      "count": 49
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC",
+      "lang": "en",
+      "tier": 2,
+      "count": 22
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "lang": "en",
+      "tier": 2,
+      "count": 25
+    },
+    {
+      "id": "zaobao-gn",
+      "name": "联合早报",
+      "lang": "zh",
+      "tier": 2,
+      "count": 97
+    },
+    {
+      "id": "dw-chinese",
+      "name": "DW中文",
+      "lang": "zh",
+      "tier": 2,
+      "count": 53
+    },
+    {
+      "id": "rfi-chinese",
+      "name": "RFI中文",
+      "lang": "zh",
+      "tier": 2,
+      "count": 30
+    },
+    {
+      "id": "gn-zh-business",
+      "name": "中文财经",
+      "lang": "zh",
+      "tier": 2,
+      "count": 54
+    },
+    {
+      "id": "gn-zh-world",
+      "name": "中文国际",
+      "lang": "zh",
+      "tier": 2,
+      "count": 28
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-19",
+      "edition": "evening",
+      "editionLabel": "晚报",
+      "storyCount": 20,
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "特朗普在峰会上就贸易逆差和部队费用问题向韩国施压"
+    },
+    {
+      "date": "2026-12-18",
+      "edition": "archive",
+      "editionLabel": "归档",
+      "storyCount": 20,
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "日本央行将利率上调至31年高位，暗示随着日元风险加剧将进一步加息"
+    },
+    {
+      "date": "2026-12-17",
+      "edition": "archive",
+      "editionLabel": "归档",
+      "storyCount": 20,
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "克里斯蒂娜·拉加德 (Christine Lagarde)、鲍里斯·武伊契奇 (Boris Vujčić)：货币政策声明（含问答）"
+    }
+  ]
+}
