@@ -1,54 +1,54 @@
 {
   "date": "2026-12-19",
-  "edition": "evening",
-  "editionLabel": "晚报",
-  "updatedAt": "2026-12-19T12:43:56.721Z",
-  "candidateCount": 161,
-  "clusterCount": 151,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2026-12-20T02:08:47.337Z",
+  "candidateCount": 138,
+  "clusterCount": 129,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-1kf5svo",
+      "id": "gb-1idfd3b",
       "category": "politics",
       "titleZh": "独家：资深议员表示，美国参议院将调查特朗普如何带领美国发动伊朗战争",
       "originalTitle": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
       "primaryLang": "en",
       "summaryZh": "库恩斯表示，他预计将就战争的起源举行听证会，并称这场冲突是特朗普政府未能与长期伙伴合作的一个例子。",
       "summaryOriginal": "Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
       "publishedAt": "2026-12-19T12:20:21.000Z",
       "day": "2026-12-19",
-      "impactScore": 72,
-      "heatScore": 80,
-      "compositeScore": 75,
+      "impactScore": 67,
+      "heatScore": 76,
+      "compositeScore": 71,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约",
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
         "2 家独立信源印证",
-        "近 3 小时最新进展",
+        "近 8 小时动态",
         "多频道头条推荐"
       ],
       "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-          "publishedAt": "2026-12-19T11:57:14.000Z",
-          "isOfficial": false
-        },
         {
           "name": "CNBC",
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
           "publishedAt": "2026-12-19T12:20:21.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+          "publishedAt": "2026-12-19T11:57:14.000Z",
           "isOfficial": false
         }
       ],
@@ -67,8 +67,8 @@
       "publishedAt": "2026-12-19T10:50:35.000Z",
       "day": "2026-12-19",
       "impactScore": 54,
-      "heatScore": 92,
-      "compositeScore": 69,
+      "heatScore": 88,
+      "compositeScore": 68,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
@@ -78,7 +78,7 @@
       ],
       "heatReasons": [
         "3 家独立信源印证",
-        "近 3 小时最新进展",
+        "近 8 小时动态",
         "多频道头条推荐"
       ],
       "sources": [
@@ -272,42 +272,87 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-fsd3lc",
+      "id": "gb-1ecr42d",
       "category": "politics",
-      "titleZh": "特朗普称台湾芯片“中国制造” 台湾外交部：错误论述",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "美国总统特朗普谈及芯片出口管制时，称台湾生产的先进芯片“是在中国制造的”。台湾外交部周六驳斥这是错误论述，强调“台湾制造”就是“台湾制造”。美方官员表示，美国芯片出口政策和对台政策都没有改变。",
-      "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%B0%E6%B9%BE%E8%8A%AF%E7%89%87-%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E5%8F%B0%E6%B9%BE%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E9%94%99%E8%AF%AF%E8%AE%BA%E8%BF%B0/a-80265754?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-19T10:15:00.000Z",
+      "titleZh": "官员称，特朗普政府将向以色列提供近 70 亿美元的武器",
+      "originalTitle": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
+      "primaryLang": "en",
+      "summaryZh": "特朗普政府向国会通报了向以色列、阿联酋、萨尔瓦多和格鲁吉亚出售武器的消息 据《纽约时报》周五援引国务院文件报道，特朗普政府不顾一些国会民主党高级议员的反对，仍决定向以色列出售近 70 亿美元的进攻性武器。美国国务院发言人告诉路透社，政府已着手通知……",
+      "summaryOriginal": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Friday, citing ⁠state department documents. A ​state department spokesperson told Reuters the administration had moved ahead with notifying…",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+      "publishedAt": "2026-12-19T15:55:16.000Z",
       "day": "2026-12-19",
-      "impactScore": 61,
-      "heatScore": 50,
-      "compositeScore": 57,
+      "impactScore": 47,
+      "heatScore": 75,
+      "compositeScore": 58,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+          "publishedAt": "2026-12-19T15:53:20.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+          "publishedAt": "2026-12-19T15:55:16.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1m22xxg",
+      "category": "politics",
+      "titleZh": "俄罗斯国家支持的大片颂扬沙皇，普京赞扬沙皇的征服战争",
+      "originalTitle": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
+      "publishedAt": "2026-12-19T15:32:54.000Z",
+      "day": "2026-12-19",
+      "impactScore": 57,
+      "heatScore": 55,
+      "compositeScore": 56,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "牵涉 3 个主要经济体/热点地区"
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展"
+        "近 3 小时最新进展",
+        "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "DW中文",
-          "lang": "zh",
-          "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%B0%E6%B9%BE%E8%8A%AF%E7%89%87-%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E5%8F%B0%E6%B9%BE%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E9%94%99%E8%AF%AF%E8%AE%BA%E8%BF%B0/a-80265754?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-19T10:15:00.000Z",
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
+          "publishedAt": "2026-12-19T15:32:54.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "native"
+      "translationStatus": "translated"
     },
     {
       "id": "gb-1mokujh",
@@ -322,8 +367,8 @@
       "publishedAt": "2026-12-18T20:44:52.000Z",
       "day": "2026-12-19",
       "impactScore": 65,
-      "heatScore": 42,
-      "compositeScore": 56,
+      "heatScore": 39,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -384,6 +429,82 @@
       "translationStatus": "translated"
     },
     {
+      "id": "gb-fsd3lc",
+      "category": "politics",
+      "titleZh": "特朗普称台湾芯片“中国制造” 台湾外交部：错误论述",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普谈及芯片出口管制时，称台湾生产的先进芯片“是在中国制造的”。台湾外交部周六驳斥这是错误论述，强调“台湾制造”就是“台湾制造”。美方官员表示，美国芯片出口政策和对台政策都没有改变。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%B0%E6%B9%BE%E8%8A%AF%E7%89%87-%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E5%8F%B0%E6%B9%BE%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E9%94%99%E8%AF%AF%E8%AE%BA%E8%BF%B0/a-80265754?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-19T10:15:00.000Z",
+      "day": "2026-12-19",
+      "impactScore": 61,
+      "heatScore": 46,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%8F%B0%E6%B9%BE%E8%8A%AF%E7%89%87-%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E5%8F%B0%E6%B9%BE%E5%A4%96%E4%BA%A4%E9%83%A8%EF%BC%9A%E9%94%99%E8%AF%AF%E8%AE%BA%E8%BF%B0/a-80265754?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-19T10:15:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-ifmcb5",
+      "category": "politics",
+      "titleZh": "美国财政部取消对六家公司和九艘油轮的制裁",
+      "originalTitle": "US Treasury lifts sanctions on six companies and nine tankers",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+      "publishedAt": "2026-12-19T09:17:43.000Z",
+      "day": "2026-12-19",
+      "impactScore": 57,
+      "heatScore": 51,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
+          "publishedAt": "2026-12-19T09:17:43.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
       "id": "gb-g3dy5j",
       "category": "finance",
       "titleZh": "日本如何面对前所未有的最大挑战---中国",
@@ -396,8 +517,8 @@
       "publishedAt": "2026-12-18T22:53:25.000Z",
       "day": "2026-12-19",
       "impactScore": 64,
-      "heatScore": 42,
-      "compositeScore": 55,
+      "heatScore": 39,
+      "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -422,145 +543,27 @@
       "translationStatus": "native"
     },
     {
-      "id": "gb-1mmbao8",
+      "id": "gb-bq5hia",
       "category": "politics",
-      "titleZh": "诉讼试图撤销特朗普将安大略湖更名为“美国湖”的决定",
-      "originalTitle": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "titleZh": "法国通过大选前预算，避免市场反弹",
+      "originalTitle": "France adopts pre-election budget, warding off market backlash",
       "primaryLang": "en",
-      "summaryZh": "更改安大略湖名称的命令是在与加拿大的紧张关系加剧之际发布的，特朗普在其第二任期内与加拿大发动了贸易战。",
-      "summaryOriginal": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-      "publishedAt": "2026-12-18T21:47:27.000Z",
+      "summaryZh": "总理的少数派政府在同意更慷慨的国家养老金后通过了国民议会的信任投票",
+      "summaryOriginal": "Prime minister’s minority government survives confidence votes in the National Assembly after agreeing to more generous state pensions",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94",
+      "publishedAt": "2026-12-18T21:17:08.000Z",
       "day": "2026-12-19",
-      "impactScore": 63,
-      "heatScore": 42,
-      "compositeScore": 55,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-          "publishedAt": "2026-12-18T21:47:27.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-1sfmwmu",
-      "category": "politics",
-      "titleZh": "乌克兰前司令扎卢日内辞去驻英国大使职务",
-      "originalTitle": "Former Ukrainian commander Zaluzhnyi resigns as ambassador to Britain",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "联合早报",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHFnYXBKU3pOXzVUZ1FUQ210ZGpJN0lqMVVpQjhXclhCYzQ3eDMwNk14aXNoZEtpZnlkb05pdHRhMlBjejhSQTkwVkI0MExvNEh0NjZXeFlVM3ZGcXB6QmN2OGtKeFB6dzZRcXpUSkVQU1RHUnZnQzQ0Qk5yUFpqX0c2Y3ZaMUhyR1NzcTRrSFZGcmtpNHZSdlZXQTE?oc=5",
-      "publishedAt": "2026-12-19T10:31:34.000Z",
-      "day": "2026-12-19",
-      "impactScore": 36,
-      "heatScore": 80,
+      "impactScore": 61,
+      "heatScore": 44,
       "compositeScore": 54,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "联合早报",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUHFnYXBKU3pOXzVUZ1FUQ210ZGpJN0lqMVVpQjhXclhCYzQ3eDMwNk14aXNoZEtpZnlkb05pdHRhMlBjejhSQTkwVkI0MExvNEh0NjZXeFlVM3ZGcXB6QmN2OGtKeFB6dzZRcXpUSkVQU1RHUnZnQzQ0Qk5yUFpqX0c2Y3ZaMUhyR1NzcTRrSFZGcmtpNHZSdlZXQTE?oc=5",
-          "publishedAt": "2026-12-19T10:31:34.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTHBFY1hCSDJZdXl3THIxTW51eXJBbE14ZDFVLXVFQzgzTTF2UndvUGNPWmpXbGdXNG9mYnhZdVJmYjhOWEFsX2hLUTdWM1B4RzRFblAtQVd3Y1NkSXVSQ1JsZnI0azhGVjJ2ZjBYU1psVk9PMzk4WXFMNGFodVkwZGZuOHkzV0JnVjRUa0hfUU0wcEMzd0E1eTViWXpVNHBIUF9BWjA5UU9BVURhUUhvckZVMHkyNmdLRE9iMUJpMA?oc=5",
-          "publishedAt": "2026-12-18T23:12:34.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-1zu69h",
-      "category": "politics",
-      "titleZh": "饱受抗议和财政危机困扰的法国获得选举年预算",
-      "originalTitle": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "primaryLang": "en",
-      "summaryZh": "总理塞巴斯蒂安·勒科尔努在周五的几次不信任投票中幸存下来，确保了预算的通过。下一次测试将于周六进行，并计划举行更多抗议活动。",
-      "summaryOriginal": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. The next test is on Saturday, with more protests planned.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-      "publishedAt": "2026-12-19T05:01:06.000Z",
-      "day": "2026-12-19",
-      "impactScore": 58,
-      "heatScore": 46,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "全球峰会/选举与政局"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-          "publishedAt": "2026-12-19T05:01:06.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-81cbhd",
-      "category": "politics",
-      "titleZh": "“提供的是工作，而不是战争”：东南亚人被俄罗斯欺骗而卷入战斗",
-      "originalTitle": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
-      "publishedAt": "2026-12-19T02:15:49.000Z",
-      "day": "2026-12-19",
-      "impactScore": 57,
-      "heatScore": 47,
-      "compositeScore": 53,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "一线权威信源首发",
-        "重大地缘/战争与条约"
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -568,10 +571,10 @@
       ],
       "sources": [
         {
-          "name": "Reuters",
+          "name": "FT",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
-          "publishedAt": "2026-12-19T02:15:49.000Z",
+          "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94",
+          "publishedAt": "2026-12-18T21:17:08.000Z",
           "isOfficial": false
         }
       ],
@@ -663,8 +666,8 @@
       "publishedAt": "2026-12-18T20:49:02.000Z",
       "day": "2026-12-19",
       "impactScore": 54,
-      "heatScore": 42,
-      "compositeScore": 49,
+      "heatScore": 39,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -734,8 +737,8 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QMXRaYm9WWmxLSzRvNThsS085QVQ0b2RxZ29tTW9jRHZFdFZPcXFkWkZOQkdwaldEZEQ1bzFIYXI4SFNGVXJ4ejFfV1lYb1lLZERyY1NIWVdubVVkTXpna190dTNnUGdCYS10dEs2amhZWXIyZnc4R29zTmJ2VGc?oc=5",
       "publishedAt": "2026-12-19T12:19:54.000Z",
       "day": "2026-12-19",
-      "impactScore": 42,
-      "heatScore": 55,
+      "impactScore": 47,
+      "heatScore": 46,
       "compositeScore": 47,
       "sourceCount": 1,
       "crossLang": false,
@@ -746,8 +749,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -761,20 +763,20 @@
       "translationStatus": "native"
     },
     {
-      "id": "gb-1a0nlut",
+      "id": "gb-d97o75",
       "category": "finance",
-      "titleZh": "Anthropic 飙升 12%，市值首次突破 2 万亿美元",
-      "originalTitle": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "primaryLang": "en",
-      "summaryZh": "Anthropic 在 11 月份进行了创纪录的 IPO，但在纳斯达克上市后交易开局不利。",
-      "summaryOriginal": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "publishedAt": "2026-12-18T22:13:40.000Z",
+      "titleZh": "比特币上涨6%突破4.7万美元，加密货币反弹致BTC和ETH空头爆仓3.13亿美元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "CoinDesk",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMk8ycno5OFZhalI0eVdpbWI0SWVxLVAzcGY2RVVqaUpBaHhiQi0zSFYtR3cyakdzMVVhTlhJRnkxUVRLemdoaXFHVmw2emZiajByTFBVS1ZLOW5OZlhnUW1iUVJpUG5oQ3pMa0hwdURSeG9FRlVueVZyM2cwUzZfRkE3ZFJEWjRjcmdscHU5X2JQMnREME03VUFJWW1wWlFFRGEwUUxWNGlUdGFucHd3QTRuOFQ0dTd2MHhpVXRXdFFVYjkxaFpCWUlyNA?oc=5",
+      "publishedAt": "2026-12-19T12:39:00.000Z",
       "day": "2026-12-19",
-      "impactScore": 49,
-      "heatScore": 42,
-      "compositeScore": 46,
+      "impactScore": 41,
+      "heatScore": 55,
+      "compositeScore": 47,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -784,18 +786,20 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪"
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-          "publishedAt": "2026-12-18T22:13:40.000Z",
+          "name": "CoinDesk",
+          "lang": "zh",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMk8ycno5OFZhalI0eVdpbWI0SWVxLVAzcGY2RVVqaUpBaHhiQi0zSFYtR3cyakdzMVVhTlhJRnkxUVRLemdoaXFHVmw2emZiajByTFBVS1ZLOW5OZlhnUW1iUVJpUG5oQ3pMa0hwdURSeG9FRlVueVZyM2cwUzZfRkE3ZFJEWjRjcmdscHU5X2JQMnREME03VUFJWW1wWlFFRGEwUUxWNGlUdGFucHd3QTRuOFQ0dTd2MHhpVXRXdFFVYjkxaFpCWUlyNA?oc=5",
+          "publishedAt": "2026-12-19T12:39:00.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated"
+      "translationStatus": "native"
     }
   ]
 }

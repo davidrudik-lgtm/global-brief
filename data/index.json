@@ -1,8 +1,8 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-19T12:43:56.721Z",
-  "edition": "evening",
-  "editionLabel": "晚报",
+  "updatedAt": "2026-12-20T02:08:47.337Z",
+  "edition": "morning",
+  "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
   "weights": {
     "impact": 0.6,
@@ -116,7 +116,7 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 57
+      "count": 56
     },
     {
       "id": "cnbc-top",
@@ -207,7 +207,7 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 97
+      "count": 98
     },
     {
       "id": "dw-chinese",
@@ -228,21 +228,30 @@
       "name": "中文财经",
       "lang": "zh",
       "tier": 2,
-      "count": 53
+      "count": 50
     },
     {
       "id": "gn-zh-world",
       "name": "中文国际",
       "lang": "zh",
       "tier": 2,
-      "count": 28
+      "count": 31
     }
   ],
   "days": [
     {
+      "date": "2026-12-20",
+      "edition": "morning",
+      "editionLabel": "晨报",
+      "storyCount": 20,
+      "financeCount": 5,
+      "politicsCount": 15,
+      "leadTitle": "圣诞节期间法国各地爆发反政府抗议活动，警方逮捕了数百人"
+    },
+    {
       "date": "2026-12-19",
-      "edition": "evening",
-      "editionLabel": "晚报",
+      "edition": "archive",
+      "editionLabel": "归档",
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
@@ -256,15 +265,6 @@
       "financeCount": 10,
       "politicsCount": 10,
       "leadTitle": "国际观察丨三次加息后欧元区通胀与增长走向何方"
-    },
-    {
-      "date": "2026-12-17",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "克里斯蒂娜·拉加德 (Christine Lagarde)、鲍里斯·武伊契奇 (Boris Vujčić)：货币政策声明（含问答）"
     }
   ]
 }

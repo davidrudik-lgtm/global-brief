@@ -1,0 +1,801 @@
+{
+  "date": "2026-12-20",
+  "edition": "morning",
+  "editionLabel": "晨报",
+  "updatedAt": "2026-12-20T02:08:47.337Z",
+  "candidateCount": 70,
+  "clusterCount": 63,
+  "financeCount": 5,
+  "politicsCount": 15,
+  "stories": [
+    {
+      "id": "gb-z1sgeu",
+      "category": "politics",
+      "titleZh": "圣诞节期间法国各地爆发反政府抗议活动，警方逮捕了数百人",
+      "originalTitle": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "primaryLang": "en",
+      "summaryZh": "内政部称，估计有 73,000 人走上街头，该部早些时候宣布部署 70,000 名警察和安全部队。",
+      "summaryOriginal": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+      "publishedAt": "2026-12-19T23:05:22.000Z",
+      "day": "2026-12-20",
+      "impactScore": 44,
+      "heatScore": 88,
+      "compositeScore": 62,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 8 小时动态",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
+          "publishedAt": "2026-12-19T19:26:20.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+          "publishedAt": "2026-12-19T23:05:22.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+          "publishedAt": "2026-12-19T21:53:46.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-hj6vdb",
+      "category": "politics",
+      "titleZh": "美国军方称，太平洋贩毒船遭遇袭击，三人幸存",
+      "originalTitle": "Three people survive strike on drug boat in Pacific, US military says",
+      "primaryLang": "en",
+      "summaryZh": "这次袭击是特朗普政府针对涉嫌毒贩的致命行动中的最新一起。美国军方表示，最近一次对东太平洋一艘小船的袭击造成三名幸存者，这标志着特朗普政府针对拉丁美洲涉嫌毒贩的行动中的又一次打击。美国南方司令部周六在一份声明中表示，这艘低调的船只正在“运营......",
+      "summaryOriginal": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating…",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
+      "publishedAt": "2026-12-19T22:47:05.000Z",
+      "day": "2026-12-20",
+      "impactScore": 44,
+      "heatScore": 83,
+      "compositeScore": 60,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
+          "publishedAt": "2026-12-19T21:05:51.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+          "publishedAt": "2026-12-19T22:47:05.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+          "publishedAt": "2026-12-19T21:10:29.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-na1cz8",
+      "category": "politics",
+      "titleZh": "为什么美国军人纷纷退伍？",
+      "originalTitle": "Why are US servicemen leaving the military?",
+      "primaryLang": "en",
+      "summaryZh": "美国空军飞行员亚历杭德罗·穆尼斯 (Alejandro Muniz) 因伊朗战争而辞职，他并不是唯一一个这样做的人。",
+      "summaryOriginal": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "publishedAt": "2026-12-20T01:12:41.000Z",
+      "day": "2026-12-20",
+      "impactScore": 56,
+      "heatScore": 50,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+          "publishedAt": "2026-12-20T01:12:41.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-drmbuw",
+      "category": "politics",
+      "titleZh": "伊朗战争直播：德黑兰警告美国，如果战斗恢复，风险将更大",
+      "originalTitle": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "primaryLang": "en",
+      "summaryZh": "警告发出之际，叙利亚和尼泊尔要求对造成四名尼泊尔维和人员死亡的以色列袭击负责。",
+      "summaryOriginal": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "publishedAt": "2026-12-20T00:00:26.000Z",
+      "day": "2026-12-20",
+      "impactScore": 56,
+      "heatScore": 50,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+          "publishedAt": "2026-12-20T00:00:26.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1zu69h",
+      "category": "politics",
+      "titleZh": "饱受抗议和财政危机困扰的法国获得选举年预算",
+      "originalTitle": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "primaryLang": "en",
+      "summaryZh": "总理塞巴斯蒂安·勒科尔努在周五的几次不信任投票中幸存下来，确保了预算的通过。周六，数千人在大量警察驻守下举行抗议活动。",
+      "summaryOriginal": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "publishedAt": "2026-12-19T19:21:33.000Z",
+      "day": "2026-12-20",
+      "impactScore": 58,
+      "heatScore": 46,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+          "publishedAt": "2026-12-19T19:21:33.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1xayi1q",
+      "category": "politics",
+      "titleZh": "俄亥俄州最高法院维持该州对跨性别青少年激素治疗和青春期阻滞剂的禁令",
+      "originalTitle": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUVl4a05SbGFFUWszcUktelNzTldoX1loVmRIS2JXR3ZOWGM1TzctaG43a2NjbXlIeHRuVFd1YVMtS05nQmZpdGJndHJ5aE1ObzNvSEFIQUZPZUJUU29teVAydW02QkVFdVJfZHphVnhzNnlmTTcwRnIxZkVxcHFtcFJHRkFaOVhsVmhmR01KSG1ZcmlyT1NkT0NCT1lkSEE?oc=5",
+      "publishedAt": "2026-12-20T01:05:00.000Z",
+      "day": "2026-12-20",
+      "impactScore": 48,
+      "heatScore": 55,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUVl4a05SbGFFUWszcUktelNzTldoX1loVmRIS2JXR3ZOWGM1TzctaG43a2NjbXlIeHRuVFd1YVMtS05nQmZpdGJndHJ5aE1ObzNvSEFIQUZPZUJUU29teVAydW02QkVFdVJfZHphVnhzNnlmTTcwRnIxZkVxcHFtcFJHRkFaOVhsVmhmR01KSG1ZcmlyT1NkT0NCT1lkSEE?oc=5",
+          "publishedAt": "2026-12-20T01:05:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1f39dss",
+      "category": "politics",
+      "titleZh": "乌克兰指控基辅汽车炸弹袭击事件的一名嫌疑人，导致一名军事指挥官死亡",
+      "originalTitle": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander",
+      "primaryLang": "en",
+      "summaryZh": "官员称，出生于俄罗斯的 66 岁男子涉嫌按照俄罗斯指示将车辆带入乌克兰，逃亡到白俄罗斯。乌克兰安全部门指控一名男子本月早些时候在基辅市中心组织爆炸事件，导致一名受勋乌克兰指挥官和另外三人死亡。乌克兰安全局（简称 SBU）在周六的一份声明中表示，嫌疑人……",
+      "summaryOriginal": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials have said. The Security Service of Ukraine, known as the SBU, said in a statement on Saturday that the suspect had…",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
+      "publishedAt": "2026-12-19T18:33:48.000Z",
+      "day": "2026-12-20",
+      "impactScore": 38,
+      "heatScore": 71,
+      "compositeScore": 51,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
+          "publishedAt": "2026-12-19T17:07:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+          "publishedAt": "2026-12-19T18:33:48.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1mxqxfo",
+      "category": "politics",
+      "titleZh": "波兰称俄罗斯付钱青少年用燃烧性涂鸦破坏纪念碑",
+      "originalTitle": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "primaryLang": "en",
+      "summaryZh": "波兰当局表示，波兰战争纪念碑上突然出现挑衅性涂鸦是俄罗斯试图离间波兰和乌克兰之间的关系。",
+      "summaryOriginal": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "publishedAt": "2026-12-19T18:17:53.000Z",
+      "day": "2026-12-20",
+      "impactScore": 52,
+      "heatScore": 46,
+      "compositeScore": 50,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+          "publishedAt": "2026-12-19T18:17:53.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1j9vsw6",
+      "category": "politics",
+      "titleZh": "以色列数千人示威反对新政府 内塔尼亚胡誓言“抗争到底”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "以色列前总理内塔尼亚胡的数千名支持者周六（12月19日）晚聚集在特拉维夫，举行示威活动，反对艾森科特领导的新政府。内塔尼亚胡在向示威者发表的信息中誓言，将在街头以及“其他一切地方”展开抗争。与此同时，鉴于近期接连发生针对阿拉伯裔少数族群的暴力事件，艾森科特呼吁各方保持冷静。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261219-%E4%BB%A5%E8%89%B2%E5%88%97%E6%95%B0%E5%8D%83%E4%BA%BA%E7%A4%BA%E5%A8%81%E5%8F%8D%E5%AF%B9%E6%96%B0%E6%94%BF%E5%BA%9C-%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E8%AA%93%E8%A8%80-%E6%8A%97%E4%BA%89%E5%88%B0%E5%BA%95",
+      "publishedAt": "2026-12-19T21:26:26.000Z",
+      "day": "2026-12-20",
+      "impactScore": 36,
+      "heatScore": 71,
+      "compositeScore": 50,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261219-%E4%BB%A5%E8%89%B2%E5%88%97%E6%95%B0%E5%8D%83%E4%BA%BA%E7%A4%BA%E5%A8%81%E5%8F%8D%E5%AF%B9%E6%96%B0%E6%94%BF%E5%BA%9C-%E5%86%85%E5%A1%94%E5%B0%BC%E4%BA%9A%E8%83%A1%E8%AA%93%E8%A8%80-%E6%8A%97%E4%BA%89%E5%88%B0%E5%BA%95",
+          "publishedAt": "2026-12-19T21:26:26.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "RFI",
+          "lang": "zh",
+          "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPUnJKenJUdlFiQkR5UERVZ3NaUEVtejFIZE51MHVNQ0xMUHNDWW9BR25qRHhJQ3M0UzRMbzIzTVNqcHBvTWg0Z0xHVlU4Q2p4a01SRWJVMm1QVGhSNFM1aU5SSTczZFN5OW8zVlJ3S3pPZTFYMEF2cXYtNE4zVXFYR21Wb0hoOVJzQlZVMFMxRGQtbzZSWklFRXZKamlsMURSMHA3Z2RSUF9WQ0VKU2tOVHd6ckJRU3JoNGlDR0wwLVVXN3pHSTdJdTVnemVJd1JySjkycWVVb1MwRHd6UDJrM1ZBRzNnZnVndFRBZ3VpQTRENmJLQzZTYXdOek1xLTBsVVh0dUQ5aXJPSzR2WkJiS2p4ZGNtRi1WT2tzM3hRMU9vN1hoaHNKVzFsTnBTb19iclJlVm9EVFlHRmVXbXRkT3R5b3hOcTF3cENJU1ZXeTlaaDlmTUE2UU9pSFBTemFBNjZNOVFiam5nNzVvSlRVcngya3NDR1d2Q2xMUjhMN2VUQQ?oc=5",
+          "publishedAt": "2026-12-19T21:26:26.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-sy967y",
+      "category": "politics",
+      "titleZh": "台湾学者侍建宇看特朗普台湾芯片产地说背后的“战略退却”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中美两国围绕几天前两国领导人在迈阿密举行的双边会谈中关于台湾议题的不同陈述的争议余音未了，美国总统特朗普18日关于台湾芯片产地的发言又引来台湾外交部的反驳。美国总统当日在佛罗里达州海湖庄园与来访的韩国总统李在明会谈时表示，台湾芯片，准确说是在中国制造……美国总统此番表述，如果仅从外界目前知晓的只言片语来看，显然是在模糊中国大陆与台湾目前本就十分微妙敏感的关系定位。台湾外交部19日发文反驳，强调中华民国与中华人民共和国互不隶属，台湾就是台湾，台湾制造就是台湾制造。台湾国防部下属智库，国防安全研究院副研究员侍建宇先生接受本台电话采访时表示，虽然特朗普此番表述并不十分明确，但从他最近一年来与中国国家主席习近平的互动来看，中期选举后处境被动的特朗普可能确有某种立场修正，但重要的还是美国行政部门的最后定调。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261219-%E5%8F%B0%E6%B9%BE%E5%AD%A6%E8%80%85%E4%BE%8D%E5%BB%BA%E5%AE%87%E7%9C%8B%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%B0%E6%B9%BE%E8%8A%AF%E7%89%87%E4%BA%A7%E5%9C%B0%E8%AF%B4%E8%83%8C%E5%90%8E%E7%9A%84-%E6%88%98%E7%95%A5%E9%80%80%E5%8D%B4",
+      "publishedAt": "2026-12-19T17:33:28.000Z",
+      "day": "2026-12-20",
+      "impactScore": 53,
+      "heatScore": 42,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261219-%E5%8F%B0%E6%B9%BE%E5%AD%A6%E8%80%85%E4%BE%8D%E5%BB%BA%E5%AE%87%E7%9C%8B%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%B0%E6%B9%BE%E8%8A%AF%E7%89%87%E4%BA%A7%E5%9C%B0%E8%AF%B4%E8%83%8C%E5%90%8E%E7%9A%84-%E6%88%98%E7%95%A5%E9%80%80%E5%8D%B4",
+          "publishedAt": "2026-12-19T17:33:28.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-181kjmy",
+      "category": "finance",
+      "titleZh": "上市仅一个月，Anthropic市值突破2万亿美元，位居全球第七",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "人工智能Claude的开发商Anthropic周五在华尔街收盘时，市值首次突破2万亿美元大关。距离这家公司首次公开募股仅过去一个月。然而就在同一天，据美联社报道，又有一名谷歌工程师因担忧AI的安全问题而辞职。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261219-%E4%B8%8A%E5%B8%82%E4%B8%80%E4%B8%AA%E6%9C%88%EF%BC%8Canthropic%E5%B8%82%E5%80%BC%E9%A6%96%E6%AC%A1%E7%AA%81%E7%A0%B42%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83",
+      "publishedAt": "2026-12-19T16:04:26.000Z",
+      "day": "2026-12-20",
+      "impactScore": 53,
+      "heatScore": 42,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261219-%E4%B8%8A%E5%B8%82%E4%B8%80%E4%B8%AA%E6%9C%88%EF%BC%8Canthropic%E5%B8%82%E5%80%BC%E9%A6%96%E6%AC%A1%E7%AA%81%E7%A0%B42%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83",
+          "publishedAt": "2026-12-19T16:04:26.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-1bzgts0",
+      "category": "politics",
+      "titleZh": "罗马尼亚指责俄罗斯在北约国家水域袭击三艘货船",
+      "originalTitle": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "primaryLang": "en",
+      "summaryZh": "欧洲各地对俄罗斯针对支持乌克兰的国家采取的行动日益担忧。",
+      "summaryOriginal": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T17:22:40.000Z",
+      "day": "2026-12-20",
+      "impactScore": 51,
+      "heatScore": 47,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T17:22:40.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1s9alju",
+      "category": "politics",
+      "titleZh": "俄亥俄州最高法院维持对未成年人使用变性药物的禁令",
+      "originalTitle": "Ohio Supreme Court upholds ban on gender-transition drugs for minors",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEZmcERTeF9YTWd0VHVDLWRYdXNONlpBOVFnaUpnTThUYnNfWV9zUXhfWG5jZEhaUFgyN3pkcHkwZWdJVVJRN21EMUZMeGRPc1BxR0VQZU15eUd3MGpOdXBkOHdUbWc3TzRfYzVqQURYZGpWNjlVbGp0RDg1M0NodlFqc0l0Q1duQnRoTDl6RzlRaDlsM0R6Q21hZjViU1NSMFpMenhXLTBJN2tXQTJvYnhFLVk?oc=5",
+      "publishedAt": "2026-12-19T17:47:52.000Z",
+      "day": "2026-12-20",
+      "impactScore": 50,
+      "heatScore": 47,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEZmcERTeF9YTWd0VHVDLWRYdXNONlpBOVFnaUpnTThUYnNfWV9zUXhfWG5jZEhaUFgyN3pkcHkwZWdJVVJRN21EMUZMeGRPc1BxR0VQZU15eUd3MGpOdXBkOHdUbWc3TzRfYzVqQURYZGpWNjlVbGp0RDg1M0NodlFqc0l0Q1duQnRoTDl6RzlRaDlsM0R6Q21hZjViU1NSMFpMenhXLTBJN2tXQTJvYnhFLVk?oc=5",
+          "publishedAt": "2026-12-19T17:47:52.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-11ao8zw",
+      "category": "politics",
+      "titleZh": "古巴总统警告美国入侵“人间地狱”",
+      "originalTitle": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "primaryLang": "en",
+      "summaryZh": "古巴总统米格尔·迪亚斯-卡内尔警告说，如果有人袭击这个岛国，将会出现“人间地狱”。",
+      "summaryOriginal": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "publishedAt": "2026-12-20T00:05:33.000Z",
+      "day": "2026-12-20",
+      "impactScore": 46,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+          "publishedAt": "2026-12-20T00:05:33.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-iw7v1r",
+      "category": "politics",
+      "titleZh": "民主党高层对美国向以色列运送 60 亿美元武器的计划感到“愤怒”",
+      "originalTitle": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "primaryLang": "en",
+      "summaryZh": "美国国务院表示将向四个盟友出售价值 78 亿美元（61 亿英镑）的武器。",
+      "summaryOriginal": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T19:12:38.000Z",
+      "day": "2026-12-20",
+      "impactScore": 46,
+      "heatScore": 51,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-19T19:12:38.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1bz2ycx",
+      "category": "politics",
+      "titleZh": "加拿大最高法院称随机交通停车构成种族歧视",
+      "originalTitle": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+      "primaryLang": "en",
+      "summaryZh": "法院的裁决推翻了近四年的先例，可能在全国范围内产生广泛影响。",
+      "summaryOriginal": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+      "publishedAt": "2026-12-20T01:07:41.000Z",
+      "day": "2026-12-20",
+      "impactScore": 45,
+      "heatScore": 50,
+      "compositeScore": 47,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+          "publishedAt": "2026-12-20T01:07:41.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-7blgbx",
+      "category": "finance",
+      "titleZh": "IT早报 1220：尊界刹车踏板调查结果出炉三大车型全部召回；顺丰同城回应王自如订单遭掉包；微软确认推进Win11 优化；27.88 万元起新蔚来ET5T 发布...",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "IT之家",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uTkw1MV9wMktXWUp6Njc0bWxTYVhjaktIWVByT0lqRnRNY0g3V19xcTBHRkx4blgtRzN2bjFFLU9UekFfT05BeG5yRXg?oc=5",
+      "publishedAt": "2026-12-19T23:28:03.000Z",
+      "day": "2026-12-20",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "IT之家",
+          "lang": "zh",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uTkw1MV9wMktXWUp6Njc0bWxTYVhjaktIWVByT0lqRnRNY0g3V19xcTBHRkx4blgtRzN2bjFFLU9UekFfT05BeG5yRXg?oc=5",
+          "publishedAt": "2026-12-19T23:28:03.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-1ck20in",
+      "category": "finance",
+      "titleZh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？",
+      "originalTitle": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "primaryLang": "en",
+      "summaryZh": "“我指的是银行和其他机构受到网络攻击。”",
+      "summaryOriginal": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-19T21:30:00.000Z",
+      "day": "2026-12-20",
+      "impactScore": 36,
+      "heatScore": 51,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-19T21:30:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1e3u24p",
+      "category": "finance",
+      "titleZh": "美国银行表示，为什么网络安全股票是一种“反人工智能交易”，几乎可以在任何情况下获胜",
+      "originalTitle": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "primaryLang": "en",
+      "summaryZh": "一位分析师表示：“无论人工智能支出加速、趋平还是放缓，需求都会保持不变，因为有能力的模型仍然掌握在攻击者手中。”",
+      "summaryOriginal": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-19T19:31:00.000Z",
+      "day": "2026-12-20",
+      "impactScore": 36,
+      "heatScore": 51,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-19T19:31:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-ri3qzg",
+      "category": "finance",
+      "titleZh": "从市场暴跌到反弹：我们如何度过华尔街股市疯狂的一周",
+      "originalTitle": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "primaryLang": "en",
+      "summaryZh": "上周的波动强化了保持充足现金并在其他人抛售时有纪律地部署现金的价值。",
+      "summaryOriginal": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "publishedAt": "2026-12-19T18:19:58.000Z",
+      "day": "2026-12-20",
+      "impactScore": 36,
+      "heatScore": 51,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+          "publishedAt": "2026-12-19T18:19:58.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    }
+  ]
+}

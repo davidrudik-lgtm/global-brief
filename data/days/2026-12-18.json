@@ -2,9 +2,9 @@
   "date": "2026-12-18",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-19T12:43:56.721Z",
-  "candidateCount": 128,
-  "clusterCount": 118,
+  "updatedAt": "2026-12-20T02:08:47.337Z",
+  "candidateCount": 94,
+  "clusterCount": 84,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -153,15 +153,15 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-1d4zy06",
+      "id": "gb-4nb5fr",
       "category": "politics",
       "titleZh": "国会向特朗普发送禁止中国汽车的法案",
       "originalTitle": "Congress Sends Bill Banning Chinese Cars to Trump",
       "primaryLang": "en",
       "summaryZh": "该立法将至少在 2042 年之前禁止中国公司的汽车进入美国，以保护国内汽车制造商。",
       "summaryOriginal": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
       "publishedAt": "2026-12-17T19:58:18.000Z",
       "day": "2026-12-18",
       "impactScore": 60,
@@ -180,17 +180,17 @@
       ],
       "sources": [
         {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-          "publishedAt": "2026-12-17T19:21:57.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "CNBC",
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
           "publishedAt": "2026-12-17T19:58:18.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+          "publishedAt": "2026-12-17T19:21:57.000Z",
           "isOfficial": false
         }
       ],
@@ -303,6 +303,44 @@
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
           "publishedAt": "2026-12-17T19:40:59.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-81cbhc",
+      "category": "politics",
+      "titleZh": "“提供的是工作，而不是战争”：东南亚人被俄罗斯欺骗而卷入战斗",
+      "originalTitle": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+      "publishedAt": "2026-12-18T09:08:00.000Z",
+      "day": "2026-12-18",
+      "impactScore": 57,
+      "heatScore": 51,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+          "publishedAt": "2026-12-18T09:08:00.000Z",
           "isOfficial": false
         }
       ],
@@ -504,6 +542,43 @@
       "translationStatus": "translated"
     },
     {
+      "id": "gb-1s6nz0h",
+      "category": "politics",
+      "titleZh": "美国议员投票禁止中国汽车销售直至2042年",
+      "originalTitle": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "primaryLang": "en",
+      "summaryZh": "这项措施主要是象征性的，因为由于高关税，中国汽车已经在美国被有效禁止。",
+      "summaryOriginal": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-17T16:30:26.000Z",
+      "day": "2026-12-18",
+      "impactScore": 60,
+      "heatScore": 39,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-17T16:30:26.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
       "id": "gb-1k2turx",
       "category": "politics",
       "titleZh": "[RedAnts] 黄总理 G20 讲话引发美国关税担忧",
@@ -535,43 +610,6 @@
           "lang": "en",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaWd0QzV4UzU1Ql9OcFpQT3FJVXpfY3dFR0UtamVKV08ycm44bmJVVFA0UTl3aUZObDJPXzBQZzdkU3dMb2JSVzk1MUhGM09iakVXcldFdUJuQlZ6c0huZHdiVlZkMllvZWFMbG9MUElFM0k1em51VWZUVmNzSGh1OFNta0RURUk2MTJER1JSdWJnQTV5aEV6MnVGbWNpbG1TdU9B?oc=5",
           "publishedAt": "2026-12-18T03:32:40.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-1s6nz0h",
-      "category": "politics",
-      "titleZh": "美国议员投票禁止中国汽车销售直至2042年",
-      "originalTitle": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "primaryLang": "en",
-      "summaryZh": "这项措施主要是象征性的，因为由于高关税，中国汽车已经在美国被有效禁止。",
-      "summaryOriginal": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-17T16:30:26.000Z",
-      "day": "2026-12-18",
-      "impactScore": 59,
-      "heatScore": 39,
-      "compositeScore": 51,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-17T16:30:26.000Z",
           "isOfficial": false
         }
       ],
@@ -615,89 +653,15 @@
       "translationStatus": "native"
     },
     {
-      "id": "gb-19sr0ep",
-      "category": "politics",
-      "titleZh": "俄军费开支超原计划54％，升至GDP8%，普京依旧要求实现对乌军事目标",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "俄罗斯2026年的军事开支进一步攀升。根据俄罗斯国防部长安德烈·别洛乌索夫12月17日在年度高级军事将领会议上公布的数据，路透社做了计算，指出俄罗斯今年军费开支预计达到18.6万亿卢布，约合2080亿欧元，占俄罗斯国内生产总值的8%。这一数字明显高于年初预算，超出原定计划约的54%。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261218-%E4%BF%84%E5%86%9B%E8%B4%B9%E5%BC%80%E6%94%AF%E8%B6%85%E5%8E%9F%E8%AE%A1%E5%88%9254%EF%BC%85%EF%BC%8C%E5%8D%87%E8%87%B3gdp8-%EF%BC%8C%E6%99%AE%E4%BA%AC%E4%BE%9D%E6%97%A7%E8%A6%81%E6%B1%82%E5%AE%9E%E7%8E%B0%E5%AF%B9%E4%B9%8C%E5%86%9B%E4%BA%8B%E7%9B%AE%E6%A0%87",
-      "publishedAt": "2026-12-18T12:48:53.000Z",
-      "day": "2026-12-18",
-      "impactScore": 51,
-      "heatScore": 50,
-      "compositeScore": 51,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261218-%E4%BF%84%E5%86%9B%E8%B4%B9%E5%BC%80%E6%94%AF%E8%B6%85%E5%8E%9F%E8%AE%A1%E5%88%9254%EF%BC%85%EF%BC%8C%E5%8D%87%E8%87%B3gdp8-%EF%BC%8C%E6%99%AE%E4%BA%AC%E4%BE%9D%E6%97%A7%E8%A6%81%E6%B1%82%E5%AE%9E%E7%8E%B0%E5%AF%B9%E4%B9%8C%E5%86%9B%E4%BA%8B%E7%9B%AE%E6%A0%87",
-          "publishedAt": "2026-12-18T12:48:53.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native"
-    },
-    {
-      "id": "gb-1p1w3ly",
+      "id": "gb-1r6bkcz",
       "category": "finance",
-      "titleZh": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
-      "summaryOriginal": "",
-      "primarySource": "纽约时报中文",
-      "primaryUrl": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
-      "publishedAt": "2026-12-18T02:19:34.000Z",
-      "day": "2026-12-18",
-      "impactScore": 50,
-      "heatScore": 42,
-      "compositeScore": 47,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "纽约时报中文",
-          "lang": "zh",
-          "url": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
-          "publishedAt": "2026-12-18T02:19:34.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native"
-    },
-    {
-      "id": "gb-2zowiz",
-      "category": "finance",
-      "titleZh": "Lutnick 因 Nvidia 芯片销往中国而将责任归咎于 Bessent 和除他自己之外的所有人",
-      "originalTitle": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+      "titleZh": "参议员批评霍华德·卢特尼克 (Howard Lutnick) 谈英伟达、芯片和中国",
+      "originalTitle": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
       "primaryLang": "en",
-      "summaryZh": "商务部长霍华德·卢特尼克表示，财政部长斯科特·贝森特对出口管制黑名单的处理是“错误的”。",
-      "summaryOriginal": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+      "summaryZh": "周四，商务部长霍华德·卢特尼克 (Howard Lutnick) 因对待英伟达及其部门监管的技术销售的方式而面临参议院的质询。",
+      "summaryOriginal": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
       "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+      "primaryUrl": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
       "publishedAt": "2026-12-17T23:09:06.000Z",
       "day": "2026-12-18",
       "impactScore": 50,
@@ -723,6 +687,42 @@
         }
       ],
       "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1p1w3ly",
+      "category": "finance",
+      "titleZh": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
+      "summaryOriginal": "",
+      "primarySource": "纽约时报中文",
+      "primaryUrl": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
+      "publishedAt": "2026-12-18T02:19:34.000Z",
+      "day": "2026-12-18",
+      "impactScore": 47,
+      "heatScore": 42,
+      "compositeScore": 45,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "纽约时报中文",
+          "lang": "zh",
+          "url": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
+          "publishedAt": "2026-12-18T02:19:34.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
     },
     {
       "id": "gb-s9ziu0",
@@ -762,16 +762,16 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-zfnio",
+      "id": "gb-1e7tpaw",
       "category": "finance",
-      "titleZh": "工业经济平稳增长 高端制造支撑明显",
+      "titleZh": "美股三大期指涨跌不一 美光业绩创纪录仍遭抛售 | 今夜看点",
       "originalTitle": "",
       "primaryLang": "zh",
       "summaryZh": "",
       "summaryOriginal": "",
-      "primarySource": "凤凰网",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YZl83LUJ0bGpVNDg1WUlzeHhhV2VQNXU3aFVnQVRlN3BNRzIzQ2xRSUloOWtncHI1aTRQOTBYUTViQU56bEVZVUViZFg?oc=5",
-      "publishedAt": "2026-12-18T12:37:54.000Z",
+      "primarySource": "财联社",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNSVFsTFRIX3huSUFiLU82dWVMZy1RRkNuaGlUZmtnSjM5UHk5UlRiaFpVeEF0WGN4ZU5VWkFDYkdHdnJrYTVJbA?oc=5",
+      "publishedAt": "2026-12-18T13:11:01.000Z",
       "day": "2026-12-18",
       "impactScore": 36,
       "heatScore": 55,
@@ -789,10 +789,10 @@
       ],
       "sources": [
         {
-          "name": "凤凰网",
+          "name": "财联社",
           "lang": "zh",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YZl83LUJ0bGpVNDg1WUlzeHhhV2VQNXU3aFVnQVRlN3BNRzIzQ2xRSUloOWtncHI1aTRQOTBYUTViQU56bEVZVUViZFg?oc=5",
-          "publishedAt": "2026-12-18T12:37:54.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNSVFsTFRIX3huSUFiLU82dWVMZy1RRkNuaGlUZmtnSjM5UHk5UlRiaFpVeEF0WGN4ZU5VWkFDYkdHdnJrYTVJbA?oc=5",
+          "publishedAt": "2026-12-18T13:11:01.000Z",
           "isOfficial": false
         }
       ],
