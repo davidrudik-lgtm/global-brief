@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-20T02:08:47.337Z",
+  "updatedAt": "2026-12-20T16:15:25.520Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -8,7 +8,7 @@
     "impact": 0.6,
     "heat": 0.4
   },
-  "activeFeedCount": 29,
+  "activeFeedCount": 28,
   "totalFeedCount": 29,
   "activeSources": [
     "美联储",
@@ -25,7 +25,6 @@
     "Guardian",
     "Al Jazeera",
     "FT中文网",
-    "纽约时报中文",
     "BBC中文",
     "联合早报",
     "DW中文",
@@ -116,7 +115,7 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 56
+      "count": 58
     },
     {
       "id": "cnbc-top",
@@ -189,13 +188,6 @@
       "count": 20
     },
     {
-      "id": "nyt-chinese",
-      "name": "纽约时报中文",
-      "lang": "zh",
-      "tier": 1,
-      "count": 20
-    },
-    {
       "id": "bbc-chinese",
       "name": "BBC中文",
       "lang": "zh",
@@ -207,14 +199,14 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 98
+      "count": 99
     },
     {
       "id": "dw-chinese",
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 53
+      "count": 56
     },
     {
       "id": "rfi-chinese",
@@ -228,25 +220,34 @@
       "name": "中文财经",
       "lang": "zh",
       "tier": 2,
-      "count": 50
+      "count": 70
     },
     {
       "id": "gn-zh-world",
       "name": "中文国际",
       "lang": "zh",
       "tier": 2,
-      "count": 31
+      "count": 24
     }
   ],
   "days": [
     {
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "edition": "morning",
       "editionLabel": "晨报",
+      "storyCount": 2,
+      "financeCount": 0,
+      "politicsCount": 2,
+      "leadTitle": "尽管中东战争，一些富裕客户将资金转移到新加坡，但投资银行仍在阿联酋扩张"
+    },
+    {
+      "date": "2026-12-20",
+      "edition": "archive",
+      "editionLabel": "归档",
       "storyCount": 20,
-      "financeCount": 5,
-      "politicsCount": 15,
-      "leadTitle": "圣诞节期间法国各地爆发反政府抗议活动，警方逮捕了数百人"
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "美国参议院向特朗普提交大学体育改革方案"
     },
     {
       "date": "2026-12-19",
@@ -256,15 +257,6 @@
       "financeCount": 10,
       "politicsCount": 10,
       "leadTitle": "独家：资深议员表示，美国参议院将调查特朗普如何带领美国发动伊朗战争"
-    },
-    {
-      "date": "2026-12-18",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "国际观察丨三次加息后欧元区通胀与增长走向何方"
     }
   ]
 }

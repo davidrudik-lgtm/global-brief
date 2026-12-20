@@ -2,9 +2,9 @@
   "date": "2026-12-19",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-20T02:08:47.337Z",
-  "candidateCount": 138,
-  "clusterCount": 129,
+  "updatedAt": "2026-12-20T16:15:25.520Z",
+  "candidateCount": 101,
+  "clusterCount": 94,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -190,44 +190,6 @@
       "translationStatus": "native"
     },
     {
-      "id": "gb-1sq3wak",
-      "category": "finance",
-      "titleZh": "纽约联储主席威廉姆斯表示，人工智能驱动的通胀可能需要更高的利率",
-      "originalTitle": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "primaryLang": "en",
-      "summaryZh": "威廉姆斯在接受 CNBC 现场采访时表示，人工智能正在创造经济需求，从而推高价格。",
-      "summaryOriginal": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "publishedAt": "2026-12-18T19:54:20.000Z",
-      "day": "2026-12-19",
-      "impactScore": 65,
-      "heatScore": 49,
-      "compositeScore": 59,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-          "publishedAt": "2026-12-18T19:54:20.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
       "id": "gb-3db6xx",
       "category": "politics",
       "titleZh": "美国参议院通过农业法案，将两党立法送到特朗普办公桌上",
@@ -272,83 +234,38 @@
       "translationStatus": "translated"
     },
     {
-      "id": "gb-1ecr42d",
-      "category": "politics",
-      "titleZh": "官员称，特朗普政府将向以色列提供近 70 亿美元的武器",
-      "originalTitle": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
+      "id": "gb-1sq3wak",
+      "category": "finance",
+      "titleZh": "纽约联储主席威廉姆斯表示，人工智能驱动的通胀可能需要更高的利率",
+      "originalTitle": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "primaryLang": "en",
-      "summaryZh": "特朗普政府向国会通报了向以色列、阿联酋、萨尔瓦多和格鲁吉亚出售武器的消息 据《纽约时报》周五援引国务院文件报道，特朗普政府不顾一些国会民主党高级议员的反对，仍决定向以色列出售近 70 亿美元的进攻性武器。美国国务院发言人告诉路透社，政府已着手通知……",
-      "summaryOriginal": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Friday, citing ⁠state department documents. A ​state department spokesperson told Reuters the administration had moved ahead with notifying…",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-      "publishedAt": "2026-12-19T15:55:16.000Z",
+      "summaryZh": "威廉姆斯在接受 CNBC 现场采访时表示，人工智能正在创造经济需求，从而推高价格。",
+      "summaryOriginal": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "publishedAt": "2026-12-18T19:54:20.000Z",
       "day": "2026-12-19",
-      "impactScore": 47,
-      "heatScore": 75,
-      "compositeScore": 58,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-          "publishedAt": "2026-12-19T15:53:20.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-          "publishedAt": "2026-12-19T15:55:16.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
-      "id": "gb-1m22xxg",
-      "category": "politics",
-      "titleZh": "俄罗斯国家支持的大片颂扬沙皇，普京赞扬沙皇的征服战争",
-      "originalTitle": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
-      "publishedAt": "2026-12-19T15:32:54.000Z",
-      "day": "2026-12-19",
-      "impactScore": 57,
-      "heatScore": 55,
-      "compositeScore": 56,
+      "impactScore": 65,
+      "heatScore": 44,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约"
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "主权财政/关税与贸易"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
         "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "Reuters",
+          "name": "CNBC",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
-          "publishedAt": "2026-12-19T15:32:54.000Z",
+          "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+          "publishedAt": "2026-12-18T19:54:20.000Z",
           "isOfficial": false
         }
       ],
@@ -467,44 +384,6 @@
       "translationStatus": "native"
     },
     {
-      "id": "gb-ifmcb5",
-      "category": "politics",
-      "titleZh": "美国财政部取消对六家公司和九艘油轮的制裁",
-      "originalTitle": "US Treasury lifts sanctions on six companies and nine tankers",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
-      "publishedAt": "2026-12-19T09:17:43.000Z",
-      "day": "2026-12-19",
-      "impactScore": 57,
-      "heatScore": 51,
-      "compositeScore": 55,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
-          "publishedAt": "2026-12-19T09:17:43.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated"
-    },
-    {
       "id": "gb-g3dy5j",
       "category": "finance",
       "titleZh": "日本如何面对前所未有的最大挑战---中国",
@@ -543,27 +422,146 @@
       "translationStatus": "native"
     },
     {
-      "id": "gb-bq5hia",
+      "id": "gb-12m6qgf",
       "category": "politics",
-      "titleZh": "法国通过大选前预算，避免市场反弹",
-      "originalTitle": "France adopts pre-election budget, warding off market backlash",
-      "primaryLang": "en",
-      "summaryZh": "总理的少数派政府在同意更慷慨的国家养老金后通过了国民议会的信任投票",
-      "summaryOriginal": "Prime minister’s minority government survives confidence votes in the National Assembly after agreeing to more generous state pensions",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94",
-      "publishedAt": "2026-12-18T21:17:08.000Z",
+      "titleZh": "美国参议院将调查特朗普如何将美国拖入伊朗战争",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国参议院外交关系委员会主席周五（12月18日）向路透社表示，他计划就总统特朗普如何将美国拖入对伊朗战争展开调查。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E5%B0%86%E8%B0%83%E6%9F%A5%E7%89%B9%E6%9C%97%E6%99%AE%E5%A6%82%E4%BD%95%E5%B0%86%E7%BE%8E%E5%9B%BD%E6%8B%96%E5%85%A5%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89",
+      "publishedAt": "2026-12-19T15:08:24.000Z",
       "day": "2026-12-19",
-      "impactScore": 61,
-      "heatScore": 44,
+      "impactScore": 56,
+      "heatScore": 50,
       "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E5%B0%86%E8%B0%83%E6%9F%A5%E7%89%B9%E6%9C%97%E6%99%AE%E5%A6%82%E4%BD%95%E5%B0%86%E7%BE%8E%E5%9B%BD%E6%8B%96%E5%85%A5%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89",
+          "publishedAt": "2026-12-19T15:08:24.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
+      "id": "gb-1xizwfj",
+      "category": "politics",
+      "titleZh": "国会可以通过“安全 3.0”再次尝试改善美国退休储蓄体系。以下是可能摆在桌面上的内容",
+      "originalTitle": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+      "primaryLang": "en",
+      "summaryZh": "国会可能会在下届会议上重新讨论退休储蓄问题，并提出有关计划准入、自动个人退休账户、展期和紧急储蓄等方面的提案。",
+      "summaryOriginal": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+      "publishedAt": "2026-12-19T14:30:01.000Z",
+      "day": "2026-12-19",
+      "impactScore": 51,
+      "heatScore": 55,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+          "publishedAt": "2026-12-19T14:30:01.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-2fmfse",
+      "category": "politics",
+      "titleZh": "官员称，特朗普政府将向以色列提供近 70 亿美元的武器",
+      "originalTitle": "Trump administration moves to send Israel nearly $7 billion in arms, officials say",
+      "primaryLang": "en",
+      "summaryZh": "特朗普政府向国会通报了向以色列、阿联酋、萨尔瓦多和格鲁吉亚出售武器的消息 据《纽约时报》周五援引国务院文件报道，特朗普政府不顾一些国会民主党高级议员的反对，仍决定向以色列出售近 70 亿美元的进攻性武器。美国国务院发言人告诉路透社，政府已着手通知……",
+      "summaryOriginal": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Friday, citing ⁠state department documents. A ​state department spokesperson told Reuters the administration had moved ahead with notifying…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+      "publishedAt": "2026-12-19T15:55:16.000Z",
+      "day": "2026-12-19",
+      "impactScore": 42,
+      "heatScore": 70,
+      "compositeScore": 53,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+          "publishedAt": "2026-12-19T15:55:16.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+          "publishedAt": "2026-12-19T15:53:20.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1mgxdi9",
+      "category": "politics",
+      "titleZh": "伊朗支持的胡塞武装称也门空袭造成两名儿童死亡，以及其他中东新闻",
+      "originalTitle": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ?oc=5",
+      "publishedAt": "2026-12-18T19:24:00.000Z",
+      "day": "2026-12-19",
+      "impactScore": 55,
+      "heatScore": 44,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
         "一线权威信源首发",
-        "主权财政/关税与贸易",
-        "全球峰会/选举与政局"
+        "重大地缘/战争与条约"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -571,10 +569,10 @@
       ],
       "sources": [
         {
-          "name": "FT",
+          "name": "AP News",
           "lang": "en",
-          "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94",
-          "publishedAt": "2026-12-18T21:17:08.000Z",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ?oc=5",
+          "publishedAt": "2026-12-18T19:24:00.000Z",
           "isOfficial": false
         }
       ],
@@ -726,6 +724,44 @@
       "translationStatus": "translated"
     },
     {
+      "id": "gb-d97o75",
+      "category": "finance",
+      "titleZh": "比特币上涨6%突破4.7万美元，加密货币反弹致BTC和ETH空头爆仓3.13亿美元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "CoinDesk",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMk8ycno5OFZhalI0eVdpbWI0SWVxLVAzcGY2RVVqaUpBaHhiQi0zSFYtR3cyakdzMVVhTlhJRnkxUVRLemdoaXFHVmw2emZiajByTFBVS1ZLOW5OZlhnUW1iUVJpUG5oQ3pMa0hwdURSeG9FRlVueVZyM2cwUzZfRkE3ZFJEWjRjcmdscHU5X2JQMnREME03VUFJWW1wWlFFRGEwUUxWNGlUdGFucHd3QTRuOFQ0dTd2MHhpVXRXdFFVYjkxaFpCWUlyNA?oc=5",
+      "publishedAt": "2026-12-19T12:39:00.000Z",
+      "day": "2026-12-19",
+      "impactScore": 46,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "lang": "zh",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMk8ycno5OFZhalI0eVdpbWI0SWVxLVAzcGY2RVVqaUpBaHhiQi0zSFYtR3cyakdzMVVhTlhJRnkxUVRLemdoaXFHVmw2emZiajByTFBVS1ZLOW5OZlhnUW1iUVJpUG5oQ3pMa0hwdURSeG9FRlVueVZyM2cwUzZfRkE3ZFJEWjRjcmdscHU5X2JQMnREME03VUFJWW1wWlFFRGEwUUxWNGlUdGFucHd3QTRuOFQ0dTd2MHhpVXRXdFFVYjkxaFpCWUlyNA?oc=5",
+          "publishedAt": "2026-12-19T12:39:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native"
+    },
+    {
       "id": "gb-1y4ehnn",
       "category": "finance",
       "titleZh": "国际观察丨预算案涉险“过关” 法国财政困局难解",
@@ -757,45 +793,6 @@
           "lang": "zh",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QMXRaYm9WWmxLSzRvNThsS085QVQ0b2RxZ29tTW9jRHZFdFZPcXFkWkZOQkdwaldEZEQ1bzFIYXI4SFNGVXJ4ejFfV1lYb1lLZERyY1NIWVdubVVkTXpna190dTNnUGdCYS10dEs2amhZWXIyZnc4R29zTmJ2VGc?oc=5",
           "publishedAt": "2026-12-19T12:19:54.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native"
-    },
-    {
-      "id": "gb-d97o75",
-      "category": "finance",
-      "titleZh": "比特币上涨6%突破4.7万美元，加密货币反弹致BTC和ETH空头爆仓3.13亿美元",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "CoinDesk",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMk8ycno5OFZhalI0eVdpbWI0SWVxLVAzcGY2RVVqaUpBaHhiQi0zSFYtR3cyakdzMVVhTlhJRnkxUVRLemdoaXFHVmw2emZiajByTFBVS1ZLOW5OZlhnUW1iUVJpUG5oQ3pMa0hwdURSeG9FRlVueVZyM2cwUzZfRkE3ZFJEWjRjcmdscHU5X2JQMnREME03VUFJWW1wWlFFRGEwUUxWNGlUdGFucHd3QTRuOFQ0dTd2MHhpVXRXdFFVYjkxaFpCWUlyNA?oc=5",
-      "publishedAt": "2026-12-19T12:39:00.000Z",
-      "day": "2026-12-19",
-      "impactScore": 41,
-      "heatScore": 55,
-      "compositeScore": 47,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CoinDesk",
-          "lang": "zh",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMk8ycno5OFZhalI0eVdpbWI0SWVxLVAzcGY2RVVqaUpBaHhiQi0zSFYtR3cyakdzMVVhTlhJRnkxUVRLemdoaXFHVmw2emZiajByTFBVS1ZLOW5OZlhnUW1iUVJpUG5oQ3pMa0hwdURSeG9FRlVueVZyM2cwUzZfRkE3ZFJEWjRjcmdscHU5X2JQMnREME03VUFJWW1wWlFFRGEwUUxWNGlUdGFucHd3QTRuOFQ0dTd2MHhpVXRXdFFVYjkxaFpCWUlyNA?oc=5",
-          "publishedAt": "2026-12-19T12:39:00.000Z",
           "isOfficial": false
         }
       ],

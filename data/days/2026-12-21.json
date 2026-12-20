@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-21",
+  "edition": "morning",
+  "editionLabel": "晨报",
+  "updatedAt": "2026-12-20T16:15:25.520Z",
+  "candidateCount": 2,
+  "clusterCount": 2,
+  "financeCount": 0,
+  "politicsCount": 2,
+  "stories": [
+    {
+      "id": "gb-tvx2kd",
+      "category": "politics",
+      "titleZh": "尽管中东战争，一些富裕客户将资金转移到新加坡，但投资银行仍在阿联酋扩张",
+      "originalTitle": "Investment banks expand in UAE despite Middle East war as some wealthy clients shift funds to Singapore",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "联合早报",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbUVMeVdoMkdXQmZJY0VjalRiTjFSRk8yNXJhVVlQTDdGMXk0cHMyTkJsREtEeDJHd3hfTGlsZlFURGJUTEhXTnZIdWREbWNOMzExUV92cjF6RnJibHh0aVE3MEZqSWZacnpmWVkwMnR6WGFSZVVpN2pwa3JNZm9LOGJ6b3BEcE5kRmRndnRVbGZNLWVJZ3lmbDU1OXBiTmxkSUhCVVpvSGVSY0djVTlMWVNGcnA0d2gtTU9sVXljUGpnNXU3Ym93ZF9BeEotVkgzWU5tLW9TLVo?oc=5",
+      "publishedAt": "2026-12-20T16:02:12.000Z",
+      "day": "2026-12-21",
+      "impactScore": 49,
+      "heatScore": 55,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "联合早报",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbUVMeVdoMkdXQmZJY0VjalRiTjFSRk8yNXJhVVlQTDdGMXk0cHMyTkJsREtEeDJHd3hfTGlsZlFURGJUTEhXTnZIdWREbWNOMzExUV92cjF6RnJibHh0aVE3MEZqSWZacnpmWVkwMnR6WGFSZVVpN2pwa3JNZm9LOGJ6b3BEcE5kRmRndnRVbGZNLWVJZ3lmbDU1OXBiTmxkSUhCVVpvSGVSY0djVTlMWVNGcnA0d2gtTU9sVXljUGpnNXU3Ym93ZF9BeEotVkgzWU5tLW9TLVo?oc=5",
+          "publishedAt": "2026-12-20T16:02:12.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    },
+    {
+      "id": "gb-1hzfct5",
+      "category": "politics",
+      "titleZh": "加沙第四名婴儿因严寒死亡",
+      "originalTitle": "Fourth infant dies from severe cold in Gaza",
+      "primaryLang": "en",
+      "summaryZh": "非政府组织警告说，以色列阻止向加沙提供人道主义援助正在将儿童和家庭置于危险之中。",
+      "summaryOriginal": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+      "publishedAt": "2026-12-20T16:02:09.000Z",
+      "day": "2026-12-21",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+          "publishedAt": "2026-12-20T16:02:09.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated"
+    }
+  ]
+}
