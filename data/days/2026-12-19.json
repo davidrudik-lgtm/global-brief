@@ -52,14 +52,14 @@
     {
       "id": "gb-1sq3wak",
       "category": "finance",
-      "titleZh": "纽约联储主席威廉姆斯表示，人工智能驱动的通胀可能需要更高的利率",
-      "originalTitle": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "titleZh": "消息人士称，欧洲央行政策制定者因通胀预测上升而发生争执",
+      "originalTitle": "ECB policymakers sparred over higher inflation projections, sources say",
       "primaryLang": "en",
-      "summaryZh": "威廉姆斯在接受 CNBC 现场采访时表示，人工智能正在创造经济需求，从而推高价格。",
-      "summaryOriginal": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "publishedAt": "2026-12-18T19:54:20.000Z",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
+      "publishedAt": "2026-12-18T16:15:02.000Z",
       "day": "2026-12-19",
       "impactScore": 62,
       "heatScore": 39,
@@ -237,7 +237,7 @@
       ],
       "sources": [
         {
-          "name": "CNBC",
+          "name": "Reuters",
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
           "publishedAt": "2026-12-19T06:00:01.000Z",
@@ -745,7 +745,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
