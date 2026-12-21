@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-21T02:28:01.591Z",
+  "updatedAt": "2026-12-21T20:21:39.332Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -8,7 +8,7 @@
     "impact": 0.6,
     "heat": 0.4
   },
-  "activeFeedCount": 35,
+  "activeFeedCount": 36,
   "totalFeedCount": 36,
   "activeSources": [
     "美联储",
@@ -32,6 +32,7 @@
     "BBC中文",
     "联合早报",
     "DW中文",
+    "RFI中文",
     "联合国新闻",
     "中新网财经",
     "中新网国际"
@@ -119,14 +120,14 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 57
+      "count": 58
     },
     {
       "id": "cnbc-top",
       "name": "CNBC",
       "lang": "en",
       "tier": 2,
-      "count": 28
+      "count": 29
     },
     {
       "id": "cnbc-finance",
@@ -161,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 22
+      "count": 35
     },
     {
       "id": "guardian-business",
@@ -252,7 +253,7 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 100
+      "count": 99
     },
     {
       "id": "dw-chinese",
@@ -260,6 +261,13 @@
       "lang": "zh",
       "tier": 2,
       "count": 56
+    },
+    {
+      "id": "rfi-chinese",
+      "name": "RFI中文",
+      "lang": "zh",
+      "tier": 2,
+      "count": 30
     },
     {
       "id": "un-news-zh",
@@ -285,13 +293,22 @@
   ],
   "days": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "edition": "morning",
       "editionLabel": "晨报",
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "美国参议院因英伟达担忧而通过出口管制立法"
+      "leadTitle": "特朗普称五角大楼拨款法案失败后伊朗获得了“希望证书”"
+    },
+    {
+      "date": "2026-12-21",
+      "edition": "archive",
+      "editionLabel": "归档",
+      "storyCount": 20,
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "纽约州北部政府就重新命名安大略湖起诉特朗普"
     },
     {
       "date": "2026-12-20",
@@ -301,15 +318,6 @@
       "financeCount": 10,
       "politicsCount": 10,
       "leadTitle": "国会批准对大学体育进行全面改革，并将其发送给特朗普"
-    },
-    {
-      "date": "2026-12-19",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "各国竞相建造小型核反应堆。他们对于谁应该付钱存在分歧"
     }
   ]
 }

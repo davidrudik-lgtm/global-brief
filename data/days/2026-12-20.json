@@ -2,9 +2,9 @@
   "date": "2026-12-20",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-21T02:28:01.591Z",
-  "candidateCount": 99,
-  "clusterCount": 91,
+  "updatedAt": "2026-12-21T20:21:39.332Z",
+  "candidateCount": 51,
+  "clusterCount": 46,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -195,15 +195,15 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-8l6nsw",
+      "id": "gb-17k10r8",
       "category": "politics",
       "titleZh": "以色列反政府抗议活动演变成暴力活动，造成数十人受伤",
       "originalTitle": "Dozens injured in Israel as anti-government protests turn violent",
       "primaryLang": "en",
       "summaryZh": "本杰明·内塔尼亚胡的支持者与警察发生冲突，封锁主要高速公路并纵火",
       "summaryOriginal": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-20T11:14:22.000Z",
       "day": "2026-12-20",
       "impactScore": 36,
@@ -222,17 +222,17 @@
       ],
       "sources": [
         {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95",
-          "publishedAt": "2026-12-20T08:41:59.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "BBC",
           "lang": "en",
           "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-20T11:14:22.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95",
+          "publishedAt": "2026-12-20T08:41:59.000Z",
           "isOfficial": false
         }
       ],
@@ -293,9 +293,9 @@
       "primaryUrl": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%BB%B6%E9%95%BF-%E4%B8%AD%E5%9B%BD%E5%B9%B2%E9%A2%842020%E5%A4%A7%E9%80%89-%E8%B0%83%E6%9F%A5-%E7%A7%B0%E6%9C%89%E6%9E%81%E6%95%8F%E6%84%9F%E6%96%87%E4%BB%B6/a-80267925?maca=chi-rss-chi-all-1127-xml-mrss",
       "publishedAt": "2026-12-20T13:12:00.000Z",
       "day": "2026-12-20",
-      "impactScore": 50,
+      "impactScore": 52,
       "heatScore": 50,
-      "compositeScore": 50,
+      "compositeScore": 51,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -728,86 +728,6 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-1j4t23q",
-      "category": "finance",
-      "titleZh": "中国经济体制改革研究会会长郭兰峰：国企应成为科技创新的组织者",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社北京12月20日电 (陶思阅)“当前以人工智能(AI)为重要引擎的科技革命和产业变革加速演进，应及时调整优化国有资本布局，同时要使国企成为科技创新的组织者。”中国经济体制改革研究会会长郭兰峰20日在北京说。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10752054.shtml",
-      "publishedAt": "2026-12-20T10:52:42.000Z",
-      "day": "2026-12-20",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752054.shtml",
-          "publishedAt": "2026-12-20T10:52:42.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-12bb6hy",
-      "category": "finance",
-      "titleZh": "700项重要国家标准发布！涉高新、安全、民生",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网12月20日电 据国家市场监督管理总局网站消息，近日，市场监管总局(国家标准委)批准发布700项重要国家标准及国家标准化指导性技术文件。其中，强制性国家标准21项，推荐性国家标准614项，国家标准化指导性技术文件65项。涉及高新技术、产业发展、安全生产、百姓生活等领域。该批标准发布后将在推动产业高质量发展、提升人民群众生活品质、保障生命财产安全等方面发挥重要作用。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10752032.shtml",
-      "publishedAt": "2026-12-20T10:07:19.000Z",
-      "day": "2026-12-20",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752032.shtml",
-          "publishedAt": "2026-12-20T10:07:19.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
       "id": "gb-1xn8r3",
       "category": "finance",
       "titleZh": "（经济观察）向新而行 中国民营经济打开增长新空间",
@@ -838,6 +758,84 @@
           "lang": "zh",
           "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752091.shtml",
           "publishedAt": "2026-12-20T12:18:17.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1j4t23q",
+      "category": "finance",
+      "titleZh": "中国经济体制改革研究会会长郭兰峰：国企应成为科技创新的组织者",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月20日电 (陶思阅)“当前以人工智能(AI)为重要引擎的科技革命和产业变革加速演进，应及时调整优化国有资本布局，同时要使国企成为科技创新的组织者。”中国经济体制改革研究会会长郭兰峰20日在北京说。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10752054.shtml",
+      "publishedAt": "2026-12-20T10:52:42.000Z",
+      "day": "2026-12-20",
+      "impactScore": 36,
+      "heatScore": 46,
+      "compositeScore": 40,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752054.shtml",
+          "publishedAt": "2026-12-20T10:52:42.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-12bb6hy",
+      "category": "finance",
+      "titleZh": "700项重要国家标准发布！涉高新、安全、民生",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网12月20日电 据国家市场监督管理总局网站消息，近日，市场监管总局(国家标准委)批准发布700项重要国家标准及国家标准化指导性技术文件。其中，强制性国家标准21项，推荐性国家标准614项，国家标准化指导性技术文件65项。涉及高新技术、产业发展、安全生产、百姓生活等领域。该批标准发布后将在推动产业高质量发展、提升人民群众生活品质、保障生命财产安全等方面发挥重要作用。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10752032.shtml",
+      "publishedAt": "2026-12-20T10:07:19.000Z",
+      "day": "2026-12-20",
+      "impactScore": 36,
+      "heatScore": 46,
+      "compositeScore": 40,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752032.shtml",
+          "publishedAt": "2026-12-20T10:07:19.000Z",
           "isOfficial": false
         }
       ],
