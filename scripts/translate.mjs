@@ -167,3 +167,85 @@ export async function translateStories(stories, cache, { concurrency = 4 } = {})
 
   return { translatedCount, fallbackCount };
 }
+
+function splitLongParagraph(text, maxLen = 440) {
+  if (text.length <= maxLen) return [text];
+  const sentences = text.match(/[^.!?]+[.!?]+(?:\s+|$)|[^.!?]+$/g) || [text];
+  const chunks = [];
+  let buf = "";
+  for (const s of sentences) {
+    if ((buf + s).length <= maxLen) {
+      buf += s;
+    } else {
+      if (buf.trim()) chunks.push(buf.trim());
+      if (s.length <= maxLen) {
+        buf = s;
+      } else {
+        // Hard split extremely long sentence at spaces
+        for (let i = 0; i < s.length; i += maxLen) {
+          chunks.push(s.slice(i, i + maxLen).trim());
+        }
+        buf = "";
+      }
+    }
+  }
+  if (buf.trim()) chunks.push(buf.trim());
+  return chunks.filter(Boolean);
+}
+
+/**
+ * Translate an array of article paragraphs EN -> ZH with chunking, caching,
+ * and polite concurrency. Returns 1:1 aligned Chinese paragraphs + metadata.
+ */
+export async function translateParagraphs(paragraphs, cache, { concurrency = 4 } = {}) {
+  const results = new Array(paragraphs.length);
+  let okCount = 0;
+  let fallbackCount = 0;
+  let cursor = 0;
+
+  async function worker() {
+    while (cursor < paragraphs.length) {
+      const idx = cursor++;
+      const original = (paragraphs[idx] || "").trim();
+      if (!original) {
+        results[idx] = "";
+        continue;
+      }
+      if (hasChinese(original)) {
+        results[idx] = original;
+        okCount++;
+        continue;
+      }
+      const chunks = splitLongParagraph(original, 440);
+      const translatedChunks = [];
+      let allOk = true;
+      for (const ch of chunks) {
+        const res = await translateEnToZh(ch, cache);
+        if (res.ok) {
+          translatedChunks.push(res.zh);
+        } else {
+          translatedChunks.push(ch);
+          allOk = false;
+        }
+        if (!res.cached) {
+          await new Promise((r) => setTimeout(r, 70));
+        }
+      }
+      results[idx] = translatedChunks.join("");
+      if (allOk) okCount++;
+      else fallbackCount++;
+    }
+  }
+
+  await Promise.all(
+    Array.from({ length: Math.min(concurrency, paragraphs.length || 1) }, () => worker()),
+  );
+
+  return {
+    paragraphsZh: results.filter(Boolean),
+    translated: fallbackCount === 0 && okCount > 0,
+    partial: okCount > 0 && fallbackCount > 0,
+    okCount,
+    fallbackCount,
+  };
+}

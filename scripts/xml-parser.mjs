@@ -94,6 +94,15 @@ export function cleanUrl(rawUrl) {
   if (!/^https?:\/\//i.test(trimmed)) return "";
   try {
     const u = new URL(trimmed);
+    // Normalize chinanews http -> https
+    if (u.hostname.endsWith("chinanews.com") || u.hostname.endsWith("chinanews.com.cn")) {
+      u.protocol = "https:";
+      u.hostname = "www.chinanews.com.cn";
+    }
+    // Skip subscriber-only CNBC teasers (/investingclub/, /pro/)
+    if (u.hostname.includes("cnbc.com") && /^\/(?:investingclub|pro)\//i.test(u.pathname)) {
+      return "";
+    }
     const dropPrefixes = ["utm_", "syn-", "fbclid", "gclid", "taid", "ncid", "cmpid", "ocid", "rss"];
     for (const key of [...u.searchParams.keys()]) {
       const low = key.toLowerCase();

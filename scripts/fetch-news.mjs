@@ -21,12 +21,14 @@ import {
   getBeijingHour,
   getRecentBeijingDates,
 } from "./scoring.mjs";
-import { loadTranslationCache, saveTranslationCache, translateStories } from "./translate.mjs";
+import { loadTranslationCache, saveTranslationCache, translateStories, translateParagraphs } from "./translate.mjs";
+import { fetchOpenArticleBody } from "./article-extractor.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const DATA_DIR = path.join(ROOT, "data");
 const DAYS_DIR = path.join(DATA_DIR, "days");
+const ARTICLES_DIR = path.join(DATA_DIR, "articles");
 const INDEX_PATH = path.join(DATA_DIR, "index.json");
 const CACHE_PATH = path.join(DATA_DIR, "cache", "translations.json");
 
@@ -124,6 +126,187 @@ async function pruneOldDays(validDates) {
   }
 }
 
+async function pruneOldArticles(activeIds) {
+  try {
+    const keep = new Set([...activeIds].map((id) => `${id}.json`));
+    const files = await fs.readdir(ARTICLES_DIR);
+    for (const file of files) {
+      if (file.endsWith(".json") && !keep.has(file)) {
+        await fs.unlink(path.join(ARTICLES_DIR, file));
+      }
+    }
+  } catch {
+    // directory may not exist yet
+  }
+}
+
+async function loadExistingArticle(id) {
+  try {
+    const raw = await fs.readFile(path.join(ARTICLES_DIR, `${id}.json`), "utf8");
+    return JSON.parse(raw);
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Two-stage full-text-first selection:
+ * 1. Walk top candidate clusters per category in compositeScore order, probing open full-text
+ *    HTML (or reusing cached article JSON) until we fill 10 Finance + 10 Politics full-text stories.
+ * 2. Backfill from remaining high-score summary stories ONLY if a category has < target full-text stories.
+ * 3. Translate ONLY the final 20 selected winners (keeping runtime fast and ensuring ~100% full-text!).
+ */
+async function selectAndBuildFullTextTop(scoredStories, nowIso, translationCache) {
+  await fs.mkdir(ARTICLES_DIR, { recursive: true });
+  const byComp = (a, b) =>
+    b.compositeScore - a.compositeScore ||
+    b.impactScore - a.impactScore ||
+    Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
+
+  const financePool = scoredStories.filter((s) => s.category === "finance").sort(byComp);
+  const politicsPool = scoredStories.filter((s) => s.category === "politics").sort(byComp);
+  const politicsTarget = DAILY_TARGET - FINANCE_TARGET;
+
+  async function pickForCategory(pool, targetCount) {
+    const fullPicked = [];
+    const summaryBackfill = [];
+    // Probe in small batches of 4 so we stop early as soon as we have `targetCount` full-text stories
+    const maxScan = Math.min(pool.length, targetCount * 4);
+    for (let start = 0; start < maxScan && fullPicked.length < targetCount; start += 4) {
+      const slice = pool.slice(start, Math.min(maxScan, start + 4));
+      const probed = await Promise.all(
+        slice.map(async (story) => {
+          const existing = await loadExistingArticle(story.id);
+          if (
+            existing &&
+            existing.bodyType === "full" &&
+            Array.isArray(existing.paragraphsZh) &&
+            existing.paragraphsZh.length >= 2
+          ) {
+            return { story, cachedDoc: existing, rawExtract: null };
+          }
+          const rawExtract = await fetchOpenArticleBody(story);
+          return { story, cachedDoc: null, rawExtract };
+        }),
+      );
+      for (const item of probed) {
+        if ((item.cachedDoc || item.rawExtract) && fullPicked.length < targetCount) {
+          fullPicked.push(item);
+        } else {
+          summaryBackfill.push(item);
+        }
+      }
+    }
+    // Append any unprobed tail to backfill just in case pool was tiny
+    for (let i = maxScan; i < pool.length; i++) {
+      summaryBackfill.push({ story: pool[i], cachedDoc: null, rawExtract: null });
+    }
+    const chosen = [...fullPicked];
+    if (chosen.length < targetCount) {
+      chosen.push(...summaryBackfill.slice(0, targetCount - chosen.length));
+    }
+    return { chosen, unusedFull: [], unusedSummary: summaryBackfill.slice(Math.max(0, targetCount - fullPicked.length)) };
+  }
+
+  const fRes = await pickForCategory(financePool, FINANCE_TARGET);
+  const pRes = await pickForCategory(politicsPool, politicsTarget);
+
+  let combinedChosen = [...fRes.chosen, ...pRes.chosen];
+  if (combinedChosen.length < DAILY_TARGET) {
+    const used = new Set(combinedChosen.map((x) => x.story.id));
+    const extra = [...fRes.unusedSummary, ...pRes.unusedSummary].filter((x) => !used.has(x.story.id));
+    combinedChosen.push(...extra.slice(0, DAILY_TARGET - combinedChosen.length));
+  }
+
+  combinedChosen.sort((a, b) => byComp(a.story, b.story));
+  const topStories = combinedChosen.map((x) => x.story);
+
+  // Step 1: Translate headlines & short summaries of the 20 selected stories
+  const { translatedCount, fallbackCount } = await translateStories(topStories, translationCache, {
+    concurrency: 4,
+  });
+
+  // Step 2: Translate full article paragraphs (only for non-cached open English bodies) & write JSON
+  const paragraphMemCache = {};
+  let fullCount = 0;
+  let reusedCount = 0;
+  let summaryOnlyCount = 0;
+
+  let cursor = 0;
+  async function translateWorker() {
+    while (cursor < combinedChosen.length) {
+      const idx = cursor++;
+      const { story, cachedDoc, rawExtract } = combinedChosen[idx];
+
+      if (cachedDoc) {
+        story.hasFullText = true;
+        story.bodyLang = cachedDoc.bodyLang || "zh";
+        story.bodySource = cachedDoc.bodySource || story.primarySource;
+        reusedCount++;
+        fullCount++;
+        continue;
+      }
+
+      if (rawExtract) {
+        let paragraphsZh = rawExtract.paragraphs;
+        let translationState = "native";
+        if (rawExtract.bodyLang !== "zh") {
+          const tr = await translateParagraphs(rawExtract.paragraphs, paragraphMemCache, { concurrency: 3 });
+          paragraphsZh = tr.paragraphsZh;
+          translationState = tr.translated ? "translated" : tr.partial ? "partial" : "fallback";
+        }
+        const doc = {
+          id: story.id,
+          bodyType: "full",
+          bodySource: rawExtract.bodySource,
+          bodySourceUrl: rawExtract.bodySourceUrl,
+          bodyLang: rawExtract.bodyLang,
+          isOfficial: rawExtract.isOfficial,
+          translationState,
+          paragraphsZh,
+          paragraphsOriginal: rawExtract.bodyLang !== "zh" ? rawExtract.paragraphs : [],
+          updatedAt: nowIso,
+        };
+        await fs.writeFile(path.join(ARTICLES_DIR, `${story.id}.json`), JSON.stringify(doc), "utf8");
+        story.hasFullText = true;
+        story.bodyLang = rawExtract.bodyLang;
+        story.bodySource = rawExtract.bodySource;
+        fullCount++;
+      } else {
+        const doc = {
+          id: story.id,
+          bodyType: "summary",
+          bodySource: story.primarySource,
+          bodySourceUrl: story.primaryUrl,
+          bodyLang: story.primaryLang,
+          isOfficial: Boolean(story.isOfficial),
+          translationState: story.translationStatus || "native",
+          paragraphsZh: story.summaryZh ? [story.summaryZh] : [],
+          paragraphsOriginal:
+            story.summaryOriginal && story.summaryOriginal !== story.summaryZh
+              ? [story.summaryOriginal]
+              : [],
+          updatedAt: nowIso,
+        };
+        await fs.writeFile(path.join(ARTICLES_DIR, `${story.id}.json`), JSON.stringify(doc), "utf8");
+        story.hasFullText = false;
+        story.bodyLang = story.primaryLang;
+        story.bodySource = story.primarySource;
+        summaryOnlyCount++;
+      }
+    }
+  }
+
+  await Promise.all(Array.from({ length: 3 }, () => translateWorker()));
+
+  return {
+    topStories,
+    translatedCount,
+    fallbackCount,
+    artStats: { fullCount, reusedCount, summaryOnlyCount },
+  };
+}
+
 async function main() {
   const startedAt = Date.now();
   const now = new Date();
@@ -182,6 +365,7 @@ async function main() {
 
   const manifestDays = [];
   const allActivePublishers = new Set(activeSources.map((s) => s.name));
+  const activeStoryIds = new Set();
 
   for (let i = 0; i < recentDates.length; i++) {
     const dateStr = recentDates[i];
@@ -205,12 +389,9 @@ async function main() {
 
     const clusters = clusterItems(combined);
     const scored = clusters.map((c) => scoreCluster(c, refMs));
-    const topStories = selectBalancedTop(scored, DAILY_TARGET, FINANCE_TARGET);
-
-    // Translate top English stories & summaries cleanly (graceful fallback on error)
-    const { translatedCount, fallbackCount } = await translateStories(topStories, translationCache, {
-      concurrency: 4,
-    });
+    const { topStories, translatedCount, fallbackCount, artStats } =
+      await selectAndBuildFullTextTop(scored, now.toISOString(), translationCache);
+    for (const s of topStories) activeStoryIds.add(s.id);
 
     const financeCount = topStories.filter((s) => s.category === "finance").length;
     const politicsCount = topStories.filter((s) => s.category === "politics").length;
@@ -241,12 +422,13 @@ async function main() {
     });
 
     console.log(
-      `[Global Brief] ${dateStr}: ${combined.length} items -> ${clusters.length} clusters -> ${topStories.length} selected (${financeCount}F/${politicsCount}P), translated=${translatedCount}, fallback=${fallbackCount}`,
+      `[Global Brief] ${dateStr}: ${combined.length} items -> ${clusters.length} clusters -> ${topStories.length} selected (${financeCount}F/${politicsCount}P), translated=${translatedCount}, fallback=${fallbackCount}, fullText=${artStats.fullCount}(reused=${artStats.reusedCount})/summary=${artStats.summaryOnlyCount}`,
     );
   }
 
   await saveTranslationCache(CACHE_PATH, translationCache);
   await pruneOldDays(recentDates);
+  await pruneOldArticles(activeStoryIds);
 
   const manifest = {
     app: "全球前沿简报",

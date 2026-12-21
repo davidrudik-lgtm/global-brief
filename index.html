@@ -73,28 +73,33 @@
       </p>
       <details class="source-disclosure" id="source-disclosure">
         <summary>信源说明与当前活跃源</summary>
-        <p class="source-note">英文条目提供自动中文参考译文与原文对照；如遇翻译服务限流，将保留英文原文。点击任意条目可先在站内查看摘要与全部印证来源，再选择跳转一手原文。</p>
+        <p class="source-note">公开免费信源（如 BBC、Al Jazeera、CNBC、DW中文、RFI中文、ECB、美联储、BIS 等）支持点开直接阅读中文全文，可选「原文对照」。付费或受限站点（如 FT、NYT、Economist 等）不绕过访问限制；若同条新闻有免费公开源印证将自动取用其全文，否则展示中文摘要与原文链接。</p>
         <div class="source-chips" id="active-sources"></div>
       </details>
     </footer>
   </div>
 
-  <!-- In-app detail drawer (WeChat-friendly bottom sheet / desktop modal) -->
+  <!-- Full-screen WeChat-friendly Chinese article reader -->
   <div class="drawer-backdrop" id="drawer-backdrop" hidden>
     <div
-      class="drawer-sheet"
+      class="drawer-sheet reader-sheet"
       id="drawer-sheet"
       role="dialog"
       aria-modal="true"
       aria-labelledby="drawer-title"
       tabindex="-1"
     >
-      <div class="drawer-handle" aria-hidden="true"></div>
-      <div class="drawer-header">
-        <div class="drawer-header-meta" id="drawer-meta"></div>
-        <button type="button" class="drawer-close" id="drawer-close" aria-label="关闭详情">×</button>
+      <div class="reader-topbar">
+        <button type="button" class="reader-back" id="drawer-close" aria-label="返回列表">
+          <span aria-hidden="true">‹</span> 返回
+        </button>
+        <div class="reader-actions">
+          <button type="button" class="bilingual-toggle" id="bilingual-toggle" aria-pressed="false" hidden>
+            原文对照
+          </button>
+        </div>
       </div>
-      <div class="drawer-body" id="drawer-body"></div>
+      <div class="drawer-body reader-body" id="drawer-body"></div>
     </div>
   </div>
 

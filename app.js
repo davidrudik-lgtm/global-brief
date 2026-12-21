@@ -9,6 +9,11 @@ const state = {
   activeCategory: "all", // "all" | "finance" | "politics"
   activeSort: "composite", // "composite" | "impact" | "heat" | "time"
   dayCache: new Map(),
+  articleCache: new Map(),
+  currentStory: null,
+  currentRank: "",
+  currentArticle: null,
+  showBilingual: false,
   lastFocused: null,
 };
 
@@ -26,9 +31,9 @@ const els = {
   activeSources: document.getElementById("active-sources"),
   drawerBackdrop: document.getElementById("drawer-backdrop"),
   drawerSheet: document.getElementById("drawer-sheet"),
-  drawerMeta: document.getElementById("drawer-meta"),
   drawerBody: document.getElementById("drawer-body"),
   drawerClose: document.getElementById("drawer-close"),
+  bilingualToggle: document.getElementById("bilingual-toggle"),
 };
 
 function escapeHtml(str) {
@@ -240,7 +245,7 @@ function renderLeadStory(story, rank) {
       <div class="lead-footer">
         <div class="meta-line">
           <span class="meta-source">${escapeHtml(story.primarySource)} · ${escapeHtml(timeText)}</span>
-          <span class="open-hint">查看摘要与印证源</span>
+          <span class="open-hint">${story.hasFullText ? "阅读全文" : "查看摘要"}</span>
         </div>
         ${renderScoreMeter(story)}
       </div>
@@ -270,7 +275,7 @@ function renderRowItem(story, rank, listClass) {
           <div class="row-meta-score">
             <div class="meta-line">
               <span class="meta-source">${escapeHtml(story.primarySource)} · ${escapeHtml(timeText)}</span>
-              <span class="open-hint">详情</span>
+              <span class="open-hint">${story.hasFullText ? "全文" : "摘要"}</span>
             </div>
             ${renderScoreMeter(story)}
           </div>
@@ -359,33 +364,78 @@ function renderContent(dayDoc) {
   els.content.innerHTML = html;
 }
 
-function openDrawer(storyId, rank) {
-  const dayDoc = state.dayCache.get(state.activeDate);
-  const story = dayDoc?.stories?.find((s) => s.id === storyId);
-  if (!story) return;
-
-  state.lastFocused = document.activeElement;
-  const isPolitics = story.category === "politics";
-  els.drawerSheet.classList.toggle("is-politics", isPolitics);
-
-  els.drawerMeta.innerHTML = `
-    ${renderSignals(story)}
-    <span>${formatMonthDay(story.day || state.activeDate)} · ${formatBeijingTime(story.publishedAt)}</span>
-    ${rank ? `<span>第 ${rank} 条</span>` : ""}
-  `;
-
+function renderReaderHtml(story, rank, article, loading) {
   const displayTitle = getDisplayTitle(story);
   const showOrigTitle = shouldShowOriginalLine(story);
-  const hasZhSummary = Boolean(story.summaryZh);
-  const hasOrigSummary =
-    Boolean(story.summaryOriginal) && story.summaryOriginal.trim() !== (story.summaryZh || "").trim();
+  const paragraphsZh = Array.isArray(article?.paragraphsZh) ? article.paragraphsZh : [];
+  const paragraphsOrig = Array.isArray(article?.paragraphsOriginal) ? article.paragraphsOriginal : [];
+  const hasBilingual =
+    paragraphsOrig.length > 0 &&
+    paragraphsOrig.length === paragraphsZh.length &&
+    paragraphsOrig[0] !== paragraphsZh[0];
 
-  const summaryBlock = hasZhSummary
-    ? `<p class="drawer-summary">${escapeHtml(story.summaryZh)}</p>
-       ${hasOrigSummary ? `<p class="drawer-summary-en">${escapeHtml(story.summaryOriginal)}</p>` : ""}`
-    : story.summaryOriginal
-      ? `<p class="drawer-summary">${escapeHtml(story.summaryOriginal)}</p>`
-      : `<p class="drawer-summary" style="color:var(--ink-muted)">该信源 RSS 未附正文摘要，请点击下方一手信源查看完整报道。</p>`;
+  els.bilingualToggle.hidden = !hasBilingual;
+  els.bilingualToggle.classList.toggle("is-active", state.showBilingual);
+  els.bilingualToggle.setAttribute("aria-pressed", state.showBilingual ? "true" : "false");
+
+  const isFull = article?.bodyType === "full" && paragraphsZh.length >= 2;
+  const bodySourceName = article?.bodySource || story.primarySource;
+  const bodySourceHref = safeHref(article?.bodySourceUrl || story.primaryUrl);
+
+  let bylineText = "";
+  if (loading) {
+    bylineText = "正在载入中文全文…";
+  } else if (isFull) {
+    if (article.bodyLang === "zh") {
+      bylineText = `完整正文 · 原生中文 · 来源：${bodySourceName}`;
+    } else if (article.isOfficial) {
+      bylineText = `官方公告全文 · 中文机翻 · 来源：${bodySourceName}`;
+    } else if (article.translationState === "fallback") {
+      bylineText = `公开正文（翻译服务暂不可用，显示原文）· 来源：${bodySourceName}`;
+    } else {
+      bylineText = `完整正文 · 中文机翻参考 · 来源：${bodySourceName}`;
+    }
+  } else {
+    bylineText = `当前信源受限或未提供公开全文 · 中文摘要 · 来源：${bodySourceName}`;
+  }
+
+  let bodySectionHtml = "";
+  if (loading) {
+    const preview = story.summaryZh || story.summaryOriginal || "";
+    bodySectionHtml = `
+      ${preview ? `<p class="reader-p">${escapeHtml(preview)}</p>` : ""}
+      <div class="reader-loading" aria-hidden="true">
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line"></div>
+        <div class="skeleton-line short"></div>
+      </div>
+    `;
+  } else if (isFull) {
+    bodySectionHtml = paragraphsZh
+      .map((p, idx) => {
+        const orig = hasBilingual && state.showBilingual && paragraphsOrig[idx]
+          ? `<p class="reader-p-en">${escapeHtml(paragraphsOrig[idx])}</p>`
+          : "";
+        return `<p class="reader-p">${escapeHtml(p)}</p>${orig}`;
+      })
+      .join("");
+  } else {
+    const fallbackP = paragraphsZh.length
+      ? paragraphsZh.map((p, idx) => {
+          const orig = hasBilingual && state.showBilingual && paragraphsOrig[idx]
+            ? `<p class="reader-p-en">${escapeHtml(paragraphsOrig[idx])}</p>`
+            : "";
+          return `<p class="reader-p">${escapeHtml(p)}</p>${orig}`;
+        }).join("")
+      : `<p class="reader-p" style="color:var(--ink-muted)">该信源 RSS 未附带正文或摘要，请点击下方按钮打开一手原文阅读。</p>`;
+    bodySectionHtml = `
+      ${fallbackP}
+      <div class="reader-summary-notice">
+        该条新闻来自付费墙或仅提供中转链接的媒体，本站不绕过访问限制，因此未收录其完整正文。
+        ${bodySourceHref ? `<div><a class="reader-primary-cta" href="${escapeHtml(bodySourceHref)}" target="_blank" rel="noopener noreferrer">前往 ${escapeHtml(bodySourceName)} 阅读原文</a></div>` : ""}
+      </div>
+    `;
+  }
 
   const sourcesHtml = (story.sources || [])
     .map((src) => {
@@ -414,22 +464,24 @@ function openDrawer(storyId, rank) {
     .map((r) => `<span class="reason-pill">${escapeHtml(r)}</span>`)
     .join("");
 
-  const translateNote =
-    story.translationStatus === "translated"
-      ? "中文标题/摘要为自动参考译文，关键信息请以一手原文为准。"
-      : story.translationStatus === "fallback"
-        ? "自动翻译暂不可用，已保留英文一手原文。"
-        : "";
+  return `
+    <div class="reader-meta-top">
+      ${renderSignals(story)}
+      <span>${formatMonthDay(story.day || state.activeDate)} · ${formatBeijingTime(story.publishedAt)}</span>
+      ${rank ? `<span>第 ${rank} 条</span>` : ""}
+    </div>
 
-  els.drawerBody.innerHTML = `
     <h2 class="drawer-title" id="drawer-title">${escapeHtml(displayTitle)}</h2>
     ${showOrigTitle ? `<p class="drawer-original-title">${escapeHtml(story.originalTitle)}</p>` : ""}
 
-    <div class="drawer-section">
-      <h3 class="drawer-section-label">核心摘要</h3>
-      ${summaryBlock}
-      ${translateNote ? `<p class="wechat-tip">${translateNote}</p>` : ""}
+    <div class="reader-byline">
+      <span>${escapeHtml(bylineText)}</span>
+      ${isFull && bodySourceHref ? `<a href="${escapeHtml(bodySourceHref)}" target="_blank" rel="noopener noreferrer" style="color:var(--navy);text-decoration:none;font-weight:500;">查看原文</a>` : ""}
     </div>
+
+    <article class="reader-prose" aria-label="新闻正文">
+      ${bodySectionHtml}
+    </article>
 
     <div class="drawer-section">
       <h3 class="drawer-section-label">评分拆解</h3>
@@ -466,9 +518,40 @@ function openDrawer(storyId, rank) {
     <div class="drawer-section">
       <h3 class="drawer-section-label">全部印证来源（${(story.sources || []).length}）</h3>
       <ul class="sources-list">${sourcesHtml}</ul>
-      <p class="wechat-tip">微信提示：若部分海外媒体直连加载较慢，可点右上角「···」选择在手机浏览器打开。</p>
+      <p class="wechat-tip">微信提示：若部分海外媒体直连加载较慢，可点右上角「···」选择在手机浏览器打开。中文全文为自动参考译文，重要数据请以原文为准。</p>
     </div>
   `;
+}
+
+async function loadArticle(storyId) {
+  if (state.articleCache.has(storyId)) {
+    return state.articleCache.get(storyId);
+  }
+  const res = await fetch(`./data/articles/${encodeURIComponent(storyId)}.json`, {
+    cache: "no-cache",
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const doc = await res.json();
+  state.articleCache.set(storyId, doc);
+  return doc;
+}
+
+async function openDrawer(storyId, rank) {
+  const dayDoc = state.dayCache.get(state.activeDate);
+  const story = dayDoc?.stories?.find((s) => s.id === storyId);
+  if (!story) return;
+
+  state.lastFocused = document.activeElement;
+  state.currentStory = story;
+  state.currentRank = rank;
+  state.currentArticle = state.articleCache.get(storyId) || null;
+  state.showBilingual = false;
+
+  els.drawerSheet.classList.toggle("is-politics", story.category === "politics");
+  els.drawerBody.scrollTop = 0;
+
+  const isCached = Boolean(state.currentArticle);
+  els.drawerBody.innerHTML = renderReaderHtml(story, rank, state.currentArticle, !isCached);
 
   els.drawerBackdrop.hidden = false;
   document.body.style.overflow = "hidden";
@@ -476,10 +559,34 @@ function openDrawer(storyId, rank) {
     els.drawerBackdrop.classList.add("is-open");
     els.drawerSheet.focus({ preventScroll: true });
   });
+
+  if (!isCached) {
+    try {
+      const articleDoc = await loadArticle(storyId);
+      if (state.currentStory?.id !== storyId) return; // user switched/closed
+      state.currentArticle = articleDoc;
+      els.drawerBody.innerHTML = renderReaderHtml(story, rank, articleDoc, false);
+    } catch {
+      if (state.currentStory?.id !== storyId) return;
+      const fallbackDoc = {
+        bodyType: "summary",
+        bodySource: story.primarySource,
+        bodySourceUrl: story.primaryUrl,
+        bodyLang: story.primaryLang,
+        paragraphsZh: story.summaryZh ? [story.summaryZh] : [],
+        paragraphsOriginal: story.summaryOriginal ? [story.summaryOriginal] : [],
+      };
+      state.currentArticle = fallbackDoc;
+      els.drawerBody.innerHTML = renderReaderHtml(story, rank, fallbackDoc, false);
+    }
+  }
 }
 
 function closeDrawer() {
   if (els.drawerBackdrop.hidden) return;
+  state.currentStory = null;
+  state.currentArticle = null;
+  els.bilingualToggle.hidden = true;
   els.drawerBackdrop.classList.remove("is-open");
   document.body.style.overflow = "";
   window.setTimeout(() => {
@@ -601,6 +708,16 @@ function bindEvents() {
   });
 
   els.drawerClose.addEventListener("click", closeDrawer);
+  els.bilingualToggle.addEventListener("click", () => {
+    if (!state.currentStory || !state.currentArticle) return;
+    state.showBilingual = !state.showBilingual;
+    els.drawerBody.innerHTML = renderReaderHtml(
+      state.currentStory,
+      state.currentRank,
+      state.currentArticle,
+      false,
+    );
+  });
   els.drawerBackdrop.addEventListener("click", (e) => {
     if (e.target === els.drawerBackdrop) closeDrawer();
   });

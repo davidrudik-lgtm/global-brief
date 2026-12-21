@@ -152,6 +152,31 @@ test("classifyCategory separates finance, politics, and irrelevant fluff", () =>
 });
 
 import { loadTranslationCache, translateStories } from "./translate.mjs";
+import { extractParagraphsFromHtml, isBlockedUrl } from "./article-extractor.mjs";
+
+test("article-extractor blocks paywalled/redirect domains and strips boilerplate", () => {
+  assert.equal(isBlockedUrl("https://www.ft.com/content/123"), true);
+  assert.equal(isBlockedUrl("https://www.nytimes.com/2026/12/19/world/test.html"), true);
+  assert.equal(isBlockedUrl("https://news.google.com/rss/articles/abc"), true);
+  assert.equal(isBlockedUrl("https://www.bbc.com/news/articles/xyz"), false);
+  assert.equal(isBlockedUrl("https://www.ecb.europa.eu/press/pr/date/2026/html/pr.en.html"), false);
+
+  const html = `<nav><p>Markets Politics Tech World News navigation links here.</p></nav>
+    <article><div data-component="text-block"><p>The Bank of Japan raised its benchmark interest rate to a 31-year high on Friday.</p></div>
+    <div data-component="text-block"><p>Image source, Getty Images</p></div>
+    <div data-component="text-block"><p>Policymakers signalled further tightening could follow if inflation persists above target.</p></div></article>`;
+  const ps = extractParagraphsFromHtml(html, "https://www.bbc.com/news/articles/xyz", "en");
+  assert.equal(ps.length, 2);
+  assert.ok(ps[0].includes("Bank of Japan"));
+  assert.ok(ps[1].includes("Policymakers signalled"));
+
+  // Nested <div> inside RFI t-content__body must not truncate early
+  const rfiHtml = `<article><div class="t-content__body"><div class="ad-box"><span>广告</span></div><p>继英伟达风波之后，美国参议院周日通过三项旨在进一步加强芯片出口管制的法案，此举可能引发市场高度关注。</p><div class="inner-wrap"><p>预计众议院将于周一就相关配套立法举行全体表决，白宫方面已表示支持跨党派技术安全框架。</p></div></div></article>`;
+  const rfiPs = extractParagraphsFromHtml(rfiHtml, "https://www.rfi.fr/cn/americas/20261220-chip", "zh");
+  assert.equal(rfiPs.length, 2);
+  assert.ok(rfiPs[0].includes("美国参议院"));
+  assert.ok(rfiPs[1].includes("众议院"));
+});
 
 test("translateStories preserves non-Chinese title from zh feed and populates originalTitle", async () => {
   const story = {
