@@ -1,23 +1,19 @@
-/* Global Brief — FT Warm Bisque Editorial Design System
+/* Global Brief — Pure White Minimalist Editorial Design System
  * Zero external fonts / zero frameworks / WeChat mobile-first (375–430px)
  */
 
 :root {
-  --paper: #F6EFE6;
-  --paper-card: #FCF9F4;
-  --paper-subtle: #EFE6D9;
-  --ink: #181A1F;
-  --ink-secondary: #3A3D45;
-  --ink-muted: #5B5E66;
-  --rule: #DDD2C4;
-  --rule-strong: #B9AA98;
+  --paper: #FFFFFF;
+  --paper-card: #FFFFFF;
+  --paper-subtle: #F3F4F6;
+  --ink: #111318;
+  --ink-secondary: #3C4048;
+  --ink-muted: #737882;
+  --rule: #ECEEF2;
+  --rule-strong: #D8DCE3;
 
-  --crimson: #9E1B24;
-  --crimson-soft: #F4E4E5;
-  --navy: #1D3557;
-  --navy-soft: #E5EBF2;
-  --amber: #A46418;
-  --amber-soft: #F3EAD9;
+  --bar-impact: #1F232B;
+  --bar-heat: #8C929E;
 
   --font-serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "PingFang SC", Georgia, "Times New Roman", serif;
   --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
@@ -61,7 +57,7 @@ button {
 button:focus-visible,
 a:focus-visible,
 summary:focus-visible {
-  outline: 2px solid var(--navy);
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 
@@ -75,8 +71,7 @@ summary:focus-visible {
 /* --- Masthead --- */
 .masthead {
   padding-top: calc(16px + env(safe-area-inset-top));
-  border-top: 3px solid var(--crimson);
-  border-bottom: 1.5px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
   margin-top: 0;
 }
 
@@ -158,7 +153,7 @@ summary:focus-visible {
 .day-tab.is-active {
   color: var(--ink);
   font-weight: 600;
-  border-bottom-color: var(--crimson);
+  border-bottom-color: var(--ink);
 }
 
 .day-tab:disabled {
@@ -171,7 +166,7 @@ summary:focus-visible {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(246, 239, 230, 0.96);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   margin: 0 -16px;
@@ -215,17 +210,13 @@ summary:focus-visible {
 }
 
 .cat-tab.is-active {
-  background: var(--navy);
-  color: var(--paper-card);
+  background: var(--ink);
+  color: #FFFFFF;
   font-weight: 600;
 }
 
 .cat-tab.is-active .tab-count {
-  color: rgba(252, 249, 244, 0.78);
-}
-
-.cat-tab[data-category="politics"].is-active {
-  background: var(--crimson);
+  color: rgba(255, 255, 255, 0.72);
 }
 
 .sort-pills {
@@ -250,9 +241,10 @@ summary:focus-visible {
 }
 
 .sort-pill.is-active {
-  background: var(--paper-card);
+  background: #FFFFFF;
   color: var(--ink);
   font-weight: 600;
+  box-shadow: 0 1px 2px rgba(17, 19, 24, 0.06);
 }
 
 /* --- Section Headings --- */
@@ -291,50 +283,23 @@ summary:focus-visible {
   gap: 6px;
 }
 
-.cat-badge {
+.cat-badge,
+.cat-badge.is-finance,
+.cat-badge.is-politics,
+.signal-tag,
+.signal-tag.is-official,
+.signal-tag.is-fulltext,
+.signal-tag.is-fallback {
   display: inline-flex;
   align-items: center;
-  font-size: 0.72rem;
-  font-weight: 600;
-  line-height: 1;
-  padding: 3px 6px;
-  border-radius: 2px;
-}
-
-.cat-badge.is-finance {
-  color: var(--navy);
-  background: var(--navy-soft);
-}
-
-.cat-badge.is-politics {
-  color: var(--crimson);
-  background: var(--crimson-soft);
-}
-
-.signal-tag {
   font-size: 0.71rem;
   font-weight: 500;
   line-height: 1;
-  padding: 3px 6px;
-  border-radius: 2px;
-  color: var(--amber);
-  background: var(--amber-soft);
-}
-
-.signal-tag.is-official {
-  color: var(--navy);
-  background: transparent;
-  border: 1px solid rgba(29, 53, 87, 0.35);
-}
-
-.signal-tag.is-fulltext {
-  color: var(--navy);
-  background: var(--navy-soft);
-}
-
-.signal-tag.is-fallback {
-  color: var(--ink-muted);
+  padding: 3px 7px;
+  border-radius: 3px;
+  color: var(--ink-secondary);
   background: var(--paper-subtle);
+  border: 0;
 }
 
 .score-meter {
@@ -396,11 +361,11 @@ summary:focus-visible {
 }
 
 .bar-fill.is-impact {
-  background: var(--navy);
+  background: var(--bar-impact);
 }
 
 .bar-fill.is-heat {
-  background: var(--amber);
+  background: var(--bar-heat);
 }
 
 .bar-num {
@@ -412,17 +377,12 @@ summary:focus-visible {
 
 /* --- Story Lead (#1 Front Page Feature) --- */
 .story-lead {
-  background: var(--paper-card);
-  border-top: 3px solid var(--crimson);
+  background: #FFFFFF;
   border-bottom: 1px solid var(--rule-strong);
-  padding: 16px 16px 14px;
-  margin-bottom: 4px;
+  padding: 6px 2px 16px;
+  margin-bottom: 0;
   cursor: pointer;
   transition: background-color 0.14s ease;
-}
-
-.story-lead.is-finance {
-  border-top-color: var(--navy);
 }
 
 .story-lead:active {
@@ -438,14 +398,9 @@ summary:focus-visible {
 }
 
 .lead-rank {
-  font-family: var(--font-serif);
-  font-size: 0.78rem;
-  font-weight: 700;
-  color: var(--crimson);
-}
-
-.story-lead.is-finance .lead-rank {
-  color: var(--navy);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-muted);
 }
 
 .lead-headline {
@@ -527,13 +482,13 @@ summary:focus-visible {
 }
 
 .story-row:active {
-  background: rgba(221, 210, 196, 0.35);
+  background: var(--paper-subtle);
 }
 
 .rank-num {
   font-family: var(--font-serif);
-  font-size: 1.05rem;
-  font-weight: 700;
+  font-size: 1.02rem;
+  font-weight: 600;
   line-height: 1.25;
   color: var(--ink-muted);
   font-variant-numeric: tabular-nums;
@@ -541,11 +496,7 @@ summary:focus-visible {
 }
 
 .spotlight-item .rank-num {
-  color: var(--crimson);
-}
-
-.spotlight-item.is-finance .rank-num {
-  color: var(--navy);
+  color: var(--ink);
 }
 
 .row-main {
@@ -589,13 +540,13 @@ summary:focus-visible {
 .ledger-section {
   margin-top: 24px;
   padding-top: 16px;
-  border-top: 1.5px solid var(--ink);
+  border-top: 1px solid var(--rule-strong);
 }
 
 /* --- Subtle clickable affordance --- */
 .open-hint {
   font-size: 0.72rem;
-  color: var(--navy);
+  color: var(--ink-muted);
   font-weight: 500;
   white-space: nowrap;
 }
@@ -626,8 +577,8 @@ summary:focus-visible {
 
 .state-btn {
   margin-top: 14px;
-  background: var(--navy);
-  color: var(--paper-card);
+  background: var(--ink);
+  color: #FFFFFF;
   border: 0;
   border-radius: var(--radius-sm);
   min-height: 40px;
@@ -691,7 +642,7 @@ summary:focus-visible {
 
 .source-disclosure summary {
   cursor: pointer;
-  color: var(--navy);
+  color: var(--ink-secondary);
   font-weight: 500;
   padding: 4px 0;
 }
@@ -742,18 +693,13 @@ summary:focus-visible {
   height: 100vh;
   height: 100dvh;
   max-height: 100dvh;
-  background: var(--paper-card);
-  border-top: 3px solid var(--navy);
+  background: #FFFFFF;
   border-radius: 0;
   display: flex;
   flex-direction: column;
   overflow: hidden;
   transform: translateY(20px);
   transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.drawer-sheet.is-politics {
-  border-top-color: var(--crimson);
 }
 
 .drawer-backdrop.is-open .drawer-sheet {
@@ -767,7 +713,7 @@ summary:focus-visible {
   gap: 10px;
   padding: calc(6px + env(safe-area-inset-top)) 14px 6px;
   min-height: 48px;
-  background: rgba(252, 249, 244, 0.96);
+  background: rgba(255, 255, 255, 0.96);
   border-bottom: 1px solid var(--rule);
   flex-shrink: 0;
 }
@@ -803,9 +749,9 @@ summary:focus-visible {
 }
 
 .bilingual-toggle.is-active {
-  background: var(--navy);
-  border-color: var(--navy);
-  color: var(--paper-card);
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #FFFFFF;
 }
 
 .reader-body {
@@ -899,8 +845,8 @@ summary:focus-visible {
   margin-top: 10px;
   min-height: 40px;
   padding: 8px 16px;
-  background: var(--navy);
-  color: var(--paper-card);
+  background: var(--ink);
+  color: #FFFFFF;
   text-decoration: none;
   border-radius: var(--radius-sm);
   font-size: 0.86rem;
@@ -1046,8 +992,8 @@ summary:focus-visible {
 
 .source-card-cta {
   font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--navy);
+  font-weight: 500;
+  color: var(--ink-secondary);
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -1076,7 +1022,7 @@ summary:focus-visible {
   }
 
   .story-lead {
-    padding: 20px 20px 16px;
+    padding: 8px 0 20px;
   }
 
   .lead-headline {

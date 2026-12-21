@@ -476,7 +476,7 @@ function renderReaderHtml(story, rank, article, loading) {
 
     <div class="reader-byline">
       <span>${escapeHtml(bylineText)}</span>
-      ${isFull && bodySourceHref ? `<a href="${escapeHtml(bodySourceHref)}" target="_blank" rel="noopener noreferrer" style="color:var(--navy);text-decoration:none;font-weight:500;">查看原文</a>` : ""}
+      ${isFull && bodySourceHref ? `<a href="${escapeHtml(bodySourceHref)}" target="_blank" rel="noopener noreferrer" style="color:var(--ink-secondary);text-decoration:underline;text-underline-offset:3px;font-weight:500;">查看原文</a>` : ""}
     </div>
 
     <article class="reader-prose" aria-label="新闻正文">
@@ -494,7 +494,7 @@ function renderReaderHtml(story, rank, article, loading) {
         <div class="breakdown-dim">
           <div class="breakdown-dim-head">
             <span>影响力权重 60%</span>
-            <strong style="color:var(--navy)">${story.impactScore}</strong>
+            <strong style="color:var(--ink)">${story.impactScore}</strong>
           </div>
           <div class="breakdown-dim-bar">
             <div class="bar-fill is-impact" style="width:${story.impactScore}%"></div>
@@ -505,7 +505,7 @@ function renderReaderHtml(story, rank, article, loading) {
         <div class="breakdown-dim">
           <div class="breakdown-dim-head">
             <span>热度权重 40%</span>
-            <strong style="color:var(--amber)">${story.heatScore}</strong>
+            <strong style="color:var(--ink)">${story.heatScore}</strong>
           </div>
           <div class="breakdown-dim-bar">
             <div class="bar-fill is-heat" style="width:${story.heatScore}%"></div>
