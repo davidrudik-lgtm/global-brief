@@ -2,9 +2,9 @@
   "date": "2026-12-21",
   "edition": "morning",
   "editionLabel": "晨报",
-  "updatedAt": "2026-12-21T02:22:03.608Z",
-  "candidateCount": 110,
-  "clusterCount": 90,
+  "updatedAt": "2026-12-21T02:28:01.591Z",
+  "candidateCount": 106,
+  "clusterCount": 86,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -20,15 +20,14 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
       "publishedAt": "2026-12-21T01:55:30.000Z",
       "day": "2026-12-21",
-      "impactScore": 82,
+      "impactScore": 64,
       "heatScore": 98,
-      "compositeScore": 88,
+      "compositeScore": 78,
       "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
-        "主权财政/关税与贸易",
+        "主流财经/时政媒体",
         "全球峰会/选举与政局",
         "牵涉 2 个主要经济体/热点地区"
       ],
@@ -73,20 +72,20 @@
       "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-fbfy14",
+      "id": "gb-1hldep0",
       "category": "politics",
       "titleZh": "纽约州北部政府就重新命名安大略湖起诉特朗普",
       "originalTitle": "Upstate New York governments sue Trump over renaming Lake Ontario",
       "primaryLang": "en",
       "summaryZh": "在周五提起的诉讼中，政府辩称总统无权下令做出改变，违反了联邦法律，并且忽视了寻求公众、部落政府和加拿大意见的法律要求。",
       "summaryOriginal": "In a lawsuit filed Friday, the governments argue the president lacked the authority to order the change, violated federal law and ignored a legal requirement to seek input from the public, tribal governments and Canada.",
-      "primarySource": "PBS/AP",
-      "primaryUrl": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
       "publishedAt": "2026-12-20T23:07:02.000Z",
       "day": "2026-12-21",
-      "impactScore": 70,
-      "heatScore": 83,
-      "compositeScore": 75,
+      "impactScore": 72,
+      "heatScore": 78,
+      "compositeScore": 74,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
@@ -97,10 +96,16 @@
       ],
       "heatReasons": [
         "3 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+          "publishedAt": "2026-12-20T20:40:02.000Z",
+          "isOfficial": false
+        },
         {
           "name": "PBS/AP",
           "lang": "en",
@@ -113,13 +118,6 @@
           "lang": "en",
           "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
           "publishedAt": "2026-12-20T23:07:02.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-          "publishedAt": "2026-12-20T20:40:02.000Z",
           "isOfficial": false
         }
       ],
@@ -140,19 +138,18 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkhZZ1BXYXpSYlRQMnRwNndPWWd6MUFtSXZxalJoR3FIQ3NxbGhpd1c4SnBGdGJYS3MzYjZqUFpvamxSZWd1QUhsODB2R2ZyNVF1RnFYMU1CMGlEa0VOOVFGeWctODJRLWlfXzh5eUhERlV0dEYyVnlOZ2FfYUlvT3FSZ2VzV19qZC1DSG41UzFKS29xRzhVckNyLXRra1U4X0d3?oc=5",
       "publishedAt": "2026-12-20T16:14:00.000Z",
       "day": "2026-12-21",
-      "impactScore": 60,
-      "heatScore": 67,
-      "compositeScore": 63,
+      "impactScore": 57,
+      "heatScore": 62,
+      "compositeScore": 59,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "频道要闻推荐"
+        "2 家独立信源印证"
       ],
       "sources": [
         {
@@ -176,215 +173,6 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-5e3r11",
-      "category": "politics",
-      "titleZh": "真主党在贝鲁特举行迄今为止最大规模的反政府集会，造成一人死亡",
-      "originalTitle": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
-      "primaryLang": "en",
-      "summaryZh": "伊朗支持的组织领导人周日在贝鲁特市中心向聚集的约20万支持者发表讲话时警告称，20万名支持者参加集会，黎巴嫩当局“受到美国的监管”真主党对黎巴嫩当局的抗议“没有限制”。军方后来表示，向抗议者开枪导致一人死亡。",
-      "summaryOriginal": "Iran-backed group’s leader claims Lebanese authorities ‘under American tutelage’ as 200,000 supporters join rally Hezbollah’s protest against the Lebanese authorities has “no limits”, the group’s chief warned while addressing a crowd of about 200,000 backers gathered in central Beirut on Sunday. The army later said shots fired at the protesters killed one person.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-      "publishedAt": "2026-12-21T02:00:16.000Z",
-      "day": "2026-12-21",
-      "impactScore": 44,
-      "heatScore": 92,
-      "compositeScore": 63,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-          "publishedAt": "2026-12-20T20:11:10.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
-          "publishedAt": "2026-12-20T19:32:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-          "publishedAt": "2026-12-21T02:00:16.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Guardian"
-    },
-    {
-      "id": "gb-1my3efg",
-      "category": "politics",
-      "titleZh": "英伟达调查后，国会急于加强人工智能出口管制",
-      "originalTitle": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-      "primaryLang": "en",
-      "summaryZh": "这三项法案在参议院获得了两党的广泛支持，并于周日早些时候无异议获得通过。众议院计划周一举行简短会议，预计将批准类似的立法。",
-      "summaryOriginal": "The trio of bills had wide bipartisan support in the Senate and passed without objection early Sunday. The House, which plans a brief session Monday, is expected to approve similar legislation.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
-      "publishedAt": "2026-12-20T21:03:37.000Z",
-      "day": "2026-12-21",
-      "impactScore": 53,
-      "heatScore": 71,
-      "compositeScore": 60,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "全球峰会/选举与政局"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
-          "publishedAt": "2026-12-20T19:53:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
-          "publishedAt": "2026-12-20T21:03:37.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-xqfh6e",
-      "category": "politics",
-      "titleZh": "参议院在共和党多数派的最后法案之一中确认了 100 多名特朗普提名人",
-      "originalTitle": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
-      "primaryLang": "en",
-      "summaryZh": "这群基本上没有争议的提名人包括消费者金融保护局的一位新负责人、证券交易委员会的两名成员和五名美国律师。",
-      "summaryOriginal": "The group of largely noncontroversial nominees included a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission and five U.S. attorneys.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5",
-      "publishedAt": "2026-12-21T01:19:57.000Z",
-      "day": "2026-12-21",
-      "impactScore": 42,
-      "heatScore": 87,
-      "compositeScore": 60,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5",
-          "publishedAt": "2026-12-20T17:57:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
-          "publishedAt": "2026-12-20T16:24:49.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
-          "publishedAt": "2026-12-21T01:19:57.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-a4nr1d",
-      "category": "politics",
-      "titleZh": "真主党支持者在贝鲁特抗议黎巴嫩政府",
-      "originalTitle": "Hezbollah Supporters Protest Lebanese Government in Beirut",
-      "primaryLang": "en",
-      "summaryZh": "首都贝鲁特举办了伊朗支持的民兵支持者数周抗议活动中最大规模的示威活动之一。",
-      "summaryOriginal": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-      "publishedAt": "2026-12-20T18:08:03.000Z",
-      "day": "2026-12-21",
-      "impactScore": 39,
-      "heatScore": 84,
-      "compositeScore": 57,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-          "publishedAt": "2026-12-20T17:45:26.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-20T17:57:08.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
-          "publishedAt": "2026-12-20T18:08:03.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
       "id": "gb-1jbqkel",
       "category": "politics",
       "titleZh": "美国参议院通过三项芯片出口管制法案 众议院料于21日表决",
@@ -396,9 +184,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261220-%E7%BE%8E%E5%9B%BD%E5%8F%82%E8%AE%AE%E9%99%A2%E9%80%9A%E8%BF%87%E4%B8%89%E9%A1%B9%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E4%BC%97%E8%AE%AE%E9%99%A2%E6%96%99%E4%BA%8E21%E6%97%A5%E8%A1%A8%E5%86%B3",
       "publishedAt": "2026-12-20T21:08:17.000Z",
       "day": "2026-12-21",
-      "impactScore": 63,
+      "impactScore": 65,
       "heatScore": 46,
-      "compositeScore": 56,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -427,6 +215,159 @@
       "bodySource": "RFI中文"
     },
     {
+      "id": "gb-1go4e9h",
+      "category": "politics",
+      "titleZh": "真主党支持者在贝鲁特抗议黎巴嫩政府",
+      "originalTitle": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+      "primaryLang": "en",
+      "summaryZh": "首都贝鲁特举办了伊朗支持的民兵支持者数周抗议活动中最大规模的示威活动之一。",
+      "summaryOriginal": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T18:08:03.000Z",
+      "day": "2026-12-21",
+      "impactScore": 39,
+      "heatScore": 84,
+      "compositeScore": 57,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T17:57:08.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+          "publishedAt": "2026-12-20T17:45:26.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+          "publishedAt": "2026-12-20T18:08:03.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-5n649k",
+      "category": "politics",
+      "titleZh": "英伟达调查后，国会急于加强人工智能出口管制",
+      "originalTitle": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "primaryLang": "en",
+      "summaryZh": "这三项法案在参议院获得了两党的广泛支持，并于周日早些时候无异议获得通过。众议院计划周一举行简短会议，预计将批准类似的立法。",
+      "summaryOriginal": "The trio of bills had wide bipartisan support in the Senate and passed without objection early Sunday. The House, which plans a brief session Monday, is expected to approve similar legislation.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
+      "publishedAt": "2026-12-20T21:03:37.000Z",
+      "day": "2026-12-21",
+      "impactScore": 50,
+      "heatScore": 66,
+      "compositeScore": 56,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
+          "publishedAt": "2026-12-20T21:03:37.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
+          "publishedAt": "2026-12-20T19:53:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-hna9za",
+      "category": "politics",
+      "titleZh": "参议院在共和党多数派的最后法案之一中确认了 100 多名特朗普提名人",
+      "originalTitle": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+      "primaryLang": "en",
+      "summaryZh": "这群基本上没有争议的提名人包括消费者金融保护局的一位新负责人、证券交易委员会的两名成员和五名美国律师。",
+      "summaryOriginal": "The group of largely noncontroversial nominees included a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission and five U.S. attorneys.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+      "publishedAt": "2026-12-21T01:19:57.000Z",
+      "day": "2026-12-21",
+      "impactScore": 39,
+      "heatScore": 82,
+      "compositeScore": 56,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+          "publishedAt": "2026-12-21T01:19:57.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX2hfNHo0UmFWeFhBRkI5eEN3aGQta090VXhPa2prQWlHNDl5RWVITHgxRVRaekFhS0xNRTltX2p4S21ZMUF3WldCTVZtbzZ0Smc1TjRvRHJsWkRoeHZnUi1PandKd1ZmRXRPdjI4UXdQb0libjhESEVtREJQYzBGNzEtUzB0RXpWcWI5UjdITTBsSVNVM1lUTEZrNjlJbHRET0ZFTk1JVVBEZU5falk1WUlOTF9qb3BRamQ0?oc=5",
+          "publishedAt": "2026-12-20T17:57:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/senate-confirms-more-than-100-trump-nominees-in-one-of-the-republican-majoritys-final-acts",
+          "publishedAt": "2026-12-20T16:24:49.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
       "id": "gb-1bpaz40",
       "category": "finance",
       "titleZh": "12月21日央行开展3960亿元隔夜逆回购操作",
@@ -438,9 +379,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752205.shtml",
       "publishedAt": "2026-12-21T01:23:38.000Z",
       "day": "2026-12-21",
-      "impactScore": 56,
-      "heatScore": 55,
-      "compositeScore": 56,
+      "impactScore": 58,
+      "heatScore": 50,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -451,8 +392,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -480,9 +420,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml",
       "publishedAt": "2026-12-21T01:05:59.000Z",
       "day": "2026-12-21",
-      "impactScore": 56,
-      "heatScore": 55,
-      "compositeScore": 56,
+      "impactScore": 58,
+      "heatScore": 50,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -493,8 +433,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -511,20 +450,61 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-enhx6y",
-      "category": "politics",
-      "titleZh": "卢拉确认奥多·法莱罗为巴西下一任外交部长",
-      "originalTitle": "Lula confirms Audo Faleiro as Brazil's next foreign minister",
+      "id": "gb-xq4usk",
+      "category": "finance",
+      "titleZh": "亚洲股市上涨，通胀和英伟达仍是风险",
+      "originalTitle": "Shares rise in Asia, inflation and Nvidia remain a risk",
       "primaryLang": "en",
-      "summaryZh": "再次当选的巴西总统任命了另外三名内阁成员，他们都是现任部长。",
-      "summaryOriginal": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+      "summaryZh": "",
+      "summaryOriginal": "",
       "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWlnckZYWmtVeWk1UVVDMjRLZWZrRzgzdnhFVkV2R2Q0dGxNNzFueVBwNkZVd3JXQTZSNkhVWkVJdldHYk1kMHdYcmVHVjZWWkZpTjZGalBycVNrVy1IWG9ZX1F2aHhMYVBUWjVPM0tTTndRVVBMT0xPZEtqNTNxMlVRLU5aSTg2d1g2aGtVRUNSRHlvcmxHXzdlbmZCd2x1WjFhdFRPOXg5bnM?oc=5",
-      "publishedAt": "2026-12-20T23:31:06.000Z",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+      "publishedAt": "2026-12-21T00:51:27.000Z",
       "day": "2026-12-21",
-      "impactScore": 40,
-      "heatScore": 75,
-      "compositeScore": 54,
+      "impactScore": 55,
+      "heatScore": 55,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+          "publishedAt": "2026-12-21T00:51:27.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Reuters"
+    },
+    {
+      "id": "gb-1pvw938",
+      "category": "politics",
+      "titleZh": "以色列总理谴责演变成暴力的反政府抗议活动",
+      "originalTitle": "Israel’s prime minister condemns anti-government protest that turned violent",
+      "primaryLang": "en",
+      "summaryZh": "内塔尼亚胡称新政府非法，并鼓励他的宗教和民族主义基础集会反对新政府，包括周六他在附近地点通过直播对抗议活动发表讲话。",
+      "summaryOriginal": "Netanyahu has called the new government illegitimate and encouraged his religious and nationalist base to rally against it, including on Saturday as he addressed the protest by livestream from a nearby location.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5",
+      "publishedAt": "2026-12-20T20:57:00.000Z",
+      "day": "2026-12-21",
+      "impactScore": 38,
+      "heatScore": 76,
+      "compositeScore": 53,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -533,22 +513,63 @@
       ],
       "heatReasons": [
         "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 8 小时动态",
+        "多频道头条推荐"
       ],
       "sources": [
         {
-          "name": "Reuters",
+          "name": "AP News",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWlnckZYWmtVeWk1UVVDMjRLZWZrRzgzdnhFVkV2R2Q0dGxNNzFueVBwNkZVd3JXQTZSNkhVWkVJdldHYk1kMHdYcmVHVjZWWkZpTjZGalBycVNrVy1IWG9ZX1F2aHhMYVBUWjVPM0tTTndRVVBMT0xPZEtqNTNxMlVRLU5aSTg2d1g2aGtVRUNSRHlvcmxHXzdlbmZCd2x1WjFhdFRPOXg5bnM?oc=5",
-          "publishedAt": "2026-12-20T16:53:02.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5",
+          "publishedAt": "2026-12-20T20:57:00.000Z",
           "isOfficial": false
         },
         {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
+          "publishedAt": "2026-12-20T17:16:27.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-149kzwd",
+      "category": "politics",
+      "titleZh": "伊朗新任石油部长哈米德·博瓦尔德是谁？",
+      "originalTitle": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "primaryLang": "en",
+      "summaryZh": "在美国制裁和能源压力日益加大的情况下，伊朗议会批准哈米德·博瓦尔德担任石油部长。",
+      "summaryOriginal": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "publishedAt": "2026-12-20T20:19:08.000Z",
+      "day": "2026-12-21",
+      "impactScore": 56,
+      "heatScore": 46,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
           "name": "Al Jazeera",
           "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
-          "publishedAt": "2026-12-20T23:31:06.000Z",
+          "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+          "publishedAt": "2026-12-20T20:19:08.000Z",
           "isOfficial": false
         }
       ],
@@ -569,9 +590,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-21/10752153.shtml",
       "publishedAt": "2026-12-20T23:31:36.000Z",
       "day": "2026-12-21",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 54,
+      "heatScore": 50,
+      "compositeScore": 52,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -582,8 +603,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -641,168 +661,6 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-85rcb3",
-      "category": "finance",
-      "titleZh": "深赣共建产业园招商对接会举行 产业合作迈向纵深",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网南昌12月21日电 (朱莹)“我们计划2027年完成深圳工厂制造端业务及相关项目向江西赣州的转移，并于当年底前，将面向全球业务的模具、夹具、检具等前端制造能力逐步整合到赣州，计划追加不少于200万美元投资。”英华利汽车模具系统(深圳)有限公司中国区负责人刘海军20日说。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752190.shtml",
-      "publishedAt": "2026-12-21T01:51:10.000Z",
-      "day": "2026-12-21",
-      "impactScore": 37,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752190.shtml",
-          "publishedAt": "2026-12-21T01:51:10.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-yw15af",
-      "category": "finance",
-      "titleZh": "12月21日人民币对美元中间价报6.7083 下调23个基点",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网12月21日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月21日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7083元，下调23个基点。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752198.shtml",
-      "publishedAt": "2026-12-21T01:18:22.000Z",
-      "day": "2026-12-21",
-      "impactScore": 37,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752198.shtml",
-          "publishedAt": "2026-12-21T01:18:22.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": false,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-lpm7vw",
-      "category": "finance",
-      "titleZh": "Nvidia 客户 Megaspeed 可能在新加坡面临进一步行动",
-      "originalTitle": "Nvidia customer Megaspeed could face further action in Singapore",
-      "primaryLang": "en",
-      "summaryZh": "英伟达客户 Megaspeed 可能在新加坡面临进一步行动，几天前美国因芯片转移风险将其印度尼西亚子公司列入黑名单。",
-      "summaryOriginal": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-      "publishedAt": "2026-12-21T02:02:34.000Z",
-      "day": "2026-12-21",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-          "publishedAt": "2026-12-21T02:02:34.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-1lhis6l",
-      "category": "finance",
-      "titleZh": "利明光：以诚信共建行业生态，打造客户信赖寿险服务",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "12月18日，2026第六届寿险业高质量发展论坛在江苏苏州举办。论坛由中国金融传媒主办，以“赓续长征精神走好新时代寿险业高质量发展新征程”为主题，聚焦寿险行业政策解读、战略研讨与经验分享，引导寿险行业践行金融工作的政治性、人民性，共建金融市场良好生态，提升民生服务质效。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752208.shtml",
-      "publishedAt": "2026-12-21T01:54:08.000Z",
-      "day": "2026-12-21",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752208.shtml",
-          "publishedAt": "2026-12-21T01:54:08.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
       "id": "gb-8h9ux3",
       "category": "finance",
       "titleZh": "贵阳：老城烟火里长出新消费",
@@ -843,6 +701,164 @@
       "bodySource": "中新网财经"
     },
     {
+      "id": "gb-85rcb3",
+      "category": "finance",
+      "titleZh": "深赣共建产业园招商对接会举行 产业合作迈向纵深",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网南昌12月21日电 (朱莹)“我们计划2027年完成深圳工厂制造端业务及相关项目向江西赣州的转移，并于当年底前，将面向全球业务的模具、夹具、检具等前端制造能力逐步整合到赣州，计划追加不少于200万美元投资。”英华利汽车模具系统(深圳)有限公司中国区负责人刘海军20日说。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752190.shtml",
+      "publishedAt": "2026-12-21T01:51:10.000Z",
+      "day": "2026-12-21",
+      "impactScore": 39,
+      "heatScore": 50,
+      "compositeScore": 43,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752190.shtml",
+          "publishedAt": "2026-12-21T01:51:10.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-yw15af",
+      "category": "finance",
+      "titleZh": "12月21日人民币对美元中间价报6.7083 下调23个基点",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网12月21日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月21日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7083元，下调23个基点。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752198.shtml",
+      "publishedAt": "2026-12-21T01:18:22.000Z",
+      "day": "2026-12-21",
+      "impactScore": 39,
+      "heatScore": 50,
+      "compositeScore": 43,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752198.shtml",
+          "publishedAt": "2026-12-21T01:18:22.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": false,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-lpm7vw",
+      "category": "finance",
+      "titleZh": "Nvidia 客户 Megaspeed 可能在新加坡面临进一步行动",
+      "originalTitle": "Nvidia customer Megaspeed could face further action in Singapore",
+      "primaryLang": "en",
+      "summaryZh": "英伟达客户 Megaspeed 可能在新加坡面临进一步行动，几天前美国因芯片转移风险将其印度尼西亚子公司列入黑名单。",
+      "summaryOriginal": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+      "publishedAt": "2026-12-21T02:02:34.000Z",
+      "day": "2026-12-21",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+          "publishedAt": "2026-12-21T02:02:34.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1lhis6l",
+      "category": "finance",
+      "titleZh": "利明光：以诚信共建行业生态，打造客户信赖寿险服务",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "12月18日，2026第六届寿险业高质量发展论坛在江苏苏州举办。论坛由中国金融传媒主办，以“赓续长征精神走好新时代寿险业高质量发展新征程”为主题，聚焦寿险行业政策解读、战略研讨与经验分享，引导寿险行业践行金融工作的政治性、人民性，共建金融市场良好生态，提升民生服务质效。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752208.shtml",
+      "publishedAt": "2026-12-21T01:54:08.000Z",
+      "day": "2026-12-21",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752208.shtml",
+          "publishedAt": "2026-12-21T01:54:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
       "id": "gb-oyslh",
       "category": "finance",
       "titleZh": "第18届中国经济年会举办 看2027中国经济如何蓄势跃升",
@@ -855,8 +871,8 @@
       "publishedAt": "2026-12-20T22:38:20.000Z",
       "day": "2026-12-21",
       "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
+      "heatScore": 46,
+      "compositeScore": 40,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -865,8 +881,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -881,45 +896,6 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1ck20j9",
-      "category": "finance",
-      "titleZh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？",
-      "originalTitle": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "primaryLang": "en",
-      "summaryZh": "美国国家安全局警告称，人工智能的自我改进能力可能会压倒当前的安全防御。",
-      "summaryOriginal": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "primarySource": "MarketWatch",
-      "primaryUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-20T17:05:00.000Z",
-      "day": "2026-12-21",
-      "impactScore": 36,
-      "heatScore": 47,
-      "compositeScore": 40,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "lang": "en",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-20T17:05:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "MarketWatch"
     }
   ]
 }

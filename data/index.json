@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-21T02:22:03.608Z",
+  "updatedAt": "2026-12-21T02:28:01.591Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -8,7 +8,7 @@
     "impact": 0.6,
     "heat": 0.4
   },
-  "activeFeedCount": 36,
+  "activeFeedCount": 35,
   "totalFeedCount": 36,
   "activeSources": [
     "美联储",
@@ -32,7 +32,6 @@
     "BBC中文",
     "联合早报",
     "DW中文",
-    "RFI中文",
     "联合国新闻",
     "中新网财经",
     "中新网国际"
@@ -120,7 +119,7 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 58
+      "count": 57
     },
     {
       "id": "cnbc-top",
@@ -263,13 +262,6 @@
       "count": 56
     },
     {
-      "id": "rfi-chinese",
-      "name": "RFI中文",
-      "lang": "zh",
-      "tier": 2,
-      "count": 30
-    },
-    {
       "id": "un-news-zh",
       "name": "联合国新闻",
       "lang": "zh",
@@ -317,7 +309,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "特朗普称台湾芯片“中国制造” 台湾外交部：错误论述"
+      "leadTitle": "各国竞相建造小型核反应堆。他们对于谁应该付钱存在分歧"
     }
   ]
 }

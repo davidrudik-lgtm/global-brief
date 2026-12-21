@@ -2,47 +2,39 @@
   "date": "2026-12-20",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-21T02:22:03.608Z",
-  "candidateCount": 112,
-  "clusterCount": 104,
+  "updatedAt": "2026-12-21T02:28:01.591Z",
+  "candidateCount": 99,
+  "clusterCount": 91,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-1byei37",
+      "id": "gb-ugcqsc",
       "category": "politics",
       "titleZh": "国会批准对大学体育进行全面改革，并将其发送给特朗普",
       "originalTitle": "Congress approves sweeping overhaul of college sports, sending it to Trump",
       "primaryLang": "en",
       "summaryZh": "这项立法被称为《保护大学体育法案》，是两党多年努力的结晶，在 2025 年达成一项具有里程碑意义的法律和解协议，允许大学直接向运动员支付费用后，这项立法变得紧迫起来。",
       "summaryOriginal": "Known as the Protect College Sports Act, the legislation is the culmination of a yearslong bipartisan effort that gained urgency after a landmark 2025 legal settlement allowed colleges to directly pay their athletes.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlFZanBLeDFOQWZrQVF5Z2xaN0U2dVBTU1hSU2lPVFdtMFRsdmttZUhqcDNadG5WN09HMlpiS2tpS1dCTGJDTEFXUDZaLXo1V2hmMjZaeWdDaFBFNjlHd2lmVUF1VzlraFpvZHl2STY4TkNHNEUtUm9hRGtPMGVQcVUzdkt3UEFtMTlfZkE5LU9ZLVRaSm5rNVgzY3pQYUxnREx3eWln?oc=5",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
       "publishedAt": "2026-12-20T15:54:12.000Z",
       "day": "2026-12-20",
-      "impactScore": 57,
-      "heatScore": 87,
-      "compositeScore": 69,
+      "impactScore": 54,
+      "heatScore": 82,
+      "compositeScore": 65,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "全球峰会/选举与政局"
       ],
       "heatReasons": [
         "3 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlFZanBLeDFOQWZrQVF5Z2xaN0U2dVBTU1hSU2lPVFdtMFRsdmttZUhqcDNadG5WN09HMlpiS2tpS1dCTGJDTEFXUDZaLXo1V2hmMjZaeWdDaFBFNjlHd2lmVUF1VzlraFpvZHl2STY4TkNHNEUtUm9hRGtPMGVQcVUzdkt3UEFtMTlfZkE5LU9ZLVRaSm5rNVgzY3pQYUxnREx3eWln?oc=5",
-          "publishedAt": "2026-12-20T08:34:00.000Z",
-          "isOfficial": false
-        },
         {
           "name": "PBS/AP",
           "lang": "en",
@@ -56,12 +48,61 @@
           "url": "https://www.cnbc.com/2026/12/20/congress-approves-sweeping-overhaul-of-college-sports.html",
           "publishedAt": "2026-12-20T11:29:37.000Z",
           "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlFZanBLeDFOQWZrQVF5Z2xaN0U2dVBTU1hSU2lPVFdtMFRsdmttZUhqcDNadG5WN09HMlpiS2tpS1dCTGJDTEFXUDZaLXo1V2hmMjZaeWdDaFBFNjlHd2lmVUF1VzlraFpvZHl2STY4TkNHNEUtUm9hRGtPMGVQcVUzdkt3UEFtMTlfZkE5LU9ZLVRaSm5rNVgzY3pQYUxnREx3eWln?oc=5",
+          "publishedAt": "2026-12-20T08:34:00.000Z",
+          "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-934ffi",
+      "category": "politics",
+      "titleZh": "熊猫外交：中国让世界各地动物园付出高昂代价",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "周末版法国《世界报》的头版头条主题是宣布参加明年总统选举的法国戛纳市长的竞选主张。在国际版，该报特别聚焦被多个欧盟国家当作遣返入境非法移民接收地的卢旺达如何想以此作为经济发展的跳板。周末地缘政治专栏的主题是墨西哥女总统克劳迪亚-辛鲍姆如何与领导墨西哥的巨人邻居美国的特朗普走钢丝一般的周旋。该报也特别刊登文章，介绍因乌克兰战争而面对美欧经济制裁的俄罗斯如何将核能开发作为另一种影响力工具。周末版《世界报》没有关于中国的特别报道。我们借本次节目时间向大家介绍法国《观点》周刊一篇关于中国的熊猫外交的文章。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261220-%E7%86%8A%E7%8C%AB%E5%A4%96%E4%BA%A4-%E4%B8%AD%E5%9B%BD%E8%AE%A9%E4%B8%96%E7%95%8C%E5%90%84%E5%9C%B0%E5%8A%A8%E7%89%A9%E5%9B%AD%E4%BB%98%E5%87%BA%E9%AB%98%E6%98%82%E4%BB%A3%E4%BB%B7",
+      "publishedAt": "2026-12-20T13:35:54.000Z",
+      "day": "2026-12-20",
+      "impactScore": 71,
+      "heatScore": 50,
+      "compositeScore": 63,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "全球峰会/选举与政局",
+        "牵涉 4 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261220-%E7%86%8A%E7%8C%AB%E5%A4%96%E4%BA%A4-%E4%B8%AD%E5%9B%BD%E8%AE%A9%E4%B8%96%E7%95%8C%E5%90%84%E5%9C%B0%E5%8A%A8%E7%89%A9%E5%9B%AD%E4%BB%98%E5%87%BA%E9%AB%98%E6%98%82%E4%BB%A3%E4%BB%B7",
+          "publishedAt": "2026-12-20T13:35:54.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
     },
     {
       "id": "gb-6559eg",
@@ -75,14 +116,14 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
       "publishedAt": "2026-12-20T08:00:00.000Z",
       "day": "2026-12-20",
-      "impactScore": 53,
+      "impactScore": 50,
       "heatScore": 76,
-      "compositeScore": 62,
+      "compositeScore": 60,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "全球峰会/选举与政局"
       ],
       "heatReasons": [
@@ -112,136 +153,6 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-934ffi",
-      "category": "politics",
-      "titleZh": "熊猫外交：中国让世界各地动物园付出高昂代价",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "周末版法国《世界报》的头版头条主题是宣布参加明年总统选举的法国戛纳市长的竞选主张。在国际版，该报特别聚焦被多个欧盟国家当作遣返入境非法移民接收地的卢旺达如何想以此作为经济发展的跳板。周末地缘政治专栏的主题是墨西哥女总统克劳迪亚-辛鲍姆如何与领导墨西哥的巨人邻居美国的特朗普走钢丝一般的周旋。该报也特别刊登文章，介绍因乌克兰战争而面对美欧经济制裁的俄罗斯如何将核能开发作为另一种影响力工具。周末版《世界报》没有关于中国的特别报道。我们借本次节目时间向大家介绍法国《观点》周刊一篇关于中国的熊猫外交的文章。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261220-%E7%86%8A%E7%8C%AB%E5%A4%96%E4%BA%A4-%E4%B8%AD%E5%9B%BD%E8%AE%A9%E4%B8%96%E7%95%8C%E5%90%84%E5%9C%B0%E5%8A%A8%E7%89%A9%E5%9B%AD%E4%BB%98%E5%87%BA%E9%AB%98%E6%98%82%E4%BB%A3%E4%BB%B7",
-      "publishedAt": "2026-12-20T13:35:54.000Z",
-      "day": "2026-12-20",
-      "impactScore": 69,
-      "heatScore": 50,
-      "compositeScore": 61,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "全球峰会/选举与政局",
-        "牵涉 4 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261220-%E7%86%8A%E7%8C%AB%E5%A4%96%E4%BA%A4-%E4%B8%AD%E5%9B%BD%E8%AE%A9%E4%B8%96%E7%95%8C%E5%90%84%E5%9C%B0%E5%8A%A8%E7%89%A9%E5%9B%AD%E4%BB%98%E5%87%BA%E9%AB%98%E6%98%82%E4%BB%A3%E4%BB%B7",
-          "publishedAt": "2026-12-20T13:35:54.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
-      "id": "gb-1rxd4ww",
-      "category": "politics",
-      "titleZh": "万斯在保守派会议上遭到嘘声，向质问者大声喊叫",
-      "originalTitle": "Vance calls out hecklers as he's booed at conservative conference",
-      "primaryLang": "en",
-      "summaryZh": "当人群中的抗议者高呼反对伊朗战争的口号时，副总统猛烈抨击了“咬脚踝的人”。",
-      "summaryOriginal": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-20T15:29:13.000Z",
-      "day": "2026-12-20",
-      "impactScore": 51,
-      "heatScore": 55,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-20T15:29:13.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-8l6nsw",
-      "category": "politics",
-      "titleZh": "以色列反政府抗议活动演变成暴力活动，造成数十人受伤",
-      "originalTitle": "Dozens injured in Israel as anti-government protests turn violent",
-      "primaryLang": "en",
-      "summaryZh": "本杰明·内塔尼亚胡的支持者与警察发生冲突，封锁主要高速公路并纵火",
-      "summaryOriginal": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95",
-      "publishedAt": "2026-12-20T11:14:22.000Z",
-      "day": "2026-12-20",
-      "impactScore": 38,
-      "heatScore": 76,
-      "compositeScore": 53,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95",
-          "publishedAt": "2026-12-20T08:41:59.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-20T11:14:22.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
       "id": "gb-16e0o9g",
       "category": "politics",
       "titleZh": "特拉维夫反政府示威变暴力冲突 华盛顿拟售以色列70亿美元武器",
@@ -253,9 +164,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261220-%E7%89%B9%E6%8B%89%E7%BB%B4%E5%A4%AB%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81%E5%8F%98%E6%9A%B4%E5%8A%9B%E5%86%B2%E7%AA%81-%E5%8D%8E%E7%9B%9B%E9%A1%BF%E6%8B%9F%E5%94%AE%E4%BB%A5%E8%89%B2%E5%88%9770%E4%BA%BF%E7%BE%8E%E5%85%83%E6%AD%A6%E5%99%A8",
       "publishedAt": "2026-12-20T13:41:51.000Z",
       "day": "2026-12-20",
-      "impactScore": 54,
+      "impactScore": 56,
       "heatScore": 50,
-      "compositeScore": 52,
+      "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -284,50 +195,132 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-1h9j4ob",
+      "id": "gb-8l6nsw",
       "category": "politics",
-      "titleZh": "世卫组织负责人抵达刚果东部推动停火，因为暴力阻碍了埃博拉应对工作",
-      "originalTitle": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+      "titleZh": "以色列反政府抗议活动演变成暴力活动，造成数十人受伤",
+      "originalTitle": "Dozens injured in Israel as anti-government protests turn violent",
       "primaryLang": "en",
-      "summaryZh": "谭德塞抵达刚果东部城市布尼亚后发表讲话，呼吁各方暂停战斗并开放人道主义走廊，以便卫生工作者能够到达受影响的社区。",
-      "summaryOriginal": "Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected communities.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
-      "publishedAt": "2026-12-19T19:34:00.000Z",
+      "summaryZh": "本杰明·内塔尼亚胡的支持者与警察发生冲突，封锁主要高速公路并纵火",
+      "summaryOriginal": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95",
+      "publishedAt": "2026-12-20T11:14:22.000Z",
       "day": "2026-12-20",
-      "impactScore": 38,
-      "heatScore": 69,
-      "compositeScore": 50,
+      "impactScore": 36,
+      "heatScore": 76,
+      "compositeScore": 52,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发"
+        "主流财经/时政媒体"
       ],
       "heatReasons": [
         "2 家独立信源印证",
+        "近 8 小时动态",
         "多频道头条推荐"
       ],
       "sources": [
         {
-          "name": "AP News",
+          "name": "FT",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
-          "publishedAt": "2026-12-19T19:34:00.000Z",
+          "url": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95",
+          "publishedAt": "2026-12-20T08:41:59.000Z",
           "isOfficial": false
         },
         {
-          "name": "PBS/AP",
+          "name": "BBC",
           "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
-          "publishedAt": "2026-12-19T17:04:41.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T11:14:22.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "PBS/AP"
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1rxd4ww",
+      "category": "politics",
+      "titleZh": "万斯在保守派会议上遭到嘘声，向质问者大声喊叫",
+      "originalTitle": "Vance calls out hecklers as he's booed at conservative conference",
+      "primaryLang": "en",
+      "summaryZh": "当人群中的抗议者高呼反对伊朗战争的口号时，副总统猛烈抨击了“咬脚踝的人”。",
+      "summaryOriginal": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T15:29:13.000Z",
+      "day": "2026-12-20",
+      "impactScore": 52,
+      "heatScore": 50,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-20T15:29:13.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1eex04s",
+      "category": "politics",
+      "titleZh": "特朗普延长“中国干预2020大选”调查 称有极敏感文件",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普周六说，他已要求调查中国是否干预2020年大选的白宫工作组把工作延长至2027年1月28日，并称工作组新近找到一批“极其敏感”的文件，但未透露细节。中方此前否认干预美国大选。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%BB%B6%E9%95%BF-%E4%B8%AD%E5%9B%BD%E5%B9%B2%E9%A2%842020%E5%A4%A7%E9%80%89-%E8%B0%83%E6%9F%A5-%E7%A7%B0%E6%9C%89%E6%9E%81%E6%95%8F%E6%84%9F%E6%96%87%E4%BB%B6/a-80267925?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-20T13:12:00.000Z",
+      "day": "2026-12-20",
+      "impactScore": 50,
+      "heatScore": 50,
+      "compositeScore": 50,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E5%BB%B6%E9%95%BF-%E4%B8%AD%E5%9B%BD%E5%B9%B2%E9%A2%842020%E5%A4%A7%E9%80%89-%E8%B0%83%E6%9F%A5-%E7%A7%B0%E6%9C%89%E6%9E%81%E6%95%8F%E6%84%9F%E6%96%87%E4%BB%B6/a-80267925?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-20T13:12:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
     },
     {
       "id": "gb-181kjmy",
@@ -341,9 +334,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E7%A7%91%E6%8A%80%E4%B8%8E%E6%96%87%E5%8C%96/20261219-%E4%B8%8A%E5%B8%82%E4%B8%80%E4%B8%AA%E6%9C%88%EF%BC%8Canthropic%E5%B8%82%E5%80%BC%E9%A6%96%E6%AC%A1%E7%AA%81%E7%A0%B42%E4%B8%87%E4%BA%BF%E7%BE%8E%E5%85%83",
       "publishedAt": "2026-12-19T16:04:26.000Z",
       "day": "2026-12-20",
-      "impactScore": 54,
+      "impactScore": 56,
       "heatScore": 39,
-      "compositeScore": 48,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -371,86 +364,50 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-1bzgts0",
+      "id": "gb-1h9j4ob",
       "category": "politics",
-      "titleZh": "罗马尼亚指责俄罗斯在北约国家水域袭击三艘货船",
-      "originalTitle": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "titleZh": "世卫组织负责人抵达刚果东部推动停火，因为暴力阻碍了埃博拉应对工作",
+      "originalTitle": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
       "primaryLang": "en",
-      "summaryZh": "欧洲各地对俄罗斯针对支持乌克兰的国家采取的行动日益担忧。",
-      "summaryOriginal": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-19T17:22:40.000Z",
+      "summaryZh": "谭德塞抵达刚果东部城市布尼亚后发表讲话，呼吁各方暂停战斗并开放人道主义走廊，以便卫生工作者能够到达受影响的社区。",
+      "summaryOriginal": "Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected communities.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
+      "publishedAt": "2026-12-19T19:34:00.000Z",
       "day": "2026-12-20",
-      "impactScore": 51,
-      "heatScore": 44,
-      "compositeScore": 48,
-      "sourceCount": 1,
+      "impactScore": 36,
+      "heatScore": 69,
+      "compositeScore": 49,
+      "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
+        "主流财经/时政媒体"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
+        "2 家独立信源印证",
+        "多频道头条推荐"
       ],
       "sources": [
         {
-          "name": "BBC",
+          "name": "AP News",
           "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-19T17:22:40.000Z",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
+          "publishedAt": "2026-12-19T19:34:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
+          "publishedAt": "2026-12-19T17:04:41.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-1x62941",
-      "category": "finance",
-      "titleZh": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社浙江绍兴12月20日电 (郭其钰)浙江省创新投资集团投资总监王拯20日在浙江绍兴说，目前浙江省级基金体系规模超3500亿元(人民币，下同)，其中创投基金存续期最长达20年，引导长期资本投早、投小、投硬科技。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
-      "publishedAt": "2026-12-20T12:58:44.000Z",
-      "day": "2026-12-20",
-      "impactScore": 44,
-      "heatScore": 55,
-      "compositeScore": 48,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
-          "publishedAt": "2026-12-20T12:58:44.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
+      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-1ukl4vb",
@@ -464,9 +421,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261220-%E4%BF%84%E6%96%B9%E7%A7%B0%E4%B9%8C%E6%96%B9%E5%86%8D%E6%AC%A1%E8%A2%AD%E5%87%BB%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%EF%BC%8C%E4%B9%8C%E5%85%8B%E5%85%B0%E4%B8%9C%E9%83%A8%E5%9F%8E%E5%B8%82%E6%B2%A6%E4%B8%BA%E6%97%A0%E4%BA%BA%E6%9C%BA-%E7%8C%8E%E6%9D%80%E5%8C%BA",
       "publishedAt": "2026-12-20T09:08:48.000Z",
       "day": "2026-12-20",
-      "impactScore": 47,
+      "impactScore": 49,
       "heatScore": 46,
-      "compositeScore": 47,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -504,9 +461,9 @@
       "primaryUrl": "https://www.dw.com/zh/%E7%A7%81%E5%AE%B6%E5%B1%8B%E9%A1%B6%E8%AE%BE%E5%9F%BA%E7%AB%99-%E6%AF%8F%E5%B9%B4%E9%85%AC%E9%87%91500%E7%BE%8E%E5%85%83-%E5%8F%B0%E6%B9%BE%E6%94%BF%E5%BA%9C%E8%AD%A6%E5%91%8A%E5%9B%BD%E5%AE%89%E9%A3%8E%E9%99%A9/a-80261470?maca=chi-rss-chi-all-1127-xml-mrss",
       "publishedAt": "2026-12-20T08:16:00.000Z",
       "day": "2026-12-20",
-      "impactScore": 47,
+      "impactScore": 49,
       "heatScore": 46,
-      "compositeScore": 47,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -534,6 +491,47 @@
       "bodySource": "DW中文"
     },
     {
+      "id": "gb-1x62941",
+      "category": "finance",
+      "titleZh": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社浙江绍兴12月20日电 (郭其钰)浙江省创新投资集团投资总监王拯20日在浙江绍兴说，目前浙江省级基金体系规模超3500亿元(人民币，下同)，其中创投基金存续期最长达20年，引导长期资本投早、投小、投硬科技。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
+      "publishedAt": "2026-12-20T12:58:44.000Z",
+      "day": "2026-12-20",
+      "impactScore": 46,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752107.shtml",
+          "publishedAt": "2026-12-20T12:58:44.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
       "id": "gb-1hm72cg",
       "category": "finance",
       "titleZh": "韩文秀：我国GDP规模和人均水平将迈上新台阶 实现新突破",
@@ -545,8 +543,8 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10752052.shtml",
       "publishedAt": "2026-12-20T10:44:23.000Z",
       "day": "2026-12-20",
-      "impactScore": 45,
-      "heatScore": 51,
+      "impactScore": 47,
+      "heatScore": 46,
       "compositeScore": 47,
       "sourceCount": 1,
       "crossLang": false,
@@ -557,8 +555,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -587,8 +584,8 @@
       "publishedAt": "2026-12-20T13:17:57.000Z",
       "day": "2026-12-20",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -597,8 +594,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -627,8 +623,8 @@
       "publishedAt": "2026-12-20T13:00:30.000Z",
       "day": "2026-12-20",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -637,8 +633,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -667,8 +662,8 @@
       "publishedAt": "2026-12-20T13:00:01.000Z",
       "day": "2026-12-20",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -677,8 +672,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -707,8 +701,8 @@
       "publishedAt": "2026-12-20T12:45:45.000Z",
       "day": "2026-12-20",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -717,8 +711,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -735,6 +728,86 @@
       "bodySource": "CNBC"
     },
     {
+      "id": "gb-1j4t23q",
+      "category": "finance",
+      "titleZh": "中国经济体制改革研究会会长郭兰峰：国企应成为科技创新的组织者",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月20日电 (陶思阅)“当前以人工智能(AI)为重要引擎的科技革命和产业变革加速演进，应及时调整优化国有资本布局，同时要使国企成为科技创新的组织者。”中国经济体制改革研究会会长郭兰峰20日在北京说。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10752054.shtml",
+      "publishedAt": "2026-12-20T10:52:42.000Z",
+      "day": "2026-12-20",
+      "impactScore": 36,
+      "heatScore": 51,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752054.shtml",
+          "publishedAt": "2026-12-20T10:52:42.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-12bb6hy",
+      "category": "finance",
+      "titleZh": "700项重要国家标准发布！涉高新、安全、民生",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网12月20日电 据国家市场监督管理总局网站消息，近日，市场监管总局(国家标准委)批准发布700项重要国家标准及国家标准化指导性技术文件。其中，强制性国家标准21项，推荐性国家标准614项，国家标准化指导性技术文件65项。涉及高新技术、产业发展、安全生产、百姓生活等领域。该批标准发布后将在推动产业高质量发展、提升人民群众生活品质、保障生命财产安全等方面发挥重要作用。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10752032.shtml",
+      "publishedAt": "2026-12-20T10:07:19.000Z",
+      "day": "2026-12-20",
+      "impactScore": 36,
+      "heatScore": 51,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752032.shtml",
+          "publishedAt": "2026-12-20T10:07:19.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
       "id": "gb-1xn8r3",
       "category": "finance",
       "titleZh": "（经济观察）向新而行 中国民营经济打开增长新空间",
@@ -747,8 +820,8 @@
       "publishedAt": "2026-12-20T12:18:17.000Z",
       "day": "2026-12-20",
       "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
+      "heatScore": 46,
+      "compositeScore": 40,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -757,8 +830,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -766,86 +838,6 @@
           "lang": "zh",
           "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752091.shtml",
           "publishedAt": "2026-12-20T12:18:17.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1agr7v0",
-      "category": "finance",
-      "titleZh": "江西九江加快布局人形机器人和低空制造产业",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网南昌12月20日电 (朱莹)“九江正将人形机器人和低空制造作为重点培育的未来产业，通过产业引导基金、推进产业平台建设等方式支持企业发展。”作为第五届赣商大会专题活动之一，九江市人形机器人暨低空制造产业招商对接会20日在南昌举行，九江市委副书记、市长邓永翔在会上表示。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10752083.shtml",
-      "publishedAt": "2026-12-20T11:59:44.000Z",
-      "day": "2026-12-20",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752083.shtml",
-          "publishedAt": "2026-12-20T11:59:44.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-eeouay",
-      "category": "finance",
-      "titleZh": "第二届长三角产业创新发展大会启幕 协同共创“芯”未来",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网绍兴12月20日电(项菁)国之重器，“芯”火正燃。12月20日，第二届长三角产业创新发展大会在浙江绍兴启幕。大会以“芯动长三角·聚势向未来”为主题，来自产业界、科技界、金融界及政府部门的代表齐聚一堂，围绕集成电路创新发展、区域协同、产融对接展开深入研讨，旨在为集成电路产业高质量发展搭建交流合作平台，推动产业链上下游协同，共拓长三角“芯”未来。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-20/10752058.shtml",
-      "publishedAt": "2026-12-20T11:23:16.000Z",
-      "day": "2026-12-20",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752058.shtml",
-          "publishedAt": "2026-12-20T11:23:16.000Z",
           "isOfficial": false
         }
       ],
