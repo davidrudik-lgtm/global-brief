@@ -1,0 +1,864 @@
+{
+  "date": "2026-12-23",
+  "edition": "morning",
+  "editionLabel": "晨报",
+  "updatedAt": "2026-12-22T18:04:57.959Z",
+  "candidateCount": 48,
+  "clusterCount": 41,
+  "financeCount": 10,
+  "politicsCount": 10,
+  "stories": [
+    {
+      "id": "gb-1odbkhw",
+      "category": "politics",
+      "titleZh": "特朗普和以色列总理艾森科特将在首次面对面会谈中讨论伊朗、加沙和叙利亚问题",
+      "originalTitle": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
+      "primaryLang": "en",
+      "summaryZh": "唐纳德·特朗普总统将于周二与以色列新任总理加迪·艾森科特首次面对面会晤时，就伊朗战争以及加沙、叙利亚和黎巴嫩的动荡局势采取措施。",
+      "summaryOriginal": "President Donald Trump is set to take the measure of new Israeli Prime Minister Gadi Eisenkot on the Iran war as well as the volatile situation in Gaza, Syria and Lebanon when the leaders meet face to face for the first time Tuesday.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+      "publishedAt": "2026-12-22T17:36:29.000Z",
+      "day": "2026-12-23",
+      "impactScore": 64,
+      "heatScore": 92,
+      "compositeScore": 75,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+          "publishedAt": "2026-12-22T16:55:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/trump-and-israels-eisenkot-will-meet-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
+          "publishedAt": "2026-12-22T16:24:44.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/6297562-trump-eisenkot-to-discuss-gaza-iran/",
+          "publishedAt": "2026-12-22T17:36:29.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-vut3ib",
+      "category": "politics",
+      "titleZh": "参议院民主党人呼吁赫格斯就伊朗战争问题在国会作证",
+      "originalTitle": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "primaryLang": "en",
+      "summaryZh": "下届国会参议院军事委员会主席、罗德岛州参议员杰克·里德已要求国防部长皮特·赫格斯在一月份作证。",
+      "summaryOriginal": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+      "publishedAt": "2026-12-22T17:55:44.000Z",
+      "day": "2026-12-23",
+      "impactScore": 64,
+      "heatScore": 75,
+      "compositeScore": 68,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+          "publishedAt": "2026-12-22T17:55:44.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+          "publishedAt": "2026-12-22T17:11:27.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-4o99zb",
+      "category": "politics",
+      "titleZh": "特朗普表示，他的图书馆基金会正在购买红十字会总部用于白宫扩建项目",
+      "originalTitle": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+      "primaryLang": "en",
+      "summaryZh": "据报道，该价格是该房产价值的四分之一，但美国政府机构表示遵守了“所有适用法律”。",
+      "summaryOriginal": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5",
+      "publishedAt": "2026-12-22T17:49:16.000Z",
+      "day": "2026-12-23",
+      "impactScore": 42,
+      "heatScore": 98,
+      "compositeScore": 64,
+      "sourceCount": 4,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "4 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5",
+          "publishedAt": "2026-12-22T17:25:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T17:49:16.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
+          "publishedAt": "2026-12-22T17:29:48.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project",
+          "publishedAt": "2026-12-22T17:18:34.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-16nahh9",
+      "category": "finance",
+      "titleZh": "美国出口限制导致芯片库存下跌",
+      "originalTitle": "Chip stocks fall on US export curbs",
+      "primaryLang": "en",
+      "summaryZh": "周一通过的立法可能会重新引发华盛顿和北京之间的贸易紧张局势",
+      "summaryOriginal": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215",
+      "publishedAt": "2026-12-22T17:11:00.000Z",
+      "day": "2026-12-23",
+      "impactScore": 59,
+      "heatScore": 55,
+      "compositeScore": 57,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215",
+          "publishedAt": "2026-12-22T17:11:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "FT"
+    },
+    {
+      "id": "gb-4a0fj",
+      "category": "finance",
+      "titleZh": "美联储将于 2027 年上半年实施更多紧缩政策",
+      "originalTitle": "Fed to deliver more tightening in first half of 2027",
+      "primaryLang": "en",
+      "summaryZh": "阅读货币政策雷达团队的 12 月份美联储情景",
+      "summaryOriginal": "Read the Monetary Policy Radar team’s December scenario for the Federal Reserve",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
+      "publishedAt": "2026-12-22T16:30:01.000Z",
+      "day": "2026-12-23",
+      "impactScore": 57,
+      "heatScore": 55,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
+          "publishedAt": "2026-12-22T16:30:01.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "FT"
+    },
+    {
+      "id": "gb-1h32rp9",
+      "category": "finance",
+      "titleZh": "投资者期待关键通胀指标，10年期国债收益率仍保持在5%以上",
+      "originalTitle": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "primaryLang": "en",
+      "summaryZh": "周二美国国债收益率几乎没有变化，因为投资者在假期缩短的交易周中展望关键的通胀指标。",
+      "summaryOriginal": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "publishedAt": "2026-12-22T17:44:30.000Z",
+      "day": "2026-12-23",
+      "impactScore": 54,
+      "heatScore": 55,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+          "publishedAt": "2026-12-22T17:44:30.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-5bkxmx",
+      "category": "politics",
+      "titleZh": "胡塞武装和也门政府在袭击造成17人死亡后相互指责",
+      "originalTitle": "Houthis and Yemen government trade blame after strike kills 17",
+      "primaryLang": "en",
+      "summaryZh": "胡塞武装称沙特飞机轰炸了一个平民营地，但政府称胡塞武装弹道导弹击中了该地区。",
+      "summaryOriginal": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T17:11:51.000Z",
+      "day": "2026-12-23",
+      "impactScore": 51,
+      "heatScore": 55,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T17:11:51.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1pxuyee",
+      "category": "politics",
+      "titleZh": "世界其他地区注意到的北欧“全面防​​御”模式",
+      "originalTitle": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+      "primaryLang": "en",
+      "summaryZh": "网络攻击和破坏活动促使北约盟国研究基于合作、韧性和长期准备的北欧“全面防​​御”模式。",
+      "summaryOriginal": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "publishedAt": "2026-12-22T17:22:19.000Z",
+      "day": "2026-12-23",
+      "impactScore": 49,
+      "heatScore": 55,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+          "publishedAt": "2026-12-22T17:22:19.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-jn8qbp",
+      "category": "politics",
+      "titleZh": "中国AI企业“月之暗面”推出新模型 称可适配国产芯片",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "在美国国会通过重要法案、大幅收紧中国获取美国最先进半导体之际，中国人工智能初创企业月之暗面（Moonshot AI）周二发布其首款轻量级人工智能模型“Kimi K3.2 Flash”，称该模型可在中国国产芯片上运行。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261222-%E4%B8%AD%E5%9B%BDai%E4%BC%81%E4%B8%9A-%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2-%E6%8E%A8%E5%87%BA%E6%96%B0%E6%A8%A1%E5%9E%8B-%E7%A7%B0%E5%8F%AF%E9%80%82%E9%85%8D%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87",
+      "publishedAt": "2026-12-22T17:03:19.000Z",
+      "day": "2026-12-23",
+      "impactScore": 50,
+      "heatScore": 50,
+      "compositeScore": 50,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261222-%E4%B8%AD%E5%9B%BDai%E4%BC%81%E4%B8%9A-%E6%9C%88%E4%B9%8B%E6%9A%97%E9%9D%A2-%E6%8E%A8%E5%87%BA%E6%96%B0%E6%A8%A1%E5%9E%8B-%E7%A7%B0%E5%8F%AF%E9%80%82%E9%85%8D%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87",
+          "publishedAt": "2026-12-22T17:03:19.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-z2rg5m",
+      "category": "politics",
+      "titleZh": "众议院通过收紧人工智能出口管制的法案后芯片股下跌",
+      "originalTitle": "Chip stocks fall after House passes bill tightening AI export controls",
+      "primaryLang": "en",
+      "summaryZh": "阿斯麦警告称，美国立法可能会限制其为中国芯片制造工具提供服务的能力，加剧芯片短缺并刺激中国替代品。",
+      "summaryOriginal": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "publishedAt": "2026-12-22T17:41:51.000Z",
+      "day": "2026-12-23",
+      "impactScore": 41,
+      "heatScore": 50,
+      "compositeScore": 45,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "publishedAt": "2026-12-22T17:41:51.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1azqmfq",
+      "category": "finance",
+      "titleZh": "标准普尔因潜在出口违规和缺乏行政监管而下调英伟达信用评级",
+      "originalTitle": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "primaryLang": "en",
+      "summaryZh": "标准普尔表示，英伟达的财务基本面依然强劲，但“潜在的出口管制违规行为和正在进行的调查带来了下行信用风险”。",
+      "summaryOriginal": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "publishedAt": "2026-12-22T18:02:07.000Z",
+      "day": "2026-12-23",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+          "publishedAt": "2026-12-22T18:02:07.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1kyvzpe",
+      "category": "finance",
+      "titleZh": "中午涨幅最大的股票：Nvidia、Marvell、Cadence Design、ExxonMobil、FMC 等",
+      "originalTitle": "Stocks making the biggest moves midday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more",
+      "primaryLang": "en",
+      "summaryZh": "跟随 CNBC 重点报道当天的最大动向。",
+      "summaryOriginal": "Follow along as CNBC highlights the biggest moves of the day.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
+      "publishedAt": "2026-12-22T17:54:51.000Z",
+      "day": "2026-12-23",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
+          "publishedAt": "2026-12-22T17:54:51.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-174moqb",
+      "category": "finance",
+      "titleZh": "专栏：美国芯片出口管制法案最有可能引发中国报复的部分",
+      "originalTitle": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+      "primaryLang": "en",
+      "summaryZh": "国会通过了一项收紧芯片出口管制的法案。对芯片制造工具的限制可能会促使中国在 2027 年对科技以外的领域进行报复。",
+      "summaryOriginal": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "publishedAt": "2026-12-22T17:45:45.000Z",
+      "day": "2026-12-23",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+          "publishedAt": "2026-12-22T17:45:45.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-3hcp80",
+      "category": "politics",
+      "titleZh": "阿拉伯人被尼日尔驱逐后，尼日利亚关闭过境点",
+      "originalTitle": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "primaryLang": "en",
+      "summaryZh": "当局表示，尼日利亚正在与乍得就近 13,000 名阿拉伯移民的可能重新安置进行谈判。",
+      "summaryOriginal": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T17:38:10.000Z",
+      "day": "2026-12-23",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T17:38:10.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-l9hvzv",
+      "category": "finance",
+      "titleZh": "《匹配法案》通过后，英伟达和其他芯片股纷纷下滑。中国的下一步行动是个大问题。",
+      "originalTitle": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "primaryLang": "en",
+      "summaryZh": "分析人士表示，中国可能会先看看美国及其盟国执行该规则的严格程度，然后再进行报复。",
+      "summaryOriginal": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-22T17:30:00.000Z",
+      "day": "2026-12-23",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-22T17:30:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "MarketWatch"
+    },
+    {
+      "id": "gb-1biz3d0",
+      "category": "finance",
+      "titleZh": "美国国税局和财政部限制某些移民的税收抵免退款。多达 700,000 名申报者可能受到影响",
+      "originalTitle": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+      "primaryLang": "en",
+      "summaryZh": "特朗普政府限制了四项可退还税收抵免的获得，包括儿童税收抵免和所得税抵免。",
+      "summaryOriginal": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+      "publishedAt": "2026-12-22T17:02:55.000Z",
+      "day": "2026-12-23",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+          "publishedAt": "2026-12-22T17:02:55.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1yymldc",
+      "category": "finance",
+      "titleZh": "特朗普吹捧 SpaceX 股票礼物。特朗普账户与 529 账户和托管账户的比较",
+      "originalTitle": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+      "primaryLang": "en",
+      "summaryZh": "以下是如何比较特朗普账户、529 大学储蓄计划和年终礼物托管账户。",
+      "summaryOriginal": "Here's how to compare Trump Accounts vs. 529 college savings plans vs. custodial accounts for year-end gifts.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+      "publishedAt": "2026-12-22T16:46:50.000Z",
+      "day": "2026-12-23",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+          "publishedAt": "2026-12-22T16:46:50.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1gy1okr",
+      "category": "politics",
+      "titleZh": "未来的特朗普博物馆正收购红十字会总部大楼 民主党震惊",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普宣布，政府已同意以2500万美元的极低的价格，将位于华盛顿的美国红十字会历史总部大楼，出售给他筹建卸任总统图书馆的非营利基金会。此举引发民主党议员强烈反弹，众议员则称之为“令人震惊的腐败”。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E6%9C%AA%E6%9D%A5%E7%9A%84%E7%89%B9%E6%9C%97%E6%99%AE%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E6%94%B6%E8%B4%AD%E7%BA%A2%E5%8D%81%E5%AD%97%E4%BC%9A%E6%80%BB%E9%83%A8%E5%A4%A7%E6%A5%BC-%E6%B0%91%E4%B8%BB%E5%85%9A%E9%9C%87%E6%83%8A",
+      "publishedAt": "2026-12-22T17:41:22.000Z",
+      "day": "2026-12-23",
+      "impactScore": 37,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261222-%E6%9C%AA%E6%9D%A5%E7%9A%84%E7%89%B9%E6%9C%97%E6%99%AE%E5%8D%9A%E7%89%A9%E9%A6%86%E6%AD%A3%E6%94%B6%E8%B4%AD%E7%BA%A2%E5%8D%81%E5%AD%97%E4%BC%9A%E6%80%BB%E9%83%A8%E5%A4%A7%E6%A5%BC-%E6%B0%91%E4%B8%BB%E5%85%9A%E9%9C%87%E6%83%8A",
+          "publishedAt": "2026-12-22T17:41:22.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-1jbobsc",
+      "category": "politics",
+      "titleZh": "面对人工智能的恐惧，特朗普特别工作组在新备忘录中表示将执行法律来保护美国人",
+      "originalTitle": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+      "primaryLang": "en",
+      "summaryZh": "该备忘录发布之际，科技领袖警告人工智能可能会脱离人类控制。",
+      "summaryOriginal": "The memo lands as tech leaders warn AI can evolve away from human control.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+      "publishedAt": "2026-12-22T16:38:06.000Z",
+      "day": "2026-12-23",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+          "publishedAt": "2026-12-22T16:38:06.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1nhnee7",
+      "category": "finance",
+      "titleZh": "法国2027年借债创新高 达3400亿欧元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "法国政府明年举债规模预计将再创新高。法新社报道，负责管理法国国债的法国国库署星期二表示，法国2027年预计将向金融市场借款3400亿欧元，较今年创纪录的3100亿欧元进一步增加。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261222-%E6%B3%95%E5%9B%BD2027%E5%B9%B4%E5%80%9F%E5%80%BA%E5%88%9B%E6%96%B0%E9%AB%98-%E8%BE%BE3400%E4%BA%BF%E6%AC%A7%E5%85%83",
+      "publishedAt": "2026-12-22T16:09:40.000Z",
+      "day": "2026-12-23",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261222-%E6%B3%95%E5%9B%BD2027%E5%B9%B4%E5%80%9F%E5%80%BA%E5%88%9B%E6%96%B0%E9%AB%98-%E8%BE%BE3400%E4%BA%BF%E6%AC%A7%E5%85%83",
+          "publishedAt": "2026-12-22T16:09:40.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    }
+  ]
+}

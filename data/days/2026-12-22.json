@@ -1,10 +1,10 @@
 {
   "date": "2026-12-22",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2026-12-22T04:03:37.146Z",
-  "candidateCount": 158,
-  "clusterCount": 143,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2026-12-22T18:04:57.959Z",
+  "candidateCount": 215,
+  "clusterCount": 190,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -18,7 +18,7 @@
       "summaryOriginal": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
       "primarySource": "Al Jazeera",
       "primaryUrl": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-      "publishedAt": "2026-12-22T02:52:26.000Z",
+      "publishedAt": "2026-12-22T14:59:50.000Z",
       "day": "2026-12-22",
       "impactScore": 85,
       "heatScore": 75,
@@ -50,7 +50,7 @@
           "name": "CNBC",
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-          "publishedAt": "2026-12-22T02:52:26.000Z",
+          "publishedAt": "2026-12-22T14:59:50.000Z",
           "isOfficial": false
         }
       ],
@@ -60,40 +60,143 @@
       "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-xh8jdr",
+      "id": "gb-1er5qn2",
+      "category": "politics",
+      "titleZh": "特朗普与以色列总理艾森科特首次会面，伊朗和加沙已列入议程",
+      "originalTitle": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "primaryLang": "en",
+      "summaryZh": "以色列新总理飞往佛罗里达州的访问将为他与唐纳德·特朗普的关系定下基调。",
+      "summaryOriginal": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+      "publishedAt": "2026-12-22T14:08:18.000Z",
+      "day": "2026-12-22",
+      "impactScore": 66,
+      "heatScore": 98,
+      "compositeScore": 79,
+      "sourceCount": 4,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "核心市场与重大并购",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "4 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+          "publishedAt": "2026-12-22T14:08:18.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T14:07:48.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
+          "publishedAt": "2026-12-21T18:52:42.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+          "publishedAt": "2026-12-22T13:00:55.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-hcygzc",
+      "category": "politics",
+      "titleZh": "美国批准向沙特出售弹道导弹预警、卫星通信系统",
+      "originalTitle": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+      "primaryLang": "en",
+      "summaryZh": "利雅得一直在应对来自也门胡塞武装的猛烈袭击，引发了人们对防空能力的质疑。",
+      "summaryOriginal": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
+      "publishedAt": "2026-12-22T15:06:08.000Z",
+      "day": "2026-12-22",
+      "impactScore": 69,
+      "heatScore": 75,
+      "compositeScore": 71,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
+          "publishedAt": "2026-12-22T00:44:11.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+          "publishedAt": "2026-12-22T15:06:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-1wvu7u2",
       "category": "politics",
       "titleZh": "英伟达丑闻曝光后，人工智能芯片出口管制法案需众议院投票",
       "originalTitle": "AI chip export control bills up for House vote in Nvidia scandal's wake",
       "primaryLang": "en",
       "summaryZh": "在英伟达首席执行官黄仁勋的丑闻中，立法者再次推动打击中国获取先进人工智能芯片的行为。",
       "summaryOriginal": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T01:35:15.000Z",
       "day": "2026-12-22",
-      "impactScore": 69,
-      "heatScore": 82,
-      "compositeScore": 74,
+      "impactScore": 59,
+      "heatScore": 74,
+      "compositeScore": 65,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "牵涉 2 个主要经济体/热点地区"
+        "主权财政/关税与贸易"
       ],
       "heatReasons": [
-        "3 家独立信源印证",
-        "近 3 小时最新进展"
+        "3 家独立信源印证"
       ],
       "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-          "publishedAt": "2026-12-21T19:56:26.000Z",
-          "isOfficial": false
-        },
         {
           "name": "BBC",
           "lang": "en",
@@ -107,6 +210,13 @@
           "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
           "publishedAt": "2026-12-21T21:55:59.000Z",
           "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+          "publishedAt": "2026-12-21T19:56:26.000Z",
+          "isOfficial": false
         }
       ],
       "translationStatus": "translated",
@@ -115,52 +225,98 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-1boxihs",
+      "id": "gb-1dmhvon",
       "category": "politics",
-      "titleZh": "金正恩表示，朝鲜采取新措施加强核力量",
-      "originalTitle": "North Korea adopts new measures to bolster nuclear forces, Kim says",
+      "titleZh": "伊拉克无人机袭击造成数名伊朗人死亡",
+      "originalTitle": "Drone Strike in Iraq Kills Several Iranians",
       "primaryLang": "en",
-      "summaryZh": "领导人金正恩重申朝鲜核地位不可逆转的立场。",
-      "summaryOriginal": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
-      "publishedAt": "2026-12-22T02:55:09.000Z",
+      "summaryZh": "伊拉克总理谴责对民用车辆的袭击侵犯了该国的主权，但没有说明谁可能对此负责。",
+      "summaryOriginal": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+      "publishedAt": "2026-12-22T13:27:25.000Z",
       "day": "2026-12-22",
-      "impactScore": 62,
-      "heatScore": 75,
-      "compositeScore": 67,
-      "sourceCount": 2,
+      "impactScore": 49,
+      "heatScore": 87,
+      "compositeScore": 64,
+      "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约"
+        "主流财经/时政媒体",
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
+        "3 家独立信源印证",
         "近 3 小时最新进展",
         "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "Reuters",
+          "name": "NYT",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
-          "publishedAt": "2026-12-22T02:55:09.000Z",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+          "publishedAt": "2026-12-22T03:32:58.000Z",
           "isOfficial": false
         },
         {
-          "name": "Al Jazeera",
+          "name": "BBC",
           "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-          "publishedAt": "2026-12-21T23:43:42.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T12:47:13.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+          "publishedAt": "2026-12-22T13:27:25.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "Al Jazeera"
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-x939y7",
+      "category": "finance",
+      "titleZh": "美联储宣布，在 2027 年 12 月 31 日之前，对规模最大、最复杂的银行的额外资本要求将维持在 2026 年的水平，直至修改该要求的最终规则生效",
+      "originalTitle": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "primaryLang": "en",
+      "summaryZh": "美联储宣布，在 2027 年 12 月 31 日之前，对规模最大、最复杂的银行的额外资本要求将维持在 2026 年的水平，直至修改该要求的最终规则生效",
+      "summaryOriginal": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "primarySource": "美联储",
+      "primaryUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "publishedAt": "2026-12-21T21:00:00.000Z",
+      "day": "2026-12-22",
+      "impactScore": 72,
+      "heatScore": 39,
+      "compositeScore": 59,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": true,
+      "impactReasons": [
+        "央行或官方一手公告",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "美联储",
+          "lang": "en",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "publishedAt": "2026-12-21T21:00:00.000Z",
+          "isOfficial": true
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "美联储"
     },
     {
       "id": "gb-aj2oqe",
@@ -174,9 +330,9 @@
       "primaryUrl": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T02:55:57.000Z",
       "day": "2026-12-22",
-      "impactScore": 56,
-      "heatScore": 75,
-      "compositeScore": 64,
+      "impactScore": 57,
+      "heatScore": 62,
+      "compositeScore": 59,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -185,9 +341,7 @@
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "2 家独立信源印证"
       ],
       "sources": [
         {
@@ -211,115 +365,66 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-1nwdxda",
+      "id": "gb-1boxihs",
       "category": "politics",
-      "titleZh": "马斯克和 SpaceX 向特朗普账户捐款可能超过 200 亿美元",
-      "originalTitle": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+      "titleZh": "金正恩表示，朝鲜采取新措施加强核力量",
+      "originalTitle": "North Korea adopts new measures to bolster nuclear forces, Kim says",
       "primaryLang": "en",
-      "summaryZh": "航空航天公司的捐赠股票将成为有记录以来第二大慈善捐赠",
-      "summaryOriginal": "Gifted shares in aerospace company stand to become second-largest philanthropic gift on record",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8",
-      "publishedAt": "2026-12-21T22:25:50.000Z",
+      "summaryZh": "领导人金正恩重申朝鲜核地位不可逆转的立场。",
+      "summaryOriginal": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
+      "publishedAt": "2026-12-22T02:55:09.000Z",
       "day": "2026-12-22",
-      "impactScore": 49,
-      "heatScore": 83,
-      "compositeScore": 63,
-      "sourceCount": 3,
+      "impactScore": 57,
+      "heatScore": 62,
+      "compositeScore": 59,
+      "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
-        "含明确量化金额或幅度"
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "3 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "2 家独立信源印证"
       ],
       "sources": [
         {
-          "name": "FT",
+          "name": "Reuters",
           "lang": "en",
-          "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8",
-          "publishedAt": "2026-12-21T21:59:01.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
+          "publishedAt": "2026-12-22T02:55:09.000Z",
           "isOfficial": false
         },
         {
-          "name": "Guardian",
+          "name": "Al Jazeera",
           "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-          "publishedAt": "2026-12-21T21:34:35.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/homenews/administration/6295824-spacex-donates-shares-trump-accounts/",
-          "publishedAt": "2026-12-21T22:25:50.000Z",
+          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+          "publishedAt": "2026-12-21T23:43:42.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "Guardian"
+      "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-x939y7",
-      "category": "finance",
-      "titleZh": "美联储宣布，在 2027 年 12 月 31 日之前，对规模最大、最复杂的银行的额外资本要求将维持在 2026 年的水平，直至修改该要求的最终规则生效",
-      "originalTitle": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "primaryLang": "en",
-      "summaryZh": "美联储宣布，在 2027 年 12 月 31 日之前，对规模最大、最复杂的银行的额外资本要求将维持在 2026 年的水平，直至修改该要求的最终规则生效",
-      "summaryOriginal": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "primarySource": "美联储",
-      "primaryUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "publishedAt": "2026-12-21T21:00:00.000Z",
-      "day": "2026-12-22",
-      "impactScore": 72,
-      "heatScore": 46,
-      "compositeScore": 62,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": true,
-      "impactReasons": [
-        "央行或官方一手公告",
-        "央行/系统性政策信号"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "美联储",
-          "lang": "en",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-          "publishedAt": "2026-12-21T21:00:00.000Z",
-          "isOfficial": true
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "美联储"
-    },
-    {
-      "id": "gb-1qebfjk",
+      "id": "gb-17zfq37",
       "category": "politics",
-      "titleZh": "英伟达听证会结束后，众议院通过了加强人工智能出口管制的法案",
-      "originalTitle": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+      "titleZh": "明尼苏达州当选州长克洛布彻任命美国民主党众议员凯利·莫里森接替她在参议院的席位",
+      "originalTitle": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
       "primaryLang": "en",
-      "summaryZh": "众议院周一批准了一项旨在防止外国对手获得美国公司最先进计算机芯片的立法，这是在两党成员担心特朗普政府对英伟达技术进入中国反应迟缓后的优先事项。",
-      "summaryOriginal": "The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia's technology making its way into China.",
+      "summaryZh": "莫里森将担任该职位，直到 11 月的特别选举决定谁将完成克洛布查尔剩余三年的任期。",
+      "summaryOriginal": "Morrison would hold the post until a November special election determines who'll finish the remaining three years of Klobuchar's term.",
       "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
-      "publishedAt": "2026-12-21T23:05:28.000Z",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
+      "publishedAt": "2026-12-22T01:05:00.000Z",
       "day": "2026-12-22",
       "impactScore": 53,
-      "heatScore": 71,
-      "compositeScore": 60,
+      "heatScore": 67,
+      "compositeScore": 59,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -329,22 +434,21 @@
       ],
       "heatReasons": [
         "2 家独立信源印证",
-        "近 8 小时动态",
         "频道要闻推荐"
       ],
       "sources": [
         {
           "name": "AP News",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
-          "publishedAt": "2026-12-21T22:58:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
+          "publishedAt": "2026-12-22T01:05:00.000Z",
           "isOfficial": false
         },
         {
           "name": "PBS/AP",
           "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
-          "publishedAt": "2026-12-21T23:05:28.000Z",
+          "url": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate",
+          "publishedAt": "2026-12-21T19:02:27.000Z",
           "isOfficial": false
         }
       ],
@@ -354,113 +458,16 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-1q3uflh",
+      "id": "gb-1ubnhjy",
       "category": "politics",
-      "titleZh": "格陵兰政府为美国像委内瑞拉马杜罗一样抓捕其总理做好准备",
-      "originalTitle": "Greenland government prepared for the US to capture its prime minister like Venezuela's Maduro",
-      "primaryLang": "en",
-      "summaryZh": "格陵兰和丹麦领导人担心美国会采取军事行动控制丹麦半自治领土北极岛。一位美国官员称尼尔森的言论十分荒谬。",
-      "summaryOriginal": "Greenlandic and Danish leaders worried that the U.S. would take military action to control the Arctic island, a semiautonomous territory of Denmark. A U.S. official called Nielsen's comments absurd.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0o4SFdqVUxONmw1TWFFcWU2NFFzODRmTmNGR1QyREVGeHVMdkVoOUJFMUZzQ3BQdmh4ZW5jdjhlcnhHalpKamJiOUxSZ1FtNDNqYWNEek1TNlhxM09EWHVOd0RWOWlMd1ZINDN0TkNONlZNTkNPcXE5RWsxbHVsQjlPRFR6Y0ZjeEJ6bm9jcG1xdUtpR21fTm52RDlMUy00RjZldmNxRHA?oc=5",
-      "publishedAt": "2026-12-21T20:06:51.000Z",
-      "day": "2026-12-22",
-      "impactScore": 42,
-      "heatScore": 83,
-      "compositeScore": 58,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0o4SFdqVUxONmw1TWFFcWU2NFFzODRmTmNGR1QyREVGeHVMdkVoOUJFMUZzQ3BQdmh4ZW5jdjhlcnhHalpKamJiOUxSZ1FtNDNqYWNEek1TNlhxM09EWHVOd0RWOWlMd1ZINDN0TkNONlZNTkNPcXE5RWsxbHVsQjlPRFR6Y0ZjeEJ6bm9jcG1xdUtpR21fTm52RDlMUy00RjZldmNxRHA?oc=5",
-          "publishedAt": "2026-12-21T16:58:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/policy/international/6295363-greenland-prime-minister-jens-frederik-nielsen-trump-push-worry/",
-          "publishedAt": "2026-12-21T20:06:51.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/greenland-government-feared-u-s-would-capture-its-prime-minister-like-venezuelas-maduro",
-          "publishedAt": "2026-12-21T18:32:22.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-1avpsvz",
-      "category": "politics",
-      "titleZh": "主播说联播丨日本“再军事化”狂飙突进，必须遏止！",
+      "titleZh": "欧盟批评美国芯片出口新法 损害成员国自主权",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "日本防卫省2027年度预算案近日曝光，预算规模预计超过13万亿日元，创历史新高，较2026年的9万多亿日元大幅增加。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-22/10752779.shtml",
-      "publishedAt": "2026-12-22T03:44:52.000Z",
-      "day": "2026-12-22",
-      "impactScore": 59,
-      "heatScore": 55,
-      "compositeScore": 57,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "核心市场与重大并购",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752779.shtml",
-          "publishedAt": "2026-12-22T03:44:52.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-cw73v0",
-      "category": "politics",
-      "titleZh": "美众议院：“我们不能对出口管制掉以轻心”",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "美国国会议员将于周一就一项旨在进一步管控芯片出口的法案进行投票。北京方面已承诺将对该法案做出“强有力的”回应，这加剧了中美两国贸易紧张局势再度升级的风险。”众议院外交事务委员会主席布莱恩·马斯特（Brian Mast）表示：“目前，美国处于领先地位，“我们不能对此掉以轻心，也不能让像中国这样的对手获得任何优势。另据最新消息，美国国会周一通过了一系列旨在加强芯片出口管制的法案。",
+      "summaryZh": "据美联社报道，美国国会通过限制半导体制造设备出口的新法案后，欧盟星期二表示遗憾，认为有关措施侵犯欧洲国家在出口管制和国家安全方面的自主决策权。",
       "summaryOriginal": "",
       "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261221-%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E5%AF%B9%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8E%89%E4%BB%A5%E8%BD%BB%E5%BF%83",
-      "publishedAt": "2026-12-21T21:21:45.000Z",
+      "primaryUrl": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261222-%E6%AC%A7%E7%9B%9F%E6%89%B9%E8%AF%84%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%96%B0%E6%B3%95-%E6%8D%9F%E5%AE%B3%E6%88%90%E5%91%98%E5%9B%BD%E8%87%AA%E4%B8%BB%E6%9D%83",
+      "publishedAt": "2026-12-22T09:20:15.000Z",
       "day": "2026-12-22",
       "impactScore": 63,
       "heatScore": 46,
@@ -482,8 +489,8 @@
         {
           "name": "RFI中文",
           "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261221-%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E5%AF%B9%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8E%89%E4%BB%A5%E8%BD%BB%E5%BF%83",
-          "publishedAt": "2026-12-21T21:21:45.000Z",
+          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261222-%E6%AC%A7%E7%9B%9F%E6%89%B9%E8%AF%84%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%96%B0%E6%B3%95-%E6%8D%9F%E5%AE%B3%E6%88%90%E5%91%98%E5%9B%BD%E8%87%AA%E4%B8%BB%E6%9D%83",
+          "publishedAt": "2026-12-22T09:20:15.000Z",
           "isOfficial": false
         }
       ],
@@ -493,46 +500,45 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-147e4bm",
+      "id": "gb-cw73v0",
       "category": "politics",
-      "titleZh": "美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
+      "titleZh": "美众议院：“我们不能对出口管制掉以轻心”",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
+      "summaryZh": "美国国会议员将于周一就一项旨在进一步管控芯片出口的法案进行投票。北京方面已承诺将对该法案做出“强有力的”回应，这加剧了中美两国贸易紧张局势再度升级的风险。”众议院外交事务委员会主席布莱恩·马斯特（Brian Mast）表示：“目前，美国处于领先地位，“我们不能对此掉以轻心，也不能让像中国这样的对手获得任何优势。另据最新消息，美国国会周一通过了一系列旨在加强芯片出口管制的法案。",
       "summaryOriginal": "",
-      "primarySource": "BBC中文",
-      "primaryUrl": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-22T02:27:47.000Z",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261221-%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E5%AF%B9%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8E%89%E4%BB%A5%E8%BD%BB%E5%BF%83",
+      "publishedAt": "2026-12-21T21:21:45.000Z",
       "day": "2026-12-22",
-      "impactScore": 56,
-      "heatScore": 55,
-      "compositeScore": 56,
+      "impactScore": 65,
+      "heatScore": 39,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
         "主权财政/关税与贸易",
-        "全球峰会/选举与政局"
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
-          "name": "BBC中文",
+          "name": "RFI中文",
           "lang": "zh",
-          "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T02:27:47.000Z",
+          "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261221-%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E5%AF%B9%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8E%89%E4%BB%A5%E8%BD%BB%E5%BF%83",
+          "publishedAt": "2026-12-21T21:21:45.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "BBC中文"
+      "bodySource": "RFI中文"
     },
     {
       "id": "gb-ql8vwq",
@@ -547,8 +553,8 @@
       "publishedAt": "2026-12-21T19:17:13.000Z",
       "day": "2026-12-22",
       "impactScore": 64,
-      "heatScore": 42,
-      "compositeScore": 55,
+      "heatScore": 39,
+      "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -576,6 +582,47 @@
       "bodySource": "CNBC"
     },
     {
+      "id": "gb-d01qug",
+      "category": "finance",
+      "titleZh": "塞内加尔因未支付奥运工资而获得国际货币基金组织20亿美元的救助",
+      "originalTitle": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+      "primaryLang": "en",
+      "summaryZh": "塞内加尔已获得国际货币基金组织 20 亿美元的救助，以应对数十亿美元引发的债务危机",
+      "summaryOriginal": "Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+      "publishedAt": "2026-12-22T15:22:51.000Z",
+      "day": "2026-12-22",
+      "impactScore": 55,
+      "heatScore": 50,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+          "publishedAt": "2026-12-22T15:22:51.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
       "id": "gb-1yi6mys",
       "category": "finance",
       "titleZh": "中国向毛里塔尼亚提供2亿元人民币援助",
@@ -587,9 +634,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261221-%E4%B8%AD%E5%9B%BD%E5%90%91%E6%AF%9B%E9%87%8C%E5%A1%94%E5%B0%BC%E4%BA%9A%E6%8F%90%E4%BE%9B2%E4%BA%BF%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E6%8F%B4%E5%8A%A9",
       "publishedAt": "2026-12-21T21:06:29.000Z",
       "day": "2026-12-22",
-      "impactScore": 59,
-      "heatScore": 46,
-      "compositeScore": 54,
+      "impactScore": 61,
+      "heatScore": 39,
+      "compositeScore": 52,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -600,8 +647,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -609,6 +655,48 @@
           "lang": "zh",
           "url": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261221-%E4%B8%AD%E5%9B%BD%E5%90%91%E6%AF%9B%E9%87%8C%E5%A1%94%E5%B0%BC%E4%BA%9A%E6%8F%90%E4%BE%9B2%E4%BA%BF%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E6%8F%B4%E5%8A%A9",
           "publishedAt": "2026-12-21T21:06:29.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-j7kmli",
+      "category": "finance",
+      "titleZh": "香港新股集资至少4103亿港元 微趺一位至全球亚军",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "去年全球集资额冠军的香港，今年首十一个月有 130宗新股(IPO)上市，集资额达到 4103亿港元(下同，折合约490.2亿欧元)，较去年全年的集资额大升44%，即使市场预期全年新股集资额可进一步增至4200亿至4300亿元之间，但美国纳斯特克(Nasdaq)因有Anthropic 等三宗超大型交易，令集资额创下2640亿美元的历史新高，香港只能位居全球第二。至於全球季军，则由印度和上海证券交易所竞逐。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261222-%E9%A6%99%E6%B8%AF%E6%96%B0%E8%82%A1%E9%9B%86%E8%B5%84%E8%87%B3%E5%B0%914103%E4%BA%BF%E6%B8%AF%E5%85%83-%E5%BE%AE%E8%B6%BA%E4%B8%80%E4%BD%8D%E8%87%B3%E5%85%A8%E7%90%83%E4%BA%9A%E5%86%9B",
+      "publishedAt": "2026-12-22T07:30:07.000Z",
+      "day": "2026-12-22",
+      "impactScore": 54,
+      "heatScore": 46,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261222-%E9%A6%99%E6%B8%AF%E6%96%B0%E8%82%A1%E9%9B%86%E8%B5%84%E8%87%B3%E5%B0%914103%E4%BA%BF%E6%B8%AF%E5%85%83-%E5%BE%AE%E8%B6%BA%E4%B8%80%E4%BD%8D%E8%87%B3%E5%85%A8%E7%90%83%E4%BA%9A%E5%86%9B",
+          "publishedAt": "2026-12-22T07:30:07.000Z",
           "isOfficial": false
         }
       ],
@@ -629,15 +717,55 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752703.shtml",
       "publishedAt": "2026-12-22T01:07:40.000Z",
       "day": "2026-12-22",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
         "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752703.shtml",
+          "publishedAt": "2026-12-22T01:07:40.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1fhakgx",
+      "category": "finance",
+      "titleZh": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "央视网消息：记者12月22日从国家邮政局了解到，截至21日，今年我国快递业务量已突破2000亿件，超过2025年全年的业务量1989.5亿件，创历史新高。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml",
+      "publishedAt": "2026-12-22T15:36:33.000Z",
+      "day": "2026-12-22",
+      "impactScore": 44,
+      "heatScore": 55,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
@@ -649,8 +777,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752703.shtml",
-          "publishedAt": "2026-12-22T01:07:40.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml",
+          "publishedAt": "2026-12-22T15:36:33.000Z",
           "isOfficial": false
         }
       ],
@@ -671,9 +799,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752753.shtml",
       "publishedAt": "2026-12-22T02:37:42.000Z",
       "day": "2026-12-22",
-      "impactScore": 45,
-      "heatScore": 55,
-      "compositeScore": 49,
+      "impactScore": 47,
+      "heatScore": 42,
+      "compositeScore": 45,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -682,9 +810,7 @@
         "主权财政/关税与贸易"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -701,18 +827,18 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1hr4cp4",
+      "id": "gb-1w59acp",
       "category": "finance",
-      "titleZh": "A股午评：超4200只个股下跌，三大指数集体收跌",
+      "titleZh": "广东茂名前11个月外贸同比增长56.3% 领跑全省",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "A股午评：小过山车日，超4200只个股下跌，三大指数集体收跌；通信设备、半导体大跌，网络安全、光通信、CPO重挫；银行、酒类上涨",
+      "summaryZh": "中新网茂名12月22日电 (梁盛 周鲁丽)广东茂名海关22日向媒体披露，今年前11个月，茂名市外贸进出口总值231.5亿元，同比增长56.3%，增速位列广东省各地市首位，高出全省增速30.6个百分点。其中，出口57.1亿元，同比增长18.7%；进口174.4亿元，同比增长74.4%。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752825.shtml",
-      "publishedAt": "2026-12-22T03:43:08.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10753179.shtml",
+      "publishedAt": "2026-12-22T14:08:29.000Z",
       "day": "2026-12-22",
-      "impactScore": 37,
+      "impactScore": 36,
       "heatScore": 55,
       "compositeScore": 44,
       "sourceCount": 1,
@@ -720,7 +846,7 @@
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "核心市场与重大并购"
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -731,8 +857,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752825.shtml",
-          "publishedAt": "2026-12-22T03:43:08.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753179.shtml",
+          "publishedAt": "2026-12-22T14:08:29.000Z",
           "isOfficial": false
         }
       ],
@@ -742,18 +868,18 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-l1xdfe",
+      "id": "gb-1tam4va",
       "category": "finance",
-      "titleZh": "中国创历史新低的债券收益率引发了对日本式经济停滞的担忧",
-      "originalTitle": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-      "primaryLang": "en",
-      "summaryZh": "由于家庭储蓄而不是支出以及企业不愿借贷，投资者越来越多地将过剩的流动性引入政府债券。",
-      "summaryOriginal": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-      "publishedAt": "2026-12-22T02:48:32.000Z",
+      "titleZh": "海南自贸港封关以来外贸进口连续12个月同比正增长",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网海口12月22日电 (记者 王子谦)海口海关22日披露，2026年前11个月，海南企业货物贸易进口1852.9亿元，增长16.5%。封关以来，海南外贸进口已连续12个月同比正增长。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10753123.shtml",
+      "publishedAt": "2026-12-22T14:04:03.000Z",
       "day": "2026-12-22",
-      "impactScore": 37,
+      "impactScore": 36,
       "heatScore": 55,
       "compositeScore": 44,
       "sourceCount": 1,
@@ -761,47 +887,7 @@
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-          "publishedAt": "2026-12-22T02:48:32.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-1vqyrik",
-      "category": "finance",
-      "titleZh": "（乡村行·看振兴）广东车前村：油茶果结出“黄金果”",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网河源12月22日电 (张璐 甘建楼)近日，记者走进河源市紫金县黄塘镇车前村油茶基地，只见油茶果与茶花挂满山间枝头，村民穿梭林间采摘，将油茶果装进竹篓。山下加工厂内，烘干设备轰鸣运转，新鲜采摘的油茶果经过烘干处理，等待压榨成茶油。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752821.shtml",
-      "publishedAt": "2026-12-22T03:38:38.000Z",
-      "day": "2026-12-22",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -812,88 +898,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752821.shtml",
-          "publishedAt": "2026-12-22T03:38:38.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-mcglz7",
-      "category": "finance",
-      "titleZh": "一串甜、一室暖、一池汤，藏着冬日消费新形态",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752756.shtml",
-      "publishedAt": "2026-12-22T02:19:25.000Z",
-      "day": "2026-12-22",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752756.shtml",
-          "publishedAt": "2026-12-22T02:19:25.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-yh51gl",
-      "category": "finance",
-      "titleZh": "增长新引擎 转型如何蓄动能",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752741.shtml",
-      "publishedAt": "2026-12-22T02:13:20.000Z",
-      "day": "2026-12-22",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752741.shtml",
-          "publishedAt": "2026-12-22T02:13:20.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753123.shtml",
+          "publishedAt": "2026-12-22T14:04:03.000Z",
           "isOfficial": false
         }
       ],

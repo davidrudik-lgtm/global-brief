@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-22T04:03:37.146Z",
+  "updatedAt": "2026-12-22T18:04:57.959Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -141,7 +141,7 @@
       "name": "CNBC",
       "lang": "en",
       "tier": 2,
-      "count": 29
+      "count": 30
     },
     {
       "id": "marketwatch-top",
@@ -155,14 +155,14 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 49
+      "count": 50
     },
     {
       "id": "bbc-world",
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 37
+      "count": 28
     },
     {
       "id": "guardian-business",
@@ -253,14 +253,14 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 99
+      "count": 100
     },
     {
       "id": "dw-chinese",
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 56
+      "count": 57
     },
     {
       "id": "rfi-chinese",
@@ -293,9 +293,18 @@
   ],
   "days": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "edition": "morning",
       "editionLabel": "晨报",
+      "storyCount": 20,
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "特朗普和以色列总理艾森科特将在首次面对面会谈中讨论伊朗、加沙和叙利亚问题"
+    },
+    {
+      "date": "2026-12-22",
+      "edition": "archive",
+      "editionLabel": "归档",
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
@@ -308,16 +317,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "纽约州北部政府就重新命名安大略湖起诉特朗普"
-    },
-    {
-      "date": "2026-12-20",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "国会批准对大学体育进行全面改革，并将其发送给特朗普"
+      "leadTitle": "美国参议院因英伟达担忧而通过出口管制立法"
     }
   ]
 }

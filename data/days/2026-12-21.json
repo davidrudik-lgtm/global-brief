@@ -2,74 +2,12 @@
   "date": "2026-12-21",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-22T04:03:37.146Z",
-  "candidateCount": 141,
-  "clusterCount": 119,
+  "updatedAt": "2026-12-22T18:04:57.959Z",
+  "candidateCount": 93,
+  "clusterCount": 74,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
-    {
-      "id": "gb-1wowvzf",
-      "category": "politics",
-      "titleZh": "纽约州北部政府就重新命名安大略湖起诉特朗普",
-      "originalTitle": "Upstate New York governments sue Trump over renaming Lake Ontario",
-      "primaryLang": "en",
-      "summaryZh": "在周五提起的诉讼中，政府辩称总统无权下令做出改变，违反了联邦法律，并且忽视了寻求公众、部落政府和加拿大意见的法律要求。",
-      "summaryOriginal": "In a lawsuit filed Friday, the governments argue the president lacked the authority to order the change, violated federal law and ignored a legal requirement to seek input from the public, tribal governments and Canada.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T15:23:05.000Z",
-      "day": "2026-12-21",
-      "impactScore": 72,
-      "heatScore": 90,
-      "compositeScore": 79,
-      "sourceCount": 4,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "4 家独立信源印证",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-21T15:23:05.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-          "publishedAt": "2026-12-20T20:40:02.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
-          "publishedAt": "2026-12-20T17:02:06.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-          "publishedAt": "2026-12-20T23:07:02.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
     {
       "id": "gb-n2ige6",
       "category": "politics",
@@ -133,15 +71,15 @@
       "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-1hfwf31",
+      "id": "gb-15uavot",
       "category": "politics",
       "titleZh": "真主党支持者在贝鲁特集会，这是数周来最大规模的反政府抗议活动",
       "originalTitle": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
       "primaryLang": "en",
       "summaryZh": "首都贝鲁特举办了伊朗支持的民兵支持者数周抗议活动中最大规模的示威活动之一。",
       "summaryOriginal": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
       "publishedAt": "2026-12-21T02:00:16.000Z",
       "day": "2026-12-21",
       "impactScore": 39,
@@ -158,6 +96,13 @@
         "多频道头条推荐"
       ],
       "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+          "publishedAt": "2026-12-21T02:00:16.000Z",
+          "isOfficial": false
+        },
         {
           "name": "AP News",
           "lang": "en",
@@ -184,13 +129,6 @@
           "lang": "en",
           "url": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
           "publishedAt": "2026-12-20T18:08:03.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-          "publishedAt": "2026-12-21T02:00:16.000Z",
           "isOfficial": false
         }
       ],
@@ -238,6 +176,66 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "欧洲央行 ECB"
+    },
+    {
+      "id": "gb-1wowvzf",
+      "category": "politics",
+      "titleZh": "纽约州北部政府就重新命名安大略湖起诉特朗普",
+      "originalTitle": "Upstate New York governments sue Trump over renaming Lake Ontario",
+      "primaryLang": "en",
+      "summaryZh": "在周五提起的诉讼中，政府辩称总统无权下令做出改变，违反了联邦法律，并且忽视了寻求公众、部落政府和加拿大意见的法律要求。",
+      "summaryOriginal": "In a lawsuit filed Friday, the governments argue the president lacked the authority to order the change, violated federal law and ignored a legal requirement to seek input from the public, tribal governments and Canada.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-21T15:23:05.000Z",
+      "day": "2026-12-21",
+      "impactScore": 39,
+      "heatScore": 90,
+      "compositeScore": 59,
+      "sourceCount": 4,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "4 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-21T15:23:05.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+          "publishedAt": "2026-12-20T23:07:02.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+          "publishedAt": "2026-12-20T20:40:02.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
+          "publishedAt": "2026-12-20T17:02:06.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
     },
     {
       "id": "gb-10jjugz",
@@ -631,6 +629,47 @@
       "bodySource": "PBS/AP"
     },
     {
+      "id": "gb-1eq5sd6",
+      "category": "politics",
+      "titleZh": "“中间隔着伯纳姆先生，这个距离刚刚好”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "G20迈阿密峰会期间，日本首相高市早苗在圆桌会议上的位置离中国国家主席习近平很近，中间只隔了英国首相伯纳姆。有媒体报道这是应日方要求特意安排的。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E4%B8%AD%E9%97%B4%E9%9A%94%E7%9D%80%E4%BC%AF%E7%BA%B3%E5%A7%86%E5%85%88%E7%94%9F%EF%BC%8C%E8%BF%99%E4%B8%AA%E8%B7%9D%E7%A6%BB%E5%88%9A%E5%88%9A%E5%A5%BD/a-80269446?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-21T10:14:00.000Z",
+      "day": "2026-12-21",
+      "impactScore": 56,
+      "heatScore": 46,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E4%B8%AD%E9%97%B4%E9%9A%94%E7%9D%80%E4%BC%AF%E7%BA%B3%E5%A7%86%E5%85%88%E7%94%9F%EF%BC%8C%E8%BF%99%E4%B8%AA%E8%B7%9D%E7%A6%BB%E5%88%9A%E5%88%9A%E5%A5%BD/a-80269446?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-21T10:14:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
       "id": "gb-4o40uk",
       "category": "finance",
       "titleZh": "尺素金声｜GDP占比不到7%，却事关中国式现代化全局",
@@ -670,47 +709,6 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1eq5sd6",
-      "category": "politics",
-      "titleZh": "“中间隔着伯纳姆先生，这个距离刚刚好”",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "G20迈阿密峰会期间，日本首相高市早苗在圆桌会议上的位置离中国国家主席习近平很近，中间只隔了英国首相伯纳姆。有媒体报道这是应日方要求特意安排的。",
-      "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E4%B8%AD%E9%97%B4%E9%9A%94%E7%9D%80%E4%BC%AF%E7%BA%B3%E5%A7%86%E5%85%88%E7%94%9F%EF%BC%8C%E8%BF%99%E4%B8%AA%E8%B7%9D%E7%A6%BB%E5%88%9A%E5%88%9A%E5%A5%BD/a-80269446?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-21T10:14:00.000Z",
-      "day": "2026-12-21",
-      "impactScore": 54,
-      "heatScore": 46,
-      "compositeScore": 51,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "全球峰会/选举与政局",
-        "牵涉 3 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "DW中文",
-          "lang": "zh",
-          "url": "https://www.dw.com/zh/%E4%B8%AD%E9%97%B4%E9%9A%94%E7%9D%80%E4%BC%AF%E7%BA%B3%E5%A7%86%E5%85%88%E7%94%9F%EF%BC%8C%E8%BF%99%E4%B8%AA%E8%B7%9D%E7%A6%BB%E5%88%9A%E5%88%9A%E5%A5%BD/a-80269446?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-21T10:14:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "DW中文"
     },
     {
       "id": "gb-2lgdys",
