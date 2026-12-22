@@ -2,27 +2,27 @@
   "date": "2026-12-21",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-21T20:21:39.332Z",
-  "candidateCount": 195,
-  "clusterCount": 171,
+  "updatedAt": "2026-12-22T04:03:37.146Z",
+  "candidateCount": 141,
+  "clusterCount": 119,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-1hldep1",
+      "id": "gb-1wowvzf",
       "category": "politics",
       "titleZh": "纽约州北部政府就重新命名安大略湖起诉特朗普",
       "originalTitle": "Upstate New York governments sue Trump over renaming Lake Ontario",
       "primaryLang": "en",
       "summaryZh": "在周五提起的诉讼中，政府辩称总统无权下令做出改变，违反了联邦法律，并且忽视了寻求公众、部落政府和加拿大意见的法律要求。",
       "summaryOriginal": "In a lawsuit filed Friday, the governments argue the president lacked the authority to order the change, violated federal law and ignored a legal requirement to seek input from the public, tribal governments and Canada.",
-      "primarySource": "Al Jazeera",
-      "primaryUrl": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-21T15:23:05.000Z",
       "day": "2026-12-21",
       "impactScore": 72,
-      "heatScore": 95,
-      "compositeScore": 81,
+      "heatScore": 90,
+      "compositeScore": 79,
       "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
@@ -33,10 +33,16 @@
       ],
       "heatReasons": [
         "4 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-21T15:23:05.000Z",
+          "isOfficial": false
+        },
         {
           "name": "Al Jazeera",
           "lang": "en",
@@ -49,13 +55,6 @@
           "lang": "en",
           "url": "https://www.pbs.org/newshour/politics/upstate-new-york-governments-sue-trump-over-renaming-lake-ontario",
           "publishedAt": "2026-12-20T17:02:06.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-21T15:23:05.000Z",
           "isOfficial": false
         },
         {
@@ -134,47 +133,6 @@
       "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-jzj78p",
-      "category": "finance",
-      "titleZh": "欧洲央行更新银行业宏观审慎政策战略，重点关注建立可释放资本缓冲",
-      "originalTitle": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "欧洲央行 ECB",
-      "primaryUrl": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-      "publishedAt": "2026-12-21T11:00:00.000Z",
-      "day": "2026-12-21",
-      "impactScore": 72,
-      "heatScore": 51,
-      "compositeScore": 64,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": true,
-      "impactReasons": [
-        "央行或官方一手公告",
-        "央行/系统性政策信号"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "欧洲央行 ECB",
-          "lang": "en",
-          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-          "publishedAt": "2026-12-21T11:00:00.000Z",
-          "isOfficial": true
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "欧洲央行 ECB"
-    },
-    {
       "id": "gb-1hfwf31",
       "category": "politics",
       "titleZh": "真主党支持者在贝鲁特集会，这是数周来最大规模的反政府抗议活动",
@@ -186,14 +144,14 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5",
       "publishedAt": "2026-12-21T02:00:16.000Z",
       "day": "2026-12-21",
-      "impactScore": 42,
+      "impactScore": 39,
       "heatScore": 98,
-      "compositeScore": 64,
+      "compositeScore": 63,
       "sourceCount": 5,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发"
+        "主流财经/时政媒体"
       ],
       "heatReasons": [
         "5 家独立信源印证",
@@ -240,6 +198,46 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "BBC"
+    },
+    {
+      "id": "gb-jzj78p",
+      "category": "finance",
+      "titleZh": "欧洲央行更新银行业宏观审慎政策战略，重点关注建立可释放资本缓冲",
+      "originalTitle": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "欧洲央行 ECB",
+      "primaryUrl": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "day": "2026-12-21",
+      "impactScore": 72,
+      "heatScore": 46,
+      "compositeScore": 62,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": true,
+      "impactReasons": [
+        "央行或官方一手公告",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "欧洲央行 ECB",
+          "lang": "en",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+          "publishedAt": "2026-12-21T11:00:00.000Z",
+          "isOfficial": true
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "欧洲央行 ECB"
     },
     {
       "id": "gb-10jjugz",
@@ -299,9 +297,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261221-%E7%BE%8E%E5%8F%82%E9%99%A2%E6%8E%A8%E8%BF%9Bai%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E4%B8%AD%E6%96%B9%E7%A7%B0%E5%B0%86%E9%87%87%E5%8F%96%E5%9D%9A%E5%86%B3%E6%8E%AA%E6%96%BD",
       "publishedAt": "2026-12-21T08:55:53.000Z",
       "day": "2026-12-21",
-      "impactScore": 63,
+      "impactScore": 65,
       "heatScore": 46,
-      "compositeScore": 56,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -330,47 +328,45 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-1m7stec",
+      "id": "gb-9bc4sz",
       "category": "finance",
-      "titleZh": "韩国12月前20天出口额创历史同期新高",
+      "titleZh": "德国央行：来自中国的竞争显著拖累德国出口",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网首尔12月21日电 (金旭 陈艺玲)韩国关税厅当地时间21日发布相关数据显示，12月1日至20日，韩国出口额达789亿美元(约合人民币5291亿元)，同比增长83.5%，刷新历年同期最高纪录。",
+      "summaryZh": "从汽车到机械，中国企业正不断抢占德国出口商的市场份额。德国联邦银行最新研究显示，来自中国的竞争显著抑制了德国出口，令出口增长损失约两成。但德国央行建议通过改善投资环境、促进创新、深化欧盟内部市场等方式提高竞争力，而非采取全面保护主义措施。",
       "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-21/10752417.shtml",
-      "publishedAt": "2026-12-21T09:51:17.000Z",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%AE%E8%A1%8C%EF%BC%9A%E6%9D%A5%E8%87%AA%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%AB%9E%E4%BA%89%E6%98%BE%E8%91%97%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E5%87%BA%E5%8F%A3/a-80271548?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-21T15:11:00.000Z",
       "day": "2026-12-21",
-      "impactScore": 59,
-      "heatScore": 51,
-      "compositeScore": 56,
+      "impactScore": 61,
+      "heatScore": 50,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "核心市场与重大并购",
-        "含明确量化金额或幅度"
+        "央行/系统性政策信号",
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
-          "name": "中新网国际",
+          "name": "DW中文",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752417.shtml",
-          "publishedAt": "2026-12-21T09:51:17.000Z",
+          "url": "https://www.dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%AE%E8%A1%8C%EF%BC%9A%E6%9D%A5%E8%87%AA%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%AB%9E%E4%BA%89%E6%98%BE%E8%91%97%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E5%87%BA%E5%8F%A3/a-80271548?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-21T15:11:00.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "中新网国际"
+      "bodySource": "DW中文"
     },
     {
       "id": "gb-1jbqkel",
@@ -414,45 +410,46 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-9bc4sz",
+      "id": "gb-1m7stec",
       "category": "finance",
-      "titleZh": "德国央行：来自中国的竞争显著拖累德国出口",
+      "titleZh": "韩国12月前20天出口额创历史同期新高",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "从汽车到机械，中国企业正不断抢占德国出口商的市场份额。德国联邦银行最新研究显示，来自中国的竞争显著抑制了德国出口，令出口增长损失约两成。但德国央行建议通过改善投资环境、促进创新、深化欧盟内部市场等方式提高竞争力，而非采取全面保护主义措施。",
+      "summaryZh": "中新网首尔12月21日电 (金旭 陈艺玲)韩国关税厅当地时间21日发布相关数据显示，12月1日至20日，韩国出口额达789亿美元(约合人民币5291亿元)，同比增长83.5%，刷新历年同期最高纪录。",
       "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%AE%E8%A1%8C%EF%BC%9A%E6%9D%A5%E8%87%AA%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%AB%9E%E4%BA%89%E6%98%BE%E8%91%97%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E5%87%BA%E5%8F%A3/a-80271548?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-21T15:11:00.000Z",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-21/10752417.shtml",
+      "publishedAt": "2026-12-21T09:51:17.000Z",
       "day": "2026-12-21",
-      "impactScore": 59,
-      "heatScore": 50,
+      "impactScore": 61,
+      "heatScore": 46,
       "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "牵涉 2 个主要经济体/热点地区"
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展"
+        "近 8 小时动态"
       ],
       "sources": [
         {
-          "name": "DW中文",
+          "name": "中新网国际",
           "lang": "zh",
-          "url": "https://www.dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%A4%AE%E8%A1%8C%EF%BC%9A%E6%9D%A5%E8%87%AA%E4%B8%AD%E5%9B%BD%E7%9A%84%E7%AB%9E%E4%BA%89%E6%98%BE%E8%91%97%E6%8B%96%E7%B4%AF%E5%BE%B7%E5%9B%BD%E5%87%BA%E5%8F%A3/a-80271548?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-21T15:11:00.000Z",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752417.shtml",
+          "publishedAt": "2026-12-21T09:51:17.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "DW中文"
+      "bodySource": "中新网国际"
     },
     {
       "id": "gb-5n649k",
@@ -541,19 +538,19 @@
       "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-4o40uk",
+      "id": "gb-1ldwse0",
       "category": "finance",
-      "titleZh": "尺素金声｜GDP占比不到7%，却事关中国式现代化全局",
+      "titleZh": "NVIDIA國安爭議延燒 美參院通過新法加強對中出口管制",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "“要坚持把‘三农’工作置于中国式现代化全局谋划推进”，日前召开的“十五五”时期首次中央农村工作会议，一如既往传递出重农强农的明确信号。",
+      "summaryZh": "輝達公司引起的國安風波，促使美國國會重新審視過去針對中國的出口管制政策。20日，參院連夜通過新法案，涵蓋了晶片遠端存取和非法轉運等問題，並尋求美國盟友配合更嚴格的設備出口管制。中國外交部21日回應，將採取措施堅定維護自身主權、安全和發展利益，並維護中國企業的合法權益。",
       "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752649.shtml",
-      "publishedAt": "2026-12-21T15:08:08.000Z",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/nvidia%E5%9C%8B%E5%AE%89%E7%88%AD%E8%AD%B0%E5%BB%B6%E7%87%92-%E7%BE%8E%E5%8F%83%E9%99%A2%E9%80%9A%E9%81%8E%E6%96%B0%E6%B3%95%E5%8A%A0%E5%BC%B7%E5%B0%8D%E4%B8%AD%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6/a-80268833?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-21T13:04:00.000Z",
       "day": "2026-12-21",
-      "impactScore": 52,
-      "heatScore": 55,
+      "impactScore": 55,
+      "heatScore": 50,
       "compositeScore": 53,
       "sourceCount": 1,
       "crossLang": false,
@@ -561,26 +558,25 @@
       "impactReasons": [
         "主流财经/时政媒体",
         "主权财政/关税与贸易",
-        "含明确量化金额或幅度"
+        "全球峰会/选举与政局"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
-          "name": "中新网财经",
+          "name": "DW中文",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752649.shtml",
-          "publishedAt": "2026-12-21T15:08:08.000Z",
+          "url": "https://www.dw.com/zh/nvidia%E5%9C%8B%E5%AE%89%E7%88%AD%E8%AD%B0%E5%BB%B6%E7%87%92-%E7%BE%8E%E5%8F%83%E9%99%A2%E9%80%9A%E9%81%8E%E6%96%B0%E6%B3%95%E5%8A%A0%E5%BC%B7%E5%B0%8D%E4%B8%AD%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6/a-80268833?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-21T13:04:00.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "中新网财经"
+      "bodySource": "DW中文"
     },
     {
       "id": "gb-hna9za",
@@ -635,18 +631,18 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-1ldwse0",
+      "id": "gb-4o40uk",
       "category": "finance",
-      "titleZh": "NVIDIA國安爭議延燒 美參院通過新法加強對中出口管制",
+      "titleZh": "尺素金声｜GDP占比不到7%，却事关中国式现代化全局",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "輝達公司引起的國安風波，促使美國國會重新審視過去針對中國的出口管制政策。20日，參院連夜通過新法案，涵蓋了晶片遠端存取和非法轉運等問題，並尋求美國盟友配合更嚴格的設備出口管制。中國外交部21日回應，將採取措施堅定維護自身主權、安全和發展利益，並維護中國企業的合法權益。",
+      "summaryZh": "“要坚持把‘三农’工作置于中国式现代化全局谋划推进”，日前召开的“十五五”时期首次中央农村工作会议，一如既往传递出重农强农的明确信号。",
       "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/nvidia%E5%9C%8B%E5%AE%89%E7%88%AD%E8%AD%B0%E5%BB%B6%E7%87%92-%E7%BE%8E%E5%8F%83%E9%99%A2%E9%80%9A%E9%81%8E%E6%96%B0%E6%B3%95%E5%8A%A0%E5%BC%B7%E5%B0%8D%E4%B8%AD%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6/a-80268833?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-21T13:04:00.000Z",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752649.shtml",
+      "publishedAt": "2026-12-21T15:08:08.000Z",
       "day": "2026-12-21",
-      "impactScore": 53,
+      "impactScore": 54,
       "heatScore": 50,
       "compositeScore": 52,
       "sourceCount": 1,
@@ -655,7 +651,7 @@
       "impactReasons": [
         "主流财经/时政媒体",
         "主权财政/关税与贸易",
-        "全球峰会/选举与政局"
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -663,10 +659,51 @@
       ],
       "sources": [
         {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752649.shtml",
+          "publishedAt": "2026-12-21T15:08:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1eq5sd6",
+      "category": "politics",
+      "titleZh": "“中间隔着伯纳姆先生，这个距离刚刚好”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "G20迈阿密峰会期间，日本首相高市早苗在圆桌会议上的位置离中国国家主席习近平很近，中间只隔了英国首相伯纳姆。有媒体报道这是应日方要求特意安排的。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E4%B8%AD%E9%97%B4%E9%9A%94%E7%9D%80%E4%BC%AF%E7%BA%B3%E5%A7%86%E5%85%88%E7%94%9F%EF%BC%8C%E8%BF%99%E4%B8%AA%E8%B7%9D%E7%A6%BB%E5%88%9A%E5%88%9A%E5%A5%BD/a-80269446?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-21T10:14:00.000Z",
+      "day": "2026-12-21",
+      "impactScore": 54,
+      "heatScore": 46,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
           "name": "DW中文",
           "lang": "zh",
-          "url": "https://www.dw.com/zh/nvidia%E5%9C%8B%E5%AE%89%E7%88%AD%E8%AD%B0%E5%BB%B6%E7%87%92-%E7%BE%8E%E5%8F%83%E9%99%A2%E9%80%9A%E9%81%8E%E6%96%B0%E6%B3%95%E5%8A%A0%E5%BC%B7%E5%B0%8D%E4%B8%AD%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6/a-80268833?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-21T13:04:00.000Z",
+          "url": "https://www.dw.com/zh/%E4%B8%AD%E9%97%B4%E9%9A%94%E7%9D%80%E4%BC%AF%E7%BA%B3%E5%A7%86%E5%85%88%E7%94%9F%EF%BC%8C%E8%BF%99%E4%B8%AA%E8%B7%9D%E7%A6%BB%E5%88%9A%E5%88%9A%E5%A5%BD/a-80269446?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-21T10:14:00.000Z",
           "isOfficial": false
         }
       ],
@@ -674,53 +711,6 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "DW中文"
-    },
-    {
-      "id": "gb-1weaqos",
-      "category": "politics",
-      "titleZh": "法国外长巴罗访问加沙",
-      "originalTitle": "French Foreign Minister Barrot visits Gaza",
-      "primaryLang": "en",
-      "summaryZh": "让-诺埃尔·巴罗象征性地穿越加沙，批评以色列在加沙寒冷天气下对援助物资的控制。加沙一名 38 天大的女孩因体温过低而死亡，这是今年冬天该地区第四个因寒冷死亡的婴儿。法国外交部长象征性地进入加沙，强调缺乏外交和媒体准入。这名女婴名叫埃拉夫·沙洛夫 (Eilaf Shallouf)，因严重感冒而死亡……",
-      "summaryOriginal": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight the lack of diplomatic and media access. The baby girl, named Eilaf Shallouf, died as a result of severe cold after…",
-      "primarySource": "联合早报",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbzM4b3V4Y01CWVRlSTFreTAzLUhUeG52bW9DNXlYTEY1Z19BNjVSaDZLMVpSVmdZLVRsSjMzZnNhQzJCQ1JXMm9mVmlDdmZUaklUbG43THFrT05wREktRmhNRDFfRjRub3VJUENCbzNSNEYzT2syX0hDR3FvaTdWUERnS2NhZUhqWkE?oc=5",
-      "publishedAt": "2026-12-21T14:31:15.000Z",
-      "day": "2026-12-21",
-      "impactScore": 36,
-      "heatScore": 75,
-      "compositeScore": 52,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "联合早报",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbzM4b3V4Y01CWVRlSTFreTAzLUhUeG52bW9DNXlYTEY1Z19BNjVSaDZLMVpSVmdZLVRsSjMzZnNhQzJCQ1JXMm9mVmlDdmZUaklUbG43THFrT05wREktRmhNRDFfRjRub3VJUENCbzNSNEYzT2syX0hDR3FvaTdWUERnS2NhZUhqWkE?oc=5",
-          "publishedAt": "2026-12-21T09:30:15.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
-          "publishedAt": "2026-12-21T14:31:15.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Guardian"
     },
     {
       "id": "gb-2lgdys",
@@ -734,9 +724,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261221-%E7%A4%BE%E7%A7%91%E9%99%A2%E6%96%99%E4%B8%AD%E5%9B%BD%E6%98%8E%E5%B9%B4gdp%E5%9F%BA%E6%9C%AC%E5%A2%9E%E9%95%BF4-5-%E8%87%B34-6-%E4%B8%96%E9%93%B6%E7%BB%B4%E6%8C%814-3-%E9%A2%84%E6%9C%9F",
       "publishedAt": "2026-12-21T08:26:50.000Z",
       "day": "2026-12-21",
-      "impactScore": 52,
+      "impactScore": 54,
       "heatScore": 46,
-      "compositeScore": 50,
+      "compositeScore": 51,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -775,9 +765,9 @@
       "primaryUrl": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
       "publishedAt": "2026-12-21T10:29:41.000Z",
       "day": "2026-12-21",
-      "impactScore": 47,
-      "heatScore": 51,
-      "compositeScore": 49,
+      "impactScore": 50,
+      "heatScore": 46,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -787,8 +777,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -816,8 +805,8 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752606.shtml",
       "publishedAt": "2026-12-21T14:08:31.000Z",
       "day": "2026-12-21",
-      "impactScore": 44,
-      "heatScore": 55,
+      "impactScore": 46,
+      "heatScore": 50,
       "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
@@ -829,8 +818,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -858,9 +846,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752498.shtml",
       "publishedAt": "2026-12-21T11:42:13.000Z",
       "day": "2026-12-21",
-      "impactScore": 44,
-      "heatScore": 51,
-      "compositeScore": 47,
+      "impactScore": 46,
+      "heatScore": 46,
+      "compositeScore": 46,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -871,8 +859,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {

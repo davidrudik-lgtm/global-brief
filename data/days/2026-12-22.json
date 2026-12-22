@@ -2,14 +2,14 @@
   "date": "2026-12-22",
   "edition": "morning",
   "editionLabel": "晨报",
-  "updatedAt": "2026-12-21T20:21:39.332Z",
-  "candidateCount": 67,
-  "clusterCount": 65,
+  "updatedAt": "2026-12-22T04:03:37.146Z",
+  "candidateCount": 158,
+  "clusterCount": 143,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-1vknv6s",
+      "id": "gb-1vknv6v",
       "category": "politics",
       "titleZh": "特朗普称五角大楼拨款法案失败后伊朗获得了“希望证书”",
       "originalTitle": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
@@ -18,12 +18,12 @@
       "summaryOriginal": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
       "primarySource": "Al Jazeera",
       "primaryUrl": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-      "publishedAt": "2026-12-21T18:26:21.000Z",
+      "publishedAt": "2026-12-22T02:52:26.000Z",
       "day": "2026-12-22",
-      "impactScore": 74,
-      "heatScore": 50,
-      "compositeScore": 64,
-      "sourceCount": 1,
+      "impactScore": 85,
+      "heatScore": 75,
+      "compositeScore": 81,
+      "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
@@ -34,8 +34,9 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
       ],
       "sources": [
         {
@@ -43,6 +44,13 @@
           "lang": "en",
           "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
           "publishedAt": "2026-12-21T18:26:21.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+          "publishedAt": "2026-12-22T02:52:26.000Z",
           "isOfficial": false
         }
       ],
@@ -52,20 +60,266 @@
       "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-17zfq34",
+      "id": "gb-xh8jdr",
       "category": "politics",
-      "titleZh": "明尼苏达州当选州长克洛布彻任命美国民主党众议员凯利·莫里森接替她在参议院的席位",
-      "originalTitle": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
+      "titleZh": "英伟达丑闻曝光后，人工智能芯片出口管制法案需众议院投票",
+      "originalTitle": "AI chip export control bills up for House vote in Nvidia scandal's wake",
       "primaryLang": "en",
-      "summaryZh": "莫里森将担任该职位，直到 11 月的特别选举决定谁将完成克洛布查尔剩余三年的任期。",
-      "summaryOriginal": "Morrison would hold the post until a November special election determines who'll finish the remaining three years of Klobuchar's term.",
+      "summaryZh": "在英伟达首席执行官黄仁勋的丑闻中，立法者再次推动打击中国获取先进人工智能芯片的行为。",
+      "summaryOriginal": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "publishedAt": "2026-12-22T01:35:15.000Z",
+      "day": "2026-12-22",
+      "impactScore": 69,
+      "heatScore": 82,
+      "compositeScore": 74,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+          "publishedAt": "2026-12-21T19:56:26.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T01:35:15.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+          "publishedAt": "2026-12-21T21:55:59.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1boxihs",
+      "category": "politics",
+      "titleZh": "金正恩表示，朝鲜采取新措施加强核力量",
+      "originalTitle": "North Korea adopts new measures to bolster nuclear forces, Kim says",
+      "primaryLang": "en",
+      "summaryZh": "领导人金正恩重申朝鲜核地位不可逆转的立场。",
+      "summaryOriginal": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
+      "publishedAt": "2026-12-22T02:55:09.000Z",
+      "day": "2026-12-22",
+      "impactScore": 62,
+      "heatScore": 75,
+      "compositeScore": 67,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
+          "publishedAt": "2026-12-22T02:55:09.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+          "publishedAt": "2026-12-21T23:43:42.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-aj2oqe",
+      "category": "politics",
+      "titleZh": "美国通过法案禁止预测市场对死亡和战争的押注",
+      "originalTitle": "US passes bill to ban prediction market bets on death and war",
+      "primaryLang": "en",
+      "summaryZh": "在用户似乎通过有争议的赌注获利后，预测平台正面临越来越多的审查。",
+      "summaryOriginal": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T02:55:57.000Z",
+      "day": "2026-12-22",
+      "impactScore": 56,
+      "heatScore": 75,
+      "compositeScore": 64,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T02:55:57.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+          "publishedAt": "2026-12-22T02:53:49.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1nwdxda",
+      "category": "politics",
+      "titleZh": "马斯克和 SpaceX 向特朗普账户捐款可能超过 200 亿美元",
+      "originalTitle": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+      "primaryLang": "en",
+      "summaryZh": "航空航天公司的捐赠股票将成为有记录以来第二大慈善捐赠",
+      "summaryOriginal": "Gifted shares in aerospace company stand to become second-largest philanthropic gift on record",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8",
+      "publishedAt": "2026-12-21T22:25:50.000Z",
+      "day": "2026-12-22",
+      "impactScore": 49,
+      "heatScore": 83,
+      "compositeScore": 63,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8",
+          "publishedAt": "2026-12-21T21:59:01.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+          "publishedAt": "2026-12-21T21:34:35.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/administration/6295824-spacex-donates-shares-trump-accounts/",
+          "publishedAt": "2026-12-21T22:25:50.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-x939y7",
+      "category": "finance",
+      "titleZh": "美联储宣布，在 2027 年 12 月 31 日之前，对规模最大、最复杂的银行的额外资本要求将维持在 2026 年的水平，直至修改该要求的最终规则生效",
+      "originalTitle": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "primaryLang": "en",
+      "summaryZh": "美联储宣布，在 2027 年 12 月 31 日之前，对规模最大、最复杂的银行的额外资本要求将维持在 2026 年的水平，直至修改该要求的最终规则生效",
+      "summaryOriginal": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "primarySource": "美联储",
+      "primaryUrl": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "publishedAt": "2026-12-21T21:00:00.000Z",
+      "day": "2026-12-22",
+      "impactScore": 72,
+      "heatScore": 46,
+      "compositeScore": 62,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": true,
+      "impactReasons": [
+        "央行或官方一手公告",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "美联储",
+          "lang": "en",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "publishedAt": "2026-12-21T21:00:00.000Z",
+          "isOfficial": true
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "美联储"
+    },
+    {
+      "id": "gb-1qebfjk",
+      "category": "politics",
+      "titleZh": "英伟达听证会结束后，众议院通过了加强人工智能出口管制的法案",
+      "originalTitle": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+      "primaryLang": "en",
+      "summaryZh": "众议院周一批准了一项旨在防止外国对手获得美国公司最先进计算机芯片的立法，这是在两党成员担心特朗普政府对英伟达技术进入中国反应迟缓后的优先事项。",
+      "summaryOriginal": "The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia's technology making its way into China.",
       "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
-      "publishedAt": "2026-12-21T19:02:27.000Z",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
+      "publishedAt": "2026-12-21T23:05:28.000Z",
       "day": "2026-12-22",
       "impactScore": 53,
-      "heatScore": 75,
-      "compositeScore": 62,
+      "heatScore": 71,
+      "compositeScore": 60,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -75,22 +329,22 @@
       ],
       "heatReasons": [
         "2 家独立信源印证",
-        "近 3 小时最新进展",
+        "近 8 小时动态",
         "频道要闻推荐"
       ],
       "sources": [
         {
           "name": "AP News",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
-          "publishedAt": "2026-12-21T18:32:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
+          "publishedAt": "2026-12-21T22:58:00.000Z",
           "isOfficial": false
         },
         {
           "name": "PBS/AP",
           "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate",
-          "publishedAt": "2026-12-21T19:02:27.000Z",
+          "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+          "publishedAt": "2026-12-21T23:05:28.000Z",
           "isOfficial": false
         }
       ],
@@ -100,20 +354,74 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-ql8vwq",
-      "category": "finance",
-      "titleZh": "10年期国债收益率重回5%。这就是节假日前上涨的原因",
-      "originalTitle": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "id": "gb-1q3uflh",
+      "category": "politics",
+      "titleZh": "格陵兰政府为美国像委内瑞拉马杜罗一样抓捕其总理做好准备",
+      "originalTitle": "Greenland government prepared for the US to capture its prime minister like Venezuela's Maduro",
       "primaryLang": "en",
-      "summaryZh": "由于投资者期待关键的通胀数据和假期缩短的交易周，美国国债收益率周一再次走高。",
-      "summaryOriginal": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "publishedAt": "2026-12-21T19:17:13.000Z",
+      "summaryZh": "格陵兰和丹麦领导人担心美国会采取军事行动控制丹麦半自治领土北极岛。一位美国官员称尼尔森的言论十分荒谬。",
+      "summaryOriginal": "Greenlandic and Danish leaders worried that the U.S. would take military action to control the Arctic island, a semiautonomous territory of Denmark. A U.S. official called Nielsen's comments absurd.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0o4SFdqVUxONmw1TWFFcWU2NFFzODRmTmNGR1QyREVGeHVMdkVoOUJFMUZzQ3BQdmh4ZW5jdjhlcnhHalpKamJiOUxSZ1FtNDNqYWNEek1TNlhxM09EWHVOd0RWOWlMd1ZINDN0TkNONlZNTkNPcXE5RWsxbHVsQjlPRFR6Y0ZjeEJ6bm9jcG1xdUtpR21fTm52RDlMUy00RjZldmNxRHA?oc=5",
+      "publishedAt": "2026-12-21T20:06:51.000Z",
       "day": "2026-12-22",
-      "impactScore": 61,
+      "impactScore": 42,
+      "heatScore": 83,
+      "compositeScore": 58,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM0o4SFdqVUxONmw1TWFFcWU2NFFzODRmTmNGR1QyREVGeHVMdkVoOUJFMUZzQ3BQdmh4ZW5jdjhlcnhHalpKamJiOUxSZ1FtNDNqYWNEek1TNlhxM09EWHVOd0RWOWlMd1ZINDN0TkNONlZNTkNPcXE5RWsxbHVsQjlPRFR6Y0ZjeEJ6bm9jcG1xdUtpR21fTm52RDlMUy00RjZldmNxRHA?oc=5",
+          "publishedAt": "2026-12-21T16:58:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/policy/international/6295363-greenland-prime-minister-jens-frederik-nielsen-trump-push-worry/",
+          "publishedAt": "2026-12-21T20:06:51.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/greenland-government-feared-u-s-would-capture-its-prime-minister-like-venezuelas-maduro",
+          "publishedAt": "2026-12-21T18:32:22.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1avpsvz",
+      "category": "politics",
+      "titleZh": "主播说联播丨日本“再军事化”狂飙突进，必须遏止！",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "日本防卫省2027年度预算案近日曝光，预算规模预计超过13万亿日元，创历史新高，较2026年的9万多亿日元大幅增加。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-22/10752779.shtml",
+      "publishedAt": "2026-12-22T03:44:52.000Z",
+      "day": "2026-12-22",
+      "impactScore": 59,
       "heatScore": 55,
-      "compositeScore": 59,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -130,6 +438,131 @@
       ],
       "sources": [
         {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752779.shtml",
+          "publishedAt": "2026-12-22T03:44:52.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-cw73v0",
+      "category": "politics",
+      "titleZh": "美众议院：“我们不能对出口管制掉以轻心”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国国会议员将于周一就一项旨在进一步管控芯片出口的法案进行投票。北京方面已承诺将对该法案做出“强有力的”回应，这加剧了中美两国贸易紧张局势再度升级的风险。”众议院外交事务委员会主席布莱恩·马斯特（Brian Mast）表示：“目前，美国处于领先地位，“我们不能对此掉以轻心，也不能让像中国这样的对手获得任何优势。另据最新消息，美国国会周一通过了一系列旨在加强芯片出口管制的法案。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261221-%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E5%AF%B9%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8E%89%E4%BB%A5%E8%BD%BB%E5%BF%83",
+      "publishedAt": "2026-12-21T21:21:45.000Z",
+      "day": "2026-12-22",
+      "impactScore": 63,
+      "heatScore": 46,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261221-%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E5%AF%B9%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8E%89%E4%BB%A5%E8%BD%BB%E5%BF%83",
+          "publishedAt": "2026-12-21T21:21:45.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-147e4bm",
+      "category": "politics",
+      "titleZh": "美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
+      "summaryOriginal": "",
+      "primarySource": "BBC中文",
+      "primaryUrl": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T02:27:47.000Z",
+      "day": "2026-12-22",
+      "impactScore": 56,
+      "heatScore": 55,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC中文",
+          "lang": "zh",
+          "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T02:27:47.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "BBC中文"
+    },
+    {
+      "id": "gb-ql8vwq",
+      "category": "finance",
+      "titleZh": "10年期国债收益率重回5%。这就是节假日前上涨的原因",
+      "originalTitle": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "primaryLang": "en",
+      "summaryZh": "由于投资者期待关键的通胀数据和假期缩短的交易周，美国国债收益率周一再次走高。",
+      "summaryOriginal": "U.S. Treasury yields were higher again on Monday as investors looked ahead to a key inflation reading and a holiday-shortened trading week.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "publishedAt": "2026-12-21T19:17:13.000Z",
+      "day": "2026-12-22",
+      "impactScore": 64,
+      "heatScore": 42,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
           "name": "CNBC",
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
@@ -143,79 +576,39 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-xq4usk",
+      "id": "gb-1yi6mys",
       "category": "finance",
-      "titleZh": "投资者关注人工智能和通胀风险，华尔街走高",
-      "originalTitle": "Wall Street higher as investors eye AI, inflation risks",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-      "publishedAt": "2026-12-21T18:51:56.000Z",
-      "day": "2026-12-22",
-      "impactScore": 55,
-      "heatScore": 55,
-      "compositeScore": 55,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-          "publishedAt": "2026-12-21T18:51:56.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "Reuters"
-    },
-    {
-      "id": "gb-1hp7im2",
-      "category": "politics",
-      "titleZh": "防护网下的乌克兰圣诞树 等待新年圣诞三次停火",
+      "titleZh": "中国向毛里塔尼亚提供2亿元人民币援助",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "在美国总统特朗普斡旋下，俄乌将实施3次停火，各为期48小时，预定于12月24日至1月8日期间进行，分别配合西方圣诞节、新年及东正教的圣诞节。",
+      "summaryZh": "中国定期向毛里塔尼亚提供财政、技术和外交支持，其中最引人注目的是2026年底中国向毛里塔尼亚捐赠的2亿元人民币（约合12.6亿新乌吉亚/毛里塔尼亚卢比，或近2800万美元），这笔捐款将用于快速实施的经济和社会项目。",
       "summaryOriginal": "",
       "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261221-%E9%98%B2%E6%8A%A4%E7%BD%91%E4%B8%8B%E7%9A%84%E4%B9%8C%E5%85%8B%E5%85%B0%E5%9C%A3%E8%AF%9E%E6%A0%91-%E7%AD%89%E5%BE%85%E6%96%B0%E5%B9%B4%E5%9C%A3%E8%AF%9E%E4%B8%89%E6%AC%A1%E5%81%9C%E7%81%AB",
-      "publishedAt": "2026-12-21T19:54:49.000Z",
+      "primaryUrl": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261221-%E4%B8%AD%E5%9B%BD%E5%90%91%E6%AF%9B%E9%87%8C%E5%A1%94%E5%B0%BC%E4%BA%9A%E6%8F%90%E4%BE%9B2%E4%BA%BF%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E6%8F%B4%E5%8A%A9",
+      "publishedAt": "2026-12-21T21:06:29.000Z",
       "day": "2026-12-22",
-      "impactScore": 57,
-      "heatScore": 50,
+      "impactScore": 59,
+      "heatScore": 46,
       "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展"
+        "近 8 小时动态"
       ],
       "sources": [
         {
           "name": "RFI中文",
           "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261221-%E9%98%B2%E6%8A%A4%E7%BD%91%E4%B8%8B%E7%9A%84%E4%B9%8C%E5%85%8B%E5%85%B0%E5%9C%A3%E8%AF%9E%E6%A0%91-%E7%AD%89%E5%BE%85%E6%96%B0%E5%B9%B4%E5%9C%A3%E8%AF%9E%E4%B8%89%E6%AC%A1%E5%81%9C%E7%81%AB",
-          "publishedAt": "2026-12-21T19:54:49.000Z",
+          "url": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261221-%E4%B8%AD%E5%9B%BD%E5%90%91%E6%AF%9B%E9%87%8C%E5%A1%94%E5%B0%BC%E4%BA%9A%E6%8F%90%E4%BE%9B2%E4%BA%BF%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E6%8F%B4%E5%8A%A9",
+          "publishedAt": "2026-12-21T21:06:29.000Z",
           "isOfficial": false
         }
       ],
@@ -225,108 +618,62 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-7g3739",
-      "category": "politics",
-      "titleZh": "格陵兰政府担心美国会像委内瑞拉马杜罗一样逮捕其总理",
-      "originalTitle": "Greenland government feared U.S. would capture its prime minister like Venezuela's Maduro",
-      "primaryLang": "en",
-      "summaryZh": "格陵兰和丹麦领导人担心美国会采取军事行动控制丹麦半自治领土北极岛。一位美国官员称尼尔森的言论十分荒谬。",
-      "summaryOriginal": "Greenlandic and Danish leaders worried that the U.S. would take military action to control the Arctic island, a semiautonomous territory of Denmark. A U.S. official called Nielsen's comments absurd.",
-      "primarySource": "PBS/AP",
-      "primaryUrl": "https://www.pbs.org/newshour/world/greenland-government-feared-u-s-would-capture-its-prime-minister-like-venezuelas-maduro",
-      "publishedAt": "2026-12-21T20:06:51.000Z",
+      "id": "gb-tvzjkz",
+      "category": "finance",
+      "titleZh": "转型关键期，中国经济“向新向优向好”的底气何来",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "“2026年作为‘十五五’的开局之年，其实是中国经济周期筑底、内生动能重塑的关键之年，工业、服务业、出口保持较强的韧性，GDP平减指数由负转正，预计全年经济增长4.6%左右，能够实现年初设置的既定目标。”12月20日，在中国宏观经济论坛(CMF)创建二十周年年度论坛上，中国人民大学国家发展与战略研究院副院长、CMF主要成员刘晓光如是说。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752703.shtml",
+      "publishedAt": "2026-12-22T01:07:40.000Z",
       "day": "2026-12-22",
-      "impactScore": 36,
-      "heatScore": 75,
-      "compositeScore": 52,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/greenland-government-feared-u-s-would-capture-its-prime-minister-like-venezuelas-maduro",
-          "publishedAt": "2026-12-21T18:32:22.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/policy/international/6295363-greenland-prime-minister-jens-frederik-nielsen-trump-push-worry/",
-          "publishedAt": "2026-12-21T20:06:51.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-ojntc",
-      "category": "politics",
-      "titleZh": "卢比奥证实，霍尔木兹袭击仍在继续，美国尚未接近解决伊朗战争",
-      "originalTitle": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-      "primaryLang": "en",
-      "summaryZh": "在接受福克斯新闻采访时，当被问及美国是否更接近解决冲突时，卢比奥说“不”。",
-      "summaryOriginal": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-      "publishedAt": "2026-12-21T16:02:38.000Z",
-      "day": "2026-12-22",
-      "impactScore": 49,
-      "heatScore": 51,
-      "compositeScore": 50,
+      "impactScore": 52,
+      "heatScore": 55,
+      "compositeScore": 53,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "重大地缘/战争与条约"
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
+        "近 3 小时最新进展",
         "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-          "publishedAt": "2026-12-21T16:02:38.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752703.shtml",
+          "publishedAt": "2026-12-22T01:07:40.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-xh8jdo",
-      "category": "politics",
-      "titleZh": "英伟达丑闻曝光后，人工智能芯片出口管制法案需众议院投票",
-      "originalTitle": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-      "primaryLang": "en",
-      "summaryZh": "在英伟达首席执行官黄仁勋的丑闻中，立法者再次推动打击中国获取先进人工智能芯片的行为。",
-      "summaryOriginal": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "publishedAt": "2026-12-21T19:56:26.000Z",
+      "id": "gb-1muy812",
+      "category": "finance",
+      "titleZh": "宏观政策保持力度更重效能",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "宏观政策是护航经济持续平稳运行的重要手段。中央经济工作会议在部署明年经济工作时提出，“实施积极有为的宏观政策”，并就财政、货币、就业等政策进行了具体安排。总的来看，我国将提高宏观经济治理效能，加力稳就业、稳企业、稳市场、稳预期。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752753.shtml",
+      "publishedAt": "2026-12-22T02:37:42.000Z",
       "day": "2026-12-22",
-      "impactScore": 47,
+      "impactScore": 45,
       "heatScore": 55,
-      "compositeScore": 50,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -341,79 +688,39 @@
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-          "publishedAt": "2026-12-21T19:56:26.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752753.shtml",
+          "publishedAt": "2026-12-22T02:37:42.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-zabnb0",
+      "id": "gb-1hr4cp4",
       "category": "finance",
-      "titleZh": "阿根廷利用中国融资缓解债务偿还担忧",
-      "originalTitle": "Argentina taps China facility to ease debt repayment concerns",
-      "primaryLang": "en",
-      "summaryZh": "经济部长表示，长期抛售后 170 亿美元的债券已得到偿还",
-      "summaryOriginal": "Economy minister says $17bn bond repayments are covered after prolonged sell-off",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b",
-      "publishedAt": "2026-12-21T17:23:49.000Z",
+      "titleZh": "A股午评：超4200只个股下跌，三大指数集体收跌",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "A股午评：小过山车日，超4200只个股下跌，三大指数集体收跌；通信设备、半导体大跌，网络安全、光通信、CPO重挫；银行、酒类上涨",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752825.shtml",
+      "publishedAt": "2026-12-22T03:43:08.000Z",
       "day": "2026-12-22",
-      "impactScore": 41,
-      "heatScore": 55,
-      "compositeScore": 47,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b",
-          "publishedAt": "2026-12-21T17:23:49.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "FT"
-    },
-    {
-      "id": "gb-1p2gfxd",
-      "category": "politics",
-      "titleZh": "美国吊销9名拉美人签证，这些人被指控帮助中国损害美国利益",
-      "originalTitle": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests",
-      "primaryLang": "en",
-      "summaryZh": "美国国务院周一宣布，国务卿马可·鲁比奥已对这九人采取行动，指控他们与北京合作，以牺牲美国政策和商业利益为代价推行亲华言论和政策。",
-      "summaryOriginal": "The State Department announced Monday that Secretary of State Marco Rubio had taken action against the nine over allegations of involvement with Beijing to promote pro-China rhetoric and policies at the expense of U.S. policy and business interests.",
-      "primarySource": "PBS/AP",
-      "primaryUrl": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests",
-      "publishedAt": "2026-12-21T20:10:34.000Z",
-      "day": "2026-12-22",
-      "impactScore": 36,
+      "impactScore": 37,
       "heatScore": 55,
       "compositeScore": 44,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体"
+        "主流财经/时政媒体",
+        "核心市场与重大并购"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -422,78 +729,39 @@
       ],
       "sources": [
         {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests",
-          "publishedAt": "2026-12-21T20:10:34.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752825.shtml",
+          "publishedAt": "2026-12-22T03:43:08.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1ck20j8",
+      "id": "gb-l1xdfe",
       "category": "finance",
-      "titleZh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？",
-      "originalTitle": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "titleZh": "中国创历史新低的债券收益率引发了对日本式经济停滞的担忧",
+      "originalTitle": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
       "primaryLang": "en",
-      "summaryZh": "美国国家安全局警告称，人工智能的自我改进能力可能会压倒当前的安全防御。",
-      "summaryOriginal": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "primarySource": "MarketWatch",
-      "primaryUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-21T20:00:00.000Z",
-      "day": "2026-12-22",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "lang": "en",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-21T20:00:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "MarketWatch"
-    },
-    {
-      "id": "gb-1hvy4fe",
-      "category": "finance",
-      "titleZh": "这家医疗设备制造商的股价很便宜，而盈利却在改善。如何交易",
-      "originalTitle": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
-      "primaryLang": "en",
-      "summaryZh": "雅培制药 (Abbott Laboratories) 上周五的交易量是日均看涨期权交易量的两倍，这表明该公司在 1 月 22 日发布财报之前积极上行。",
-      "summaryOriginal": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.",
+      "summaryZh": "由于家庭储蓄而不是支出以及企业不愿借贷，投资者越来越多地将过剩的流动性引入政府债券。",
+      "summaryOriginal": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
       "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-      "publishedAt": "2026-12-21T19:52:12.000Z",
+      "primaryUrl": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "publishedAt": "2026-12-22T02:48:32.000Z",
       "day": "2026-12-22",
-      "impactScore": 36,
+      "impactScore": 37,
       "heatScore": 55,
       "compositeScore": 44,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体"
+        "主流财经/时政媒体",
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -504,8 +772,8 @@
         {
           "name": "CNBC",
           "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-          "publishedAt": "2026-12-21T19:52:12.000Z",
+          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+          "publishedAt": "2026-12-22T02:48:32.000Z",
           "isOfficial": false
         }
       ],
@@ -515,16 +783,16 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-4ynuct",
+      "id": "gb-1vqyrik",
       "category": "finance",
-      "titleZh": "随着污染危机加深，英美资源集团关闭了智利铜矿",
-      "originalTitle": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
-      "primaryLang": "en",
-      "summaryZh": "在环境监管机构干预后，洛斯布朗斯工厂暂停十天",
-      "summaryOriginal": "Ten-day suspension at the Los Bronces facility comes after intervention by environmental regulator",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a",
-      "publishedAt": "2026-12-21T19:28:28.000Z",
+      "titleZh": "（乡村行·看振兴）广东车前村：油茶果结出“黄金果”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网河源12月22日电 (张璐 甘建楼)近日，记者走进河源市紫金县黄塘镇车前村油茶基地，只见油茶果与茶花挂满山间枝头，村民穿梭林间采摘，将油茶果装进竹篓。山下加工厂内，烘干设备轰鸣运转，新鲜采摘的油茶果经过烘干处理，等待压榨成茶油。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752821.shtml",
+      "publishedAt": "2026-12-22T03:38:38.000Z",
       "day": "2026-12-22",
       "impactScore": 36,
       "heatScore": 55,
@@ -533,7 +801,7 @@
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发"
+        "主流财经/时政媒体"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -542,29 +810,29 @@
       ],
       "sources": [
         {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a",
-          "publishedAt": "2026-12-21T19:28:28.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752821.shtml",
+          "publishedAt": "2026-12-22T03:38:38.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "FT"
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1p2hoty",
+      "id": "gb-mcglz7",
       "category": "finance",
-      "titleZh": "这家电子商务软件股票正在成为不太可能的人工智能赢家",
-      "originalTitle": "This e-commerce software stock is emerging as an unlikely AI winner",
-      "primaryLang": "en",
-      "summaryZh": "随着其股票接近潜在的技术突破，Shopify 受益于人工智能驱动的购物和强劲的收入增长。",
-      "summaryOriginal": "Shopify is benefiting from AI-driven shopping and strong revenue growth as its stock approaches a potential technical breakout.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
-      "publishedAt": "2026-12-21T19:12:51.000Z",
+      "titleZh": "一串甜、一室暖、一池汤，藏着冬日消费新形态",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752756.shtml",
+      "publishedAt": "2026-12-22T02:19:25.000Z",
       "day": "2026-12-22",
       "impactScore": 36,
       "heatScore": 55,
@@ -582,29 +850,29 @@
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/21/this-e-commerce-software-stock-is-emerging-as-an-unlikely-ai-winner.html",
-          "publishedAt": "2026-12-21T19:12:51.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752756.shtml",
+          "publishedAt": "2026-12-22T02:19:25.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-97h2m8",
+      "id": "gb-yh51gl",
       "category": "finance",
-      "titleZh": "富有的投资者如何利用股市波动来节省税收",
-      "originalTitle": "How wealthy investors use stock market volatility to save on taxes",
-      "primaryLang": "en",
-      "summaryZh": "股市的波动可能会给富裕的投资者带来一线希望：有更多机会弥补损失并降低税负。",
-      "summaryOriginal": "Volatility in the stock market may have a silver lining for wealthy investors: more opportunities to harvest losses and lower their tax bills.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-      "publishedAt": "2026-12-21T19:09:18.000Z",
+      "titleZh": "增长新引擎 转型如何蓄动能",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10752741.shtml",
+      "publishedAt": "2026-12-22T02:13:20.000Z",
       "day": "2026-12-22",
       "impactScore": 36,
       "heatScore": 55,
@@ -622,216 +890,17 @@
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-          "publishedAt": "2026-12-21T19:09:18.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752741.shtml",
+          "publishedAt": "2026-12-22T02:13:20.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-nidaln",
-      "category": "politics",
-      "titleZh": "艾森科特在美国与特朗普会面之前讨论加沙和平计划",
-      "originalTitle": "Eisenkot discusses Gaza peace plan before U.S. trip to meet with Trump",
-      "primaryLang": "en",
-      "summaryZh": "艾森科特计划与特朗普讨论加沙和平计划，旨在恢复美国两党对以色列的支持。他还强调了解散哈马斯的重要性。",
-      "summaryOriginal": "Eisenkot plans to discuss the Gaza peace plan with Trump and aims to restore bipartisan U.S. support for Israel. He also emphasized the importance of dismantling Hamas.",
-      "primarySource": "PBS/AP",
-      "primaryUrl": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
-      "publishedAt": "2026-12-21T18:52:42.000Z",
-      "day": "2026-12-22",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
-          "publishedAt": "2026-12-21T18:52:42.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-1af61lj",
-      "category": "finance",
-      "titleZh": "高盛和另外两家银行预计太阳能将在 2027 年反弹。以下是他们的股票选择",
-      "originalTitle": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
-      "primaryLang": "en",
-      "summaryZh": "高盛、摩根大通和德意志银行认为，随着政治格局的变化，太阳能将卷土重来。我们回顾他们最喜欢的股票。",
-      "summaryOriginal": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-      "publishedAt": "2026-12-21T18:27:13.000Z",
-      "day": "2026-12-22",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-          "publishedAt": "2026-12-21T18:27:13.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-17vfzoy",
-      "category": "politics",
-      "titleZh": "亚里士多德教亚历山大大帝的学校出土的大型马赛克",
-      "originalTitle": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "primaryLang": "en",
-      "summaryZh": "希腊文化部长表示，这一发现是古典时代“最美丽的”马赛克之一。",
-      "summaryOriginal": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-21T17:59:27.000Z",
-      "day": "2026-12-22",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-21T17:59:27.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-m8pjb7",
-      "category": "finance",
-      "titleZh": "周一涨幅最大的股票：Anthropic、Viking Therapeutics、X-Energy、CoreWeave 等",
-      "originalTitle": "Stocks making the biggest moves Monday: Anthropic, Viking Therapeutics, X-Energy, CoreWeave & more",
-      "primaryLang": "en",
-      "summaryZh": "请跟随 CNBC 重点报道当天一些最大的股票走势。",
-      "summaryOriginal": "Follow along as CNBC highlights some of the biggest stock moves of the day.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
-      "publishedAt": "2026-12-21T17:34:35.000Z",
-      "day": "2026-12-22",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
-          "publishedAt": "2026-12-21T17:34:35.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-1gjtbs3",
-      "category": "politics",
-      "titleZh": "剑桥大学要求校长克里斯·史密斯“退出所有公务”",
-      "originalTitle": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
-      "primaryLang": "en",
-      "summaryZh": "继对 2018 年涉嫌亲吻学生的不当性行为进行调查后，剑桥大学升级了针对校长克里斯·史密斯的行动，要求他“退出所有公务”。在对涉嫌不当性行为进行调查后，这位工党同僚和前内阁部长已经退出了一些面向学生的职责，特别是他……",
-      "summaryOriginal": "Escalation follows investigation into alleged sexual misconduct of kissing a student in 2018 The University of Cambridge has escalated its action against its chancellor, Chris Smith, asking him to “step back from all official duties”. The Labour peer and former cabinet minister had already withdrawn from some student-facing duties following an investigation into alleged sexual misconduct, specifically that he…",
-      "primarySource": "Guardian",
-      "primaryUrl": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
-      "publishedAt": "2026-12-21T20:00:57.000Z",
-      "day": "2026-12-22",
-      "impactScore": 36,
-      "heatScore": 50,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
-          "publishedAt": "2026-12-21T20:00:57.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Guardian"
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     }
   ]
 }
