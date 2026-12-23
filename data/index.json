@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-23T03:31:03.994Z",
+  "updatedAt": "2026-12-23T18:00:31.693Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -113,14 +113,14 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 49
+      "count": 50
     },
     {
       "id": "nyt-world",
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 56
+      "count": 55
     },
     {
       "id": "cnbc-top",
@@ -162,14 +162,14 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 30
+      "count": 27
     },
     {
       "id": "guardian-business",
       "name": "Guardian",
       "lang": "en",
       "tier": 2,
-      "count": 19
+      "count": 18
     },
     {
       "id": "guardian-world",
@@ -253,7 +253,7 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 100
+      "count": 99
     },
     {
       "id": "dw-chinese",
@@ -293,13 +293,22 @@
   ],
   "days": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "edition": "morning",
       "editionLabel": "晨报",
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "乌克兰宣称首次成功发射FP-7型弹道导弹"
+      "leadTitle": "中国考虑禁止关键矿产出口，威胁美国新一轮贸易战，稀土库存飙升"
+    },
+    {
+      "date": "2026-12-23",
+      "edition": "archive",
+      "editionLabel": "归档",
+      "storyCount": 20,
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "通胀和增长数据支持美联储加息押注，美元上涨"
     },
     {
       "date": "2026-12-22",
@@ -309,15 +318,6 @@
       "financeCount": 10,
       "politicsCount": 10,
       "leadTitle": "特朗普称五角大楼拨款法案失败后伊朗获得了“希望证书”"
-    },
-    {
-      "date": "2026-12-21",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "美国参议院因英伟达担忧而通过出口管制立法"
     }
   ]
 }

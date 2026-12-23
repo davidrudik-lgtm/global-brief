@@ -1,0 +1,828 @@
+{
+  "date": "2026-12-24",
+  "edition": "morning",
+  "editionLabel": "晨报",
+  "updatedAt": "2026-12-23T18:00:31.693Z",
+  "candidateCount": 44,
+  "clusterCount": 42,
+  "financeCount": 10,
+  "politicsCount": 10,
+  "stories": [
+    {
+      "id": "gb-1owakzw",
+      "category": "finance",
+      "titleZh": "中国考虑禁止关键矿产出口，威胁美国新一轮贸易战，稀土库存飙升",
+      "originalTitle": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+      "primaryLang": "en",
+      "summaryZh": "据报道，在华盛顿限制芯片出口后，中国威胁要限制稀土销售。",
+      "summaryOriginal": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-23T16:59:00.000Z",
+      "day": "2026-12-24",
+      "impactScore": 69,
+      "heatScore": 55,
+      "compositeScore": 63,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-23T16:59:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "MarketWatch"
+    },
+    {
+      "id": "gb-1jghe8e",
+      "category": "finance",
+      "titleZh": "通胀持续高企，10年期国债收益率升至5.03%以上",
+      "originalTitle": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+      "primaryLang": "en",
+      "summaryZh": "投资者评估了美联储首选的通胀指标，该指标的结果比预期更热。",
+      "summaryOriginal": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "publishedAt": "2026-12-23T17:10:51.000Z",
+      "day": "2026-12-24",
+      "impactScore": 68,
+      "heatScore": 50,
+      "compositeScore": 61,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+          "publishedAt": "2026-12-23T17:10:51.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-iheb5u",
+      "category": "politics",
+      "titleZh": "特朗普是否签署人工智能芯片出口管制法案尚未确定",
+      "originalTitle": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "primaryLang": "en",
+      "summaryZh": "当被问及是否会签署两党立法以收紧美国对输往中国的先进人工智能芯片的出口管制时，特朗普表示“我们拭目以待”。",
+      "summaryOriginal": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "publishedAt": "2026-12-23T16:04:16.000Z",
+      "day": "2026-12-24",
+      "impactScore": 55,
+      "heatScore": 55,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+          "publishedAt": "2026-12-23T16:04:16.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1wgmod3",
+      "category": "finance",
+      "titleZh": "由于加息、量子担忧挑战机构需求，比特币的四年周期将在 2027 年面临重大考验",
+      "originalTitle": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "primaryLang": "en",
+      "summaryZh": "比特币的四年周期将在 2027 年面临考验，投资者权衡可能的反弹、押注美联储加息以及对量子计算的担忧。",
+      "summaryOriginal": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "publishedAt": "2026-12-23T17:48:13.000Z",
+      "day": "2026-12-24",
+      "impactScore": 51,
+      "heatScore": 55,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+          "publishedAt": "2026-12-23T17:48:13.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-mh8k2y",
+      "category": "politics",
+      "titleZh": "芬兰称无人机在穿越与俄罗斯东部边境后被击落",
+      "originalTitle": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "primaryLang": "en",
+      "summaryZh": "官员们表示，该物体可能是一架无人机或导弹，但拒绝透露它是否是从俄罗斯发射的。",
+      "summaryOriginal": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T16:54:36.000Z",
+      "day": "2026-12-24",
+      "impactScore": 51,
+      "heatScore": 55,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T16:54:36.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-328nev",
+      "category": "politics",
+      "titleZh": "圣诞节停火前，俄罗斯长达一小时的炮火袭击导致乌克兰17人死亡",
+      "originalTitle": "An hourslong Russian barrage ahead of a Christmas ceasefire kills 17 people in Ukraine",
+      "primaryLang": "en",
+      "summaryZh": "乌克兰总统泽连斯基 X 表示，俄罗斯在周二深夜开始的持续攻击中总共发射了 36 枚弹道导弹、40 枚巡航导弹和空射导弹以及 240 多架攻击无人机。",
+      "summaryOriginal": "Ukrainian President Volodymyr Zelenskyy said on X that Russia fired a total of 36 ballistic missiles, 40 cruise and air-launched missiles and more than 240 attack drones in a sustained attack that began late Tuesday night.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
+      "publishedAt": "2026-12-23T16:58:24.000Z",
+      "day": "2026-12-24",
+      "impactScore": 50,
+      "heatScore": 55,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
+          "publishedAt": "2026-12-23T16:58:24.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-166nxxd",
+      "category": "politics",
+      "titleZh": "真主党支持者加剧政府对峙，抗议活动使贝鲁特几近陷入瘫痪",
+      "originalTitle": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+      "primaryLang": "en",
+      "summaryZh": "抗议活动已进入第三周，对黎巴嫩政府来说，这是一个日益严重的困境，黎巴嫩政府正在寻求在不引发内部冲突的情况下解除该武装组织的武装。",
+      "summaryOriginal": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+      "publishedAt": "2026-12-23T17:33:34.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 75,
+      "compositeScore": 52,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+          "publishedAt": "2026-12-23T17:33:34.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T16:56:28.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-16m4qkq",
+      "category": "politics",
+      "titleZh": "塞尔维亚学生运动提名前央行行长绍什基奇任总理",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "路透社12月23日报道，塞尔维亚学生运动已提名该国前央行行长德扬·绍什基奇出任总理。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261223-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%AD%A6%E7%94%9F%E8%BF%90%E5%8A%A8%E6%8F%90%E5%90%8D%E5%89%8D%E5%A4%AE%E8%A1%8C%E8%A1%8C%E9%95%BF%E7%BB%8D%E4%BB%80%E5%9F%BA%E5%A5%87%E4%BB%BB%E6%80%BB%E7%90%86%EF%BC%8C%E6%89%A7%E6%94%BF%E9%9D%A2%E4%B8%B4%E5%A4%9A%E9%87%8D%E6%8C%91%E6%88%98",
+      "publishedAt": "2026-12-23T16:14:32.000Z",
+      "day": "2026-12-24",
+      "impactScore": 49,
+      "heatScore": 50,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261223-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%AD%A6%E7%94%9F%E8%BF%90%E5%8A%A8%E6%8F%90%E5%90%8D%E5%89%8D%E5%A4%AE%E8%A1%8C%E8%A1%8C%E9%95%BF%E7%BB%8D%E4%BB%80%E5%9F%BA%E5%A5%87%E4%BB%BB%E6%80%BB%E7%90%86%EF%BC%8C%E6%89%A7%E6%94%BF%E9%9D%A2%E4%B8%B4%E5%A4%9A%E9%87%8D%E6%8C%91%E6%88%98",
+          "publishedAt": "2026-12-23T16:14:32.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-1l0nzav",
+      "category": "politics",
+      "titleZh": "北约仍然适合其目标吗？军事首长应对不断变化的威胁",
+      "originalTitle": "Is NATO still fit for purpose? Military chief on a changing threat",
+      "primaryLang": "en",
+      "summaryZh": "北约军事首脑表示，随着美国缩减其承诺，北约正在投资填补空白。",
+      "summaryOriginal": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "day": "2026-12-24",
+      "impactScore": 46,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+          "publishedAt": "2026-12-23T17:00:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-pypiev",
+      "category": "finance",
+      "titleZh": "ASML 计划游说反对针对 ​​Nvidia 的美国 AI 芯片法案",
+      "originalTitle": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "primaryLang": "en",
+      "summaryZh": "阿斯麦正在抵制美国立法，该立法可能限制其在中国销售和维修某些芯片制造机的能力。",
+      "summaryOriginal": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "publishedAt": "2026-12-23T17:10:38.000Z",
+      "day": "2026-12-24",
+      "impactScore": 42,
+      "heatScore": 55,
+      "compositeScore": 47,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+          "publishedAt": "2026-12-23T17:10:38.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-hrnynf",
+      "category": "finance",
+      "titleZh": "尽管人工智能的采用、收入增长放缓，但新的人择模型给华尔街留下了深刻的印象",
+      "originalTitle": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
+      "primaryLang": "en",
+      "summaryZh": "Claude Opus 5.6 和 Sonnet 5.6 每个代币的成本与其前身相同。分析师正在关注更强大的模型是否会提高付费使用量。",
+      "summaryOriginal": "Claude Opus 5.6 and Sonnet 5.6 cost the same per token as their predecessors. Analysts are watching whether stronger models will lift paid usage.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+      "publishedAt": "2026-12-23T17:38:57.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+          "publishedAt": "2026-12-23T17:38:57.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1ej1rgz",
+      "category": "finance",
+      "titleZh": "为什么历史赋予股市2027年再次上涨的机会为74.1%",
+      "originalTitle": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "primaryLang": "en",
+      "summaryZh": "投资者常常犯下“赌徒谬误”。但赔率实际上是这样运作的。",
+      "summaryOriginal": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-23T17:36:00.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-23T17:36:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "MarketWatch"
+    },
+    {
+      "id": "gb-909pkt",
+      "category": "finance",
+      "titleZh": "周三涨幅最大的股票：Hub Group、迪士尼、Anthropic、稀土矿商等",
+      "originalTitle": "Stocks making the biggest moves Wednesday: Hub Group, Disney, Anthropic, rare earth miners & more",
+      "primaryLang": "en",
+      "summaryZh": "跟随 CNBC 重点报道当天的最大动向。",
+      "summaryOriginal": "Follow along as CNBC highlights the biggest moves of the day.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
+      "publishedAt": "2026-12-23T17:33:28.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
+          "publishedAt": "2026-12-23T17:33:28.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1fw0fgx",
+      "category": "finance",
+      "titleZh": "人工智能需要能源和债务——个人投资者可以在 2027 年帮助满足能源和债务需求",
+      "originalTitle": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
+      "primaryLang": "en",
+      "summaryZh": "“预付”能源市政债券是人工智能融资的新领域。",
+      "summaryOriginal": "“Prepay” energy municipal bonds are a new frontier for AI funding.",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-23T16:55:00.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-23T16:55:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "MarketWatch"
+    },
+    {
+      "id": "gb-za49w8",
+      "category": "politics",
+      "titleZh": "阿联酋“间谍谢赫”在民主党掌权几周前放弃了 49% 的特朗普加密货币股份",
+      "originalTitle": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "primaryLang": "en",
+      "summaryZh": "在民主党接管国会之前，一位阿联酋酋长辞去了特朗普家族世界自由金融加密企业的职务。",
+      "summaryOriginal": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "publishedAt": "2026-12-23T16:40:33.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+          "publishedAt": "2026-12-23T16:40:33.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-x7iooc",
+      "category": "finance",
+      "titleZh": "该消费股刚刚经历了巨大的动力转变。如何从这里进行交易",
+      "originalTitle": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "primaryLang": "en",
+      "summaryZh": "Mike Khouw 在 Chewy 分析了一项期权交易。",
+      "summaryOriginal": "Mike Khouw breaks down an options trade in Chewy.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "publishedAt": "2026-12-23T16:22:33.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+          "publishedAt": "2026-12-23T16:22:33.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-ih5493",
+      "category": "politics",
+      "titleZh": "SpaceX表示，在星链速度限制后，它发现乌克兰“广泛”未经授权使用无人机",
+      "originalTitle": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "primaryLang": "en",
+      "summaryZh": "SpaceX 表示，在埃隆·马斯克的公司限制了该服务的速度后，它发现乌克兰在其星链网络​​上未经授权使用无人机。",
+      "summaryOriginal": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "publishedAt": "2026-12-23T17:56:32.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+          "publishedAt": "2026-12-23T17:56:32.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-h8sbho",
+      "category": "politics",
+      "titleZh": "特朗普将签署农业法案成为法律，巩固农业安全网并推迟 SNAP 削减",
+      "originalTitle": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "primaryLang": "en",
+      "summaryZh": "2018 年以来第一份农业法案的赢家包括乙醇、美国牛肉生产商和 SNAP 食品援助接受者。",
+      "summaryOriginal": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "publishedAt": "2026-12-23T17:54:37.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+          "publishedAt": "2026-12-23T17:54:37.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-hqe487",
+      "category": "finance",
+      "titleZh": "美国的封锁如何摧毁伊朗的石油出口",
+      "originalTitle": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+      "primaryLang": "en",
+      "summaryZh": "美国的努力已经阻止了伊朗几乎所有的原油销售，导致数十亿美元的损失，但伊朗仍然设法获得了少量的燃料产品。",
+      "summaryOriginal": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+      "publishedAt": "2026-12-23T17:22:47.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+          "publishedAt": "2026-12-23T17:22:47.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "NYT"
+    },
+    {
+      "id": "gb-1q6x99k",
+      "category": "politics",
+      "titleZh": "塔利班提供的DNA显示失踪四年多的美国承包商已死亡",
+      "originalTitle": "US contractor missing for more than four years is dead according to DNA provided by Taliban",
+      "primaryLang": "en",
+      "summaryZh": "马哈茂德·哈比比 (Mahmood Habibi) 于 2022 年被拘留，但塔利班此前拒绝承认他们扣留了他。 据《纽约时报》报道，美国政府周三表示，一名失踪四年多的阿富汗美国承包商已经死亡，此前塔利班提供了经证实与该男子 DNA 相符的遗传物质。马哈茂德·哈比比（Mahmood Habibi）是喀布尔一家公司的承包商……",
+      "summaryOriginal": "Mahmood Habibi was detained in 2022 but Taliban had previously refused to acknowledge they were holding him captive An Afghan American contractor who was missing for more than four years is dead, the US government said Wednesday, after the Taliban provided genetic material that was confirmed to match the man’s DNA, the New York Times reported. Mahmood Habibi, who worked as a contractor for a Kabul-based…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban",
+      "publishedAt": "2026-12-23T17:07:29.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban",
+          "publishedAt": "2026-12-23T17:07:29.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    }
+  ]
+}

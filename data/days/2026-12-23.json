@@ -1,89 +1,36 @@
 {
   "date": "2026-12-23",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2026-12-23T03:31:03.994Z",
-  "candidateCount": 152,
-  "clusterCount": 132,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2026-12-23T18:00:31.693Z",
+  "candidateCount": 223,
+  "clusterCount": 190,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-1qa1j23",
-      "category": "politics",
-      "titleZh": "乌克兰宣称首次成功发射FP-7型弹道导弹",
-      "originalTitle": "Ukraine claims first successful FP-7 ballistic missile strike",
+      "id": "gb-jcrwjl",
+      "category": "finance",
+      "titleZh": "通胀和增长数据支持美联储加息押注，美元上涨",
+      "originalTitle": "Dollar gains as inflation, growth data back Fed hike bets",
       "primaryLang": "en",
-      "summaryZh": "泽连斯基总统声称，该国研制的弹道导弹首次成功击中俄罗斯目标。",
-      "summaryOriginal": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "summaryZh": "11 月份总体通胀强于预期",
+      "summaryOriginal": "Headline inflation was stronger than expected in November",
       "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
-      "publishedAt": "2026-12-23T01:07:10.000Z",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+      "publishedAt": "2026-12-23T15:53:20.000Z",
       "day": "2026-12-23",
-      "impactScore": 66,
-      "heatScore": 92,
-      "compositeScore": 76,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
-          "publishedAt": "2026-12-23T01:07:10.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
-          "publishedAt": "2026-12-22T16:53:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T20:04:03.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-9u9b3y",
-      "category": "politics",
-      "titleZh": "特朗普表示“没有立即计划”与以色列一起对伊朗采取新的军事行动",
-      "originalTitle": "Trump says ‘no immediate plan’ to take new military action in Iran with Israel",
-      "primaryLang": "en",
-      "summaryZh": "美国总统在与新任总理加迪·艾森科特会晤后确认，华盛顿将停止年度援助",
-      "summaryOriginal": "US president confirms Washington will stop annual aid after meeting with new prime minister Gadi Eisenkot",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52",
-      "publishedAt": "2026-12-23T03:11:07.000Z",
-      "day": "2026-12-23",
-      "impactScore": 52,
+      "impactScore": 86,
       "heatScore": 98,
-      "compositeScore": 70,
+      "compositeScore": 91,
       "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "一线权威信源首发",
-        "牵涉 2 个主要经济体/热点地区"
+        "央行/系统性政策信号",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "4 家独立信源印证",
@@ -92,17 +39,74 @@
       ],
       "sources": [
         {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+          "publishedAt": "2026-12-23T15:18:46.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "FT",
           "lang": "en",
-          "url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52",
-          "publishedAt": "2026-12-23T00:45:15.000Z",
+          "url": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
+          "publishedAt": "2026-12-23T15:53:20.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/economy/feds-favored-inflation-measure-shows-prices-climbed-3-8-last-month-above-the-central-banks-target",
+          "publishedAt": "2026-12-23T15:38:28.000Z",
           "isOfficial": false
         },
         {
           "name": "CNBC",
           "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-          "publishedAt": "2026-12-23T03:11:07.000Z",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "publishedAt": "2026-12-23T15:16:06.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1odbkhx",
+      "category": "politics",
+      "titleZh": "特朗普表示，他和以色列的艾森科特“没有立即计划”对伊朗采取新的军事行动",
+      "originalTitle": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
+      "primaryLang": "en",
+      "summaryZh": "美国总统在与新任总理加迪·艾森科特会晤后确认，华盛顿将停止年度援助",
+      "summaryOriginal": "US president confirms Washington will stop annual aid after meeting with new prime minister Gadi Eisenkot",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+      "publishedAt": "2026-12-23T15:26:37.000Z",
+      "day": "2026-12-23",
+      "impactScore": 71,
+      "heatScore": 98,
+      "compositeScore": 82,
+      "sourceCount": 7,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "核心市场与重大并购",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "7 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+          "publishedAt": "2026-12-23T03:03:00.000Z",
           "isOfficial": false
         },
         {
@@ -118,40 +122,77 @@
           "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
           "publishedAt": "2026-12-23T01:22:47.000Z",
           "isOfficial": false
+        },
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52",
+          "publishedAt": "2026-12-23T00:45:15.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T15:26:37.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+          "publishedAt": "2026-12-23T03:11:07.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+          "publishedAt": "2026-12-23T14:22:17.000Z",
+          "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "Al Jazeera"
+      "bodySource": "BBC"
     },
     {
-      "id": "gb-vut3ib",
+      "id": "gb-sv14iq",
       "category": "politics",
       "titleZh": "参议院民主党人呼吁赫格斯就伊朗战争问题在国会作证",
       "originalTitle": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
       "primaryLang": "en",
       "summaryZh": "下届国会参议院军事委员会主席、罗德岛州参议员杰克·里德已要求国防部长皮特·赫格斯在一月份作证。",
       "summaryOriginal": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-      "publishedAt": "2026-12-22T23:26:12.000Z",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/",
+      "publishedAt": "2026-12-23T09:40:22.000Z",
       "day": "2026-12-23",
-      "impactScore": 61,
-      "heatScore": 78,
-      "compositeScore": 68,
-      "sourceCount": 3,
+      "impactScore": 71,
+      "heatScore": 91,
+      "compositeScore": 79,
+      "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "重大地缘/战争与条约"
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "3 家独立信源印证",
-        "近 8 小时动态"
+        "4 家独立信源印证",
+        "近 8 小时动态",
+        "频道要闻推荐"
       ],
       "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/",
+          "publishedAt": "2026-12-22T23:26:12.000Z",
+          "isOfficial": false
+        },
         {
           "name": "CNBC",
           "lang": "en",
@@ -167,10 +208,10 @@
           "isOfficial": false
         },
         {
-          "name": "The Hill",
+          "name": "联合早报",
           "lang": "en",
-          "url": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/",
-          "publishedAt": "2026-12-22T23:26:12.000Z",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcThhb3RxWG5jYlNacUtFbFNKMGxPbUtVWDdPdTV3YXNyVl9QMEFEaGx2M1JwdU5nOGYyZVYxdHdHNVNnY3EtRndjUk9RQzhNN1ZMVkhJclgtWEhSRXo4ZUd4NTJqd1huUWs0OGVobjR5Mnladkl4dTJkMlc2VFd0QlM1cm92UXpraVZyWnpGNjI3NzBzYm1MbHh2R0ZWYkx3Q0xNRzM4QTN3cE5LdW9uUjNpbEF1UkF5SmR5WDhoTmFuNl80cUpz?oc=5",
+          "publishedAt": "2026-12-23T09:40:22.000Z",
           "isOfficial": false
         }
       ],
@@ -180,25 +221,26 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-4o99za",
+      "id": "gb-1f6kp43",
       "category": "politics",
-      "titleZh": "特朗普表示，他的图书馆基金会正在购买红十字会总部用于白宫扩建项目",
-      "originalTitle": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+      "titleZh": "艾森科特在会见特朗普后表示，以色列同意叙利亚对话",
+      "originalTitle": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump",
       "primaryLang": "en",
-      "summaryZh": "据报道，该价格是该房产价值的四分之一，但美国政府机构表示遵守了“所有适用法律”。",
-      "summaryOriginal": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5",
-      "publishedAt": "2026-12-23T01:08:35.000Z",
+      "summaryZh": "以色列新任总理加迪·艾森科特将在与特朗普总统的首次面对面会晤中讨论伊朗和加沙问题。",
+      "summaryOriginal": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
+      "publishedAt": "2026-12-23T15:54:17.000Z",
       "day": "2026-12-23",
-      "impactScore": 39,
+      "impactScore": 66,
       "heatScore": 98,
-      "compositeScore": 63,
+      "compositeScore": 79,
       "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体"
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
       ],
       "heatReasons": [
         "4 家独立信源印证",
@@ -207,12 +249,215 @@
       ],
       "sources": [
         {
-          "name": "AP News",
+          "name": "Reuters",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5",
-          "publishedAt": "2026-12-22T17:25:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
+          "publishedAt": "2026-12-23T15:54:17.000Z",
           "isOfficial": false
         },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+          "publishedAt": "2026-12-22T22:55:17.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+          "publishedAt": "2026-12-22T21:22:48.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit",
+          "publishedAt": "2026-12-22T23:55:02.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1qa1j23",
+      "category": "politics",
+      "titleZh": "乌克兰宣称首次成功发射FP-7型弹道导弹",
+      "originalTitle": "Ukraine claims first successful FP-7 ballistic missile strike",
+      "primaryLang": "en",
+      "summaryZh": "泽连斯基总统声称，该国研制的弹道导弹首次成功击中俄罗斯目标。",
+      "summaryOriginal": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+      "publishedAt": "2026-12-23T01:07:10.000Z",
+      "day": "2026-12-23",
+      "impactScore": 61,
+      "heatScore": 84,
+      "compositeScore": 70,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5",
+          "publishedAt": "2026-12-23T01:07:10.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T20:04:03.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+          "publishedAt": "2026-12-22T16:53:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1hi5dck",
+      "category": "politics",
+      "titleZh": "圣诞节停火前几小时，俄罗斯对乌克兰的导弹袭击造成至少 19 人死亡",
+      "originalTitle": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+      "primaryLang": "en",
+      "summaryZh": "扎波罗热的一名母亲和她的两个女儿遇难，基辅的持续袭击导致数千人断电。",
+      "summaryOriginal": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+      "publishedAt": "2026-12-23T13:37:26.000Z",
+      "day": "2026-12-23",
+      "impactScore": 62,
+      "heatScore": 80,
+      "compositeScore": 69,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+          "publishedAt": "2026-12-23T13:17:47.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T13:37:26.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-hlnnv",
+      "category": "politics",
+      "titleZh": "如果美国继续实施国会通过的人工智能出口管制，中国警告将采取反制措施",
+      "originalTitle": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+      "primaryLang": "en",
+      "summaryZh": "在美国国会周一通过一项加强对中国限制的法案后，中国警告称，可能会采取反制措施，保护本国企业免受美国对人工智能“疯狂”限制的影响。",
+      "summaryOriginal": "China warned of possible countermeasures to protect its companies against \"frantic\" U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that would ramp up restrictions against China.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+      "publishedAt": "2026-12-23T14:00:15.000Z",
+      "day": "2026-12-23",
+      "impactScore": 48,
+      "heatScore": 80,
+      "compositeScore": 61,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+          "publishedAt": "2026-12-22T22:56:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
+          "publishedAt": "2026-12-23T14:00:15.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1rbq3nc",
+      "category": "politics",
+      "titleZh": "特朗普表示，他的图书馆基金会正在购买红十字会总部用于白宫扩建项目",
+      "originalTitle": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+      "primaryLang": "en",
+      "summaryZh": "据报道，该价格是该房产价值的四分之一，但美国政府机构表示遵守了“所有适用法律”。",
+      "summaryOriginal": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T01:08:35.000Z",
+      "day": "2026-12-23",
+      "impactScore": 39,
+      "heatScore": 92,
+      "compositeScore": 60,
+      "sourceCount": 4,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "4 家独立信源印证",
+        "多频道头条推荐"
+      ],
+      "sources": [
         {
           "name": "BBC",
           "lang": "en",
@@ -225,6 +470,13 @@
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
           "publishedAt": "2026-12-22T19:14:19.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5",
+          "publishedAt": "2026-12-22T17:25:00.000Z",
           "isOfficial": false
         },
         {
@@ -241,20 +493,20 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-1i7xguo",
+      "id": "gb-1903ig6",
       "category": "politics",
       "titleZh": "在第一次圣诞节停火之前，俄罗斯和乌克兰加紧对桥梁的袭击",
       "originalTitle": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
       "primaryLang": "en",
       "summaryZh": "在桥梁遭到袭击之际，乌克兰表示已成功发射了一枚国产新型弹道导弹。",
       "summaryOriginal": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
       "publishedAt": "2026-12-23T00:18:25.000Z",
       "day": "2026-12-23",
-      "impactScore": 56,
-      "heatScore": 71,
-      "compositeScore": 62,
+      "impactScore": 57,
+      "heatScore": 62,
+      "compositeScore": 59,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -263,23 +515,21 @@
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "2 家独立信源印证"
       ],
       "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T21:32:03.000Z",
-          "isOfficial": false
-        },
         {
           "name": "Al Jazeera",
           "lang": "en",
           "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
           "publishedAt": "2026-12-23T00:18:25.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T21:32:03.000Z",
           "isOfficial": false
         }
       ],
@@ -289,52 +539,46 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-uz0brf",
+      "id": "gb-a02u5u",
       "category": "politics",
-      "titleZh": "佐治亚州法官在资格受到质疑后推翻了民主党州众议院候选人的胜利",
-      "originalTitle": "Georgia judge overturns victory of Democratic state House candidate after eligibility challenge",
-      "primaryLang": "en",
-      "summaryZh": "罗伯特·S·里夫斯（Robert S. Reeves）法官裁定，根据佐治亚州的居住要求，民主党人戴维·迪利（David Dillie）不具备担任公职的资格，因为迪利在6月份的内华达州初选中投了票。",
-      "summaryOriginal": "Judge Robert S. Reeves ruled that Democrat David Dillie was ineligible to hold office under Georgia's residency requirements because Dillie had voted in Nevada's primary election in June.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODlCblROS1RFQXpqR3BGRHVYYmdfck5JNG95Q1VaNWFad2J4UVFwQXpnZk5YT2hUTmVIbW9BOWV1a3NWc0ZEcXM2TGRubU9DNU9UZVY3MDdMb1JJOHVwdUZIaU9MeGo2NkFVTHlwU3JEQ2Q4cUFJdF9zM01FT2JfMUYxQWhNV2IxRExxSWY4M2Y5aWNrNEIzMFpGNEIycVc2amNBcVEyQVRpQQ?oc=5",
-      "publishedAt": "2026-12-22T21:35:50.000Z",
+      "titleZh": "特朗普称应仅限制对华出售高端芯片 消息人士称北京考虑扩大稀土出口管制",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "《华尔街日报》报道称，美国总统特朗普认为限制芯片对华出口的法案可能引发贸易战，他提出仅限制高端芯片出口。路透社引述消息人士称，中国正在考虑对稀土元素实施更广泛的新贸易限制，甚至可能全面禁止出口。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%BA%94%E4%BB%85%E9%99%90%E5%88%B6%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%94%AE%E9%AB%98%E7%AB%AF%E8%8A%AF%E7%89%87-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB%E7%A7%B0%E5%8C%97%E4%BA%AC%E8%80%83%E8%99%91%E6%89%A9%E5%A4%A7%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6/a-80287506?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-23T13:15:00.000Z",
       "day": "2026-12-23",
-      "impactScore": 53,
-      "heatScore": 71,
-      "compositeScore": 60,
-      "sourceCount": 2,
+      "impactScore": 63,
+      "heatScore": 50,
+      "compositeScore": 58,
+      "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
-        "全球峰会/选举与政局"
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODlCblROS1RFQXpqR3BGRHVYYmdfck5JNG95Q1VaNWFad2J4UVFwQXpnZk5YT2hUTmVIbW9BOWV1a3NWc0ZEcXM2TGRubU9DNU9UZVY3MDdMb1JJOHVwdUZIaU9MeGo2NkFVTHlwU3JEQ2Q4cUFJdF9zM01FT2JfMUYxQWhNV2IxRExxSWY4M2Y5aWNrNEIzMFpGNEIycVc2amNBcVEyQVRpQQ?oc=5",
-          "publishedAt": "2026-12-22T21:22:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/after-an-eligibility-challenge-georgia-judge-overturns-victory-of-democratic-state-house-candidate",
-          "publishedAt": "2026-12-22T21:35:50.000Z",
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%BA%94%E4%BB%85%E9%99%90%E5%88%B6%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%94%AE%E9%AB%98%E7%AB%AF%E8%8A%AF%E7%89%87-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB%E7%A7%B0%E5%8C%97%E4%BA%AC%E8%80%83%E8%99%91%E6%89%A9%E5%A4%A7%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6/a-80287506?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-23T13:15:00.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
     },
     {
       "id": "gb-d4w4wd",
@@ -348,9 +592,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261222-%E7%BE%8E%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E4%B8%89%E6%B3%95-%E5%8F%B0%E6%B9%BE%E6%94%BF%E5%BA%9C%E5%AD%A6%E7%95%8C%E5%A6%82%E4%BD%95%E8%AF%B4",
       "publishedAt": "2026-12-22T19:38:41.000Z",
       "day": "2026-12-23",
-      "impactScore": 67,
-      "heatScore": 46,
-      "compositeScore": 59,
+      "impactScore": 69,
+      "heatScore": 39,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -361,8 +605,7 @@
         "牵涉 3 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -379,177 +622,88 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-1vuvfw1",
-      "category": "politics",
-      "titleZh": "荷兰副首相：《MATCH法案》可能会扰乱全球供应链",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "周二，中国指责美国破坏国际规则，并威胁将采取“反制措施”。此前，美国国会议员通过了一项法案，旨在收紧对人工智能（AI）关键芯片的出口管制。荷兰副首相罗布·耶滕（Rob Jetten）指出，《MATCH法案》*可能会“扰乱全球价值链，导致不必要的价格上涨”，从而给消费者和相关行业带来经济损失。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261222-%E8%8D%B7%E5%85%B0%E5%89%AF%E9%A6%96%E7%9B%B8-match%E6%B3%95%E6%A1%88-%E5%8F%AF%E8%83%BD%E4%BC%9A%E6%89%B0%E4%B9%B1%E5%85%A8%E7%90%83%E4%BE%9B%E5%BA%94%E9%93%BE",
-      "publishedAt": "2026-12-22T21:15:51.000Z",
-      "day": "2026-12-23",
-      "impactScore": 63,
-      "heatScore": 46,
-      "compositeScore": 56,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "全球峰会/选举与政局",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261222-%E8%8D%B7%E5%85%B0%E5%89%AF%E9%A6%96%E7%9B%B8-match%E6%B3%95%E6%A1%88-%E5%8F%AF%E8%83%BD%E4%BC%9A%E6%89%B0%E4%B9%B1%E5%85%A8%E7%90%83%E4%BE%9B%E5%BA%94%E9%93%BE",
-          "publishedAt": "2026-12-22T21:15:51.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
-      "id": "gb-1hetpzu",
-      "category": "politics",
-      "titleZh": "以色列艾森科特抵达佛罗里达州，与特朗普举行首次会晤",
-      "originalTitle": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-      "primaryLang": "en",
-      "summaryZh": "以色列新任总理加迪·艾森科特将在与特朗普总统的首次面对面会晤中讨论伊朗和加沙问题。",
-      "summaryOriginal": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-      "publishedAt": "2026-12-23T01:20:45.000Z",
-      "day": "2026-12-23",
-      "impactScore": 42,
-      "heatScore": 75,
-      "compositeScore": 55,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-          "publishedAt": "2026-12-22T21:22:48.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-          "publishedAt": "2026-12-22T22:55:17.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-iygju3",
-      "category": "politics",
-      "titleZh": "泽连斯基：乌军用国产弹道导弹首次击中俄军事目标 并感谢美方供应拦截飞弹",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "乌克兰总统泽连斯基（Volodymyr Zelensky ）周二（12月22日）宣布，乌克兰军队使用国产FP-7弹道导弹击中俄罗斯军事目标。他称这是乌克兰自制弹道导弹首次取得“百分之百有效”的打击。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261222-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA-%E4%B9%8C%E5%86%9B%E7%94%A8%E5%9B%BD%E4%BA%A7%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9%E9%A6%96%E6%AC%A1%E5%87%BB%E4%B8%AD%E4%BF%84%E5%86%9B%E4%BA%8B%E7%9B%AE%E6%A0%87-%E5%B9%B6%E6%84%9F%E8%B0%A2%E7%BE%8E%E6%96%B9%E4%BE%9B%E5%BA%94%E6%8B%A6%E6%88%AA%E9%A3%9E%E5%BC%B9",
-      "publishedAt": "2026-12-22T21:01:29.000Z",
-      "day": "2026-12-23",
-      "impactScore": 57,
-      "heatScore": 46,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261222-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA-%E4%B9%8C%E5%86%9B%E7%94%A8%E5%9B%BD%E4%BA%A7%E5%BC%B9%E9%81%93%E5%AF%BC%E5%BC%B9%E9%A6%96%E6%AC%A1%E5%87%BB%E4%B8%AD%E4%BF%84%E5%86%9B%E4%BA%8B%E7%9B%AE%E6%A0%87-%E5%B9%B6%E6%84%9F%E8%B0%A2%E7%BE%8E%E6%96%B9%E4%BE%9B%E5%BA%94%E6%8B%A6%E6%88%AA%E9%A3%9E%E5%BC%B9",
-          "publishedAt": "2026-12-22T21:01:29.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
-      "id": "gb-wwmdnk",
+      "id": "gb-1bl3u6u",
       "category": "finance",
-      "titleZh": "海南自贸港封关运作成效显现 “零关税”带来多重利好",
+      "titleZh": "中国重罚两家日资企业违规出口镓",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "新华社海口12月22日电(记者王存福)2026年3月，满载混合二甲苯的“宁化417”轮顺利清关放行，标志着中国石化海南炼化公司打通了进口二甲苯“零关税”流程。2026年11月下旬，满载5900余吨进口混合二甲苯的“善能号”轮停靠公司成品油码头。按国家规定原本需缴纳2%关税的原料实现免税进厂，全年5.37万吨享惠，减免关税超过650万元。企业成本表上的第一行数字，就这样被改写。",
+      "summaryZh": "中国商务部周三宣布，两家在华日资企业因违反《中华人民共和国出口管制法》相关规定，遭到行政处罚。商务部表示，信越（长汀）科技有限公司和赣州三德稀土产业有限公司“规避中国出口管制措施，未经许可擅自大量出口管制物项金属镓”，因此被责令停止违法行为、没收违法所得，并分别处以约人民币4.45亿元和7355万元罚款，合计超过5亿元人民币。",
       "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753341.shtml",
-      "publishedAt": "2026-12-23T02:48:25.000Z",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261223-%E4%B8%AD%E5%9B%BD%E9%87%8D%E7%BD%9A%E4%B8%A4%E5%AE%B6%E6%97%A5%E8%B5%84%E4%BC%81%E4%B8%9A%E8%BF%9D%E8%A7%84%E5%87%BA%E5%8F%A3%E9%95%93",
+      "publishedAt": "2026-12-23T08:38:19.000Z",
       "day": "2026-12-23",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 59,
+      "heatScore": 46,
+      "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
         "主权财政/关税与贸易",
+        "核心市场与重大并购",
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
-          "name": "中新网财经",
+          "name": "RFI中文",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753341.shtml",
-          "publishedAt": "2026-12-23T02:48:25.000Z",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261223-%E4%B8%AD%E5%9B%BD%E9%87%8D%E7%BD%9A%E4%B8%A4%E5%AE%B6%E6%97%A5%E8%B5%84%E4%BC%81%E4%B8%9A%E8%BF%9D%E8%A7%84%E5%87%BA%E5%8F%A3%E9%95%93",
+          "publishedAt": "2026-12-23T08:38:19.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "中新网财经"
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-1admfx8",
+      "category": "finance",
+      "titleZh": "“非法出口镓”——两家日企在华被罚款5亿元人民币",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中国商务部表示，对两家日本企业作出处罚，原因是两家企业在未经允许的情况下出口关键矿产镓。商务部称，此次处罚针对个别企业，不会影响中日贸易关系。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E9%9D%9E%E6%B3%95%E5%87%BA%E5%8F%A3%E9%95%93-%E4%B8%A4%E5%AE%B6%E6%97%A5%E4%BC%81%E5%9C%A8%E5%8D%8E%E8%A2%AB%E7%BD%9A%E6%AC%BE5%E4%BA%BF%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81/a-80288131?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-23T14:47:00.000Z",
+      "day": "2026-12-23",
+      "impactScore": 54,
+      "heatScore": 50,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E9%9D%9E%E6%B3%95%E5%87%BA%E5%8F%A3%E9%95%93-%E4%B8%A4%E5%AE%B6%E6%97%A5%E4%BC%81%E5%9C%A8%E5%8D%8E%E8%A2%AB%E7%BD%9A%E6%AC%BE5%E4%BA%BF%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81/a-80288131?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-23T14:47:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
     },
     {
       "id": "gb-1h32rp9",
@@ -564,8 +718,8 @@
       "publishedAt": "2026-12-22T17:44:30.000Z",
       "day": "2026-12-23",
       "impactScore": 57,
-      "heatScore": 42,
-      "compositeScore": 51,
+      "heatScore": 39,
+      "compositeScore": 50,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -592,56 +746,97 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-78srjt",
+      "id": "gb-544rgz",
       "category": "finance",
-      "titleZh": "为什么电视机价格跑赢通胀",
-      "originalTitle": "Why TV prices are beating inflation",
-      "primaryLang": "en",
-      "summaryZh": "当大多数商品都在涨价时，电视却变得更物有所值了。这是为什么呢？",
-      "summaryOriginal": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-23T00:01:37.000Z",
+      "titleZh": "韩国计划将央行等174家机构迁离首都",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社首尔12月23日电 (记者 金旭)韩国政府当地时间23日公布第二轮公共机构向地方迁移的计划。韩国中央银行韩国银行、大韩贸易投资振兴公社在内的174家机构将搬离首尔，迁往韩国地方城市。相关迁移工作预计于2027年下半年启动。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-23/10753554.shtml",
+      "publishedAt": "2026-12-23T08:43:46.000Z",
       "day": "2026-12-23",
       "impactScore": 49,
-      "heatScore": 46,
-      "compositeScore": 48,
+      "heatScore": 51,
+      "compositeScore": 50,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "主权财政/关税与贸易"
+        "央行/系统性政策信号"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态"
+        "近 8 小时动态",
+        "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T00:01:37.000Z",
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753554.shtml",
+          "publishedAt": "2026-12-23T08:43:46.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
     },
     {
-      "id": "gb-u2ywv8",
+      "id": "gb-wwmdnk",
       "category": "finance",
-      "titleZh": "前11个月辽宁大连造船出口突破600亿元 跃居全国第二位",
+      "titleZh": "海南自贸港封关运作成效显现 “零关税”带来多重利好",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网大连12月23日电 (记者 杨毅)记者23日从大连海关获悉，今年1月至11月，辽宁大连船舶工业取得历史性突破，新造船舶出口150艘次，货值632.7亿元人民币，同比分别增长138.1%、174.1%，跃居全国第二位。",
+      "summaryZh": "新华社海口12月22日电(记者王存福)2026年3月，满载混合二甲苯的“宁化417”轮顺利清关放行，标志着中国石化海南炼化公司打通了进口二甲苯“零关税”流程。2026年11月下旬，满载5900余吨进口混合二甲苯的“善能号”轮停靠公司成品油码头。按国家规定原本需缴纳2%关税的原料实现免税进厂，全年5.37万吨享惠，减免关税超过650万元。企业成本表上的第一行数字，就这样被改写。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753323.shtml",
-      "publishedAt": "2026-12-23T02:14:05.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753341.shtml",
+      "publishedAt": "2026-12-23T02:48:25.000Z",
+      "day": "2026-12-23",
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753341.shtml",
+          "publishedAt": "2026-12-23T02:48:25.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1go6tt5",
+      "category": "finance",
+      "titleZh": "国家发改委向民企推介46个投资项目 涉水利铁路等行业",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月23日电 (记者 王恩博)记者23日自中国国家发改委获悉，国家发改委民营经济发展局围绕基础设施、制造业、服务业等领域向民营企业公开推介第五批46个投资项目，预计总投资1931亿元人民币，计划引入民间资本268亿元人民币。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753791.shtml",
+      "publishedAt": "2026-12-23T14:00:42.000Z",
       "day": "2026-12-23",
       "impactScore": 44,
       "heatScore": 55,
@@ -663,8 +858,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753323.shtml",
-          "publishedAt": "2026-12-23T02:14:05.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753791.shtml",
+          "publishedAt": "2026-12-23T14:00:42.000Z",
           "isOfficial": false
         }
       ],
@@ -674,247 +869,125 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-19duspu",
+      "id": "gb-78srjt",
       "category": "finance",
-      "titleZh": "新旧动能转换的压力，为何也是中国经济前行的动力",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "新旧动能转换的压力，为何也是中国经济前行的动力(读者点题·共同关注)",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753343.shtml",
-      "publishedAt": "2026-12-23T02:54:08.000Z",
-      "day": "2026-12-23",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753343.shtml",
-          "publishedAt": "2026-12-23T02:54:08.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1qg8pnq",
-      "category": "finance",
-      "titleZh": "商务部：1-11月智能助行外骨骼网上零售额增长281.4%",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网12月23日电 据商务部网站消息，商务部电子商务司负责人介绍2026年1-11月我国电子商务发展情况。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753303.shtml",
-      "publishedAt": "2026-12-23T02:00:46.000Z",
-      "day": "2026-12-23",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753303.shtml",
-          "publishedAt": "2026-12-23T02:00:46.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-o8u2w",
-      "category": "finance",
-      "titleZh": "哪一样盘活了，都比送一笔钱管用——徐州市委驻铜山区乡村振兴工作队帮扶纪实",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "冬至时节，马坡镇玻璃产业园一家玻璃企业生产车间里，机器声很响。徐州市铜山区委常委、副区长、徐州市委驻铜山区乡村振兴工作队队长汤向阳连着问了三个问题：订单怎么样？村里人在厂里干得怎么样？工资发得及时不及时？问的都是“人”的事。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753295.shtml",
-      "publishedAt": "2026-12-23T01:50:16.000Z",
-      "day": "2026-12-23",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753295.shtml",
-          "publishedAt": "2026-12-23T01:50:16.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-eo38wc",
-      "category": "finance",
-      "titleZh": "商务部：前11个月消费品以旧换新带动销售超2.2万亿元",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网12月23日电 据商务部网站消息，商务部消费促进司负责人谈2026年1-11月我国消费市场情况。1-11月，我国消费市场规模稳步扩大，提质升级步伐加快，社会消费商品和服务零售总额同比(下同)增长2.5%。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753291.shtml",
-      "publishedAt": "2026-12-23T01:30:36.000Z",
-      "day": "2026-12-23",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753291.shtml",
-          "publishedAt": "2026-12-23T01:30:36.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-n6mrwl",
-      "category": "finance",
-      "titleZh": "今年以来水上交通运输多项指标稳步增长 2.7亿人次旅客出行出游",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "记者今天从交通运输部海事局了解到，今年以来，海事系统高效保障船舶进出港和旅客出行出游，水上交通运输多项指标稳步增长，同时在客运安全、船舶质量整治和海上通信保障等方面持续发力。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753267.shtml",
-      "publishedAt": "2026-12-23T01:05:00.000Z",
-      "day": "2026-12-23",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753267.shtml",
-          "publishedAt": "2026-12-23T01:05:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-4nyexi",
-      "category": "finance",
-      "titleZh": "国际货币基金组织批准向塞内加尔提供20亿美元贷款，奥运会工作人员正等待发放薪酬",
-      "originalTitle": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+      "titleZh": "为什么电视机价格跑赢通胀",
+      "originalTitle": "Why TV prices are beating inflation",
       "primaryLang": "en",
-      "summaryZh": "尽管国际货币基金组织（IMF）提供了20亿美元的贷款，但塞内加尔仍有800多名奥运会工作人员未领到工资。",
-      "summaryOriginal": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
-      "primarySource": "Al Jazeera",
-      "primaryUrl": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-      "publishedAt": "2026-12-23T00:33:28.000Z",
+      "summaryZh": "当大多数商品都在涨价时，电视却变得更物有所值了。这是为什么呢？",
+      "summaryOriginal": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-23T00:01:37.000Z",
       "day": "2026-12-23",
-      "impactScore": 36,
-      "heatScore": 50,
-      "compositeScore": 42,
+      "impactScore": 50,
+      "heatScore": 42,
+      "compositeScore": 47,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "含明确量化金额或幅度"
+        "主权财政/关税与贸易"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
-          "name": "Al Jazeera",
+          "name": "BBC",
           "lang": "en",
-          "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-          "publishedAt": "2026-12-23T00:33:28.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T00:01:37.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "Al Jazeera"
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1h8uhd6",
+      "category": "finance",
+      "titleZh": "2025年欧盟进口玩具近八成来自中国",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网布鲁塞尔12月23日电 (记者 德永健)在圣诞节到来之际，欧盟23日公布的统计数据显示，2025年欧盟玩具进口总额76亿欧元，近八成进口玩具来自中国。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753783.shtml",
+      "publishedAt": "2026-12-23T14:16:19.000Z",
+      "day": "2026-12-23",
+      "impactScore": 42,
+      "heatScore": 55,
+      "compositeScore": 47,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753783.shtml",
+          "publishedAt": "2026-12-23T14:16:19.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-n5glqf",
+      "category": "finance",
+      "titleZh": "日本大型银行在印度信贷繁荣上押注数十亿美元",
+      "originalTitle": "Japan’s megabanks are betting billions on India’s credit boom",
+      "primaryLang": "en",
+      "summaryZh": "随着西方银行谨慎关注印度市场的扩张，日本银行业巨头正在印度的增长上投入数十亿美元的赌注。",
+      "summaryOriginal": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "publishedAt": "2026-12-23T05:07:39.000Z",
+      "day": "2026-12-23",
+      "impactScore": 48,
+      "heatScore": 42,
+      "compositeScore": 46,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "publishedAt": "2026-12-23T05:07:39.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
     }
   ]
 }
