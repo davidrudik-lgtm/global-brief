@@ -2,9 +2,9 @@
   "date": "2026-12-22",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-22T18:04:57.959Z",
-  "candidateCount": 215,
-  "clusterCount": 190,
+  "updatedAt": "2026-12-23T03:31:03.994Z",
+  "candidateCount": 152,
+  "clusterCount": 133,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -21,8 +21,8 @@
       "publishedAt": "2026-12-22T14:59:50.000Z",
       "day": "2026-12-22",
       "impactScore": 85,
-      "heatScore": 75,
-      "compositeScore": 81,
+      "heatScore": 70,
+      "compositeScore": 79,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -35,8 +35,7 @@
       ],
       "heatReasons": [
         "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -60,113 +59,55 @@
       "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-1er5qn2",
+      "id": "gb-1wsyclo",
       "category": "politics",
-      "titleZh": "特朗普与以色列总理艾森科特首次会面，伊朗和加沙已列入议程",
-      "originalTitle": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+      "titleZh": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "originalTitle": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
       "primaryLang": "en",
-      "summaryZh": "以色列新总理飞往佛罗里达州的访问将为他与唐纳德·特朗普的关系定下基调。",
-      "summaryOriginal": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-      "publishedAt": "2026-12-22T14:08:18.000Z",
+      "summaryZh": "领导人金正恩重申朝鲜核地位不可逆转的立场。",
+      "summaryOriginal": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZElVVEtVdk9GRUZMRDZDbEt3RWhabmRsV0lvTEhoclFEb0djQXRieDFETmFfWjhmazE4SDk4cmR4c2FoRkRVbjRIcXE2LTRMWHBCTWpCVmpTX3hZNV95WXVTZnR6ZHZTVDFvQVdRWXZ5Z1gtSGxkYlRxRlFKY3BsUVBuczdaTWJ2MnprSHlIdjYxbUpjUlptaGpaMVdzQWZQ?oc=5",
+      "publishedAt": "2026-12-22T03:33:00.000Z",
       "day": "2026-12-22",
-      "impactScore": 66,
-      "heatScore": 98,
-      "compositeScore": 79,
-      "sourceCount": 4,
+      "impactScore": 64,
+      "heatScore": 79,
+      "compositeScore": 70,
+      "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "一线权威信源首发",
-        "核心市场与重大并购",
-        "牵涉 2 个主要经济体/热点地区"
+        "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "4 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-          "publishedAt": "2026-12-22T14:08:18.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-22T14:07:48.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
-          "publishedAt": "2026-12-21T18:52:42.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
-          "publishedAt": "2026-12-22T13:00:55.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-hcygzc",
-      "category": "politics",
-      "titleZh": "美国批准向沙特出售弹道导弹预警、卫星通信系统",
-      "originalTitle": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
-      "primaryLang": "en",
-      "summaryZh": "利雅得一直在应对来自也门胡塞武装的猛烈袭击，引发了人们对防空能力的质疑。",
-      "summaryOriginal": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
-      "publishedAt": "2026-12-22T15:06:08.000Z",
-      "day": "2026-12-22",
-      "impactScore": 69,
-      "heatScore": 75,
-      "compositeScore": 71,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
+        "3 家独立信源印证",
         "频道要闻推荐"
       ],
       "sources": [
         {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZElVVEtVdk9GRUZMRDZDbEt3RWhabmRsV0lvTEhoclFEb0djQXRieDFETmFfWjhmazE4SDk4cmR4c2FoRkRVbjRIcXE2LTRMWHBCTWpCVmpTX3hZNV95WXVTZnR6ZHZTVDFvQVdRWXZ5Z1gtSGxkYlRxRlFKY3BsUVBuczdaTWJ2MnprSHlIdjYxbUpjUlptaGpaMVdzQWZQ?oc=5",
+          "publishedAt": "2026-12-22T03:33:00.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "Reuters",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
-          "publishedAt": "2026-12-22T00:44:11.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
+          "publishedAt": "2026-12-22T02:55:09.000Z",
           "isOfficial": false
         },
         {
           "name": "Al Jazeera",
           "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-          "publishedAt": "2026-12-22T15:06:08.000Z",
+          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+          "publishedAt": "2026-12-21T23:43:42.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "fallback",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "Al Jazeera"
@@ -225,20 +166,128 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-1dmhvon",
+      "id": "gb-11cd8o9",
+      "category": "politics",
+      "titleZh": "Trump to meet Israel’s new prime minister Eisenkot in Florida, and other Mideast news",
+      "originalTitle": "Trump to meet Israel’s new prime minister Eisenkot in Florida, and other Mideast news",
+      "primaryLang": "en",
+      "summaryZh": "以色列新总理飞往佛罗里达州的访问将为他与唐纳德·特朗普的关系定下基调。",
+      "summaryOriginal": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUU1TXNGZ0ZndE1kYUE2ZGVIMDYwdzlKOEFLaWE1eHp4eEd5dTVPZFVuaUNCZFdoXzdXV0R5VnBCamN6V09jTk9IR2hqU2s3OTBOeWVoRHpyQ09VS016SWNncmJtaUZMQXJRams3NkRvcDJrTEpidVVXVWlTVlE0S0dVTjR0dHpkVVlfNmxhNXpnQ29jbUczTk1mcTBaaE5GNE83S1l3cw?oc=5",
+      "publishedAt": "2026-12-22T14:08:18.000Z",
+      "day": "2026-12-22",
+      "impactScore": 42,
+      "heatScore": 98,
+      "compositeScore": 64,
+      "sourceCount": 4,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "4 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUU1TXNGZ0ZndE1kYUE2ZGVIMDYwdzlKOEFLaWE1eHp4eEd5dTVPZFVuaUNCZFdoXzdXV0R5VnBCamN6V09jTk9IR2hqU2s3OTBOeWVoRHpyQ09VS016SWNncmJtaUZMQXJRams3NkRvcDJrTEpidVVXVWlTVlE0S0dVTjR0dHpkVVlfNmxhNXpnQ29jbUczTk1mcTBaaE5GNE83S1l3cw?oc=5",
+          "publishedAt": "2026-12-22T08:28:37.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+          "publishedAt": "2026-12-22T14:08:18.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-22T14:07:48.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
+          "publishedAt": "2026-12-22T13:00:55.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-sbgpa7",
+      "category": "politics",
+      "titleZh": "美国批准向沙特出售弹道导弹预警、卫星通信系统",
+      "originalTitle": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+      "primaryLang": "en",
+      "summaryZh": "利雅得一直在应对来自也门胡塞武装的猛烈袭击，引发了人们对防空能力的质疑。",
+      "summaryOriginal": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+      "publishedAt": "2026-12-22T15:06:08.000Z",
+      "day": "2026-12-22",
+      "impactScore": 57,
+      "heatScore": 70,
+      "compositeScore": 62,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+          "publishedAt": "2026-12-22T15:06:08.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3?oc=5",
+          "publishedAt": "2026-12-22T00:44:11.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-15nffqz",
       "category": "politics",
       "titleZh": "伊拉克无人机袭击造成数名伊朗人死亡",
       "originalTitle": "Drone Strike in Iraq Kills Several Iranians",
       "primaryLang": "en",
       "summaryZh": "伊拉克总理谴责对民用车辆的袭击侵犯了该国的主权，但没有说明谁可能对此负责。",
       "summaryOriginal": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T13:27:25.000Z",
       "day": "2026-12-22",
       "impactScore": 49,
-      "heatScore": 87,
-      "compositeScore": 64,
+      "heatScore": 82,
+      "compositeScore": 62,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
@@ -248,22 +297,21 @@
       ],
       "heatReasons": [
         "3 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
-          "publishedAt": "2026-12-22T03:32:58.000Z",
-          "isOfficial": false
-        },
         {
           "name": "BBC",
           "lang": "en",
           "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-22T12:47:13.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+          "publishedAt": "2026-12-22T03:32:58.000Z",
           "isOfficial": false
         },
         {
@@ -278,6 +326,54 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "BBC"
+    },
+    {
+      "id": "gb-o3ueiw",
+      "category": "politics",
+      "titleZh": "Eisenkot to meet Trump in first foreign trip as Israeli PM",
+      "originalTitle": "Eisenkot to meet Trump in first foreign trip as Israeli PM",
+      "primaryLang": "en",
+      "summaryZh": "Also in today’s newsletter, Congress cracks down on AI chip exports to China",
+      "summaryOriginal": "Also in today’s newsletter, Congress cracks down on AI chip exports to China",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26",
+      "publishedAt": "2026-12-22T14:00:02.000Z",
+      "day": "2026-12-22",
+      "impactScore": 48,
+      "heatScore": 80,
+      "compositeScore": 61,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26",
+          "publishedAt": "2026-12-22T14:00:02.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/eisenkot-discusses-gaza-peace-plan-before-u-s-trip-to-meet-with-trump",
+          "publishedAt": "2026-12-21T18:52:42.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-x939y7",
@@ -365,99 +461,6 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-1boxihs",
-      "category": "politics",
-      "titleZh": "金正恩表示，朝鲜采取新措施加强核力量",
-      "originalTitle": "North Korea adopts new measures to bolster nuclear forces, Kim says",
-      "primaryLang": "en",
-      "summaryZh": "领导人金正恩重申朝鲜核地位不可逆转的立场。",
-      "summaryOriginal": "Leader Kim Jong Un reaffirms stance that North's nuclear status is irreversible.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
-      "publishedAt": "2026-12-22T02:55:09.000Z",
-      "day": "2026-12-22",
-      "impactScore": 57,
-      "heatScore": 62,
-      "compositeScore": 59,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE?oc=5",
-          "publishedAt": "2026-12-22T02:55:09.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-          "publishedAt": "2026-12-21T23:43:42.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Al Jazeera"
-    },
-    {
-      "id": "gb-17zfq37",
-      "category": "politics",
-      "titleZh": "明尼苏达州当选州长克洛布彻任命美国民主党众议员凯利·莫里森接替她在参议院的席位",
-      "originalTitle": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
-      "primaryLang": "en",
-      "summaryZh": "莫里森将担任该职位，直到 11 月的特别选举决定谁将完成克洛布查尔剩余三年的任期。",
-      "summaryOriginal": "Morrison would hold the post until a November special election determines who'll finish the remaining three years of Klobuchar's term.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
-      "publishedAt": "2026-12-22T01:05:00.000Z",
-      "day": "2026-12-22",
-      "impactScore": 53,
-      "heatScore": 67,
-      "compositeScore": 59,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "全球峰会/选举与政局"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5",
-          "publishedAt": "2026-12-22T01:05:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/minnesota-gov-elect-klobuchar-names-rep-kelly-morrison-to-replace-her-in-the-senate",
-          "publishedAt": "2026-12-21T19:02:27.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
       "id": "gb-1ubnhjy",
       "category": "politics",
       "titleZh": "欧盟批评美国芯片出口新法 损害成员国自主权",
@@ -469,9 +472,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261222-%E6%AC%A7%E7%9B%9F%E6%89%B9%E8%AF%84%E7%BE%8E%E5%9B%BD%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E6%96%B0%E6%B3%95-%E6%8D%9F%E5%AE%B3%E6%88%90%E5%91%98%E5%9B%BD%E8%87%AA%E4%B8%BB%E6%9D%83",
       "publishedAt": "2026-12-22T09:20:15.000Z",
       "day": "2026-12-22",
-      "impactScore": 63,
+      "impactScore": 65,
       "heatScore": 46,
-      "compositeScore": 56,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -500,45 +503,92 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-cw73v0",
-      "category": "politics",
-      "titleZh": "美众议院：“我们不能对出口管制掉以轻心”",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "美国国会议员将于周一就一项旨在进一步管控芯片出口的法案进行投票。北京方面已承诺将对该法案做出“强有力的”回应，这加剧了中美两国贸易紧张局势再度升级的风险。”众议院外交事务委员会主席布莱恩·马斯特（Brian Mast）表示：“目前，美国处于领先地位，“我们不能对此掉以轻心，也不能让像中国这样的对手获得任何优势。另据最新消息，美国国会周一通过了一系列旨在加强芯片出口管制的法案。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261221-%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E5%AF%B9%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8E%89%E4%BB%A5%E8%BD%BB%E5%BF%83",
-      "publishedAt": "2026-12-21T21:21:45.000Z",
+      "id": "gb-d01qug",
+      "category": "finance",
+      "titleZh": "塞内加尔因未支付奥运工资而获得国际货币基金组织20亿美元的救助",
+      "originalTitle": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+      "primaryLang": "en",
+      "summaryZh": "塞内加尔已获得国际货币基金组织 20 亿美元的救助，以应对数十亿美元引发的债务危机",
+      "summaryOriginal": "Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+      "publishedAt": "2026-12-22T15:22:51.000Z",
       "day": "2026-12-22",
-      "impactScore": 65,
-      "heatScore": 39,
-      "compositeScore": 55,
+      "impactScore": 61,
+      "heatScore": 50,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "全球峰会/选举与政局",
-        "牵涉 2 个主要经济体/热点地区"
+        "央行/系统性政策信号",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪"
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261221-%E7%BE%8E%E4%BC%97%E8%AE%AE%E9%99%A2-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E5%AF%B9%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8E%89%E4%BB%A5%E8%BD%BB%E5%BF%83",
-          "publishedAt": "2026-12-21T21:21:45.000Z",
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+          "publishedAt": "2026-12-22T15:22:51.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "native",
+      "translationStatus": "translated",
       "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-1qebfjk",
+      "category": "politics",
+      "titleZh": "英伟达听证会结束后，众议院通过了加强人工智能出口管制的法案",
+      "originalTitle": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+      "primaryLang": "en",
+      "summaryZh": "众议院周一批准了一项旨在防止外国对手获得美国公司最先进计算机芯片的立法，这是在两党成员担心特朗普政府对英伟达技术进入中国反应迟缓后的优先事项。",
+      "summaryOriginal": "The House on Monday approved legislation designed to prevent foreign adversaries from gaining access to American companies' most advanced computer chips, a priority after members of both parties have raised concerns that the Trump administration was slow to respond to Nvidia's technology making its way into China.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
+      "publishedAt": "2026-12-21T23:05:28.000Z",
+      "day": "2026-12-22",
+      "impactScore": 53,
+      "heatScore": 64,
+      "compositeScore": 57,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd3pydVU1bkN3RUhxZDBBUGRWcHAxc1I2endldUlhZDBxczhwdXRGbkdpMmQwdDhFVDZPa2Q3OWpST2xfcEI0T2llWjk1aDR5aHkwZTdaMUFPY0JiYUYtQWNrRnRyaF91VDRhVEhueXd2OHJqcUxYS0h5MDZidHhQemJtMmpGSFluVzlvN1VMX28xVGd1M2cwM2Nn?oc=5",
+          "publishedAt": "2026-12-21T22:58:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+          "publishedAt": "2026-12-21T23:05:28.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-ql8vwq",
@@ -580,47 +630,6 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-d01qug",
-      "category": "finance",
-      "titleZh": "塞内加尔因未支付奥运工资而获得国际货币基金组织20亿美元的救助",
-      "originalTitle": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-      "primaryLang": "en",
-      "summaryZh": "塞内加尔已获得国际货币基金组织 20 亿美元的救助，以应对数十亿美元引发的债务危机",
-      "summaryOriginal": "Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions",
-      "primarySource": "Al Jazeera",
-      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-      "publishedAt": "2026-12-22T15:22:51.000Z",
-      "day": "2026-12-22",
-      "impactScore": 55,
-      "heatScore": 50,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-          "publishedAt": "2026-12-22T15:22:51.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Al Jazeera"
     },
     {
       "id": "gb-1yi6mys",
@@ -675,9 +684,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261222-%E9%A6%99%E6%B8%AF%E6%96%B0%E8%82%A1%E9%9B%86%E8%B5%84%E8%87%B3%E5%B0%914103%E4%BA%BF%E6%B8%AF%E5%85%83-%E5%BE%AE%E8%B6%BA%E4%B8%80%E4%BD%8D%E8%87%B3%E5%85%A8%E7%90%83%E4%BA%9A%E5%86%9B",
       "publishedAt": "2026-12-22T07:30:07.000Z",
       "day": "2026-12-22",
-      "impactScore": 54,
+      "impactScore": 56,
       "heatScore": 46,
-      "compositeScore": 51,
+      "compositeScore": 52,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -757,8 +766,8 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml",
       "publishedAt": "2026-12-22T15:36:33.000Z",
       "day": "2026-12-22",
-      "impactScore": 44,
-      "heatScore": 55,
+      "impactScore": 46,
+      "heatScore": 50,
       "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
@@ -770,8 +779,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -839,8 +847,8 @@
       "publishedAt": "2026-12-22T14:08:29.000Z",
       "day": "2026-12-22",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -850,8 +858,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -880,8 +887,8 @@
       "publishedAt": "2026-12-22T14:04:03.000Z",
       "day": "2026-12-22",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -891,8 +898,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {

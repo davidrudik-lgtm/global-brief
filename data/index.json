@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-22T18:04:57.959Z",
+  "updatedAt": "2026-12-23T03:31:03.994Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -120,7 +120,7 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 57
+      "count": 56
     },
     {
       "id": "cnbc-top",
@@ -162,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 28
+      "count": 30
     },
     {
       "id": "guardian-business",
@@ -299,7 +299,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "特朗普和以色列总理艾森科特将在首次面对面会谈中讨论伊朗、加沙和叙利亚问题"
+      "leadTitle": "乌克兰宣称首次成功发射FP-7型弹道导弹"
     },
     {
       "date": "2026-12-22",
