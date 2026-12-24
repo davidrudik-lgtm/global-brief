@@ -1,29 +1,29 @@
 {
   "date": "2026-12-24",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2026-12-24T03:35:54.918Z",
-  "candidateCount": 160,
-  "clusterCount": 131,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2026-12-24T17:51:16.882Z",
+  "candidateCount": 213,
+  "clusterCount": 183,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-128366t",
+      "id": "gb-hdrbmu",
       "category": "politics",
-      "titleZh": "US, China to extend trade truce for six months despite chip tensions",
-      "originalTitle": "US, China to extend trade truce for six months despite chip tensions",
+      "titleZh": "中美同意将贸易休战期延长六个月",
+      "originalTitle": "US and China agree 6-month extension to trade truce",
       "primaryLang": "en",
-      "summaryZh": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
-      "summaryOriginal": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-      "publishedAt": "2026-12-24T02:29:16.000Z",
+      "summaryZh": "财政部长斯科特·贝森特表示两国同意将釜山协议到期日期推迟到七月",
+      "summaryOriginal": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
+      "publishedAt": "2026-12-24T06:33:05.000Z",
       "day": "2026-12-24",
-      "impactScore": 82,
-      "heatScore": 98,
-      "compositeScore": 88,
-      "sourceCount": 8,
+      "impactScore": 80,
+      "heatScore": 79,
+      "compositeScore": 80,
+      "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
@@ -33,44 +33,15 @@
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "8 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
+        "3 家独立信源印证",
+        "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "Reuters",
+          "name": "FT",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-          "publishedAt": "2026-12-24T02:29:16.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
-          "publishedAt": "2026-12-23T23:34:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-          "publishedAt": "2026-12-23T22:40:21.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T00:39:29.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-          "publishedAt": "2026-12-23T22:12:49.000Z",
+          "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
+          "publishedAt": "2026-12-24T05:28:15.000Z",
           "isOfficial": false
         },
         {
@@ -81,29 +52,22 @@
           "isOfficial": false
         },
         {
-          "name": "Guardian",
+          "name": "NPR",
           "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-          "publishedAt": "2026-12-23T22:48:12.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-          "publishedAt": "2026-12-24T00:30:20.000Z",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+          "publishedAt": "2026-12-24T06:33:05.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "BBC"
+      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-1hi5dcj",
       "category": "politics",
-      "titleZh": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+      "titleZh": "圣诞节停火前几小时，俄罗斯对乌克兰的导弹袭击造成至少20人死亡",
       "originalTitle": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
       "primaryLang": "en",
       "summaryZh": "乌克兰总统泽连斯基 X 表示，俄罗斯在周二深夜开始的持续攻击中总共发射了 36 枚弹道导弹、40 枚巡航导弹和空射导弹以及 240 多架攻击无人机。",
@@ -112,19 +76,18 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
       "publishedAt": "2026-12-24T03:08:34.000Z",
       "day": "2026-12-24",
-      "impactScore": 66,
+      "impactScore": 61,
       "heatScore": 98,
-      "compositeScore": 79,
+      "compositeScore": 76,
       "sourceCount": 5,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
         "5 家独立信源印证",
-        "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
@@ -136,10 +99,10 @@
           "isOfficial": false
         },
         {
-          "name": "PBS/AP",
+          "name": "Al Jazeera",
           "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
-          "publishedAt": "2026-12-23T16:58:24.000Z",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+          "publishedAt": "2026-12-23T20:42:49.000Z",
           "isOfficial": false
         },
         {
@@ -157,170 +120,122 @@
           "isOfficial": false
         },
         {
-          "name": "Al Jazeera",
+          "name": "PBS/AP",
           "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-          "publishedAt": "2026-12-23T20:42:49.000Z",
+          "url": "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
+          "publishedAt": "2026-12-23T16:58:24.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "BBC"
     },
     {
-      "id": "gb-fyaukq",
+      "id": "gb-128366t",
       "category": "politics",
-      "titleZh": "Russia Attacks Ukraine Ahead of Christmas Truce",
-      "originalTitle": "Russia Attacks Ukraine Ahead of Christmas Truce",
+      "titleZh": "尽管芯片紧张，中美仍将贸易休战期延长六个月",
+      "originalTitle": "US, China to extend trade truce for six months despite chip tensions",
       "primaryLang": "en",
-      "summaryZh": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-      "summaryOriginal": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-      "publishedAt": "2026-12-23T23:50:00.000Z",
+      "summaryZh": "特朗普政府表示，已与北京方面同意延长六个月，这可能会阻止中国对美国新的芯片限制措施进行报复。",
+      "summaryOriginal": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+      "publishedAt": "2026-12-24T02:29:16.000Z",
       "day": "2026-12-24",
-      "impactScore": 61,
-      "heatScore": 83,
-      "compositeScore": 70,
-      "sourceCount": 3,
+      "impactScore": 49,
+      "heatScore": 98,
+      "compositeScore": 69,
+      "sourceCount": 7,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "重大地缘/战争与条约"
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "3 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "7 家独立信源印证",
+        "多频道头条推荐"
       ],
       "sources": [
         {
-          "name": "NYT",
+          "name": "Reuters",
           "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-          "publishedAt": "2026-12-23T18:59:06.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
-          "publishedAt": "2026-12-23T23:50:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-          "publishedAt": "2026-12-23T20:45:07.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Al Jazeera"
-    },
-    {
-      "id": "gb-khrskm",
-      "category": "politics",
-      "titleZh": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
-      "originalTitle": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
-      "primaryLang": "en",
-      "summaryZh": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
-      "summaryOriginal": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-      "publishedAt": "2026-12-24T02:10:17.000Z",
-      "day": "2026-12-24",
-      "impactScore": 39,
-      "heatScore": 98,
-      "compositeScore": 63,
-      "sourceCount": 6,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "6 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-          "publishedAt": "2026-12-23T22:02:22.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-          "publishedAt": "2026-12-23T17:56:32.000Z",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+          "publishedAt": "2026-12-24T02:29:16.000Z",
           "isOfficial": false
         },
         {
           "name": "BBC",
           "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-23T23:54:02.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-          "publishedAt": "2026-12-23T19:28:27.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T00:39:29.000Z",
           "isOfficial": false
         },
         {
           "name": "Al Jazeera",
           "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-          "publishedAt": "2026-12-24T02:10:17.000Z",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+          "publishedAt": "2026-12-24T00:30:20.000Z",
           "isOfficial": false
         },
         {
-          "name": "The Hill",
+          "name": "AP News",
           "lang": "en",
-          "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
-          "publishedAt": "2026-12-23T22:49:15.000Z",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+          "publishedAt": "2026-12-23T23:34:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+          "publishedAt": "2026-12-23T22:48:12.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+          "publishedAt": "2026-12-23T22:40:21.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+          "publishedAt": "2026-12-23T22:12:49.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "BBC"
     },
     {
-      "id": "gb-1frwqm",
+      "id": "gb-45h3ls",
       "category": "finance",
-      "titleZh": "法国2027年举债规模预计将达3400亿欧元",
+      "titleZh": "中国央行25日开展2000亿元MLF操作",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网巴黎12月24日电(龚梦婷)据法国媒体报道，法国官方机构当地时间22日表示，在财政赤字高企和利率飙升的背景下，法国预计将于2027年在市场上举债3400亿欧元。这一金额打破了2026年创下的3100亿欧元年度发债纪录。",
+      "summaryZh": "中新社北京12月24日电 (陶思阅)中国央行24日宣布，为保持银行体系流动性充裕，将于25日以固定数量、利率招标、多重价位中标方式开展2000亿元(人民币，下同)MLF(中期借贷便利)操作，期限为1年期。",
       "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-24/10753898.shtml",
-      "publishedAt": "2026-12-24T02:56:01.000Z",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754364.shtml",
+      "publishedAt": "2026-12-24T13:21:42.000Z",
       "day": "2026-12-24",
-      "impactScore": 67,
+      "impactScore": 63,
       "heatScore": 55,
-      "compositeScore": 62,
+      "compositeScore": 60,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
         "央行/系统性政策信号",
-        "主权财政/关税与贸易",
+        "核心市场与重大并购",
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
@@ -330,17 +245,17 @@
       ],
       "sources": [
         {
-          "name": "中新网国际",
+          "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753898.shtml",
-          "publishedAt": "2026-12-24T02:56:01.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754364.shtml",
+          "publishedAt": "2026-12-24T13:21:42.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "中新网国际"
+      "bodySource": "中新网财经"
     },
     {
       "id": "gb-1jghe8e",
@@ -355,8 +270,8 @@
       "publishedAt": "2026-12-23T17:10:51.000Z",
       "day": "2026-12-24",
       "impactScore": 72,
-      "heatScore": 42,
-      "compositeScore": 60,
+      "heatScore": 39,
+      "compositeScore": 59,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -384,6 +299,214 @@
       "bodySource": "CNBC"
     },
     {
+      "id": "gb-19t90pp",
+      "category": "politics",
+      "titleZh": "SpaceX 表示因无人机使用而限制了乌克兰的 Starlink",
+      "originalTitle": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+      "primaryLang": "en",
+      "summaryZh": "埃隆·马斯克(Elon Musk)的火箭公司承认，在发现该服务被用来部署军用无人机后，该公司对乌克兰使用其卫星互联网设置了限制。",
+      "summaryOriginal": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "publishedAt": "2026-12-24T02:10:17.000Z",
+      "day": "2026-12-24",
+      "impactScore": 39,
+      "heatScore": 88,
+      "compositeScore": 59,
+      "sourceCount": 6,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "6 家独立信源印证"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+          "publishedAt": "2026-12-24T02:10:17.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-23T23:54:02.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
+          "publishedAt": "2026-12-23T22:49:15.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+          "publishedAt": "2026-12-23T22:02:22.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+          "publishedAt": "2026-12-23T19:28:27.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+          "publishedAt": "2026-12-23T17:56:32.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1frwqm",
+      "category": "finance",
+      "titleZh": "法国2027年举债规模预计将达3400亿欧元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网巴黎12月24日电(龚梦婷)据法国媒体报道，法国官方机构当地时间22日表示，在财政赤字高企和利率飙升的背景下，法国预计将于2027年在市场上举债3400亿欧元。这一金额打破了2026年创下的3100亿欧元年度发债纪录。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-24/10753898.shtml",
+      "publishedAt": "2026-12-24T02:56:01.000Z",
+      "day": "2026-12-24",
+      "impactScore": 69,
+      "heatScore": 42,
+      "compositeScore": 58,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753898.shtml",
+          "publishedAt": "2026-12-24T02:56:01.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-190gesl",
+      "category": "politics",
+      "titleZh": "观看：特朗普签署五年农业法案，扩大汽油中乙醇含量并推迟 SNAP 改革",
+      "originalTitle": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
+      "primaryLang": "en",
+      "summaryZh": "唐纳德·特朗普总统周三签署了一项为期五年的农业法案，旨在扩大玉米衍生乙醇在汽油中的使用，并通过推迟食品援助付款的变化来支撑农民和低收入家庭的联邦安全网。",
+      "summaryOriginal": "President Donald Trump signed a five-year farm bill Wednesday that aims to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for farmers and low-income families by delaying changes to food-assistance payments.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago",
+      "publishedAt": "2026-12-24T13:49:53.000Z",
+      "day": "2026-12-24",
+      "impactScore": 47,
+      "heatScore": 70,
+      "compositeScore": 56,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago",
+          "publishedAt": "2026-12-23T19:18:42.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
+          "publishedAt": "2026-12-24T13:49:53.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-16i78h9",
+      "category": "politics",
+      "titleZh": "美国可能采取军事行动的传言让古巴紧张不安",
+      "originalTitle": "Cuba on edge as rumors of potential US military action rattle island",
+      "primaryLang": "en",
+      "summaryZh": "BBC 的艾奥内·威尔斯 (Ione Wells) 解释了有关美国可能对古巴采取军事行动的猜测不断加剧的三个原因。",
+      "summaryOriginal": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+      "publishedAt": "2026-12-24T15:55:15.000Z",
+      "day": "2026-12-24",
+      "impactScore": 40,
+      "heatScore": 80,
+      "compositeScore": 56,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+          "publishedAt": "2026-12-24T14:47:14.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T15:55:15.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
       "id": "gb-1fd7865",
       "category": "politics",
       "titleZh": "德国《经济周刊》：美国国会通过芯片出口管制法案 —— 可能搬起石头砸自己的脚",
@@ -395,8 +518,8 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261223-%E5%BE%B7%E5%9B%BD-%E7%BB%8F%E6%B5%8E%E5%91%A8%E5%88%8A-%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E9%80%9A%E8%BF%87%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E5%8F%AF%E8%83%BD%E6%90%AC%E8%B5%B7%E7%9F%B3%E5%A4%B4%E7%A0%B8%E8%87%AA%E5%B7%B1%E7%9A%84%E8%84%9A",
       "publishedAt": "2026-12-23T18:25:27.000Z",
       "day": "2026-12-24",
-      "impactScore": 63,
-      "heatScore": 42,
+      "impactScore": 65,
+      "heatScore": 39,
       "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
@@ -425,27 +548,27 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-93dwwf",
+      "id": "gb-2u4w5z",
       "category": "politics",
-      "titleZh": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
+      "titleZh": "泽连斯基称乌克兰愿将节日停火延长至1月8日之后",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。",
+      "summaryZh": "中新网12月24日电 据路透社报道，当地时间23日，乌克兰总统泽连斯基接受美国Axios新闻网采访时表示，乌方已告知特朗普政府，愿意将与俄罗斯的节日停火延长至1月8日之后。",
       "summaryOriginal": "",
-      "primarySource": "BBC中文",
-      "primaryUrl": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T00:19:24.000Z",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-24/10754142.shtml",
+      "publishedAt": "2026-12-24T08:14:37.000Z",
       "day": "2026-12-24",
-      "impactScore": 56,
+      "impactScore": 57,
       "heatScore": 51,
-      "compositeScore": 54,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "全球峰会/选举与政局"
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -454,33 +577,115 @@
       ],
       "sources": [
         {
-          "name": "BBC中文",
+          "name": "中新网国际",
           "lang": "zh",
-          "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T00:19:24.000Z",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754142.shtml",
+          "publishedAt": "2026-12-24T08:14:37.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "BBC中文"
+      "bodySource": "中新网国际"
     },
     {
-      "id": "gb-r02f89",
-      "category": "finance",
-      "titleZh": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
-      "originalTitle": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
-      "primaryLang": "en",
-      "summaryZh": "Japan's finance ministry plans to sell $1.04 trillion in government bonds in the fiscal year starting next April.",
-      "summaryOriginal": "Japan's finance ministry plans to sell $1.04 trillion in government bonds in the fiscal year starting next April.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html",
-      "publishedAt": "2026-12-24T02:18:09.000Z",
+      "id": "gb-pmy83k",
+      "category": "politics",
+      "titleZh": "乌克兰提议将三次停火不间断全面覆盖至明年1月初，俄方拒绝，且对美国监督“不知情”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "12月24日，由美国斡旋促成的俄乌首轮节日停火生效，美方同时启动监督机制，监测停火的执行情况。乌克兰方面提出，希望将目前为期48小时的停火，延长至覆盖整个两周节日，并进一步推动实现更长时间的停火。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261224-%E4%B9%8C%E5%85%8B%E5%85%B0%E6%8F%90%E8%AE%AE%E5%B0%86%E4%B8%89%E6%AC%A1%E5%81%9C%E7%81%AB%E5%85%A8%E9%9D%A2%E8%A6%86%E7%9B%96%E8%87%B3%E6%98%8E%E5%B9%B41%E6%9C%88%E5%88%9D%EF%BC%8C%E4%BF%84%E6%96%B9%E6%8B%92%E7%BB%9D%EF%BC%8C%E4%B8%94%E5%AF%B9%E7%BE%8E%E5%9B%BD%E7%9B%91%E7%9D%A3-%E4%B8%8D%E7%9F%A5%E6%83%85",
+      "publishedAt": "2026-12-24T12:15:10.000Z",
       "day": "2026-12-24",
-      "impactScore": 54,
+      "impactScore": 57,
+      "heatScore": 46,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261224-%E4%B9%8C%E5%85%8B%E5%85%B0%E6%8F%90%E8%AE%AE%E5%B0%86%E4%B8%89%E6%AC%A1%E5%81%9C%E7%81%AB%E5%85%A8%E9%9D%A2%E8%A6%86%E7%9B%96%E8%87%B3%E6%98%8E%E5%B9%B41%E6%9C%88%E5%88%9D%EF%BC%8C%E4%BF%84%E6%96%B9%E6%8B%92%E7%BB%9D%EF%BC%8C%E4%B8%94%E5%AF%B9%E7%BE%8E%E5%9B%BD%E7%9B%91%E7%9D%A3-%E4%B8%8D%E7%9F%A5%E6%83%85",
+          "publishedAt": "2026-12-24T12:15:10.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-1k20lad",
+      "category": "politics",
+      "titleZh": "泽连斯基：北京有能力结束这场战争 这也符合中国利益",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "乌克兰总统日前喊话北京，利用对莫斯科的影响力推动结束俄乌战争。泽连斯基还设定了中资企业参与乌克兰战后重建的前提条件：中方必须也为重建工作出钱。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%EF%BC%9A%E5%8C%97%E4%BA%AC%E6%9C%89%E8%83%BD%E5%8A%9B%E7%BB%93%E6%9D%9F%E8%BF%99%E5%9C%BA%E6%88%98%E4%BA%89-%E8%BF%99%E4%B9%9F%E7%AC%A6%E5%90%88%E4%B8%AD%E5%9B%BD%E5%88%A9%E7%9B%8A/a-80291907?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "day": "2026-12-24",
+      "impactScore": 57,
+      "heatScore": 46,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%EF%BC%9A%E5%8C%97%E4%BA%AC%E6%9C%89%E8%83%BD%E5%8A%9B%E7%BB%93%E6%9D%9F%E8%BF%99%E5%9C%BA%E6%88%98%E4%BA%89-%E8%BF%99%E4%B9%9F%E7%AC%A6%E5%90%88%E4%B8%AD%E5%9B%BD%E5%88%A9%E7%9B%8A/a-80291907?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-24T11:00:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-43tp4y",
+      "category": "finance",
+      "titleZh": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网南宁12月24日电(黄葛炎 杨光 李宇鑫)广西壮族自治区自然资源厅24日介绍，“广西北海市陆域石英砂矿资源潜力评价及成果集成”项目成果报告，近日在南宁通过专家评审。这标志着由该厅开展的首次成规模、成系统陆域石英砂勘查(2023—2025年)全面收官。勘查三年间累计投入财政资金约3000万元，部署28处勘查区块，探获玻璃用石英砂矿原矿石资源量12.5亿吨。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
+      "publishedAt": "2026-12-24T14:24:14.000Z",
+      "day": "2026-12-24",
+      "impactScore": 52,
       "heatScore": 55,
-      "compositeScore": 54,
+      "compositeScore": 53,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -496,6 +701,46 @@
       ],
       "sources": [
         {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
+          "publishedAt": "2026-12-24T14:24:14.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-r02f89",
+      "category": "finance",
+      "titleZh": "文件显示，日本下一财年政府债券发行量将稳定在 1 万亿美元",
+      "originalTitle": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
+      "primaryLang": "en",
+      "summaryZh": "日本财务省计划在明年 4 月开始的财年中出售 1.04 万亿美元的政府债券。",
+      "summaryOriginal": "Japan's finance ministry plans to sell $1.04 trillion in government bonds in the fiscal year starting next April.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html",
+      "publishedAt": "2026-12-24T02:18:09.000Z",
+      "day": "2026-12-24",
+      "impactScore": 57,
+      "heatScore": 42,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
           "name": "CNBC",
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html",
@@ -503,33 +748,32 @@
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-q9j89l",
-      "category": "politics",
-      "titleZh": "美收紧芯片出口管制得不偿失",
+      "id": "gb-jvuhy8",
+      "category": "finance",
+      "titleZh": "中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "美东时间12月21日，美国国会审议通过《2026年出口管制现代化法案》。该法案整合了此前提出的多项芯片出口管制提案，涵盖先进芯片出口审批、芯片流向核验、半导体制造设备出口管制等方面，被业界普遍认为是近年来美国针对人工智能(AI)芯片出口管制最全面的一次收紧。",
+      "summaryZh": "中新社北京12月24日电 据中国央行消息，中国央行行长潘功胜与中国证监会主席吴清24日举行会谈。",
       "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
-      "publishedAt": "2026-12-24T01:49:12.000Z",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
+      "publishedAt": "2026-12-24T14:24:14.000Z",
       "day": "2026-12-24",
-      "impactScore": 53,
+      "impactScore": 49,
       "heatScore": 55,
-      "compositeScore": 54,
+      "compositeScore": 51,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "全球峰会/选举与政局"
+        "央行/系统性政策信号"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -538,152 +782,17 @@
       ],
       "sources": [
         {
-          "name": "中新网国际",
+          "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
-          "publishedAt": "2026-12-24T01:49:12.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
+          "publishedAt": "2026-12-24T14:24:14.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-1j144xm",
-      "category": "politics",
-      "titleZh": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-      "originalTitle": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
-      "primaryLang": "en",
-      "summaryZh": "U.S. District Judge Myong Joun granted an administrative stay of the plan through Jan. 8. The ruling comes a day after several refugee organizations filed a lawsuit to block the plan, which was announced Friday.",
-      "summaryOriginal": "U.S. District Judge Myong Joun granted an administrative stay of the plan through Jan. 8. The ruling comes a day after several refugee organizations filed a lawsuit to block the plan, which was announced Friday.",
-      "primarySource": "PBS/AP",
-      "primaryUrl": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
-      "publishedAt": "2026-12-24T01:12:41.000Z",
-      "day": "2026-12-24",
-      "impactScore": 36,
-      "heatScore": 82,
-      "compositeScore": 54,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/federal-judge-halts-trump-administrations-plan-to-deport-thousands-of-somali-refugees",
-          "publishedAt": "2026-12-23T19:46:43.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-          "publishedAt": "2026-12-23T20:55:41.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-          "publishedAt": "2026-12-24T01:12:41.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-1oak90i",
-      "category": "politics",
-      "titleZh": "法总统言辞谴责俄空袭红十字会在基辅的办事处",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "离圣诞节停火还有几个小时的时间，俄罗斯空袭导致位于基辅的红十字国际委员会（ICRC）总部发生火灾，所幸没有造成人员伤亡。红十字国际委员会（ICRC）强烈谴责无人机袭击事件；法国总统马克龙在X网站上表示：“俄罗斯的犬儒主义毫无底线”...",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261223-%E6%B3%95%E6%80%BB%E7%BB%9F%E8%A8%80%E8%BE%9E%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%A9%BA%E8%A2%AD%E7%BA%A2%E5%8D%81%E5%AD%97%E4%BC%9A%E5%9C%A8%E5%9F%BA%E8%BE%85%E7%9A%84%E5%8A%9E%E4%BA%8B%E5%A4%84",
-      "publishedAt": "2026-12-23T21:06:38.000Z",
-      "day": "2026-12-24",
-      "impactScore": 57,
-      "heatScore": 46,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261223-%E6%B3%95%E6%80%BB%E7%BB%9F%E8%A8%80%E8%BE%9E%E8%B0%B4%E8%B4%A3%E4%BF%84%E7%A9%BA%E8%A2%AD%E7%BA%A2%E5%8D%81%E5%AD%97%E4%BC%9A%E5%9C%A8%E5%9F%BA%E8%BE%85%E7%9A%84%E5%8A%9E%E4%BA%8B%E5%A4%84",
-          "publishedAt": "2026-12-23T21:06:38.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
-      "id": "gb-avyhyx",
-      "category": "politics",
-      "titleZh": "特朗普：没有立即对伊采取新军事行动的计划",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "以色列总理加迪·艾森科特周三警告伊朗，如果伊朗使用非常规武器发动袭击，以色列将予以严厉回应。此前，艾森科特与美国总统特朗普举行了首次会晤，特朗普排除了在中东重启战争的可能性。这位以色列前总参谋长表示，他告诉美国总统，如果伊朗使用化学武器或其他任何非常规武器，将付出“极其沉重的代价”。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261223-%E7%89%B9%E6%9C%97%E6%99%AE-%E6%B2%A1%E6%9C%89%E7%AB%8B%E5%8D%B3%E5%AF%B9%E4%BC%8A%E9%87%87%E5%8F%96%E6%96%B0%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E7%9A%84%E8%AE%A1%E5%88%92",
-      "publishedAt": "2026-12-23T20:59:35.000Z",
-      "day": "2026-12-24",
-      "impactScore": 57,
-      "heatScore": 46,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261223-%E7%89%B9%E6%9C%97%E6%99%AE-%E6%B2%A1%E6%9C%89%E7%AB%8B%E5%8D%B3%E5%AF%B9%E4%BC%8A%E9%87%87%E5%8F%96%E6%96%B0%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8%E7%9A%84%E8%AE%A1%E5%88%92",
-          "publishedAt": "2026-12-23T20:59:35.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
+      "bodySource": "中新网财经"
     },
     {
       "id": "gb-j08o17",
@@ -697,9 +806,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10753872.shtml",
       "publishedAt": "2026-12-24T00:17:51.000Z",
       "day": "2026-12-24",
-      "impactScore": 52,
-      "heatScore": 51,
-      "compositeScore": 52,
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -709,9 +818,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -719,6 +826,47 @@
           "lang": "zh",
           "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753872.shtml",
           "publishedAt": "2026-12-24T00:17:51.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-xnpajs",
+      "category": "finance",
+      "titleZh": "中欧班列牵手保税仓储 沈阳国际陆港保税物流中心（B 型）通过验收",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网沈阳12月24日电 (记者 赵桂华)智能卡口、隔离围网、监管仓库、查验场地和海关监控指挥中心一应俱全，联合验收组现场逐项核验。12月24日，受海关总署、财政部、国家税务总局、国家外汇管理局授权，联合验收组对沈阳国际陆港保税物流中心(B型)进行全面评审，中心顺利通过验收。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754393.shtml",
+      "publishedAt": "2026-12-24T14:20:00.000Z",
+      "day": "2026-12-24",
+      "impactScore": 45,
+      "heatScore": 55,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754393.shtml",
+          "publishedAt": "2026-12-24T14:20:00.000Z",
           "isOfficial": false
         }
       ],
@@ -740,8 +888,8 @@
       "publishedAt": "2026-12-23T17:48:13.000Z",
       "day": "2026-12-24",
       "impactScore": 54,
-      "heatScore": 42,
-      "compositeScore": 49,
+      "heatScore": 39,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -767,68 +915,26 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-1rrz4fh",
+      "id": "gb-ogc6at",
       "category": "finance",
-      "titleZh": "商务部：1-11月我国全行业对外直接投资10438.9亿元人民币",
+      "titleZh": "网络攻击倍增 欧洲央行吁民众在家储备现金",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网12月24日电 据商务部网站消息，据商务部、外汇局统计，2026年1-11月，我国全行业对外直接投资10438.9亿元人民币，同比下降7.7%(以美元计为1528.4亿美元，下降3.4%)。",
+      "summaryZh": "随着人工智能技术助长网络犯罪，欧洲中央银行（ECB）12月21日罕见呼吁民众在家中储备适量现金，以备电子支付系统中断时使用。",
       "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10753975.shtml",
-      "publishedAt": "2026-12-24T02:25:55.000Z",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E5%80%8D%E5%A2%9E%E3%80%80%E6%AC%A7%E6%B4%B2%E5%A4%AE%E8%A1%8C%E5%90%81%E6%B0%91%E4%BC%97%E5%9C%A8%E5%AE%B6%E5%82%A8%E5%A4%87%E7%8E%B0%E9%87%91/a-80291575?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-24T10:17:00.000Z",
       "day": "2026-12-24",
-      "impactScore": 44,
-      "heatScore": 55,
+      "impactScore": 49,
+      "heatScore": 46,
       "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "核心市场与重大并购",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753975.shtml",
-          "publishedAt": "2026-12-24T02:25:55.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1bjeyug",
-      "category": "finance",
-      "titleZh": "美中两国将把互惠关税休战期延长至7月10日",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "美国财政部长斯科特·贝森特周三在社交媒体平台X上宣布，美中两国将把互惠关税休战期延长至7月10日。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261223-%E7%BE%8E%E4%B8%AD%E4%B8%A4%E5%9B%BD%E5%B0%86%E6%8A%8A%E4%BA%92%E6%83%A0%E5%85%B3%E7%A8%8E%E4%BC%91%E6%88%98%E6%9C%9F%E5%BB%B6%E9%95%BF%E8%87%B37%E6%9C%8810%E6%97%A5",
-      "publishedAt": "2026-12-23T21:53:35.000Z",
-      "day": "2026-12-24",
-      "impactScore": 45,
-      "heatScore": 46,
-      "compositeScore": 45,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易"
+        "央行/系统性政策信号"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -836,137 +942,17 @@
       ],
       "sources": [
         {
-          "name": "RFI中文",
+          "name": "DW中文",
           "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261223-%E7%BE%8E%E4%B8%AD%E4%B8%A4%E5%9B%BD%E5%B0%86%E6%8A%8A%E4%BA%92%E6%83%A0%E5%85%B3%E7%A8%8E%E4%BC%91%E6%88%98%E6%9C%9F%E5%BB%B6%E9%95%BF%E8%87%B37%E6%9C%8810%E6%97%A5",
-          "publishedAt": "2026-12-23T21:53:35.000Z",
+          "url": "https://www.dw.com/zh/%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E5%80%8D%E5%A2%9E%E3%80%80%E6%AC%A7%E6%B4%B2%E5%A4%AE%E8%A1%8C%E5%90%81%E6%B0%91%E4%BC%97%E5%9C%A8%E5%AE%B6%E5%82%A8%E5%A4%87%E7%8E%B0%E9%87%91/a-80291575?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-24T10:17:00.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
-      "id": "gb-pypiev",
-      "category": "finance",
-      "titleZh": "ASML 计划游说反对针对 ​​Nvidia 的美国 AI 芯片法案",
-      "originalTitle": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-      "primaryLang": "en",
-      "summaryZh": "阿斯麦正在抵制美国立法，该立法可能限制其在中国销售和维修某些芯片制造机的能力。",
-      "summaryOriginal": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-      "publishedAt": "2026-12-23T17:10:38.000Z",
-      "day": "2026-12-24",
-      "impactScore": 45,
-      "heatScore": 42,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "全球峰会/选举与政局"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-          "publishedAt": "2026-12-23T17:10:38.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-as8s9z",
-      "category": "finance",
-      "titleZh": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-      "originalTitle": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-      "primaryLang": "en",
-      "summaryZh": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-      "summaryOriginal": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-      "publishedAt": "2026-12-23T21:37:12.000Z",
-      "day": "2026-12-24",
-      "impactScore": 39,
-      "heatScore": 51,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-          "publishedAt": "2026-12-23T21:37:12.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-4nftyk",
-      "category": "finance",
-      "titleZh": "驱逐移民被称“胜利”，美国经济或先“入不敷出”",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10753965.shtml",
-      "publishedAt": "2026-12-24T02:14:18.000Z",
-      "day": "2026-12-24",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753965.shtml",
-          "publishedAt": "2026-12-24T02:14:18.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
+      "bodySource": "DW中文"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-24T03:35:54.918Z",
+  "updatedAt": "2026-12-24T17:51:16.882Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -120,7 +120,7 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 56
+      "count": 53
     },
     {
       "id": "cnbc-top",
@@ -162,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 28
+      "count": 25
     },
     {
       "id": "guardian-business",
@@ -253,14 +253,14 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 99
+      "count": 100
     },
     {
       "id": "dw-chinese",
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 57
+      "count": 60
     },
     {
       "id": "rfi-chinese",
@@ -293,13 +293,22 @@
   ],
   "days": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "edition": "morning",
       "editionLabel": "晨报",
+      "storyCount": 16,
+      "financeCount": 2,
+      "politicsCount": 14,
+      "leadTitle": "尽管芯片紧张，中美同意将贸易休战期延长六个月"
+    },
+    {
+      "date": "2026-12-24",
+      "edition": "archive",
+      "editionLabel": "归档",
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "US, China to extend trade truce for six months despite chip tensions"
+      "leadTitle": "中美同意将贸易休战期延长六个月"
     },
     {
       "date": "2026-12-23",
@@ -308,16 +317,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target"
-    },
-    {
-      "date": "2026-12-22",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "特朗普称五角大楼拨款法案失败后伊朗获得了“希望证书”"
+      "leadTitle": "美联储青睐的通胀指标显示上个月物价上涨3.8%，高于央行目标"
     }
   ]
 }
