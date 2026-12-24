@@ -2,28 +2,28 @@
   "date": "2026-12-23",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-23T18:00:31.693Z",
-  "candidateCount": 223,
-  "clusterCount": 190,
+  "updatedAt": "2026-12-24T03:35:54.918Z",
+  "candidateCount": 159,
+  "clusterCount": 129,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-jcrwjl",
+      "id": "gb-1bnmuw6",
       "category": "finance",
-      "titleZh": "通胀和增长数据支持美联储加息押注，美元上涨",
-      "originalTitle": "Dollar gains as inflation, growth data back Fed hike bets",
+      "titleZh": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+      "originalTitle": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
       "primaryLang": "en",
       "summaryZh": "11 月份总体通胀强于预期",
       "summaryOriginal": "Headline inflation was stronger than expected in November",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZkYzIwSFRaUlFqMkhMS2VUeER0REpJVlZfSmswaVgzaEo3ZUJTZWZOMGY2bHBGTTdWbm84S1d1NnRVTjl4ODlZOV9uVnQ0WWszR3Jzc3p0Qmt5ZXNPQkg4VENzS0tLVVlCRkI5MFlEQ1czSHhJRG9saFJ2RVBkZmFLRndtWFFXSnlNd0dJaXdTX0dreHQwcExLdXlYV1Bpb1ZpdA?oc=5",
       "publishedAt": "2026-12-23T15:53:20.000Z",
       "day": "2026-12-23",
-      "impactScore": 86,
+      "impactScore": 84,
       "heatScore": 98,
-      "compositeScore": 91,
-      "sourceCount": 4,
+      "compositeScore": 90,
+      "sourceCount": 5,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
@@ -33,16 +33,16 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "4 家独立信源印证",
+        "5 家独立信源印证",
         "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
         {
-          "name": "Reuters",
+          "name": "AP News",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-          "publishedAt": "2026-12-23T15:18:46.000Z",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZkYzIwSFRaUlFqMkhMS2VUeER0REpJVlZfSmswaVgzaEo3ZUJTZWZOMGY2bHBGTTdWbm84S1d1NnRVTjl4ODlZOV9uVnQ0WWszR3Jzc3p0Qmt5ZXNPQkg4VENzS0tLVVlCRkI5MFlEQ1czSHhJRG9saFJ2RVBkZmFLRndtWFFXSnlNd0dJaXdTX0dreHQwcExLdXlYV1Bpb1ZpdA?oc=5",
+          "publishedAt": "2026-12-23T14:52:00.000Z",
           "isOfficial": false
         },
         {
@@ -50,6 +50,13 @@
           "lang": "en",
           "url": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
           "publishedAt": "2026-12-23T15:53:20.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+          "publishedAt": "2026-12-23T15:18:46.000Z",
           "isOfficial": false
         },
         {
@@ -67,7 +74,7 @@
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "fallback",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "PBS/AP"
@@ -84,14 +91,14 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
       "publishedAt": "2026-12-23T15:26:37.000Z",
       "day": "2026-12-23",
-      "impactScore": 71,
+      "impactScore": 68,
       "heatScore": 98,
-      "compositeScore": 82,
+      "compositeScore": 80,
       "sourceCount": 7,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "核心市场与重大并购",
         "牵涉 2 个主要经济体/热点地区",
         "含明确量化金额或幅度"
@@ -138,17 +145,17 @@
           "isOfficial": false
         },
         {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-          "publishedAt": "2026-12-23T03:11:07.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "Guardian",
           "lang": "en",
           "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
           "publishedAt": "2026-12-23T14:22:17.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+          "publishedAt": "2026-12-23T03:11:07.000Z",
           "isOfficial": false
         }
       ],
@@ -156,69 +163,6 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "BBC"
-    },
-    {
-      "id": "gb-sv14iq",
-      "category": "politics",
-      "titleZh": "参议院民主党人呼吁赫格斯就伊朗战争问题在国会作证",
-      "originalTitle": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "primaryLang": "en",
-      "summaryZh": "下届国会参议院军事委员会主席、罗德岛州参议员杰克·里德已要求国防部长皮特·赫格斯在一月份作证。",
-      "summaryOriginal": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-      "primarySource": "The Hill",
-      "primaryUrl": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/",
-      "publishedAt": "2026-12-23T09:40:22.000Z",
-      "day": "2026-12-23",
-      "impactScore": 71,
-      "heatScore": 91,
-      "compositeScore": 79,
-      "sourceCount": 4,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "4 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/",
-          "publishedAt": "2026-12-22T23:26:12.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-          "publishedAt": "2026-12-22T17:55:44.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
-          "publishedAt": "2026-12-22T17:11:27.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "联合早报",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcThhb3RxWG5jYlNacUtFbFNKMGxPbUtVWDdPdTV3YXNyVl9QMEFEaGx2M1JwdU5nOGYyZVYxdHdHNVNnY3EtRndjUk9RQzhNN1ZMVkhJclgtWEhSRXo4ZUd4NTJqd1huUWs0OGVobjR5Mnladkl4dTJkMlc2VFd0QlM1cm92UXpraVZyWnpGNjI3NzBzYm1MbHh2R0ZWYkx3Q0xNRzM4QTN3cE5LdW9uUjNpbEF1UkF5SmR5WDhoTmFuNl80cUpz?oc=5",
-          "publishedAt": "2026-12-23T09:40:22.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
     },
     {
       "id": "gb-1f6kp43",
@@ -232,14 +176,14 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
       "publishedAt": "2026-12-23T15:54:17.000Z",
       "day": "2026-12-23",
-      "impactScore": 66,
+      "impactScore": 61,
       "heatScore": 98,
-      "compositeScore": 79,
+      "compositeScore": 76,
       "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
@@ -272,8 +216,69 @@
         {
           "name": "PBS/AP",
           "lang": "en",
-          "url": "https://www.pbs.org/newshour/show/israeli-prime-minister-visit",
-          "publishedAt": "2026-12-22T23:55:02.000Z",
+          "url": "https://www.pbs.org/newshour/world/trump-and-israels-eisenkot-will-meet-to-discuss-iran-gaza-and-syria-in-first-face-to-face-talks",
+          "publishedAt": "2026-12-22T16:24:44.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-rpmjta",
+      "category": "politics",
+      "titleZh": "参议院民主党人呼吁赫格斯就伊朗战争问题在国会作证",
+      "originalTitle": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "primaryLang": "en",
+      "summaryZh": "下届国会参议院军事委员会主席、罗德岛州参议员杰克·里德已要求国防部长皮特·赫格斯在一月份作证。",
+      "summaryOriginal": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+      "primarySource": "联合早报",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcThhb3RxWG5jYlNacUtFbFNKMGxPbUtVWDdPdTV3YXNyVl9QMEFEaGx2M1JwdU5nOGYyZVYxdHdHNVNnY3EtRndjUk9RQzhNN1ZMVkhJclgtWEhSRXo4ZUd4NTJqd1huUWs0OGVobjR5Mnladkl4dTJkMlc2VFd0QlM1cm92UXpraVZyWnpGNjI3NzBzYm1MbHh2R0ZWYkx3Q0xNRzM4QTN3cE5LdW9uUjNpbEF1UkF5SmR5WDhoTmFuNl80cUpz?oc=5",
+      "publishedAt": "2026-12-23T09:40:22.000Z",
+      "day": "2026-12-23",
+      "impactScore": 61,
+      "heatScore": 86,
+      "compositeScore": 71,
+      "sourceCount": 4,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "4 家独立信源印证",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "联合早报",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcThhb3RxWG5jYlNacUtFbFNKMGxPbUtVWDdPdTV3YXNyVl9QMEFEaGx2M1JwdU5nOGYyZVYxdHdHNVNnY3EtRndjUk9RQzhNN1ZMVkhJclgtWEhSRXo4ZUd4NTJqd1huUWs0OGVobjR5Mnladkl4dTJkMlc2VFd0QlM1cm92UXpraVZyWnpGNjI3NzBzYm1MbHh2R0ZWYkx3Q0xNRzM4QTN3cE5LdW9uUjNpbEF1UkF5SmR5WDhoTmFuNl80cUpz?oc=5",
+          "publishedAt": "2026-12-23T09:40:22.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/",
+          "publishedAt": "2026-12-22T23:26:12.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+          "publishedAt": "2026-12-22T17:55:44.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+          "publishedAt": "2026-12-22T17:11:27.000Z",
           "isOfficial": false
         }
       ],
@@ -337,25 +342,25 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-1hi5dck",
+      "id": "gb-wrxvn7",
       "category": "politics",
       "titleZh": "圣诞节停火前几小时，俄罗斯对乌克兰的导弹袭击造成至少 19 人死亡",
       "originalTitle": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
       "primaryLang": "en",
       "summaryZh": "扎波罗热的一名母亲和她的两个女儿遇难，基辅的持续袭击导致数千人断电。",
       "summaryOriginal": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-23T13:37:26.000Z",
       "day": "2026-12-23",
-      "impactScore": 62,
+      "impactScore": 57,
       "heatScore": 80,
-      "compositeScore": 69,
+      "compositeScore": 66,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
@@ -365,17 +370,17 @@
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-          "publishedAt": "2026-12-23T13:17:47.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "BBC",
           "lang": "en",
           "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-23T13:37:26.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+          "publishedAt": "2026-12-23T13:17:47.000Z",
           "isOfficial": false
         }
       ],
@@ -383,54 +388,6 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "BBC"
-    },
-    {
-      "id": "gb-hlnnv",
-      "category": "politics",
-      "titleZh": "如果美国继续实施国会通过的人工智能出口管制，中国警告将采取反制措施",
-      "originalTitle": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-      "primaryLang": "en",
-      "summaryZh": "在美国国会周一通过一项加强对中国限制的法案后，中国警告称，可能会采取反制措施，保护本国企业免受美国对人工智能“疯狂”限制的影响。",
-      "summaryOriginal": "China warned of possible countermeasures to protect its companies against \"frantic\" U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that would ramp up restrictions against China.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
-      "publishedAt": "2026-12-23T14:00:15.000Z",
-      "day": "2026-12-23",
-      "impactScore": 48,
-      "heatScore": 80,
-      "compositeScore": 61,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
-          "publishedAt": "2026-12-22T22:56:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
-          "publishedAt": "2026-12-23T14:00:15.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-1rbq3nc",
@@ -493,6 +450,48 @@
       "bodySource": "BBC"
     },
     {
+      "id": "gb-a02u5u",
+      "category": "politics",
+      "titleZh": "特朗普称应仅限制对华出售高端芯片 消息人士称北京考虑扩大稀土出口管制",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "《华尔街日报》报道称，美国总统特朗普认为限制芯片对华出口的法案可能引发贸易战，他提出仅限制高端芯片出口。路透社引述消息人士称，中国正在考虑对稀土元素实施更广泛的新贸易限制，甚至可能全面禁止出口。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%BA%94%E4%BB%85%E9%99%90%E5%88%B6%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%94%AE%E9%AB%98%E7%AB%AF%E8%8A%AF%E7%89%87-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB%E7%A7%B0%E5%8C%97%E4%BA%AC%E8%80%83%E8%99%91%E6%89%A9%E5%A4%A7%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6/a-80287506?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-23T13:15:00.000Z",
+      "day": "2026-12-23",
+      "impactScore": 65,
+      "heatScore": 50,
+      "compositeScore": 59,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%BA%94%E4%BB%85%E9%99%90%E5%88%B6%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%94%AE%E9%AB%98%E7%AB%AF%E8%8A%AF%E7%89%87-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB%E7%A7%B0%E5%8C%97%E4%BA%AC%E8%80%83%E8%99%91%E6%89%A9%E5%A4%A7%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6/a-80287506?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-23T13:15:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
       "id": "gb-1903ig6",
       "category": "politics",
       "titleZh": "在第一次圣诞节停火之前，俄罗斯和乌克兰加紧对桥梁的袭击",
@@ -539,46 +538,52 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-a02u5u",
+      "id": "gb-1kc9h38",
       "category": "politics",
-      "titleZh": "特朗普称应仅限制对华出售高端芯片 消息人士称北京考虑扩大稀土出口管制",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "《华尔街日报》报道称，美国总统特朗普认为限制芯片对华出口的法案可能引发贸易战，他提出仅限制高端芯片出口。路透社引述消息人士称，中国正在考虑对稀土元素实施更广泛的新贸易限制，甚至可能全面禁止出口。",
-      "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%BA%94%E4%BB%85%E9%99%90%E5%88%B6%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%94%AE%E9%AB%98%E7%AB%AF%E8%8A%AF%E7%89%87-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB%E7%A7%B0%E5%8C%97%E4%BA%AC%E8%80%83%E8%99%91%E6%89%A9%E5%A4%A7%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6/a-80287506?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-23T13:15:00.000Z",
+      "titleZh": "如果美国继续实施国会通过的人工智能出口管制，中国警告将采取反制措施",
+      "originalTitle": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+      "primaryLang": "en",
+      "summaryZh": "在美国国会周一通过一项加强对中国限制的法案后，中国警告称，可能会采取反制措施，保护本国企业免受美国对人工智能“疯狂”限制的影响。",
+      "summaryOriginal": "China warned of possible countermeasures to protect its companies against \"frantic\" U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that would ramp up restrictions against China.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
+      "publishedAt": "2026-12-23T14:00:15.000Z",
       "day": "2026-12-23",
-      "impactScore": 63,
-      "heatScore": 50,
-      "compositeScore": 58,
-      "sourceCount": 1,
+      "impactScore": 45,
+      "heatScore": 80,
+      "compositeScore": 59,
+      "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "全球峰会/选举与政局",
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
       ],
       "sources": [
         {
-          "name": "DW中文",
-          "lang": "zh",
-          "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%BA%94%E4%BB%85%E9%99%90%E5%88%B6%E5%AF%B9%E5%8D%8E%E5%87%BA%E5%94%AE%E9%AB%98%E7%AB%AF%E8%8A%AF%E7%89%87-%E6%B6%88%E6%81%AF%E4%BA%BA%E5%A3%AB%E7%A7%B0%E5%8C%97%E4%BA%AC%E8%80%83%E8%99%91%E6%89%A9%E5%A4%A7%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6/a-80287506?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-23T13:15:00.000Z",
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
+          "publishedAt": "2026-12-23T14:00:15.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+          "publishedAt": "2026-12-22T22:56:00.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "native",
+      "translationStatus": "translated",
       "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "DW中文"
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-d4w4wd",
@@ -633,9 +638,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261223-%E4%B8%AD%E5%9B%BD%E9%87%8D%E7%BD%9A%E4%B8%A4%E5%AE%B6%E6%97%A5%E8%B5%84%E4%BC%81%E4%B8%9A%E8%BF%9D%E8%A7%84%E5%87%BA%E5%8F%A3%E9%95%93",
       "publishedAt": "2026-12-23T08:38:19.000Z",
       "day": "2026-12-23",
-      "impactScore": 59,
+      "impactScore": 61,
       "heatScore": 46,
-      "compositeScore": 54,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -675,9 +680,9 @@
       "primaryUrl": "https://www.dw.com/zh/%E9%9D%9E%E6%B3%95%E5%87%BA%E5%8F%A3%E9%95%93-%E4%B8%A4%E5%AE%B6%E6%97%A5%E4%BC%81%E5%9C%A8%E5%8D%8E%E8%A2%AB%E7%BD%9A%E6%AC%BE5%E4%BA%BF%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81/a-80288131?maca=chi-rss-chi-all-1127-xml-mrss",
       "publishedAt": "2026-12-23T14:47:00.000Z",
       "day": "2026-12-23",
-      "impactScore": 54,
+      "impactScore": 56,
       "heatScore": 50,
-      "compositeScore": 52,
+      "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -746,47 +751,6 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-544rgz",
-      "category": "finance",
-      "titleZh": "韩国计划将央行等174家机构迁离首都",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社首尔12月23日电 (记者 金旭)韩国政府当地时间23日公布第二轮公共机构向地方迁移的计划。韩国中央银行韩国银行、大韩贸易投资振兴公社在内的174家机构将搬离首尔，迁往韩国地方城市。相关迁移工作预计于2027年下半年启动。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-23/10753554.shtml",
-      "publishedAt": "2026-12-23T08:43:46.000Z",
-      "day": "2026-12-23",
-      "impactScore": 49,
-      "heatScore": 51,
-      "compositeScore": 50,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753554.shtml",
-          "publishedAt": "2026-12-23T08:43:46.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
       "id": "gb-wwmdnk",
       "category": "finance",
       "titleZh": "海南自贸港封关运作成效显现 “零关税”带来多重利好",
@@ -827,6 +791,86 @@
       "bodySource": "中新网财经"
     },
     {
+      "id": "gb-544rgz",
+      "category": "finance",
+      "titleZh": "韩国计划将央行等174家机构迁离首都",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社首尔12月23日电 (记者 金旭)韩国政府当地时间23日公布第二轮公共机构向地方迁移的计划。韩国中央银行韩国银行、大韩贸易投资振兴公社在内的174家机构将搬离首尔，迁往韩国地方城市。相关迁移工作预计于2027年下半年启动。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-23/10753554.shtml",
+      "publishedAt": "2026-12-23T08:43:46.000Z",
+      "day": "2026-12-23",
+      "impactScore": 51,
+      "heatScore": 46,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753554.shtml",
+          "publishedAt": "2026-12-23T08:43:46.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-n5glqf",
+      "category": "finance",
+      "titleZh": "日本大型银行在印度信贷繁荣上押注数十亿美元",
+      "originalTitle": "Japan’s megabanks are betting billions on India’s credit boom",
+      "primaryLang": "en",
+      "summaryZh": "随着西方银行谨慎关注印度市场的扩张，日本银行业巨头正在印度的增长上投入数十亿美元的赌注。",
+      "summaryOriginal": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "publishedAt": "2026-12-23T05:07:39.000Z",
+      "day": "2026-12-23",
+      "impactScore": 52,
+      "heatScore": 42,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "publishedAt": "2026-12-23T05:07:39.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
       "id": "gb-1go6tt5",
       "category": "finance",
       "titleZh": "国家发改委向民企推介46个投资项目 涉水利铁路等行业",
@@ -838,8 +882,8 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753791.shtml",
       "publishedAt": "2026-12-23T14:00:42.000Z",
       "day": "2026-12-23",
-      "impactScore": 44,
-      "heatScore": 55,
+      "impactScore": 46,
+      "heatScore": 50,
       "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
@@ -851,8 +895,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -919,9 +962,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-23/10753783.shtml",
       "publishedAt": "2026-12-23T14:16:19.000Z",
       "day": "2026-12-23",
-      "impactScore": 42,
-      "heatScore": 55,
-      "compositeScore": 47,
+      "impactScore": 44,
+      "heatScore": 50,
+      "compositeScore": 46,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -932,8 +975,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -948,46 +990,6 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-n5glqf",
-      "category": "finance",
-      "titleZh": "日本大型银行在印度信贷繁荣上押注数十亿美元",
-      "originalTitle": "Japan’s megabanks are betting billions on India’s credit boom",
-      "primaryLang": "en",
-      "summaryZh": "随着西方银行谨慎关注印度市场的扩张，日本银行业巨头正在印度的增长上投入数十亿美元的赌注。",
-      "summaryOriginal": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "publishedAt": "2026-12-23T05:07:39.000Z",
-      "day": "2026-12-23",
-      "impactScore": 48,
-      "heatScore": 42,
-      "compositeScore": 46,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-          "publishedAt": "2026-12-23T05:07:39.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
     }
   ]
 }

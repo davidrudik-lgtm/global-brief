@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-23T18:00:31.693Z",
+  "updatedAt": "2026-12-24T03:35:54.918Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -120,7 +120,7 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 55
+      "count": 56
     },
     {
       "id": "cnbc-top",
@@ -162,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 27
+      "count": 28
     },
     {
       "id": "guardian-business",
@@ -299,7 +299,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "中国考虑禁止关键矿产出口，威胁美国新一轮贸易战，稀土库存飙升"
+      "leadTitle": "US, China to extend trade truce for six months despite chip tensions"
     },
     {
       "date": "2026-12-23",
@@ -308,7 +308,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "通胀和增长数据支持美联储加息押注，美元上涨"
+      "leadTitle": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target"
     },
     {
       "date": "2026-12-22",
