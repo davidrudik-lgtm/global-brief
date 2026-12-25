@@ -2,9 +2,9 @@
   "date": "2026-12-24",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-24T17:51:16.882Z",
-  "candidateCount": 213,
-  "clusterCount": 183,
+  "updatedAt": "2026-12-25T03:18:08.584Z",
+  "candidateCount": 151,
+  "clusterCount": 126,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -20,21 +20,20 @@
       "primaryUrl": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
       "publishedAt": "2026-12-24T06:33:05.000Z",
       "day": "2026-12-24",
-      "impactScore": 80,
-      "heatScore": 79,
-      "compositeScore": 80,
+      "impactScore": 77,
+      "heatScore": 74,
+      "compositeScore": 76,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "主权财政/关税与贸易",
         "全球峰会/选举与政局",
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "3 家独立信源印证",
-        "频道要闻推荐"
+        "3 家独立信源印证"
       ],
       "sources": [
         {
@@ -215,49 +214,6 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-45h3ls",
-      "category": "finance",
-      "titleZh": "中国央行25日开展2000亿元MLF操作",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社北京12月24日电 (陶思阅)中国央行24日宣布，为保持银行体系流动性充裕，将于25日以固定数量、利率招标、多重价位中标方式开展2000亿元(人民币，下同)MLF(中期借贷便利)操作，期限为1年期。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754364.shtml",
-      "publishedAt": "2026-12-24T13:21:42.000Z",
-      "day": "2026-12-24",
-      "impactScore": 63,
-      "heatScore": 55,
-      "compositeScore": 60,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "核心市场与重大并购",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754364.shtml",
-          "publishedAt": "2026-12-24T13:21:42.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
       "id": "gb-1jghe8e",
       "category": "finance",
       "titleZh": "通胀持续高企，10年期国债收益率升至5.03%以上",
@@ -297,6 +253,48 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-45h3ls",
+      "category": "finance",
+      "titleZh": "中国央行25日开展2000亿元MLF操作",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月24日电 (陶思阅)中国央行24日宣布，为保持银行体系流动性充裕，将于25日以固定数量、利率招标、多重价位中标方式开展2000亿元(人民币，下同)MLF(中期借贷便利)操作，期限为1年期。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754364.shtml",
+      "publishedAt": "2026-12-24T13:21:42.000Z",
+      "day": "2026-12-24",
+      "impactScore": 65,
+      "heatScore": 50,
+      "compositeScore": 59,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754364.shtml",
+          "publishedAt": "2026-12-24T13:21:42.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
       "id": "gb-19t90pp",
@@ -413,100 +411,6 @@
       "bodySource": "中新网国际"
     },
     {
-      "id": "gb-190gesl",
-      "category": "politics",
-      "titleZh": "观看：特朗普签署五年农业法案，扩大汽油中乙醇含量并推迟 SNAP 改革",
-      "originalTitle": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
-      "primaryLang": "en",
-      "summaryZh": "唐纳德·特朗普总统周三签署了一项为期五年的农业法案，旨在扩大玉米衍生乙醇在汽油中的使用，并通过推迟食品援助付款的变化来支撑农民和低收入家庭的联邦安全网。",
-      "summaryOriginal": "President Donald Trump signed a five-year farm bill Wednesday that aims to expand the use of corn-derived ethanol in gasoline and shore up the federal safety net for farmers and low-income families by delaying changes to food-assistance payments.",
-      "primarySource": "PBS/AP",
-      "primaryUrl": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago",
-      "publishedAt": "2026-12-24T13:49:53.000Z",
-      "day": "2026-12-24",
-      "impactScore": 47,
-      "heatScore": 70,
-      "compositeScore": 56,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "全球峰会/选举与政局"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago",
-          "publishedAt": "2026-12-23T19:18:42.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
-          "publishedAt": "2026-12-24T13:49:53.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-16i78h9",
-      "category": "politics",
-      "titleZh": "美国可能采取军事行动的传言让古巴紧张不安",
-      "originalTitle": "Cuba on edge as rumors of potential US military action rattle island",
-      "primaryLang": "en",
-      "summaryZh": "BBC 的艾奥内·威尔斯 (Ione Wells) 解释了有关美国可能对古巴采取军事行动的猜测不断加剧的三个原因。",
-      "summaryOriginal": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
-      "publishedAt": "2026-12-24T15:55:15.000Z",
-      "day": "2026-12-24",
-      "impactScore": 40,
-      "heatScore": 80,
-      "compositeScore": 56,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
-          "publishedAt": "2026-12-24T14:47:14.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T15:55:15.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
       "id": "gb-1fd7865",
       "category": "politics",
       "titleZh": "德国《经济周刊》：美国国会通过芯片出口管制法案 —— 可能搬起石头砸自己的脚",
@@ -548,48 +452,6 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-2u4w5z",
-      "category": "politics",
-      "titleZh": "泽连斯基称乌克兰愿将节日停火延长至1月8日之后",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网12月24日电 据路透社报道，当地时间23日，乌克兰总统泽连斯基接受美国Axios新闻网采访时表示，乌方已告知特朗普政府，愿意将与俄罗斯的节日停火延长至1月8日之后。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-24/10754142.shtml",
-      "publishedAt": "2026-12-24T08:14:37.000Z",
-      "day": "2026-12-24",
-      "impactScore": 57,
-      "heatScore": 51,
-      "compositeScore": 55,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754142.shtml",
-          "publishedAt": "2026-12-24T08:14:37.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
       "id": "gb-pmy83k",
       "category": "politics",
       "titleZh": "乌克兰提议将三次停火不间断全面覆盖至明年1月初，俄方拒绝，且对美国监督“不知情”",
@@ -601,9 +463,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261224-%E4%B9%8C%E5%85%8B%E5%85%B0%E6%8F%90%E8%AE%AE%E5%B0%86%E4%B8%89%E6%AC%A1%E5%81%9C%E7%81%AB%E5%85%A8%E9%9D%A2%E8%A6%86%E7%9B%96%E8%87%B3%E6%98%8E%E5%B9%B41%E6%9C%88%E5%88%9D%EF%BC%8C%E4%BF%84%E6%96%B9%E6%8B%92%E7%BB%9D%EF%BC%8C%E4%B8%94%E5%AF%B9%E7%BE%8E%E5%9B%BD%E7%9B%91%E7%9D%A3-%E4%B8%8D%E7%9F%A5%E6%83%85",
       "publishedAt": "2026-12-24T12:15:10.000Z",
       "day": "2026-12-24",
-      "impactScore": 57,
+      "impactScore": 59,
       "heatScore": 46,
-      "compositeScore": 53,
+      "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -642,9 +504,9 @@
       "primaryUrl": "https://www.dw.com/zh/%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%EF%BC%9A%E5%8C%97%E4%BA%AC%E6%9C%89%E8%83%BD%E5%8A%9B%E7%BB%93%E6%9D%9F%E8%BF%99%E5%9C%BA%E6%88%98%E4%BA%89-%E8%BF%99%E4%B9%9F%E7%AC%A6%E5%90%88%E4%B8%AD%E5%9B%BD%E5%88%A9%E7%9B%8A/a-80291907?maca=chi-rss-chi-all-1127-xml-mrss",
       "publishedAt": "2026-12-24T11:00:00.000Z",
       "day": "2026-12-24",
-      "impactScore": 57,
+      "impactScore": 59,
       "heatScore": 46,
-      "compositeScore": 53,
+      "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -672,6 +534,135 @@
       "bodySource": "DW中文"
     },
     {
+      "id": "gb-2u4w5z",
+      "category": "politics",
+      "titleZh": "泽连斯基称乌克兰愿将节日停火延长至1月8日之后",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网12月24日电 据路透社报道，当地时间23日，乌克兰总统泽连斯基接受美国Axios新闻网采访时表示，乌方已告知特朗普政府，愿意将与俄罗斯的节日停火延长至1月8日之后。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-24/10754142.shtml",
+      "publishedAt": "2026-12-24T08:14:37.000Z",
+      "day": "2026-12-24",
+      "impactScore": 59,
+      "heatScore": 46,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754142.shtml",
+          "publishedAt": "2026-12-24T08:14:37.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-1x5c1yv",
+      "category": "politics",
+      "titleZh": "美国可能采取军事行动的传言让古巴紧张不安",
+      "originalTitle": "Cuba on edge as rumors of potential US military action rattle island",
+      "primaryLang": "en",
+      "summaryZh": "BBC 的艾奥内·威尔斯 (Ione Wells) 解释了有关美国可能对古巴采取军事行动的猜测不断加剧的三个原因。",
+      "summaryOriginal": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T15:55:15.000Z",
+      "day": "2026-12-24",
+      "impactScore": 36,
+      "heatScore": 80,
+      "compositeScore": 54,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T15:55:15.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+          "publishedAt": "2026-12-24T14:47:14.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1w3wvp3",
+      "category": "politics",
+      "titleZh": "津巴布韦著名反制裁活动人士在南非被枪杀",
+      "originalTitle": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "primaryLang": "en",
+      "summaryZh": "这位 40 岁的人发起了反对制裁的活动，尽管他最近对津巴布韦总统的批评更为严厉。",
+      "summaryOriginal": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T12:35:23.000Z",
+      "day": "2026-12-24",
+      "impactScore": 51,
+      "heatScore": 55,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T12:35:23.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
       "id": "gb-43tp4y",
       "category": "finance",
       "titleZh": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
@@ -683,9 +674,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
       "publishedAt": "2026-12-24T14:24:14.000Z",
       "day": "2026-12-24",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 54,
+      "heatScore": 50,
+      "compositeScore": 52,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -696,8 +687,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -765,8 +755,8 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
       "publishedAt": "2026-12-24T14:24:14.000Z",
       "day": "2026-12-24",
-      "impactScore": 49,
-      "heatScore": 55,
+      "impactScore": 51,
+      "heatScore": 50,
       "compositeScore": 51,
       "sourceCount": 1,
       "crossLang": false,
@@ -777,8 +767,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -835,45 +824,44 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-xnpajs",
+      "id": "gb-ogc6at",
       "category": "finance",
-      "titleZh": "中欧班列牵手保税仓储 沈阳国际陆港保税物流中心（B 型）通过验收",
+      "titleZh": "网络攻击倍增 欧洲央行吁民众在家储备现金",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网沈阳12月24日电 (记者 赵桂华)智能卡口、隔离围网、监管仓库、查验场地和海关监控指挥中心一应俱全，联合验收组现场逐项核验。12月24日，受海关总署、财政部、国家税务总局、国家外汇管理局授权，联合验收组对沈阳国际陆港保税物流中心(B型)进行全面评审，中心顺利通过验收。",
+      "summaryZh": "随着人工智能技术助长网络犯罪，欧洲中央银行（ECB）12月21日罕见呼吁民众在家中储备适量现金，以备电子支付系统中断时使用。",
       "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10754393.shtml",
-      "publishedAt": "2026-12-24T14:20:00.000Z",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E5%80%8D%E5%A2%9E%E3%80%80%E6%AC%A7%E6%B4%B2%E5%A4%AE%E8%A1%8C%E5%90%81%E6%B0%91%E4%BC%97%E5%9C%A8%E5%AE%B6%E5%82%A8%E5%A4%87%E7%8E%B0%E9%87%91/a-80291575?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-24T10:17:00.000Z",
       "day": "2026-12-24",
-      "impactScore": 45,
-      "heatScore": 55,
+      "impactScore": 51,
+      "heatScore": 46,
       "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "主权财政/关税与贸易"
+        "央行/系统性政策信号"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
-          "name": "中新网财经",
+          "name": "DW中文",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754393.shtml",
-          "publishedAt": "2026-12-24T14:20:00.000Z",
+          "url": "https://www.dw.com/zh/%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E5%80%8D%E5%A2%9E%E3%80%80%E6%AC%A7%E6%B4%B2%E5%A4%AE%E8%A1%8C%E5%90%81%E6%B0%91%E4%BC%97%E5%9C%A8%E5%AE%B6%E5%82%A8%E5%A4%87%E7%8E%B0%E9%87%91/a-80291575?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-24T10:17:00.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "中新网财经"
+      "bodySource": "DW中文"
     },
     {
       "id": "gb-1wgmod3",
@@ -915,16 +903,16 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-ogc6at",
+      "id": "gb-17wd9ui",
       "category": "finance",
-      "titleZh": "网络攻击倍增 欧洲央行吁民众在家储备现金",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "随着人工智能技术助长网络犯罪，欧洲中央银行（ECB）12月21日罕见呼吁民众在家中储备适量现金，以备电子支付系统中断时使用。",
-      "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E5%80%8D%E5%A2%9E%E3%80%80%E6%AC%A7%E6%B4%B2%E5%A4%AE%E8%A1%8C%E5%90%81%E6%B0%91%E4%BC%97%E5%9C%A8%E5%AE%B6%E5%82%A8%E5%A4%87%E7%8E%B0%E9%87%91/a-80291575?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-24T10:17:00.000Z",
+      "titleZh": "克里斯·梅森：关于可支配收入的图表如何帮助解释现在的政治",
+      "originalTitle": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "primaryLang": "en",
+      "summaryZh": "财政研究所 (IFS) 的一张图表描绘了过去七十年的可支配收入，为未来几年的政治提供了教训。",
+      "summaryOriginal": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T10:01:04.000Z",
       "day": "2026-12-24",
       "impactScore": 49,
       "heatScore": 46,
@@ -934,7 +922,7 @@
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "央行/系统性政策信号"
+        "主权财政/关税与贸易"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -942,17 +930,17 @@
       ],
       "sources": [
         {
-          "name": "DW中文",
-          "lang": "zh",
-          "url": "https://www.dw.com/zh/%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%E5%80%8D%E5%A2%9E%E3%80%80%E6%AC%A7%E6%B4%B2%E5%A4%AE%E8%A1%8C%E5%90%81%E6%B0%91%E4%BC%97%E5%9C%A8%E5%AE%B6%E5%82%A8%E5%A4%87%E7%8E%B0%E9%87%91/a-80291575?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-24T10:17:00.000Z",
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T10:01:04.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "native",
+      "translationStatus": "translated",
       "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "DW中文"
+      "bodyLang": "en",
+      "bodySource": "BBC"
     }
   ]
 }

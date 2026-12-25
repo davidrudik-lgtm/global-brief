@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-24T17:51:16.882Z",
+  "updatedAt": "2026-12-25T03:18:08.584Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -232,7 +232,7 @@
       "name": "FT中文网",
       "lang": "zh",
       "tier": 1,
-      "count": 19
+      "count": 20
     },
     {
       "id": "nyt-chinese",
@@ -260,7 +260,7 @@
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 60
+      "count": 62
     },
     {
       "id": "rfi-chinese",
@@ -296,10 +296,10 @@
       "date": "2026-12-25",
       "edition": "morning",
       "editionLabel": "晨报",
-      "storyCount": 16,
-      "financeCount": 2,
-      "politicsCount": 14,
-      "leadTitle": "尽管芯片紧张，中美同意将贸易休战期延长六个月"
+      "storyCount": 20,
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "俄罗斯和乌克兰互相指责对方违反圣诞节停火协议"
     },
     {
       "date": "2026-12-24",
