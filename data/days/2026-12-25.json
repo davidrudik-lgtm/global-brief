@@ -1,24 +1,135 @@
 {
   "date": "2026-12-25",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2026-12-25T03:18:08.584Z",
-  "candidateCount": 110,
-  "clusterCount": 99,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2026-12-25T17:52:29.522Z",
+  "candidateCount": 167,
+  "clusterCount": 154,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-1elmipg",
+      "id": "gb-1rnon16",
       "category": "politics",
-      "titleZh": "俄罗斯和乌克兰互相指责对方违反圣诞节停火协议",
-      "originalTitle": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "titleZh": "圣诞节休战开始后，乌克兰和俄罗斯互相指责违规行为",
+      "originalTitle": "Ukraine and Russia trade blame over violations as Christmas truce begins",
       "primaryLang": "en",
-      "summaryZh": "这是假期期间计划的三个 48 小时暂停中的第一个，其他计划是在新年和东正教圣诞节期间暂停。",
-      "summaryOriginal": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas.",
+      "summaryZh": "双方都指责对方违反规定，但双方都没有报告在三次短暂停火中的第二次发生重大袭击。",
+      "summaryOriginal": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+      "publishedAt": "2026-12-25T13:03:48.000Z",
+      "day": "2026-12-25",
+      "impactScore": 76,
+      "heatScore": 92,
+      "compositeScore": 82,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+          "publishedAt": "2026-12-25T08:39:43.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T13:03:48.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+          "publishedAt": "2026-12-25T11:58:39.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1g6vw04",
+      "category": "politics",
+      "titleZh": "芬兰总统称坠落物体可能是俄罗斯巡航导弹",
+      "originalTitle": "Finnish president says downed object was likely a Russian cruise missile",
+      "primaryLang": "en",
+      "summaryZh": "芬兰召见俄罗斯大使，芬兰总统称没有证据表明该国成为蓄意攻击目标。",
+      "summaryOriginal": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
       "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
-      "publishedAt": "2026-12-25T01:55:00.000Z",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGplOC13WTlXRzV6RDM1WE14TlVSTUJvaHhHUFhadlZVbGVjMWhCX0xfV1gycWdLYV81cTRNLVhlZTAxLXNxNEF2Q2lDXzhBOVU3bnoycHE1aUhtU1BJMDJQaXI5MHFRTDFyLVhXWmhGWXpJWVV6YWlYWHNKUk51UGdFNGoxNWpxcHVLal9LaHA1UEt2TFBYQ2hrVGxYdW1Oems1Q196ZExWd1hrRG5UdkVwWlA?oc=5",
+      "publishedAt": "2026-12-25T15:15:00.000Z",
+      "day": "2026-12-25",
+      "impactScore": 64,
+      "heatScore": 87,
+      "compositeScore": 73,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTGplOC13WTlXRzV6RDM1WE14TlVSTUJvaHhHUFhadlZVbGVjMWhCX0xfV1gycWdLYV81cTRNLVhlZTAxLXNxNEF2Q2lDXzhBOVU3bnoycHE1aUhtU1BJMDJQaXI5MHFRTDFyLVhXWmhGWXpJWVV6YWlYWHNKUk51UGdFNGoxNWpxcHVLal9LaHA1UEt2TFBYQ2hrVGxYdW1Oems1Q196ZExWd1hrRG5UdkVwWlA?oc=5",
+          "publishedAt": "2026-12-25T15:15:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+          "publishedAt": "2026-12-25T15:10:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+          "publishedAt": "2026-12-25T12:58:02.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-du5nkt",
+      "category": "politics",
+      "titleZh": "特朗普表示他喜欢约翰·麦肯蒂，但质疑潜在的 2028 年共和党候选人在伊朗问题上的立场",
+      "originalTitle": "Trump says he likes John McEntee but questions potential 2028 GOP hopeful's position on Iran",
+      "primaryLang": "en",
+      "summaryZh": "麦肯蒂的职责包括在第一任期内为特朗普搬运行李，他在最近的美国转折点会议上批评了伊朗战争。",
+      "summaryOriginal": "McEntee, whose duties included carrying Trump's bags during his first term, criticized the Iran war at a recent Turning Point USA conference.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO?oc=5",
+      "publishedAt": "2026-12-25T14:57:39.000Z",
       "day": "2026-12-25",
       "impactScore": 60,
       "heatScore": 75,
@@ -39,15 +150,15 @@
         {
           "name": "AP News",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
-          "publishedAt": "2026-12-25T01:55:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYjFmMVNNckdFSnJSSkNESEE1VVJMTHhINXM2aTljMDRsa3JLLTlDbkpwZkxWcW9qRzVfOFlUZ095R1NuZlJMbFpFT0ZFR2FmZVRSaVRjbWZ2NkpQWHM3ZDBnYlV1RktoLWZFQ1g4dHZocEpMY2x5VkI3UWtkVnBzMG4yT2d0MHRVYXBDWlRWWmN2R1puSTUzMmFzSlY1U1RO?oc=5",
+          "publishedAt": "2026-12-25T02:10:00.000Z",
           "isOfficial": false
         },
         {
           "name": "PBS/AP",
           "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
-          "publishedAt": "2026-12-24T16:45:08.000Z",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-he-likes-john-mcentee-but-questions-the-potential-2028-gop-hopefuls-position-on-iran",
+          "publishedAt": "2026-12-25T14:57:39.000Z",
           "isOfficial": false
         }
       ],
@@ -55,6 +166,49 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-13qs03a",
+      "category": "politics",
+      "titleZh": "中国警告美国芯片法可能导致全球经济混乱",
+      "originalTitle": "China warns of global economic chaos over US chip law",
+      "primaryLang": "en",
+      "summaryZh": "特朗普承认，该立法“可能会引发大规模贸易战，甚至更糟”。",
+      "summaryOriginal": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "day": "2026-12-25",
+      "impactScore": 72,
+      "heatScore": 55,
+      "compositeScore": 65,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T14:01:20.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
     },
     {
       "id": "gb-rtj0j9",
@@ -68,19 +222,18 @@
       "primaryUrl": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
       "publishedAt": "2026-12-24T22:09:34.000Z",
       "day": "2026-12-25",
-      "impactScore": 53,
-      "heatScore": 76,
-      "compositeScore": 62,
+      "impactScore": 50,
+      "heatScore": 69,
+      "compositeScore": 58,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "全球峰会/选举与政局"
       ],
       "heatReasons": [
         "2 家独立信源印证",
-        "近 8 小时动态",
         "多频道头条推荐"
       ],
       "sources": [
@@ -105,18 +258,18 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-1d0fa4t",
+      "id": "gb-1kdyki9",
       "category": "politics",
-      "titleZh": "特朗普签农业法案让美乳酪外销 欧洲强烈不满",
+      "titleZh": "日本2027年度防卫费猛增 达历史最高水平",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "一项旨在扶持美国农民的里程碑式新法案，却威胁到欧洲受保护的原产地名称，欧洲业内人士周四对此予以谴责。特朗普周三签署生效的新“农业法案”将在未来十年内提供约1.374万亿美元的联邦支出，从而为美国农民提供巨额补贴。",
+      "summaryZh": "日本政府在25日经内阁会议决定的2027年度预算案中，防卫费达到创历史新高的13兆3891亿日元（包括驻日美军重组经费等）。与2026年度初始预算的9兆353亿日元相比，几乎增加至1.5倍。作为新一轮防卫力量整备计划的第一年，日本将引进海外开发的人工智能（AI），以支持自卫队迅速作出决策。为加强反击能力，政府列入433亿日元预算，用于建造配备垂直导弹发射装置（VLS）的潜艇所需的基础设施建设及相关调查。",
       "summaryOriginal": "",
       "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E5%86%9C%E4%B8%9A%E6%B3%95%E6%A1%88%E8%AE%A9%E7%BE%8E%E4%B9%B3%E9%85%AA%E5%A4%96%E9%94%80-%E6%AC%A7%E6%B4%B2%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1",
-      "publishedAt": "2026-12-24T21:05:08.000Z",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261225-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E5%BA%A6%E9%98%B2%E5%8D%AB%E8%B4%B9%E7%8C%9B%E5%A2%9E-%E8%BE%BE%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
+      "publishedAt": "2026-12-25T09:07:13.000Z",
       "day": "2026-12-25",
-      "impactScore": 64,
+      "impactScore": 65,
       "heatScore": 46,
       "compositeScore": 57,
       "sourceCount": 1,
@@ -124,9 +277,8 @@
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "全球峰会/选举与政局",
-        "核心市场与重大并购",
-        "牵涉 2 个主要经济体/热点地区",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易",
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
@@ -137,8 +289,8 @@
         {
           "name": "RFI中文",
           "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E7%89%B9%E6%9C%97%E6%99%AE%E7%AD%BE%E5%86%9C%E4%B8%9A%E6%B3%95%E6%A1%88%E8%AE%A9%E7%BE%8E%E4%B9%B3%E9%85%AA%E5%A4%96%E9%94%80-%E6%AC%A7%E6%B4%B2%E5%BC%BA%E7%83%88%E4%B8%8D%E6%BB%A1",
-          "publishedAt": "2026-12-24T21:05:08.000Z",
+          "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261225-%E6%97%A5%E6%9C%AC2027%E5%B9%B4%E5%BA%A6%E9%98%B2%E5%8D%AB%E8%B4%B9%E7%8C%9B%E5%A2%9E-%E8%BE%BE%E5%8E%86%E5%8F%B2%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3",
+          "publishedAt": "2026-12-25T09:07:13.000Z",
           "isOfficial": false
         }
       ],
@@ -146,6 +298,218 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-1hvdiha",
+      "category": "politics",
+      "titleZh": "特朗普改口称将签芯片法案 中国回应“必将坚决反制”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普一度犹豫，如今表示将签署国会一致通过的芯片出口管制法案，进一步限制中国获取先进AI芯片。中国外交部敦促美方不得推动法案落地，否则必将坚决反制。中美两国刚刚同意把贸易休战延长六个月。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%B9%E5%8F%A3%E7%A7%B0%E5%B0%86%E7%AD%BE%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E5%9B%9E%E5%BA%94-%E5%BF%85%E5%B0%86%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6/a-80295500?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-25T11:29:00.000Z",
+      "day": "2026-12-25",
+      "impactScore": 63,
+      "heatScore": 46,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%B9%E5%8F%A3%E7%A7%B0%E5%B0%86%E7%AD%BE%E8%8A%AF%E7%89%87%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E5%9B%9E%E5%BA%94-%E5%BF%85%E5%B0%86%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6/a-80295500?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-25T11:29:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-1iks6a1",
+      "category": "politics",
+      "titleZh": "美中关税战暂缓难解科技对抗",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国与中国同意将双边贸易休战延长6个月，至2027年7月10日，暂时避免全球两大经济体重新陷入大规模关税战。不过，协议延长之际，美国国会刚通过进一步限制中国取得先进人工智能芯片及半导体制造设备的法案，中国也警告可能采取反制措施，甚至考虑收紧稀土出口。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F/20261225-%E7%BE%8E%E4%B8%AD%E5%85%B3%E7%A8%8E%E6%88%98%E6%9A%82%E7%BC%93%E9%9A%BE%E8%A7%A3%E7%A7%91%E6%8A%80%E5%AF%B9%E6%8A%97",
+      "publishedAt": "2026-12-25T10:55:23.000Z",
+      "day": "2026-12-25",
+      "impactScore": 63,
+      "heatScore": 46,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F/20261225-%E7%BE%8E%E4%B8%AD%E5%85%B3%E7%A8%8E%E6%88%98%E6%9A%82%E7%BC%93%E9%9A%BE%E8%A7%A3%E7%A7%91%E6%8A%80%E5%AF%B9%E6%8A%97",
+          "publishedAt": "2026-12-25T10:55:23.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-jbr5bu",
+      "category": "politics",
+      "titleZh": "日本2027财年防卫预算创新高 意在强化跨区域主动进攻力量",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "日本政府25日在内阁会议上通过了2027财年预算案。其中，预算案中防卫费达13.3891万亿日元，创下新高。日本防卫费再创新高，这将会给日本国内和周边地区国家带来什么影响？",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-25/10754785.shtml",
+      "publishedAt": "2026-12-25T08:15:39.000Z",
+      "day": "2026-12-25",
+      "impactScore": 59,
+      "heatScore": 51,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754785.shtml",
+          "publishedAt": "2026-12-25T08:15:39.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-1kxwzq5",
+      "category": "politics",
+      "titleZh": "日本防卫预算连续15年创新高 鼓吹“新型作战方式”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "新华社东京12月25日电(记者陈泽安 李子越)日本政府25日在内阁会议上通过2027财年(2027年4月至2028年3月)预算案，其中防卫费超过13万亿日元(100日元约合4.13元人民币)，连续第15年创新高。防卫预算构成显示，日本将进一步谋求远程打击能力，鼓吹“新型作战方式”。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-25/10754782.shtml",
+      "publishedAt": "2026-12-25T08:14:06.000Z",
+      "day": "2026-12-25",
+      "impactScore": 59,
+      "heatScore": 51,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754782.shtml",
+          "publishedAt": "2026-12-25T08:14:06.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-15y4r2u",
+      "category": "finance",
+      "titleZh": "多家银行系统遭入侵 柬埔寨国家银行实施临时转账限额",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社金边12月25日电 (张堰林 杨强)“从今天起，ABA银行手机银行跨行转账单笔金额上限为500美元，本行账户之间的转账不受此限额影响。”柬埔寨ABA银行金边一处营业网点工作人员梅特·索菲娅25日接受记者采访时说。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-25/10755025.shtml",
+      "publishedAt": "2026-12-25T13:24:19.000Z",
+      "day": "2026-12-25",
+      "impactScore": 54,
+      "heatScore": 55,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "核心市场与重大并购"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755025.shtml",
+          "publishedAt": "2026-12-25T13:24:19.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
     },
     {
       "id": "gb-3fdjd3",
@@ -159,9 +523,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-25/10754633.shtml",
       "publishedAt": "2026-12-25T03:13:00.000Z",
       "day": "2026-12-25",
-      "impactScore": 59,
-      "heatScore": 55,
-      "compositeScore": 57,
+      "impactScore": 61,
+      "heatScore": 42,
+      "compositeScore": 53,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -172,6 +536,86 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754633.shtml",
+          "publishedAt": "2026-12-25T03:13:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-17j5j7",
+      "category": "finance",
+      "titleZh": "德国国有投资银行首席经济师：必须疏远中国 脱钩阵痛有利于欧洲正视依赖问题",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "德国复兴信贷银行(KfW)首席经济师舒马赫(Dirk Schumacher)在接受报业联盟《德国编辑部网络》采访时表示，欧洲应当动用惩罚性关税等更强硬手段来抵御中国的低价商品涌入。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%9B%BD%E6%9C%89%E6%8A%95%E8%B5%84%E9%93%B6%E8%A1%8C%E9%A6%96%E5%B8%AD%E7%BB%8F%E6%B5%8E%E5%B8%88%EF%BC%9A%E5%BF%85%E9%A1%BB%E7%96%8F%E8%BF%9C%E4%B8%AD%E5%9B%BD-%E8%84%B1%E9%92%A9%E9%98%B5%E7%97%9B%E6%9C%89%E5%88%A9%E4%BA%8E%E6%AC%A7%E6%B4%B2%E6%AD%A3%E8%A7%86%E4%BE%9D%E8%B5%96%E9%97%AE%E9%A2%98/a-80295125?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-25T10:44:00.000Z",
+      "day": "2026-12-25",
+      "impactScore": 55,
+      "heatScore": 46,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E5%BE%B7%E5%9B%BD%E5%9B%BD%E6%9C%89%E6%8A%95%E8%B5%84%E9%93%B6%E8%A1%8C%E9%A6%96%E5%B8%AD%E7%BB%8F%E6%B5%8E%E5%B8%88%EF%BC%9A%E5%BF%85%E9%A1%BB%E7%96%8F%E8%BF%9C%E4%B8%AD%E5%9B%BD-%E8%84%B1%E9%92%A9%E9%98%B5%E7%97%9B%E6%9C%89%E5%88%A9%E4%BA%8E%E6%AC%A7%E6%B4%B2%E6%AD%A3%E8%A7%86%E4%BE%9D%E8%B5%96%E9%97%AE%E9%A2%98/a-80295125?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-25T10:44:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-1g49yx1",
+      "category": "finance",
+      "titleZh": "中国证监会与央行等将谋划出台更多增量政策",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要负责人，就进一步完善资本市场稳市机制、持续深化资本市场投融资综合改革等进行了深入交流。下一步，各方将谋划出台更多增量政策。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
+      "publishedAt": "2026-12-25T14:10:20.000Z",
+      "day": "2026-12-25",
+      "impactScore": 49,
+      "heatScore": 55,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
         "单一首发信源追踪",
         "近 3 小时最新进展",
         "频道要闻推荐"
@@ -180,8 +624,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754633.shtml",
-          "publishedAt": "2026-12-25T03:13:00.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
+          "publishedAt": "2026-12-25T14:10:20.000Z",
           "isOfficial": false
         }
       ],
@@ -202,9 +646,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
       "publishedAt": "2026-12-24T21:56:26.000Z",
       "day": "2026-12-25",
-      "impactScore": 56,
-      "heatScore": 51,
-      "compositeScore": 54,
+      "impactScore": 58,
+      "heatScore": 39,
+      "compositeScore": 50,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -214,9 +658,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -224,95 +666,6 @@
           "lang": "zh",
           "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
           "publishedAt": "2026-12-24T21:56:26.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-16i78h8",
-      "category": "politics",
-      "titleZh": "美国可能采取军事行动的传言让古巴紧张不安",
-      "originalTitle": "Cuba on edge as rumors of potential US military action rattle island",
-      "primaryLang": "en",
-      "summaryZh": "BBC 的艾奥内·威尔斯 (Ione Wells) 解释了有关美国可能对古巴采取军事行动的猜测不断加剧的三个原因。",
-      "summaryOriginal": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
-      "publishedAt": "2026-12-25T00:08:18.000Z",
-      "day": "2026-12-25",
-      "impactScore": 40,
-      "heatScore": 76,
-      "compositeScore": 54,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
-          "publishedAt": "2026-12-25T00:08:18.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T19:30:36.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-199s86r",
-      "category": "finance",
-      "titleZh": "加拿大本财年前七个月赤字同比降约四成",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社北京12月25日电 渥太华消息：加拿大财政部12月24日发布的《财政监测》显示，该国2026—2027财年(2026年4月至2027年3月)前七个月(4月至10月)联邦预算赤字为109.7亿加元，较上年同期的183.7亿加元下降约40%。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-25/10754517.shtml",
-      "publishedAt": "2026-12-25T03:01:41.000Z",
-      "day": "2026-12-25",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754517.shtml",
-          "publishedAt": "2026-12-25T03:01:41.000Z",
           "isOfficial": false
         }
       ],
@@ -333,9 +686,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261224-%E4%B8%AD%E5%9B%BD%E8%AF%81%E5%AE%9E%E4%B8%AD%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%BB%B6%E8%87%B3%E6%98%8E%E5%B9%B47%E6%9C%88",
       "publishedAt": "2026-12-24T21:09:26.000Z",
       "day": "2026-12-25",
-      "impactScore": 55,
-      "heatScore": 46,
-      "compositeScore": 51,
+      "impactScore": 57,
+      "heatScore": 39,
+      "compositeScore": 50,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -345,8 +698,7 @@
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -363,294 +715,37 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-b5khxl",
-      "category": "politics",
-      "titleZh": "“我们始终处于战斗戒备状态”：随着停火开始，乌克兰前线附近的圣诞节令人不安",
-      "originalTitle": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "primaryLang": "en",
-      "summaryZh": "苏梅附近的部队告诉英国广播公司，如果俄罗斯军队似乎准备发动袭击，他们将毫不犹豫地采取行动。",
-      "summaryOriginal": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T20:56:02.000Z",
-      "day": "2026-12-25",
-      "impactScore": 51,
-      "heatScore": 51,
-      "compositeScore": 51,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T20:56:02.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-ltby5x",
-      "category": "politics",
-      "titleZh": "“沉默让我们害怕”：停火给乌克兰人带来不安的圣诞节平静",
-      "originalTitle": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "primaryLang": "en",
-      "summaryZh": "一个家庭告诉 BBC 的保罗·亚当斯，圣诞节休战并没有给饱受战争困扰的苏梅市带来多少喘息的机会。",
-      "summaryOriginal": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T19:53:56.000Z",
-      "day": "2026-12-25",
-      "impactScore": 51,
-      "heatScore": 51,
-      "compositeScore": 51,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T19:53:56.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-y1a6km",
-      "category": "politics",
-      "titleZh": "备忘录称，美国军方将用飞机和国民警卫队支持移民执法",
-      "originalTitle": "US military will support immigration enforcement with planes and National Guard troops, memos say",
-      "primaryLang": "en",
-      "summaryZh": "该协议是在 9 月份达成的一项协议之后签署的，其中五角大楼批准使用最多 5,000 名国民警卫队士兵，为移民和海关执法设施提供行政和处理支持。",
-      "summaryOriginal": "The agreement follows a deal made in September in which the Pentagon approved the use of up to 5,000 National Guard troops to provide administrative and processing support at Immigration and Customs Enforcement facilities.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUpWaGtnaWVrNHd3WHhKX0FCVVhOLVBIR01FZk9iWnFaMVRsSFgtemtTclF1bktTcnBDbEt1bG9BTzRhbGxuWTJhN1BFUmFpMUwzM0JlSXBWLWpsLWlhOE9VNHBpNC1WVERTSVRpYjhmcVVNQWM3WUEzdHBXWWtob2xRVFRVQzR6cjEtLTVQVGlqcENLcFRMS09UTktadS1UaTEwbVBn?oc=5",
-      "publishedAt": "2026-12-24T21:14:30.000Z",
-      "day": "2026-12-25",
-      "impactScore": 38,
-      "heatScore": 71,
-      "compositeScore": 51,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUpWaGtnaWVrNHd3WHhKX0FCVVhOLVBIR01FZk9iWnFaMVRsSFgtemtTclF1bktTcnBDbEt1bG9BTzRhbGxuWTJhN1BFUmFpMUwzM0JlSXBWLWpsLWlhOE9VNHBpNC1WVERTSVRpYjhmcVVNQWM3WUEzdHBXWWtob2xRVFRVQzR6cjEtLTVQVGlqcENLcFRMS09UTktadS1UaTEwbVBn?oc=5",
-          "publishedAt": "2026-12-24T21:07:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/nation/u-s-military-will-support-immigration-enforcement-with-planes-and-national-guard-troops-ap-reports",
-          "publishedAt": "2026-12-24T21:14:30.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-z8dg0g",
-      "category": "politics",
-      "titleZh": "俄乌节日停火首日互指违规 监督机制与停火安排仍存分歧",
+      "id": "gb-199s86r",
+      "category": "finance",
+      "titleZh": "加拿大本财年前七个月赤字同比降约四成",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "当地时间12月24日，俄乌进入新一轮短期节日停火。乌方称前线多数方向局势平静，但仍有炮击、无人机袭击等违规事件；俄国防部则通报记录到数百起乌方违反停火的行为。",
+      "summaryZh": "中新社北京12月25日电 渥太华消息：加拿大财政部12月24日发布的《财政监测》显示，该国2026—2027财年(2026年4月至2027年3月)前七个月(4月至10月)联邦预算赤字为109.7亿加元，较上年同期的183.7亿加元下降约40%。",
       "summaryOriginal": "",
       "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml",
-      "publishedAt": "2026-12-25T00:59:00.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-25/10754517.shtml",
+      "publishedAt": "2026-12-25T03:01:41.000Z",
       "day": "2026-12-25",
-      "impactScore": 47,
-      "heatScore": 55,
-      "compositeScore": 50,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754514.shtml",
-          "publishedAt": "2026-12-25T00:59:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-8snie7",
-      "category": "politics",
-      "titleZh": "圣诞老人在哪里？特朗普接听孩子们对诺拉德追踪器的电话",
-      "originalTitle": "Where's Santa? Trump answers kids' calls to Norad tracker",
-      "primaryLang": "en",
-      "summaryZh": "诺拉德传统始于 71 年前，当时一名儿童在看到百货商店圣诞老人广告印刷错误后意外拨打了军事热线。",
-      "summaryOriginal": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T22:56:59.000Z",
-      "day": "2026-12-25",
-      "impactScore": 36,
-      "heatScore": 71,
-      "compositeScore": 50,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T22:55:49.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/",
-          "publishedAt": "2026-12-24T22:56:59.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-me21t5",
-      "category": "politics",
-      "titleZh": "泽连斯基和欧洲领导人呼吁延长俄罗斯和乌克兰停火",
-      "originalTitle": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-      "primaryLang": "en",
-      "summaryZh": "基辅和莫斯科互相指责对方违反最初的停火协议之际，提出了为期两周的圣诞节停火协议 乌克兰总统弗拉基米尔·泽连斯基和欧洲领导人呼吁将与俄罗斯的一系列圣诞节停火协议延长至整整两周，尽管基辅和莫斯科互相指责对方在协议生效后几小时内就打破了最初的 48 小时停火协议。三者中的第一个……",
-      "summaryOriginal": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect. The first of the three…",
-      "primarySource": "Guardian",
-      "primaryUrl": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-      "publishedAt": "2026-12-25T02:59:32.000Z",
-      "day": "2026-12-25",
-      "impactScore": 48,
-      "heatScore": 50,
+      "impactScore": 54,
+      "heatScore": 42,
       "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "重大地缘/战争与条约"
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-          "publishedAt": "2026-12-25T02:59:32.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Guardian"
-    },
-    {
-      "id": "gb-30sr85",
-      "category": "finance",
-      "titleZh": "法国邮政银行因保险合同违规被处以650万欧元罚款",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网巴黎12月25日电(龚梦婷)据法国媒体23日报道，法国邮政银行本周被处以650万欧元罚款，理由是该行在保险合同相关业务中存在多项违规行为。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-25/10754544.shtml",
-      "publishedAt": "2026-12-25T03:02:25.000Z",
-      "day": "2026-12-25",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
           "name": "中新网国际",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754544.shtml",
-          "publishedAt": "2026-12-25T03:02:25.000Z",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754517.shtml",
+          "publishedAt": "2026-12-25T03:01:41.000Z",
           "isOfficial": false
         }
       ],
@@ -660,25 +755,26 @@
       "bodySource": "中新网国际"
     },
     {
-      "id": "gb-75ictc",
+      "id": "gb-1bn7yir",
       "category": "finance",
-      "titleZh": "“赚钱更难了？”心明眼亮看清新趋势——再谈警惕所谓“经济寒冬论”流感病毒",
+      "titleZh": "财经老王丨明年，国家的钱要怎么花？",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "回望2026年，高科技相关行业利润增长显著，部分传统行业、中小微企业则暂时承压。表现在微观层面，不少人感慨“生意不好做”“赚钱更难了”。我们既要正视普通人微观感受背后的真问题，也要警惕所谓“经济寒冬论”流感病毒扩散，把暂时困难渲染成永远失去赚钱机会的假象，加剧焦虑和悲观情绪。",
+      "summaryZh": "全国财政工作会议今天闭幕，2027年，我国将实施更加积极有效的财政政策。老王在会上注意到，明年国家的钱怎么花，一头连着大家挣钱的机会，一头连着家庭的生活开支。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-25/10754616.shtml",
-      "publishedAt": "2026-12-25T02:49:51.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml",
+      "publishedAt": "2026-12-25T15:28:31.000Z",
       "day": "2026-12-25",
-      "impactScore": 36,
+      "impactScore": 45,
       "heatScore": 55,
-      "compositeScore": 44,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体"
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -689,8 +785,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754616.shtml",
-          "publishedAt": "2026-12-25T02:49:51.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml",
+          "publishedAt": "2026-12-25T15:28:31.000Z",
           "isOfficial": false
         }
       ],
@@ -700,66 +796,27 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1p9x0zk",
+      "id": "gb-11cnlke",
       "category": "finance",
-      "titleZh": "尽管价格下滑，铜仍面临 3320 亿美元的矿业投资缺口",
-      "originalTitle": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "primaryLang": "en",
-      "summaryZh": "铜价在 12 月中旬触及一年低点。到 2050 年，需要 3,320 亿美元的新矿山投资来弥补预计的供应缺口。",
-      "summaryOriginal": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "publishedAt": "2026-12-25T02:26:05.000Z",
+      "titleZh": "三年来拉萨综保区业务规模从千万级迈入十亿级",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社拉萨12月25日电 (赵朗 卢鑫)拉萨综合保税区(以下简称“综保区”)建设与发展新闻发布会25日在拉萨召开。发布会介绍，综保区自运行以来，保税业务规模从2023年3512万元(人民币，下同)起步，到2026年11月完成21.93亿元，三年时间从千万级迈入十亿级，年均增速达296.73%，增幅连续两年在全国综保区绩效评估中位居前列。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-25/10755068.shtml",
+      "publishedAt": "2026-12-25T14:15:36.000Z",
       "day": "2026-12-25",
-      "impactScore": 36,
+      "impactScore": 44,
       "heatScore": 55,
-      "compositeScore": 44,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
+        "核心市场与重大并购",
         "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-          "publishedAt": "2026-12-25T02:26:05.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-98pqwz",
-      "category": "finance",
-      "titleZh": "一边热卖一边赶工：羊年文创带旺年货消费",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "距离2月6日的农历羊年春节还有一个多月，元旦也近在眼前。山西大同和高平两地，羊元素文创一头热卖、一头赶工——年味，先从一只“羊”开始。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-25/10754534.shtml",
-      "publishedAt": "2026-12-25T01:27:31.000Z",
-      "day": "2026-12-25",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -770,8 +827,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754534.shtml",
-          "publishedAt": "2026-12-25T01:27:31.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755068.shtml",
+          "publishedAt": "2026-12-25T14:15:36.000Z",
           "isOfficial": false
         }
       ],
@@ -781,25 +838,26 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-z3v5va",
+      "id": "gb-z078ku",
       "category": "finance",
-      "titleZh": "消息人士称，阿联酋“间谍谢赫”放弃了特朗普家族拟议的加密货币银行 49% 的股份",
-      "originalTitle": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "primaryLang": "en",
-      "summaryZh": "此次撤资正值民主党准备调查阿联酋对特朗普世界自由金融公司的投资以及随后的美国政策决定。",
-      "summaryOriginal": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "publishedAt": "2026-12-25T00:22:25.000Z",
+      "titleZh": "广州今年以来外贸进出口额突破1.3万亿元创新高",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网广州12月25日电 (王华 秦小雅)据广州市商务局25日消息，今年截至12月24日，广州外贸进出口额约1.31万亿元(人民币，下同)，同比增长7%，呈现机电产品与轻工消费品“双驱动”格局。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-25/10754971.shtml",
+      "publishedAt": "2026-12-25T14:11:28.000Z",
       "day": "2026-12-25",
-      "impactScore": 36,
+      "impactScore": 44,
       "heatScore": 55,
-      "compositeScore": 44,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
+        "核心市场与重大并购",
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
@@ -809,50 +867,10 @@
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-          "publishedAt": "2026-12-25T00:22:25.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-czlpbb",
-      "category": "finance",
-      "titleZh": "情绪消费如何撬动大市场？记者多地探访",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-25/10754474.shtml",
-      "publishedAt": "2026-12-24T22:16:03.000Z",
-      "day": "2026-12-25",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754474.shtml",
-          "publishedAt": "2026-12-24T22:16:03.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754971.shtml",
+          "publishedAt": "2026-12-25T14:11:28.000Z",
           "isOfficial": false
         }
       ],

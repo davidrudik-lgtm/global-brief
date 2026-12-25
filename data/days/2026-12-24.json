@@ -2,9 +2,9 @@
   "date": "2026-12-24",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-25T03:18:08.584Z",
-  "candidateCount": 151,
-  "clusterCount": 126,
+  "updatedAt": "2026-12-25T17:52:29.522Z",
+  "candidateCount": 126,
+  "clusterCount": 103,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -622,45 +622,45 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-1w3wvp3",
+      "id": "gb-93dwwf",
       "category": "politics",
-      "titleZh": "津巴布韦著名反制裁活动人士在南非被枪杀",
-      "originalTitle": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-      "primaryLang": "en",
-      "summaryZh": "这位 40 岁的人发起了反对制裁的活动，尽管他最近对津巴布韦总统的批评更为严厉。",
-      "summaryOriginal": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T12:35:23.000Z",
+      "titleZh": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。",
+      "summaryOriginal": "",
+      "primarySource": "BBC中文",
+      "primaryUrl": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T00:19:24.000Z",
       "day": "2026-12-24",
-      "impactScore": 51,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 56,
+      "heatScore": 47,
+      "compositeScore": 52,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "重大地缘/战争与条约"
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
         "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T12:35:23.000Z",
+          "name": "BBC中文",
+          "lang": "zh",
+          "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T00:19:24.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
+      "bodyLang": "zh",
+      "bodySource": "BBC中文"
     },
     {
       "id": "gb-43tp4y",
@@ -914,7 +914,7 @@
       "primaryUrl": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-24T10:01:04.000Z",
       "day": "2026-12-24",
-      "impactScore": 49,
+      "impactScore": 50,
       "heatScore": 46,
       "compositeScore": 48,
       "sourceCount": 1,

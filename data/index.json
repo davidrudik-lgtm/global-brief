@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-25T03:18:08.584Z",
+  "updatedAt": "2026-12-25T17:52:29.522Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -162,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 25
+      "count": 28
     },
     {
       "id": "guardian-business",
@@ -253,7 +253,7 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 100
+      "count": 99
     },
     {
       "id": "dw-chinese",
@@ -293,13 +293,22 @@
   ],
   "days": [
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "edition": "morning",
       "editionLabel": "晨报",
+      "storyCount": 9,
+      "financeCount": 0,
+      "politicsCount": 9,
+      "leadTitle": "教皇利奥在圣诞祝福中为乌克兰、加沙和苏丹的儿童祈祷"
+    },
+    {
+      "date": "2026-12-25",
+      "edition": "archive",
+      "editionLabel": "归档",
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "俄罗斯和乌克兰互相指责对方违反圣诞节停火协议"
+      "leadTitle": "圣诞节休战开始后，乌克兰和俄罗斯互相指责违规行为"
     },
     {
       "date": "2026-12-24",
@@ -309,15 +318,6 @@
       "financeCount": 10,
       "politicsCount": 10,
       "leadTitle": "中美同意将贸易休战期延长六个月"
-    },
-    {
-      "date": "2026-12-23",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "美联储青睐的通胀指标显示上个月物价上涨3.8%，高于央行目标"
     }
   ]
 }

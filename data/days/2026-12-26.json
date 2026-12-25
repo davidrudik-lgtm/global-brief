@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-26",
+  "edition": "morning",
+  "editionLabel": "晨报",
+  "updatedAt": "2026-12-25T17:52:29.522Z",
+  "candidateCount": 14,
+  "clusterCount": 9,
+  "financeCount": 0,
+  "politicsCount": 9,
+  "stories": [
+    {
+      "id": "gb-1bf23i2",
+      "category": "politics",
+      "titleZh": "教皇利奥在圣诞祝福中为乌克兰、加沙和苏丹的儿童祈祷",
+      "originalTitle": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "primaryLang": "en",
+      "summaryZh": "教宗谈到了持续冲突的黑暗，以及孤独者和无家可归者所经历的一切。",
+      "summaryOriginal": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-25T17:40:50.000Z",
+      "day": "2026-12-26",
+      "impactScore": 70,
+      "heatScore": 92,
+      "compositeScore": 79,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T16:09:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan",
+          "publishedAt": "2026-12-25T17:40:50.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
+          "publishedAt": "2026-12-25T16:10:02.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-rn4qap",
+      "category": "politics",
+      "titleZh": "芬兰称其击落的物体很可能是俄罗斯巡航导弹",
+      "originalTitle": "Finland says object it shot down was likely to have been a Russian cruise missile",
+      "primaryLang": "en",
+      "summaryZh": "总统亚历山大·斯塔布表示，这似乎不是一次蓄意的袭击。这并不是俄罗斯和乌克兰战争第一次蔓延到其他国家。",
+      "summaryOriginal": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "publishedAt": "2026-12-25T17:47:16.000Z",
+      "day": "2026-12-26",
+      "impactScore": 66,
+      "heatScore": 98,
+      "compositeScore": 79,
+      "sourceCount": 4,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "4 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+          "publishedAt": "2026-12-25T16:05:24.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "publishedAt": "2026-12-25T17:47:16.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
+          "publishedAt": "2026-12-25T17:12:47.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+          "publishedAt": "2026-12-25T16:38:12.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-5d0jip",
+      "category": "politics",
+      "titleZh": "华盛顿放宽了军备规则，并排除了德国想要更换的发动机",
+      "originalTitle": "Washington eased its arms rules and left out the engine Germany wants to replace",
+      "primaryLang": "en",
+      "summaryZh": "柏林已拨款研究金牛座新巡航导弹中使用的美国设计发动机的替代品，以避免美国的出口管制限制。",
+      "summaryOriginal": "Berlin has allocated funds to study alternatives to the American-engineered engine used in the Taurus Neo cruise missile to avoid U.S. export control restrictions.",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/",
+      "publishedAt": "2026-12-25T16:00:00.000Z",
+      "day": "2026-12-26",
+      "impactScore": 67,
+      "heatScore": 50,
+      "compositeScore": 60,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/",
+          "publishedAt": "2026-12-25T16:00:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-193jcj3",
+      "category": "politics",
+      "titleZh": "以色列称一名士兵可能在加沙战争初期的袭击中丧生，以及其他中东新闻",
+      "originalTitle": "Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+      "publishedAt": "2026-12-25T16:30:00.000Z",
+      "day": "2026-12-26",
+      "impactScore": 55,
+      "heatScore": 55,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+          "publishedAt": "2026-12-25T16:30:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "AP News"
+    },
+    {
+      "id": "gb-1hh9xzj",
+      "category": "politics",
+      "titleZh": "塞尔维亚总统大选前瞻：选民要将权力都交给学生名单",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "塞尔维亚本周日举行总统选举，热门候选人是“学生名单”推举的一名前化学教授。这次总统选举的背景是12月12日一家军火厂发生原因尚未查明的大爆炸，造成至少20人死亡，数百人受伤，震惊了全国。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E5%89%8D%E7%9E%BB-%E9%80%89%E6%B0%91%E8%A6%81%E5%B0%86%E6%9D%83%E5%8A%9B%E9%83%BD%E4%BA%A4%E7%BB%99%E5%AD%A6%E7%94%9F%E5%90%8D%E5%8D%95",
+      "publishedAt": "2026-12-25T17:19:13.000Z",
+      "day": "2026-12-26",
+      "impactScore": 40,
+      "heatScore": 50,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E5%89%8D%E7%9E%BB-%E9%80%89%E6%B0%91%E8%A6%81%E5%B0%86%E6%9D%83%E5%8A%9B%E9%83%BD%E4%BA%A4%E7%BB%99%E5%AD%A6%E7%94%9F%E5%90%8D%E5%8D%95",
+          "publishedAt": "2026-12-25T17:19:13.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-52drgm",
+      "category": "politics",
+      "titleZh": "俄罗斯袭击造成两人死亡，莫斯科和基辅相互指责违反圣诞休战协议",
+      "originalTitle": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
+      "publishedAt": "2026-12-25T17:05:00.000Z",
+      "day": "2026-12-26",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
+          "publishedAt": "2026-12-25T17:05:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "AP News"
+    },
+    {
+      "id": "gb-guvjou",
+      "category": "politics",
+      "titleZh": "卡纳计划在竞选白宫时提出 21 世纪的“新政”",
+      "originalTitle": "Khanna plans to pitch a 21st-century 'New Deal' as he eyes a White House bid",
+      "primaryLang": "en",
+      "summaryZh": "这位加州代表的提议包括对亿万富翁财富征税、增强工人的组织权利以及将最低工资提高两倍以上。",
+      "summaryOriginal": "The California representative's proposals include taxing billionaire fortunes, boosting workers' organizing rights and more than tripling the minimum wage.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid",
+      "publishedAt": "2026-12-25T17:15:14.000Z",
+      "day": "2026-12-26",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/khanna-plans-to-pitch-a-21st-century-new-deal-as-he-eyes-a-white-house-bid",
+          "publishedAt": "2026-12-25T17:15:14.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1xrg6o9",
+      "category": "politics",
+      "titleZh": "赫格塞斯任命一名据报道曾发表恐同和种族主义帖子的男子担任宗教事务职务",
+      "originalTitle": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+      "primaryLang": "en",
+      "summaryZh": "五角大楼负责人被指控滥用权力，因为福音派基督徒瑞安·希金斯被任命为新办公室主任，国防部长皮特·赫格斯任命了一位据报道曾发表恐同和种族主义言论的福音派基督教活动家，领导五角大楼新设立的办公室，负责监督美国军人的宗教政策和“精神准备”。五角大楼在声明中...",
+      "summaryOriginal": "Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office Pete Hegseth, the secretary of defense, has named an evangelical Christian activist with a reported history of making homophobic and racist comments to head the Pentagon’s newly created office overseeing religious policy and “spiritual readiness” for US service members. In statement, the Pentagon…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+      "publishedAt": "2026-12-25T16:49:53.000Z",
+      "day": "2026-12-26",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+          "publishedAt": "2026-12-25T16:49:53.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-1kzw31k",
+      "category": "politics",
+      "titleZh": "观看：特朗普在平安夜接到孩子和军人的电话",
+      "originalTitle": "WATCH: Trump takes calls from kids and service members on Christmas Eve",
+      "primaryLang": "en",
+      "summaryZh": "唐纳德·特朗普总统向孩子们保证，圣诞老人正在赶来的路上，很快就会到达他们的烟囱，同时偷偷地为他自己品牌的手表和他在《小鬼当家 2》中的客串插上了插头。",
+      "summaryOriginal": "President Donald Trump assured the little ones that Santa was on his way and would soon hit their chimneys, while sneaking in plugs for his own brand of watches and his cameo in \"Home Alone 2.\"",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/politics/watch-trump-takes-calls-from-kids-and-service-members-on-christmas-eve",
+      "publishedAt": "2026-12-25T16:28:32.000Z",
+      "day": "2026-12-26",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/watch-trump-takes-calls-from-kids-and-service-members-on-christmas-eve",
+          "publishedAt": "2026-12-25T16:28:32.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    }
+  ]
+}
