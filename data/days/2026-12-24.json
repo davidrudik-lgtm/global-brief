@@ -2,9 +2,9 @@
   "date": "2026-12-24",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-25T17:52:29.522Z",
-  "candidateCount": 126,
-  "clusterCount": 103,
+  "updatedAt": "2026-12-26T03:15:24.290Z",
+  "candidateCount": 105,
+  "clusterCount": 83,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -622,47 +622,6 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-93dwwf",
-      "category": "politics",
-      "titleZh": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。",
-      "summaryOriginal": "",
-      "primarySource": "BBC中文",
-      "primaryUrl": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-24T00:19:24.000Z",
-      "day": "2026-12-24",
-      "impactScore": 56,
-      "heatScore": 47,
-      "compositeScore": 52,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "全球峰会/选举与政局"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC中文",
-          "lang": "zh",
-          "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-24T00:19:24.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "BBC中文"
-    },
-    {
       "id": "gb-43tp4y",
       "category": "finance",
       "titleZh": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
@@ -782,6 +741,46 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-93dwwf",
+      "category": "politics",
+      "titleZh": "美國「史上最強」AI晶片出口管制法案在東南亞的三個「不可能」",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "專家警告，現有的漏洞和海關執法面臨的挑戰，將削弱美國限制向中國銷售晶片的努力。",
+      "summaryOriginal": "",
+      "primarySource": "BBC中文",
+      "primaryUrl": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-24T00:19:24.000Z",
+      "day": "2026-12-24",
+      "impactScore": 55,
+      "heatScore": 42,
+      "compositeScore": 50,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "BBC中文",
+          "lang": "zh",
+          "url": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-24T00:19:24.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "BBC中文"
     },
     {
       "id": "gb-j08o17",
