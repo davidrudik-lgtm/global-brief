@@ -2,28 +2,28 @@
   "date": "2026-12-25",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-26T03:15:24.290Z",
-  "candidateCount": 130,
-  "clusterCount": 118,
+  "updatedAt": "2026-12-26T16:55:32.367Z",
+  "candidateCount": 97,
+  "clusterCount": 85,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-1s6ggw5",
+      "id": "gb-rn4qap",
       "category": "politics",
-      "titleZh": "芬兰总统称坠落物体可能是俄罗斯巡航导弹",
-      "originalTitle": "Finnish president says downed object was likely a Russian cruise missile",
+      "titleZh": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+      "originalTitle": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
       "primaryLang": "en",
       "summaryZh": "芬兰召见俄罗斯大使，芬兰总统称没有证据表明该国成为蓄意攻击目标。",
       "summaryOriginal": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
       "publishedAt": "2026-12-25T15:15:00.000Z",
       "day": "2026-12-25",
-      "impactScore": 64,
-      "heatScore": 87,
-      "compositeScore": 73,
-      "sourceCount": 3,
+      "impactScore": 66,
+      "heatScore": 98,
+      "compositeScore": 79,
+      "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
@@ -31,11 +31,18 @@
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "3 家独立信源印证",
+        "4 家独立信源印证",
         "近 3 小时最新进展",
-        "频道要闻推荐"
+        "多频道头条推荐"
       ],
       "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+          "publishedAt": "2026-12-25T10:58:00.000Z",
+          "isOfficial": false
+        },
         {
           "name": "AP News",
           "lang": "en",
@@ -58,57 +65,10 @@
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "fallback",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "Al Jazeera"
-    },
-    {
-      "id": "gb-1elmipg",
-      "category": "politics",
-      "titleZh": "俄罗斯和乌克兰互相指责对方违反圣诞节停火协议",
-      "originalTitle": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "primaryLang": "en",
-      "summaryZh": "这是假期期间计划的三个 48 小时暂停中的第一个，其他计划是在新年和东正教圣诞节期间暂停。",
-      "summaryOriginal": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
-      "publishedAt": "2026-12-25T01:55:00.000Z",
-      "day": "2026-12-25",
-      "impactScore": 60,
-      "heatScore": 72,
-      "compositeScore": 65,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
-          "publishedAt": "2026-12-25T01:55:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
-          "publishedAt": "2026-12-24T16:45:08.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-13qs03a",
@@ -151,6 +111,53 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1elmipg",
+      "category": "politics",
+      "titleZh": "俄罗斯和乌克兰互相指责对方违反圣诞节停火协议",
+      "originalTitle": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "primaryLang": "en",
+      "summaryZh": "这是假期期间计划的三个 48 小时暂停中的第一个，其他计划是在新年和东正教圣诞节期间暂停。",
+      "summaryOriginal": "It is the first of three 48-hour pauses planned over the holidays, with others set for New Year's and Orthodox Christmas.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
+      "publishedAt": "2026-12-25T01:55:00.000Z",
+      "day": "2026-12-25",
+      "impactScore": 57,
+      "heatScore": 72,
+      "compositeScore": 63,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
+          "publishedAt": "2026-12-25T01:55:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire",
+          "publishedAt": "2026-12-24T16:45:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-hq3x7",
@@ -427,51 +434,45 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-128366t",
+      "id": "gb-1jlhbf2",
       "category": "politics",
-      "titleZh": "尽管芯片紧张，中美同意将贸易休战期延长六个月",
-      "originalTitle": "US, China agree to extend trade truce for six months despite chip tensions",
-      "primaryLang": "en",
-      "summaryZh": "两国同意延长六个月，缓解了人们对中国可能对美国新的芯片限制措施进行报复的担忧。",
-      "summaryOriginal": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-      "publishedAt": "2026-12-24T19:32:55.000Z",
+      "titleZh": "特朗普说数周内决定是否动武 古巴称已高度战备",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普表示，将在未来几周内决定是否有必要对古巴动武，并强调古巴不能拥有任何可能威胁美国的武器。古巴国家主席迪亚斯-卡内尔说，军队战备已达到很高水平。中国外交部要求美方立即停止武力威胁和封锁制裁，联合国秘书长呼吁和平解决分歧。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E6%95%B0%E5%91%A8%E5%86%85%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E5%8A%A8%E6%AD%A6-%E5%8F%A4%E5%B7%B4%E7%A7%B0%E5%B7%B2%E9%AB%98%E5%BA%A6%E6%88%98%E5%A4%87/a-80295738?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-25T12:52:00.000Z",
       "day": "2026-12-25",
-      "impactScore": 50,
-      "heatScore": 64,
-      "compositeScore": 56,
-      "sourceCount": 2,
+      "impactScore": 57,
+      "heatScore": 50,
+      "compositeScore": 54,
+      "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "频道要闻推荐"
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-          "publishedAt": "2026-12-24T16:18:21.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-          "publishedAt": "2026-12-24T19:32:55.000Z",
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E6%95%B0%E5%91%A8%E5%86%85%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E5%8A%A8%E6%AD%A6-%E5%8F%A4%E5%B7%B4%E7%A7%B0%E5%B7%B2%E9%AB%98%E5%BA%A6%E6%88%98%E5%A4%87/a-80295738?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-25T12:52:00.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
     },
     {
       "id": "gb-15y4r2u",

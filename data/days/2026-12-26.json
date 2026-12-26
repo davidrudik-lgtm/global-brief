@@ -1,28 +1,28 @@
 {
   "date": "2026-12-26",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2026-12-26T03:15:24.290Z",
-  "candidateCount": 85,
-  "clusterCount": 72,
-  "financeCount": 8,
-  "politicsCount": 12,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2026-12-26T16:55:32.367Z",
+  "candidateCount": 158,
+  "clusterCount": 135,
+  "financeCount": 10,
+  "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-asyllo",
+      "id": "gb-7b1azo",
       "category": "politics",
-      "titleZh": "芬兰称坠落物体可能是俄罗斯巡航导弹",
-      "originalTitle": "Finland says downed object was probably a Russian cruise missile",
+      "titleZh": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "originalTitle": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
       "primaryLang": "en",
-      "summaryZh": "入侵北约领空之际，莫斯科对基辅发动导弹袭击，标志着乌克兰圣诞节停火的结束",
-      "summaryOriginal": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6",
-      "publishedAt": "2026-12-26T02:27:46.000Z",
+      "summaryZh": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+      "summaryOriginal": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+      "publishedAt": "2026-12-26T14:44:42.000Z",
       "day": "2026-12-26",
-      "impactScore": 64,
+      "impactScore": 66,
       "heatScore": 98,
-      "compositeScore": 78,
+      "compositeScore": 79,
       "sourceCount": 6,
       "crossLang": false,
       "isOfficial": false,
@@ -37,12 +37,80 @@
       ],
       "sources": [
         {
-          "name": "FT",
+          "name": "Reuters",
           "lang": "en",
-          "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6",
-          "publishedAt": "2026-12-25T23:29:11.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+          "publishedAt": "2026-12-26T14:44:42.000Z",
           "isOfficial": false
         },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+          "publishedAt": "2026-12-26T14:16:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "publishedAt": "2026-12-26T13:11:02.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+          "publishedAt": "2026-12-26T11:13:29.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "publishedAt": "2026-12-26T14:39:23.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+          "publishedAt": "2026-12-26T13:58:34.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-bzyuo8",
+      "category": "politics",
+      "titleZh": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "originalTitle": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "primaryLang": "en",
+      "summaryZh": "总统亚历山大·斯塔布表示，这似乎不是一次蓄意的袭击。这并不是俄罗斯和乌克兰战争第一次蔓延到其他国家。",
+      "summaryOriginal": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "publishedAt": "2026-12-26T02:27:46.000Z",
+      "day": "2026-12-26",
+      "impactScore": 61,
+      "heatScore": 98,
+      "compositeScore": 76,
+      "sourceCount": 6,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "6 家独立信源印证",
+        "多频道头条推荐"
+      ],
+      "sources": [
         {
           "name": "NYT",
           "lang": "en",
@@ -51,10 +119,17 @@
           "isOfficial": false
         },
         {
-          "name": "CNBC",
+          "name": "联合早报",
           "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
-          "publishedAt": "2026-12-25T16:38:12.000Z",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbUc5ajFxeEVCRUl6dHlwSnpUcW0xMjJ2R3RRN3AtR3dqSGU2aXVYak5kcUJpYmExSzFjWlFuWnBlTmp4cHhLMk5GRENHU0VGV3NlNDRuT3J6cGNnRFJxaWdXLVNtZnc4RmNOQUNKQ0FLN0gtbEZDWjFyRHFJeWtwOWM4QllTeFJyR1dFTm1SV1VXV3hwemppMEp3UFFsTHNPUHo5d2VodENfNVZLRnp5ek5VcF82VFFTNHFNSms5cWVjQWk2LU5PVnM4ckhILUZSa3ZndUZ4SnRYVWcy?oc=5",
+          "publishedAt": "2026-12-26T02:27:46.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6",
+          "publishedAt": "2026-12-25T23:29:11.000Z",
           "isOfficial": false
         },
         {
@@ -72,33 +147,81 @@
           "isOfficial": false
         },
         {
-          "name": "联合早报",
+          "name": "CNBC",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbUc5ajFxeEVCRUl6dHlwSnpUcW0xMjJ2R3RRN3AtR3dqSGU2aXVYak5kcUJpYmExSzFjWlFuWnBlTmp4cHhLMk5GRENHU0VGV3NlNDRuT3J6cGNnRFJxaWdXLVNtZnc4RmNOQUNKQ0FLN0gtbEZDWjFyRHFJeWtwOWM4QllTeFJyR1dFTm1SV1VXV3hwemppMEp3UFFsTHNPUHo5d2VodENfNVZLRnp5ek5VcF82VFFTNHFNSms5cWVjQWk2LU5PVnM4ckhILUZSa3ZndUZ4SnRYVWcy?oc=5",
-          "publishedAt": "2026-12-26T02:27:46.000Z",
+          "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+          "publishedAt": "2026-12-25T16:38:12.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "fallback",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-52drgl",
+      "id": "gb-rr5ynj",
+      "category": "politics",
+      "titleZh": "Russia launches missile strikes on Ukraine as ceasefire ends",
+      "originalTitle": "Russia launches missile strikes on Ukraine as ceasefire ends",
+      "primaryLang": "en",
+      "summaryZh": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+      "summaryOriginal": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+      "publishedAt": "2026-12-26T13:23:33.000Z",
+      "day": "2026-12-26",
+      "impactScore": 60,
+      "heatScore": 80,
+      "compositeScore": 68,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+          "publishedAt": "2026-12-26T13:23:33.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T13:05:14.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-199rnbi",
       "category": "politics",
       "titleZh": "俄罗斯袭击造成两人死亡，莫斯科和基辅相互指责违反圣诞休战协议",
       "originalTitle": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
       "primaryLang": "en",
       "summaryZh": "停火计划从周三持续到周五（即圣诞节）。",
       "summaryOriginal": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
       "publishedAt": "2026-12-26T01:27:27.000Z",
       "day": "2026-12-26",
       "impactScore": 61,
-      "heatScore": 87,
-      "compositeScore": 71,
+      "heatScore": 74,
+      "compositeScore": 66,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
@@ -107,16 +230,14 @@
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "3 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "3 家独立信源印证"
       ],
       "sources": [
         {
-          "name": "AP News",
+          "name": "Al Jazeera",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
-          "publishedAt": "2026-12-25T17:05:00.000Z",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+          "publishedAt": "2026-12-26T01:27:27.000Z",
           "isOfficial": false
         },
         {
@@ -127,10 +248,10 @@
           "isOfficial": false
         },
         {
-          "name": "Al Jazeera",
+          "name": "AP News",
           "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-          "publishedAt": "2026-12-26T01:27:27.000Z",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5",
+          "publishedAt": "2026-12-25T17:05:00.000Z",
           "isOfficial": false
         }
       ],
@@ -138,6 +259,54 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1q2bjof",
+      "category": "politics",
+      "titleZh": "Finland shoots down suspected Russian cruise missile in its airspace in first since Ukraine war began",
+      "originalTitle": "Finland shoots down suspected Russian cruise missile in its airspace in first since Ukraine war began",
+      "primaryLang": "en",
+      "summaryZh": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident…",
+      "summaryOriginal": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident…",
+      "primarySource": "联合早报",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbjdSVnVJeUNqaGtWczMzZUhfR3pqQS14enRyZXM5RkNOamo3M3JndUZ6Q210Q1E0TU1rQmhmOWNKR1dhTHVkM1BTMU9Bd2JpaFZINHpkLTVGUmc2eF9ubjBIRldnXzNKRG5uSDJkNFZNN3owbTM1QWVVQW81VjBkTGYtamRPdklYdmJQczc1ak41T3BiR2o2UjJkR1BIUE9CUEVQTU11UnhCdFhEbmlMNURFLU5wLU4yTk1NYjlHYnNqOE9oLTg5Rg?oc=5",
+      "publishedAt": "2026-12-26T13:41:08.000Z",
+      "day": "2026-12-26",
+      "impactScore": 54,
+      "heatScore": 75,
+      "compositeScore": 62,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "联合早报",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbjdSVnVJeUNqaGtWczMzZUhfR3pqQS14enRyZXM5RkNOamo3M3JndUZ6Q210Q1E0TU1rQmhmOWNKR1dhTHVkM1BTMU9Bd2JpaFZINHpkLTVGUmc2eF9ubjBIRldnXzNKRG5uSDJkNFZNN3owbTM1QWVVQW81VjBkTGYtamRPdklYdmJQczc1ak41T3BiR2o2UjJkR1BIUE9CUEVQTU11UnhCdFhEbmlMNURFLU5wLU4yTk1NYjlHYnNqOE9oLTg5Rg?oc=5",
+          "publishedAt": "2026-12-26T13:41:08.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+          "publishedAt": "2026-12-25T22:54:57.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
     },
     {
       "id": "gb-1xcoqvd",
@@ -151,9 +320,9 @@
       "primaryUrl": "https://www.pbs.org/newshour/world/japan-approves-a-record-82-8-billion-defense-budget-ramping-up-drones-and-stealth-capabilities",
       "publishedAt": "2026-12-25T19:20:03.000Z",
       "day": "2026-12-26",
-      "impactScore": 72,
-      "heatScore": 51,
-      "compositeScore": 64,
+      "impactScore": 74,
+      "heatScore": 39,
+      "compositeScore": 60,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -165,9 +334,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -196,8 +363,8 @@
       "publishedAt": "2026-12-25T16:00:00.000Z",
       "day": "2026-12-26",
       "impactScore": 73,
-      "heatScore": 42,
-      "compositeScore": 61,
+      "heatScore": 39,
+      "compositeScore": 59,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -225,89 +392,6 @@
       "bodySource": "The Hill"
     },
     {
-      "id": "gb-1bto0yl",
-      "category": "politics",
-      "titleZh": "在中国张掖，兔狲和大型风电项目的斗争有进展了",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "本期法国世界报头版关注点如下：美国加大力度向古巴施压、2026年成为石油中间商大赚特赚的一年、特朗普家族企业受到监控、法国2027年总统选举各党派近况、圣诞和元旦期间，法兰西岛大区各大医院医疗资源紧张、法国媒体遭受信息泄露、法国国防独立和战略模式受到新技术和有限的预算的威胁、法国高校政治化的动员走向式微等等。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261225-%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BC%A0%E6%8E%96%EF%BC%8C%E5%85%94%E7%8B%B2%E5%92%8C%E5%A4%A7%E5%9E%8B%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%96%97%E4%BA%89%E6%9C%89%E8%BF%9B%E5%B1%95%E4%BA%86",
-      "publishedAt": "2026-12-25T21:11:38.000Z",
-      "day": "2026-12-26",
-      "impactScore": 67,
-      "heatScore": 46,
-      "compositeScore": 59,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "全球峰会/选举与政局",
-        "牵涉 3 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261225-%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BC%A0%E6%8E%96%EF%BC%8C%E5%85%94%E7%8B%B2%E5%92%8C%E5%A4%A7%E5%9E%8B%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%96%97%E4%BA%89%E6%9C%89%E8%BF%9B%E5%B1%95%E4%BA%86",
-          "publishedAt": "2026-12-25T21:11:38.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
-      "id": "gb-1ts9xq2",
-      "category": "politics",
-      "titleZh": "美军称乌克兰停火期间没有发生重大远程袭击事件",
-      "originalTitle": "US military says no major long-range attacks reported during Ukraine ceasefire",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
-      "publishedAt": "2026-12-25T17:15:02.000Z",
-      "day": "2026-12-26",
-      "impactScore": 67,
-      "heatScore": 47,
-      "compositeScore": 59,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
-          "publishedAt": "2026-12-25T17:15:02.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "Reuters"
-    },
-    {
       "id": "gb-zhuak",
       "category": "politics",
       "titleZh": "美民主党明年1月传召赫格塞斯 调查对伊朗战争",
@@ -319,8 +403,8 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261225-%E7%BE%8E%E6%B0%91%E4%B8%BB%E5%85%9A%E6%98%8E%E5%B9%B41%E6%9C%88%E4%BC%A0%E5%8F%AC%E8%B5%AB%E6%A0%BC%E5%A1%9E%E6%96%AF-%E8%B0%83%E6%9F%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89",
       "publishedAt": "2026-12-25T18:08:23.000Z",
       "day": "2026-12-26",
-      "impactScore": 68,
-      "heatScore": 42,
+      "impactScore": 70,
+      "heatScore": 39,
       "compositeScore": 58,
       "sourceCount": 1,
       "crossLang": false,
@@ -349,16 +433,57 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-1gvyr8z",
+      "id": "gb-1bto0yl",
       "category": "politics",
-      "titleZh": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
+      "titleZh": "在中国张掖，兔狲和大型风电项目的斗争有进展了",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网12月26日电 综合报道，日本政府25日在内阁会议上通过了2027财年预算案，其中防卫费超13万亿日元，创下新高，此举持续引发日本社会的广泛批评和担忧。舆论认为，高市政府扩军备武，轻视民生诉求，日本正走向一条危险道路。",
+      "summaryZh": "本期法国世界报头版关注点如下：美国加大力度向古巴施压、2026年成为石油中间商大赚特赚的一年、特朗普家族企业受到监控、法国2027年总统选举各党派近况、圣诞和元旦期间，法兰西岛大区各大医院医疗资源紧张、法国媒体遭受信息泄露、法国国防独立和战略模式受到新技术和有限的预算的威胁、法国高校政治化的动员走向式微等等。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261225-%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BC%A0%E6%8E%96%EF%BC%8C%E5%85%94%E7%8B%B2%E5%92%8C%E5%A4%A7%E5%9E%8B%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%96%97%E4%BA%89%E6%9C%89%E8%BF%9B%E5%B1%95%E4%BA%86",
+      "publishedAt": "2026-12-25T21:11:38.000Z",
+      "day": "2026-12-26",
+      "impactScore": 69,
+      "heatScore": 39,
+      "compositeScore": 57,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261225-%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BC%A0%E6%8E%96%EF%BC%8C%E5%85%94%E7%8B%B2%E5%92%8C%E5%A4%A7%E5%9E%8B%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%96%97%E4%BA%89%E6%9C%89%E8%BF%9B%E5%B1%95%E4%BA%86",
+          "publishedAt": "2026-12-25T21:11:38.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-6455ed",
+      "category": "finance",
+      "titleZh": "日本舆论反对防卫预算增加 担忧影响经济民生",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "日本政府25日在内阁会议上通过2027财年(2027年4月至2028年3月)预算案，其中防卫费超过13万亿日元(100日元约合4.13元人民币)，连续第15年创新高。日本防卫预算再创新高，日本各界反应如何？",
       "summaryOriginal": "",
       "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-26/10755121.shtml",
-      "publishedAt": "2026-12-26T02:16:48.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
+      "publishedAt": "2026-12-26T13:51:32.000Z",
       "day": "2026-12-26",
       "impactScore": 59,
       "heatScore": 55,
@@ -381,8 +506,8 @@
         {
           "name": "中新网国际",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755121.shtml",
-          "publishedAt": "2026-12-26T02:16:48.000Z",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
+          "publishedAt": "2026-12-26T13:51:32.000Z",
           "isOfficial": false
         }
       ],
@@ -392,180 +517,80 @@
       "bodySource": "中新网国际"
     },
     {
-      "id": "gb-1q3sdqk",
+      "id": "gb-bz6oj7",
       "category": "politics",
-      "titleZh": "中国外交部指责日本借哀悼战争死难者之名美化侵略历史",
-      "originalTitle": "China’s foreign ministry accuses Japan of glorifying its history of aggression under the guise of mourning its war dead",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "联合早报",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcUkyMThkRnRBMUk5QmFwUkk0SHVxWFVzVVFhSzRTUWM3NXJ0YWxoM3pQRDhINl9nM19mWnVvbFhrbnNhRkR3QjByU3pMM2NXQ3Q3dlY2NVU1UVdDdHU1VWlmN1ZaeFY4ckYwZlVjZE9WQ2pocW45VWQ2LUFtYVc4MDZHT1dPZFZnNEgtWjNydElFcUxFYVNiZldNNmZvQTRXVjRLWjFYLU9XN3drTE01MDAtd0RtWWlJdmF4cjl2YUdMUGtfb0ltWEJmVGJFMkdzQUd1LWpWZw?oc=5",
-      "publishedAt": "2026-12-26T01:07:06.000Z",
-      "day": "2026-12-26",
-      "impactScore": 59,
-      "heatScore": 55,
-      "compositeScore": 57,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "联合早报",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcUkyMThkRnRBMUk5QmFwUkk0SHVxWFVzVVFhSzRTUWM3NXJ0YWxoM3pQRDhINl9nM19mWnVvbFhrbnNhRkR3QjByU3pMM2NXQ3Q3dlY2NVU1UVdDdHU1VWlmN1ZaeFY4ckYwZlVjZE9WQ2pocW45VWQ2LUFtYVc4MDZHT1dPZFZnNEgtWjNydElFcUxFYVNiZldNNmZvQTRXVjRLWjFYLU9XN3drTE01MDAtd0RtWWlJdmF4cjl2YUdMUGtfb0ltWEJmVGJFMkdzQUd1LWpWZw?oc=5",
-          "publishedAt": "2026-12-26T01:07:06.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "联合早报"
-    },
-    {
-      "id": "gb-3rg8w6",
-      "category": "politics",
-      "titleZh": "教皇利奥在圣诞祝福中为乌克兰、加沙和苏丹的儿童祈祷",
-      "originalTitle": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-      "primaryLang": "en",
-      "summaryZh": "教宗谈到了持续冲突的黑暗，以及孤独者和无家可归者所经历的一切。",
-      "summaryOriginal": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-      "primarySource": "The Hill",
-      "primaryUrl": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
-      "publishedAt": "2026-12-25T17:40:50.000Z",
-      "day": "2026-12-26",
-      "impactScore": 39,
-      "heatScore": 84,
-      "compositeScore": 57,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
-          "publishedAt": "2026-12-25T16:10:02.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T16:09:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/pope-leo-xivs-christmas-message-decries-suffering-of-children-in-ukraine-gaza-and-sudan",
-          "publishedAt": "2026-12-25T17:40:50.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-8ajkga",
-      "category": "politics",
-      "titleZh": "由于对军事打击的担忧加剧，美国军舰在古巴附近被发现",
-      "originalTitle": "US warship spotted off Cuba as fears of military strike mount",
-      "primaryLang": "en",
-      "summaryZh": "华盛顿和哈瓦那之间的紧张局势几个月来一直在加剧，特朗普总统并未排除发动袭击的可能性。",
-      "summaryOriginal": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-      "publishedAt": "2026-12-26T02:38:16.000Z",
-      "day": "2026-12-26",
-      "impactScore": 40,
-      "heatScore": 75,
-      "compositeScore": 54,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-          "publishedAt": "2026-12-26T01:26:15.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-          "publishedAt": "2026-12-26T02:38:16.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Al Jazeera"
-    },
-    {
-      "id": "gb-itmvve",
-      "category": "politics",
-      "titleZh": "芬兰称其击落的飞行物疑似俄罗斯巡航导弹，欧洲领导人密集发声",
+      "titleZh": "日本2027财年防卫预算再创新高 民众集会抗议扩军备武",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "路透社12月25日消息，芬兰方面当天表示，12月23日在其领空内被击落的飞行物极有可能是一枚俄罗斯巡航导弹。这也是俄乌战争全面爆发以来，俄罗斯巡航导弹第一次在北欧和波罗的海地区遭到拦截的报告。俄方截至发稿尚未正式回应。俄罗斯驻赫尔辛基大使馆因圣诞节休馆，也未立即回应置评请求。",
+      "summaryZh": "25日，日本政府在内阁会议上通过2027财年预算案，其中防卫费接近13.4万亿日元，连续第15年创下新高。",
       "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E8%8A%AC%E5%85%B0%E7%A7%B0%E5%85%B6%E5%87%BB%E8%90%BD%E7%9A%84%E9%A3%9E%E8%A1%8C%E7%89%A9%E7%96%91%E4%BC%BC%E4%BF%84%E7%BD%97%E6%96%AF%E5%B7%A1%E8%88%AA%E5%AF%BC%E5%BC%B9%EF%BC%8C%E6%AC%A7%E6%B4%B2%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%AF%86%E9%9B%86%E5%8F%91%E5%A3%B0",
-      "publishedAt": "2026-12-25T19:26:38.000Z",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-26/10755301.shtml",
+      "publishedAt": "2026-12-26T09:33:47.000Z",
       "day": "2026-12-26",
-      "impactScore": 57,
-      "heatScore": 46,
-      "compositeScore": 53,
+      "impactScore": 59,
+      "heatScore": 51,
+      "compositeScore": 56,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态"
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755301.shtml",
+          "publishedAt": "2026-12-26T09:33:47.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-96zfky",
+      "category": "finance",
+      "titleZh": "经济学家呼吁欧盟对中国采取更强硬立场",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "据德国《时代周报》报道：德国国有开发银行复兴银行(KfW)的首席经济学家迪尔克·舒马赫（Dirk Schumacher）表示，中国正在用大量产品冲击全球市场。他呼吁欧盟采取更强硬的对华贸易政策，除了征收关税外，还应对中国商品实施进口配额。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%91%BC%E5%90%81%E6%AC%A7%E7%9B%9F%E5%AF%B9%E4%B8%AD%E5%9B%BD%E9%87%87%E5%8F%96%E6%9B%B4%E5%BC%BA%E7%A1%AC%E7%AB%8B%E5%9C%BA",
+      "publishedAt": "2026-12-25T21:20:12.000Z",
+      "day": "2026-12-26",
+      "impactScore": 57,
+      "heatScore": 39,
+      "compositeScore": 50,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
       ],
       "sources": [
         {
           "name": "RFI中文",
           "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E8%8A%AC%E5%85%B0%E7%A7%B0%E5%85%B6%E5%87%BB%E8%90%BD%E7%9A%84%E9%A3%9E%E8%A1%8C%E7%89%A9%E7%96%91%E4%BC%BC%E4%BF%84%E7%BD%97%E6%96%AF%E5%B7%A1%E8%88%AA%E5%AF%BC%E5%BC%B9%EF%BC%8C%E6%AC%A7%E6%B4%B2%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%AF%86%E9%9B%86%E5%8F%91%E5%A3%B0",
-          "publishedAt": "2026-12-25T19:26:38.000Z",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%91%BC%E5%90%81%E6%AC%A7%E7%9B%9F%E5%AF%B9%E4%B8%AD%E5%9B%BD%E9%87%87%E5%8F%96%E6%9B%B4%E5%BC%BA%E7%A1%AC%E7%AB%8B%E5%9C%BA",
+          "publishedAt": "2026-12-25T21:20:12.000Z",
           "isOfficial": false
         }
       ],
@@ -586,9 +611,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml",
       "publishedAt": "2026-12-25T22:07:40.000Z",
       "day": "2026-12-26",
-      "impactScore": 52,
-      "heatScore": 51,
-      "compositeScore": 52,
+      "impactScore": 54,
+      "heatScore": 39,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -598,9 +623,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -617,45 +640,45 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-96zfky",
+      "id": "gb-10kig4k",
       "category": "finance",
-      "titleZh": "经济学家呼吁欧盟对中国采取更强硬立场",
+      "titleZh": "财政金融协同 政策落地助力中小民企扩产增资",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "据德国《时代周报》报道：德国国有开发银行复兴银行(KfW)的首席经济学家迪尔克·舒马赫（Dirk Schumacher）表示，中国正在用大量产品冲击全球市场。他呼吁欧盟采取更强硬的对华贸易政策，除了征收关税外，还应对中国商品实施进口配额。",
+      "summaryZh": "中小民营企业订单旺、想扩产，却常常卡在缺抵押物、大额融资难这道关口。今年，民间投资专项担保计划落地，财政金融协力为有潜力的中小微企业疏通投资融资堵点。政策效果如何？总台记者在浙江宁波进行了调研。",
       "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%91%BC%E5%90%81%E6%AC%A7%E7%9B%9F%E5%AF%B9%E4%B8%AD%E5%9B%BD%E9%87%87%E5%8F%96%E6%9B%B4%E5%BC%BA%E7%A1%AC%E7%AB%8B%E5%9C%BA",
-      "publishedAt": "2026-12-25T21:20:12.000Z",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755260.shtml",
+      "publishedAt": "2026-12-26T08:23:49.000Z",
       "day": "2026-12-26",
-      "impactScore": 55,
-      "heatScore": 46,
-      "compositeScore": 51,
+      "impactScore": 45,
+      "heatScore": 51,
+      "compositeScore": 47,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "牵涉 2 个主要经济体/热点地区"
+        "主权财政/关税与贸易"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态"
+        "近 8 小时动态",
+        "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "RFI中文",
+          "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%91%BC%E5%90%81%E6%AC%A7%E7%9B%9F%E5%AF%B9%E4%B8%AD%E5%9B%BD%E9%87%87%E5%8F%96%E6%9B%B4%E5%BC%BA%E7%A1%AC%E7%AB%8B%E5%9C%BA",
-          "publishedAt": "2026-12-25T21:20:12.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755260.shtml",
+          "publishedAt": "2026-12-26T08:23:49.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "RFI中文"
+      "bodySource": "中新网财经"
     },
     {
       "id": "gb-18df8lh",
@@ -669,9 +692,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml",
       "publishedAt": "2026-12-25T22:38:16.000Z",
       "day": "2026-12-26",
-      "impactScore": 49,
-      "heatScore": 51,
-      "compositeScore": 50,
+      "impactScore": 51,
+      "heatScore": 39,
+      "compositeScore": 46,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -680,9 +703,7 @@
         "央行/系统性政策信号"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -699,57 +720,16 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1d6jm7u",
+      "id": "gb-14jurab",
       "category": "finance",
-      "titleZh": "自 Meta 数据中心建设以来，路易斯安那州道路上的车祸数量增加了 3,000%",
-      "originalTitle": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
-      "primaryLang": "en",
-      "summaryZh": "自从两年前科技公司 Meta 开始在路易斯安那州北部建造耗资 500 亿美元的数据中心以来，该地区周边道路的车祸数量激增。",
-      "summaryOriginal": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
-      "primarySource": "NPR",
-      "primaryUrl": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
-      "publishedAt": "2026-12-26T00:01:13.000Z",
-      "day": "2026-12-26",
-      "impactScore": 45,
-      "heatScore": 46,
-      "compositeScore": 45,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "NPR",
-          "lang": "en",
-          "url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
-          "publishedAt": "2026-12-26T00:01:13.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "NPR"
-    },
-    {
-      "id": "gb-1fj6wrc",
-      "category": "finance",
-      "titleZh": "全球最热门股市的疯狂一年",
-      "originalTitle": "The wild year in the world’s hottest stock market",
-      "primaryLang": "en",
-      "summaryZh": "数以百万计的韩国人在押注经济的非凡繁荣时经历了兴高采烈和绝望",
-      "summaryOriginal": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263",
-      "publishedAt": "2026-12-26T02:00:09.000Z",
+      "titleZh": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社南昌12月26日电 (朱莹)中国国际电子商务中心主任徐兴锋26日在江西南昌表示，商务部大数据监测显示，今年1月至11月的重点监测平台智能穿戴产品网上零售额同比增长14.5%，其中智能手表增长18.7%、AI眼镜增长83.3%。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
+      "publishedAt": "2026-12-26T14:35:58.000Z",
       "day": "2026-12-26",
       "impactScore": 36,
       "heatScore": 55,
@@ -758,7 +738,8 @@
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发"
+        "主流财经/时政媒体",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -767,33 +748,33 @@
       ],
       "sources": [
         {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263",
-          "publishedAt": "2026-12-26T02:00:09.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
+          "publishedAt": "2026-12-26T14:35:58.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "FT"
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1q8xhah",
+      "id": "gb-onvrid",
       "category": "finance",
-      "titleZh": "新加坡石油产品库存稳定在4300万桶",
-      "originalTitle": "Singapore’s oil product stocks hold steady at 43 million barrels",
-      "primaryLang": "en",
-      "summaryZh": "",
+      "titleZh": "支持好地配好房 明年房地产市场有哪些新趋势？最新解读",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "住房城乡建设部昨天表示，2027年将落实土地供应与房地产库存挂钩机制，“一项目一策”推动库存处置，支持城市出让“好地块”，企业建设“好房子”；完善住房需求支持政策，支持城市因城施策，畅通新房和二手房交易链条；规范发展住房租赁市场，培育市场化、专业化住房租赁企业。",
       "summaryOriginal": "",
-      "primarySource": "联合早报",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFRhWmdodTNhcHJ2aVl3RmJUdl9WeW5aZXMtMWd3TXFadE44aDh3QzJtQmhlUEFPMWYwQmZtR1RQSGpKSlY3NE9pMld4VG9MM0hmeFBsQ2J6Mm1XM0p4a3RweVhaTWJjUXdkWWlnN2xjRFd6Rmg3VXBoUFhnNjNYVVN0dlZNS1U3WkVaTGZsdklrdnJYWUJJdFFYSGJudUlNOEZoUEV6cVNjUUk?oc=5",
-      "publishedAt": "2026-12-25T23:57:24.000Z",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
+      "publishedAt": "2026-12-26T13:10:57.000Z",
       "day": "2026-12-26",
       "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
+      "heatScore": 55,
+      "compositeScore": 44,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -802,34 +783,75 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
+        "近 3 小时最新进展",
         "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "联合早报",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFRhWmdodTNhcHJ2aVl3RmJUdl9WeW5aZXMtMWd3TXFadE44aDh3QzJtQmhlUEFPMWYwQmZtR1RQSGpKSlY3NE9pMld4VG9MM0hmeFBsQ2J6Mm1XM0p4a3RweVhaTWJjUXdkWWlnN2xjRFd6Rmg3VXBoUFhnNjNYVVN0dlZNS1U3WkVaTGZsdklrdnJYWUJJdFFYSGJudUlNOEZoUEV6cVNjUUk?oc=5",
-          "publishedAt": "2026-12-25T23:57:24.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755401.shtml",
+          "publishedAt": "2026-12-26T13:10:57.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "联合早报"
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1rsj1d2",
+      "id": "gb-1urthla",
       "category": "finance",
-      "titleZh": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
+      "titleZh": "国家创业投资引导基金京津冀基金在津签约 6只子基金落地总规模49亿元",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "",
+      "summaryZh": "中新网天津12月26日电 (孙翼飞)国家创业投资引导基金京津冀基金天津专场签约暨科创对接活动26日在天开高教科创园举行，约200位嘉宾参会。活动现场，京津冀基金与天津子基金管理机构签约，中金资本联合泰达科投、朝希资本、中信建投资本、中信私募等机构签约落地子基金。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
-      "publishedAt": "2026-12-25T22:26:29.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755358.shtml",
+      "publishedAt": "2026-12-26T12:37:33.000Z",
+      "day": "2026-12-26",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755358.shtml",
+          "publishedAt": "2026-12-26T12:37:33.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-btn9s5",
+      "category": "finance",
+      "titleZh": "广州论坛发布五项成果 研判2027全球政经形势",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网广州12月26日电 (记者 王坚)以“创新驱动新质赋能，开放协作共建湾区”为主题的广州论坛2026年年会25日在广州开幕。论坛现场举行年度研究成果发布会，集中发布五份研究报告，涵盖全球政经形势预测、医疗旅游发展、游艇产业政策、湾区经济学构建及科技金融服务等议题。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755360.shtml",
+      "publishedAt": "2026-12-26T12:02:37.000Z",
       "day": "2026-12-26",
       "impactScore": 36,
       "heatScore": 51,
@@ -849,8 +871,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml",
-          "publishedAt": "2026-12-25T22:26:29.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755360.shtml",
+          "publishedAt": "2026-12-26T12:02:37.000Z",
           "isOfficial": false
         }
       ],
@@ -860,16 +882,16 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1ck20j4",
+      "id": "gb-1hsnsv8",
       "category": "finance",
-      "titleZh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？",
-      "originalTitle": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "primaryLang": "en",
-      "summaryZh": "美国国家安全局警告称，人工智能的自我改进能力可能会压倒当前的安全防御。",
-      "summaryOriginal": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "primarySource": "MarketWatch",
-      "primaryUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-25T20:30:00.000Z",
+      "titleZh": "聚焦智能穿戴产业 江西南昌拓展科技消费新空间",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网南昌12月26日电 (卢梦梦)2026中国(南昌)智能穿戴产业对接活动26日在江西省南昌市红谷滩区举办。为促进智能穿戴产业链上下游交流合作，活动现场，主办方围绕智能穿戴产业协同、科技创新与消费应用三大方向组织专场对接，助力南昌智能穿戴产业高质量发展。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
+      "publishedAt": "2026-12-26T11:33:49.000Z",
       "day": "2026-12-26",
       "impactScore": 36,
       "heatScore": 51,
@@ -887,17 +909,17 @@
       ],
       "sources": [
         {
-          "name": "MarketWatch",
-          "lang": "en",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-25T20:30:00.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
+          "publishedAt": "2026-12-26T11:33:49.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "MarketWatch"
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     }
   ]
 }

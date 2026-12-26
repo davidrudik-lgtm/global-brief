@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-27",
+  "edition": "morning",
+  "editionLabel": "晨报",
+  "updatedAt": "2026-12-26T16:55:32.367Z",
+  "candidateCount": 9,
+  "clusterCount": 9,
+  "financeCount": 0,
+  "politicsCount": 9,
+  "stories": [
+    {
+      "id": "gb-atdxgn",
+      "category": "politics",
+      "titleZh": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
+      "originalTitle": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
+      "primaryLang": "en",
+      "summaryZh": "In a post on X, Lee Jae Myung said the government has established a budget to develop a detailed blueprint for the submarine. Seoul still needs to work out how to obtain enriched uranium from the United States to power the vessel's reactor, however.",
+      "summaryOriginal": "In a post on X, Lee Jae Myung said the government has established a budget to develop a detailed blueprint for the submarine. Seoul still needs to work out how to obtain enriched uranium from the United States to power the vessel's reactor, however.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
+      "publishedAt": "2026-12-26T16:27:07.000Z",
+      "day": "2026-12-27",
+      "impactScore": 61,
+      "heatScore": 55,
+      "compositeScore": 59,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
+          "publishedAt": "2026-12-26T16:27:07.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-dnwkyg",
+      "category": "politics",
+      "titleZh": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "originalTitle": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "primaryLang": "en",
+      "summaryZh": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "summaryOriginal": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T16:48:08.000Z",
+      "day": "2026-12-27",
+      "impactScore": 51,
+      "heatScore": 55,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T16:48:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1xon1pw",
+      "category": "politics",
+      "titleZh": "End the economic war on Iran too",
+      "originalTitle": "End the economic war on Iran too",
+      "primaryLang": "en",
+      "summaryZh": "The author argues that broad economic sanctions against Iran function as collective punishment rather than mere leverage, causing severe humanitarian distress while being used intentionally by U.S. policymakers to force political change.",
+      "summaryOriginal": "The author argues that broad economic sanctions against Iran function as collective punishment rather than mere leverage, causing severe humanitarian distress while being used intentionally by U.S. policymakers to force political change.",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "day": "2026-12-27",
+      "impactScore": 46,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
+          "publishedAt": "2026-12-26T16:00:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-m2sj4a",
+      "category": "politics",
+      "titleZh": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+      "originalTitle": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
+      "primaryLang": "en",
+      "summaryZh": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack.",
+      "summaryOriginal": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
+      "publishedAt": "2026-12-26T16:15:23.000Z",
+      "day": "2026-12-27",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
+          "publishedAt": "2026-12-26T16:15:23.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-130rlig",
+      "category": "politics",
+      "titleZh": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "originalTitle": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "primaryLang": "en",
+      "summaryZh": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "summaryOriginal": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T16:14:23.000Z",
+      "day": "2026-12-27",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T16:14:23.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-12v217n",
+      "category": "politics",
+      "titleZh": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
+      "originalTitle": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
+      "primaryLang": "en",
+      "summaryZh": "Arkansas Gov. Sarah Huckabee Sanders (R) said Republicans should look back to their conservative ways as top figures in the party are already articulating their vision post-President Trump for the 2028 election. In an interview with The Wall Street Journal, Sanders, who previously served as Trump's press secretary in his first term, touted her economic...",
+      "summaryOriginal": "Arkansas Gov. Sarah Huckabee Sanders (R) said Republicans should look back to their conservative ways as top figures in the party are already articulating their vision post-President Trump for the 2028 election. In an interview with The Wall Street Journal, Sanders, who previously served as Trump's press secretary in his first term, touted her economic...",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
+      "publishedAt": "2026-12-26T16:01:09.000Z",
+      "day": "2026-12-27",
+      "impactScore": 39,
+      "heatScore": 50,
+      "compositeScore": 43,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
+          "publishedAt": "2026-12-26T16:01:09.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-12p9kwh",
+      "category": "politics",
+      "titleZh": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+      "originalTitle": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+      "primaryLang": "en",
+      "summaryZh": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting , as thousands gathered for traditional Boxing Day hunts. More than 100 hunts took place across the UK on Boxing Day, one of the most important days in the industry’s calendar,…",
+      "summaryOriginal": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting , as thousands gathered for traditional Boxing Day hunts. More than 100 hunts took place across the UK on Boxing Day, one of the most important days in the industry’s calendar,…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+      "publishedAt": "2026-12-26T16:44:55.000Z",
+      "day": "2026-12-27",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+          "publishedAt": "2026-12-26T16:44:55.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-1l2perx",
+      "category": "politics",
+      "titleZh": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "originalTitle": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "primaryLang": "en",
+      "summaryZh": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said the Houthis were carrying out…",
+      "summaryOriginal": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said the Houthis were carrying out…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+      "publishedAt": "2026-12-26T16:23:08.000Z",
+      "day": "2026-12-27",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+          "publishedAt": "2026-12-26T16:23:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-1b9mxu4",
+      "category": "politics",
+      "titleZh": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
+      "originalTitle": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
+      "primaryLang": "en",
+      "summaryZh": "U.S. Ambassador to the United Nations Mike Waltz criticized Cuba on Saturday amid escalating threats from the Trump administration to launch a military intervention in the country. “The regime is losing its footing, it’s shaky,” Waltz said in a video shared on social media. “It’s the most diplomatically isolated that it has ever been, and...",
+      "summaryOriginal": "U.S. Ambassador to the United Nations Mike Waltz criticized Cuba on Saturday amid escalating threats from the Trump administration to launch a military intervention in the country. “The regime is losing its footing, it’s shaky,” Waltz said in a video shared on social media. “It’s the most diplomatically isolated that it has ever been, and...",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
+      "publishedAt": "2026-12-26T16:14:11.000Z",
+      "day": "2026-12-27",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
+          "publishedAt": "2026-12-26T16:14:11.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "fallback",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-26T03:15:24.290Z",
+  "updatedAt": "2026-12-26T16:55:32.367Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -120,7 +120,7 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 53
+      "count": 54
     },
     {
       "id": "cnbc-top",
@@ -162,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 23
+      "count": 27
     },
     {
       "id": "guardian-business",
@@ -253,14 +253,14 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 100
+      "count": 95
     },
     {
       "id": "dw-chinese",
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 62
+      "count": 59
     },
     {
       "id": "rfi-chinese",
@@ -293,13 +293,22 @@
   ],
   "days": [
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "edition": "morning",
       "editionLabel": "晨报",
+      "storyCount": 9,
+      "financeCount": 0,
+      "politicsCount": 9,
+      "leadTitle": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved"
+    },
+    {
+      "date": "2026-12-26",
+      "edition": "archive",
+      "editionLabel": "归档",
       "storyCount": 20,
-      "financeCount": 8,
-      "politicsCount": 12,
-      "leadTitle": "芬兰称坠落物体可能是俄罗斯巡航导弹"
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends"
     },
     {
       "date": "2026-12-25",
@@ -308,16 +317,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "芬兰总统称坠落物体可能是俄罗斯巡航导弹"
-    },
-    {
-      "date": "2026-12-24",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "中美同意将贸易休战期延长六个月"
+      "leadTitle": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation"
     }
   ]
 }
