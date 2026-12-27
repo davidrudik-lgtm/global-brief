@@ -1,13 +1,68 @@
 {
   "date": "2026-12-27",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2026-12-27T02:43:45.812Z",
-  "candidateCount": 78,
-  "clusterCount": 71,
-  "financeCount": 7,
-  "politicsCount": 13,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2026-12-27T17:27:33.920Z",
+  "candidateCount": 139,
+  "clusterCount": 127,
+  "financeCount": 10,
+  "politicsCount": 10,
   "stories": [
+    {
+      "id": "gb-7o4ln5",
+      "category": "politics",
+      "titleZh": "伊朗表示将继续“比以前更强大”的核活动",
+      "originalTitle": "Iran says it will continue nuclear activities 'stronger than before'",
+      "primaryLang": "en",
+      "summaryZh": "伊朗原子能组织负责人表示，伊朗没有计划允许国际检查人员入境。",
+      "summaryOriginal": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+      "publishedAt": "2026-12-27T14:09:41.000Z",
+      "day": "2026-12-27",
+      "impactScore": 66,
+      "heatScore": 92,
+      "compositeScore": 76,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+          "publishedAt": "2026-12-27T14:09:41.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+          "publishedAt": "2026-12-27T13:42:06.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "联合早报",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnJLMFpDaDBzMF82X0pra0JVMUxvQ3I1S0RIMnNlNUZIV3c1TnhRbmpXd1F4blNWa3pmd2tZOWluNjRIa2REYUcyTl8zZXZRRUJNZTktT2REWlpfREhtdGY4SzlWU0VodlFBbGprckw5Sm9nOXpJaXk4alhqWU03dEt2UWg0cmVwMVI1R2NrdkpBcVBkc0NmenEzTEdxb2RqLW5SMmFKaDA?oc=5",
+          "publishedAt": "2026-12-27T13:38:48.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
     {
       "id": "gb-1bphtha",
       "category": "politics",
@@ -21,8 +76,8 @@
       "publishedAt": "2026-12-26T20:05:20.000Z",
       "day": "2026-12-27",
       "impactScore": 61,
-      "heatScore": 88,
-      "compositeScore": 72,
+      "heatScore": 81,
+      "compositeScore": 69,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
@@ -32,7 +87,6 @@
       ],
       "heatReasons": [
         "3 家独立信源印证",
-        "近 8 小时动态",
         "多频道头条推荐"
       ],
       "sources": [
@@ -64,6 +118,193 @@
       "bodySource": "PBS/AP"
     },
     {
+      "id": "gb-3yfvqz",
+      "category": "politics",
+      "titleZh": "两名妇女在利雅得被拦截的胡塞导弹弹片炸死",
+      "originalTitle": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+      "primaryLang": "en",
+      "summaryZh": "这是沙特首都自十月以来与伊朗支持的叛乱组织交战以来首次发生的死亡事件。",
+      "summaryOriginal": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+      "publishedAt": "2026-12-27T12:01:12.000Z",
+      "day": "2026-12-27",
+      "impactScore": 57,
+      "heatScore": 71,
+      "compositeScore": 63,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+          "publishedAt": "2026-12-26T17:11:21.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T12:01:12.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-6c3auo",
+      "category": "finance",
+      "titleZh": "路透独家：英伟达在华受挫之际，英特尔获得中国AI芯片大额采购承诺",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国芯片巨头英伟达在中国市场接连受挫，竞争对手英特尔迎来新商机。据路透社独家报道，字节跳动、阿里巴巴和腾讯等中国科技巨头已承诺采购超过200万颗英特尔AI芯片，潜在交易金额高达220亿美元。不过，双方尚未签订正式订单，美国对华芯片出口管制也可能成为英特尔拓展中国市场的障碍。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E8%B7%AF%E9%80%8F%E7%8B%AC%E5%AE%B6%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9C%A8%E5%8D%8E%E5%8F%97%E6%8C%AB%E4%B9%8B%E9%99%85%EF%BC%8C%E8%8B%B1%E7%89%B9%E5%B0%94%E8%8E%B7%E5%BE%97%E4%B8%AD%E5%9B%BDai%E8%8A%AF%E7%89%87%E5%A4%A7%E9%A2%9D%E9%87%87%E8%B4%AD%E6%89%BF%E8%AF%BA/a-80284611?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-27T08:19:00.000Z",
+      "day": "2026-12-27",
+      "impactScore": 69,
+      "heatScore": 46,
+      "compositeScore": 60,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E8%B7%AF%E9%80%8F%E7%8B%AC%E5%AE%B6%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9C%A8%E5%8D%8E%E5%8F%97%E6%8C%AB%E4%B9%8B%E9%99%85%EF%BC%8C%E8%8B%B1%E7%89%B9%E5%B0%94%E8%8E%B7%E5%BE%97%E4%B8%AD%E5%9B%BDai%E8%8A%AF%E7%89%87%E5%A4%A7%E9%A2%9D%E9%87%87%E8%B4%AD%E6%89%BF%E8%AF%BA/a-80284611?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-27T08:19:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-nj9rec",
+      "category": "politics",
+      "titleZh": "以色列军方称袭击了真主党参谋长",
+      "originalTitle": "Israeli military says it struck Hezbollah's chief of staff",
+      "primaryLang": "en",
+      "summaryZh": "以色列称其目标是黎巴嫩真主党参谋长",
+      "summaryOriginal": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "publishedAt": "2026-12-27T07:53:10.000Z",
+      "day": "2026-12-27",
+      "impactScore": 39,
+      "heatScore": 83,
+      "compositeScore": 57,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+          "publishedAt": "2026-12-26T21:37:24.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+          "publishedAt": "2026-12-26T21:26:15.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+          "publishedAt": "2026-12-27T07:53:10.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1mo5gxy",
+      "category": "finance",
+      "titleZh": "日本新财年预算升至151.7万亿日元 历史上最高",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "日本政府计划在下一财年创下支出新高，同时限新增发债规模。日本首相高市早苗本周向记者表示，自2027年4月起的新财年预算总额预计将达到151.7万亿日元（约合8800亿欧元），较本财年的122.3万亿日元预算有显著增长。这一增长主要源于债务偿还成本和国防开支的增加。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E6%97%A5%E6%9C%AC%E6%96%B0%E8%B4%A2%E5%B9%B4%E9%A2%84%E7%AE%97%E5%8D%87%E8%87%B3151-7%E4%B8%87%E4%BA%BF%E6%97%A5%E5%85%83-%E5%8E%86%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%AB%98/a-80288163?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-27T08:21:00.000Z",
+      "day": "2026-12-27",
+      "impactScore": 59,
+      "heatScore": 46,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E6%97%A5%E6%9C%AC%E6%96%B0%E8%B4%A2%E5%B9%B4%E9%A2%84%E7%AE%97%E5%8D%87%E8%87%B3151-7%E4%B8%87%E4%BA%BF%E6%97%A5%E5%85%83-%E5%8E%86%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%AB%98/a-80288163?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-27T08:21:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
       "id": "gb-atdxgn",
       "category": "politics",
       "titleZh": "韩国总统表示核潜艇计划正在推进，但美国燃料协议尚未解决",
@@ -76,8 +317,8 @@
       "publishedAt": "2026-12-26T16:27:07.000Z",
       "day": "2026-12-27",
       "impactScore": 63,
-      "heatScore": 42,
-      "compositeScore": 55,
+      "heatScore": 39,
+      "compositeScore": 53,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -104,134 +345,6 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-1pjq0e",
-      "category": "politics",
-      "titleZh": "艾森科特警告不要煽动，以色列对新政府的抗议演变为暴力",
-      "originalTitle": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-      "primaryLang": "en",
-      "summaryZh": "反对总理加迪·艾森科特政府的示威活动包括强烈的反阿拉伯情绪，因为前总理本杰明·内塔尼亚胡及其盟友试图将以色列的巴勒斯坦公民描绘成内部威胁。",
-      "summaryOriginal": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Palestinian citizens as an internal threat.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-      "publishedAt": "2026-12-27T00:00:00.000Z",
-      "day": "2026-12-27",
-      "impactScore": 38,
-      "heatScore": 80,
-      "compositeScore": 55,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
-          "publishedAt": "2026-12-27T00:00:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
-          "publishedAt": "2026-12-26T20:01:29.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-1xf1lw7",
-      "category": "politics",
-      "titleZh": "欧安组织成员国就未来四年轮值主席国安排达成共识",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
-      "publishedAt": "2026-12-26T21:31:36.000Z",
-      "day": "2026-12-27",
-      "impactScore": 57,
-      "heatScore": 46,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
-          "publishedAt": "2026-12-26T21:31:36.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
-      "id": "gb-3yfvqy",
-      "category": "politics",
-      "titleZh": "两名妇女在利雅得被拦截的胡塞导弹弹片炸死",
-      "originalTitle": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-      "publishedAt": "2026-12-26T17:11:21.000Z",
-      "day": "2026-12-27",
-      "impactScore": 57,
-      "heatScore": 47,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-          "publishedAt": "2026-12-26T17:11:21.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "Reuters"
-    },
-    {
       "id": "gb-1aqz3dn",
       "category": "politics",
       "titleZh": "击落俄罗斯导弹后欧盟和北约领导人支持芬兰",
@@ -243,9 +356,9 @@
       "primaryUrl": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
       "publishedAt": "2026-12-26T19:39:27.000Z",
       "day": "2026-12-27",
-      "impactScore": 56,
-      "heatScore": 46,
-      "compositeScore": 52,
+      "impactScore": 62,
+      "heatScore": 39,
+      "compositeScore": 53,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -255,8 +368,7 @@
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -273,56 +385,141 @@
       "bodySource": "The Hill"
     },
     {
-      "id": "gb-gfqg62",
-      "category": "politics",
-      "titleZh": "沙特首都两名妇女被拦截导弹碎片杀死，胡塞武装被指责",
-      "originalTitle": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-      "primaryLang": "en",
-      "summaryZh": "",
+      "id": "gb-efyukb",
+      "category": "finance",
+      "titleZh": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "根据美国人口普查局（U.S. Census Bureau）官方网页公布的贸易数据，今年前十个月，美国从台湾进口的货物商品总额已经超过2480亿美元，同期从中国进口的货物商品总额超过2470亿美元。台湾对美贸易顺差已累计超过1980亿美元。",
       "summaryOriginal": "",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-      "publishedAt": "2026-12-26T17:32:20.000Z",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-27T10:38:00.000Z",
       "day": "2026-12-27",
-      "impactScore": 55,
-      "heatScore": 47,
+      "impactScore": 58,
+      "heatScore": 46,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "牵涉 3 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-27T10:38:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-udmys8",
+      "category": "politics",
+      "titleZh": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国国会众议院日前通过《2026年联网汽车安全法案》，禁止来自中国以及其他被美方列为“外国对手”的相关汽车进入美国市场，禁令期限至少持续至2042年。澳大利亚经济学家史蒂夫·基恩12月26日在社交媒体上分析称，美国此举戳破了其“自由贸易”说辞背后的谎言：如今自由贸易对中国有利，美国反倒关上了自由贸易的大门。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
+      "publishedAt": "2026-12-27T12:52:43.000Z",
+      "day": "2026-12-27",
+      "impactScore": 50,
+      "heatScore": 55,
       "compositeScore": 52,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约"
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
         "单一首发信源追踪",
+        "近 3 小时最新进展",
         "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
-          "publishedAt": "2026-12-26T17:32:20.000Z",
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
+          "publishedAt": "2026-12-27T12:52:43.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "AP News"
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
     },
     {
-      "id": "gb-8eiznk",
+      "id": "gb-md148j",
       "category": "politics",
-      "titleZh": "以色列军方称袭击了真主党参谋长",
-      "originalTitle": "Israeli military says it struck Hezbollah's chief of staff",
+      "titleZh": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网12月27日电 据《以色列时报》26日报道，以色列军方26日在黎巴嫩首都贝鲁特以南发动空袭，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。该媒体报道指出，这是本月早些时候以色列新任总理艾森科特领导的政府上台以来“一项重大的军事行动“。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
+      "publishedAt": "2026-12-27T13:58:43.000Z",
+      "day": "2026-12-27",
+      "impactScore": 47,
+      "heatScore": 60,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
+          "publishedAt": "2026-12-27T13:58:43.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-8ajkgb",
+      "category": "politics",
+      "titleZh": "由于对军事打击的担忧加剧，美国军舰在古巴附近被发现",
+      "originalTitle": "US warship spotted off Cuba as fears of military strike mount",
       "primaryLang": "en",
-      "summaryZh": "以色列称其目标是黎巴嫩真主党参谋长",
-      "summaryOriginal": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "summaryZh": "平安夜，游轮乘客在古巴附近发现了一艘美国海军舰艇，当时美国官员正在权衡可能的军事选择。",
+      "summaryOriginal": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
       "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-      "publishedAt": "2026-12-26T21:37:24.000Z",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+      "publishedAt": "2026-12-27T08:43:44.000Z",
       "day": "2026-12-27",
       "impactScore": 40,
       "heatScore": 71,
@@ -342,96 +539,62 @@
         {
           "name": "Reuters",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-          "publishedAt": "2026-12-26T21:26:15.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+          "publishedAt": "2026-12-27T08:43:44.000Z",
           "isOfficial": false
         },
         {
-          "name": "Al Jazeera",
+          "name": "CNBC",
           "lang": "en",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-          "publishedAt": "2026-12-26T21:37:24.000Z",
+          "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+          "publishedAt": "2026-12-26T21:04:40.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "Reuters"
-    },
-    {
-      "id": "gb-mrpfez",
-      "category": "politics",
-      "titleZh": "参议员表示中国汽车禁令赋予美国制造商重大责任 乔罗根批中国车更好更便宜",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "美国国会通过法案，计划至少15年禁止与中国、俄罗斯、伊朗及朝鲜有关的汽车进口、制造及销售，并逐步限制相关国家的汽车软硬体进入美国市场。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%82%E8%AE%AE%E5%91%98%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E8%B5%8B%E4%BA%88%E7%BE%8E%E5%9B%BD%E5%88%B6%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E4%B9%94%E7%BD%97%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9B%BD%E8%BD%A6%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C",
-      "publishedAt": "2026-12-26T18:58:15.000Z",
-      "day": "2026-12-27",
-      "impactScore": 54,
-      "heatScore": 46,
-      "compositeScore": 51,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "全球峰会/选举与政局",
-        "牵涉 3 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%82%E8%AE%AE%E5%91%98%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E8%B5%8B%E4%BA%88%E7%BE%8E%E5%9B%BD%E5%88%B6%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E4%B9%94%E7%BD%97%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9B%BD%E8%BD%A6%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C",
-          "publishedAt": "2026-12-26T18:58:15.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
+      "bodyLang": "en",
+      "bodySource": "CNBC"
     },
     {
-      "id": "gb-hq8arx",
+      "id": "gb-1et8851",
       "category": "politics",
-      "titleZh": "为什么美国和古巴之间现在关系紧张？",
-      "originalTitle": "Why are tensions high between the US and Cuba right now?",
+      "titleZh": "支持内塔尼亚胡的抗议者与以色列警察发生冲突，造成数十人受伤",
+      "originalTitle": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "primaryLang": "en",
-      "summaryZh": "一系列经济制裁和特朗普不断升级的军事行动威胁将与古巴的紧张关系推向新高度。",
-      "summaryOriginal": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "summaryZh": "当数百名示威者冲破路障进入特拉维夫的主要高速公路时，防暴警察使用了眩晕手榴弹。",
+      "summaryOriginal": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T17:10:46.000Z",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T09:13:58.000Z",
       "day": "2026-12-27",
-      "impactScore": 51,
-      "heatScore": 47,
-      "compositeScore": 49,
-      "sourceCount": 1,
+      "impactScore": 36,
+      "heatScore": 76,
+      "compositeScore": 52,
+      "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
+        "主流财经/时政媒体"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
+        "2 家独立信源印证",
+        "近 8 小时动态",
+        "多频道头条推荐"
       ],
       "sources": [
         {
           "name": "BBC",
           "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T17:10:46.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T09:13:58.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
+          "publishedAt": "2026-12-27T07:11:01.000Z",
           "isOfficial": false
         }
       ],
@@ -452,8 +615,8 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E5%85%A8%E7%90%83%E5%AE%9E%E9%99%85%E6%88%BF%E4%BB%B7%E8%BF%9E%E7%BB%AD16%E4%B8%AA%E5%AD%A3%E5%BA%A6%E4%B8%8B%E8%B7%8C%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%88%BF%E4%BB%B7%E8%BE%832021%E5%B9%B4%E5%B3%B0%E5%80%BC%E8%B7%8C26",
       "publishedAt": "2026-12-26T18:39:14.000Z",
       "day": "2026-12-27",
-      "impactScore": 52,
-      "heatScore": 42,
+      "impactScore": 54,
+      "heatScore": 39,
       "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
@@ -481,84 +644,6 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-dnwkyg",
-      "category": "politics",
-      "titleZh": "芬兰在击落可疑导弹几天后指责俄罗斯侵犯领空",
-      "originalTitle": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "primaryLang": "en",
-      "summaryZh": "芬兰国防部长表示，该国严肃对待“涉嫌侵犯领土行为”，并已展开调查。",
-      "summaryOriginal": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T16:48:08.000Z",
-      "day": "2026-12-27",
-      "impactScore": 52,
-      "heatScore": 42,
-      "compositeScore": 48,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T16:48:08.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-1xon1pw",
-      "category": "politics",
-      "titleZh": "也结束对伊朗的经济战",
-      "originalTitle": "End the economic war on Iran too",
-      "primaryLang": "en",
-      "summaryZh": "作者认为，对伊朗的广泛经济制裁起到了集体惩罚的作用，而不仅仅是杠杆作用，造成了严重的人道主义困境，同时被美国决策者故意用来迫使政治变革。",
-      "summaryOriginal": "The author argues that broad economic sanctions against Iran function as collective punishment rather than mere leverage, causing severe humanitarian distress while being used intentionally by U.S. policymakers to force political change.",
-      "primarySource": "The Hill",
-      "primaryUrl": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
-      "publishedAt": "2026-12-26T16:00:00.000Z",
-      "day": "2026-12-27",
-      "impactScore": 52,
-      "heatScore": 42,
-      "compositeScore": 48,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
-          "publishedAt": "2026-12-26T16:00:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "The Hill"
-    },
-    {
       "id": "gb-bov5ve",
       "category": "finance",
       "titleZh": "即将离任的国会预算记分员预计美国将解决财政僵局。只是不清楚什么时候",
@@ -570,9 +655,9 @@
       "primaryUrl": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
       "publishedAt": "2026-12-26T17:22:41.000Z",
       "day": "2026-12-27",
-      "impactScore": 48,
-      "heatScore": 47,
-      "compositeScore": 48,
+      "impactScore": 50,
+      "heatScore": 39,
+      "compositeScore": 46,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -581,8 +666,7 @@
         "主权财政/关税与贸易"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -599,97 +683,16 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-hjc066",
-      "category": "politics",
-      "titleZh": "苏丹东部战线是否会引发更广泛的地区冲突？",
-      "originalTitle": "Could Sudan’s eastern front trigger a wider regional conflict?",
-      "primaryLang": "en",
-      "summaryZh": "边境冲突引发了人们的担忧，即苏丹的战争可能会使埃塞俄比亚和其他地区大国陷入更广泛的对抗。",
-      "summaryOriginal": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
-      "primarySource": "Al Jazeera",
-      "primaryUrl": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-      "publishedAt": "2026-12-27T02:30:37.000Z",
-      "day": "2026-12-27",
-      "impactScore": 46,
-      "heatScore": 50,
-      "compositeScore": 48,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-          "publishedAt": "2026-12-27T02:30:37.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Al Jazeera"
-    },
-    {
-      "id": "gb-1caeco4",
+      "id": "gb-1j9j152",
       "category": "finance",
-      "titleZh": "国家统计局：1—11月份规模以上工业企业利润继续较快增长",
+      "titleZh": "今冬中国北方首船智利进口车厘子抵达天津港",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网12月27日电 据国家统计局网站消息，国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据：",
+      "summaryZh": "12月27日夜间，天津港迎来了2026-2027产季中国北方首船智利进口车厘子。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml",
-      "publishedAt": "2026-12-27T01:52:59.000Z",
-      "day": "2026-12-27",
-      "impactScore": 36,
-      "heatScore": 60,
-      "compositeScore": 46,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml",
-          "publishedAt": "2026-12-27T01:33:34.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-l1b43u",
-      "category": "finance",
-      "titleZh": "今年以来全国省际贸易持续向好",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "央视网消息(新闻联播)：国家税务总局发布的最新发票数据显示，今年以来，全国省际贸易持续向好，国内区域间商品要素流动更加顺畅，全国统一大市场建设稳步推进。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755479.shtml",
-      "publishedAt": "2026-12-27T02:28:29.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
+      "publishedAt": "2026-12-27T15:56:04.000Z",
       "day": "2026-12-27",
       "impactScore": 36,
       "heatScore": 55,
@@ -709,8 +712,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755479.shtml",
-          "publishedAt": "2026-12-27T02:28:29.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755710.shtml",
+          "publishedAt": "2026-12-27T15:56:04.000Z",
           "isOfficial": false
         }
       ],
@@ -720,16 +723,16 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-12or6w6",
+      "id": "gb-1r937vq",
       "category": "finance",
-      "titleZh": "锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
+      "titleZh": "（年终特稿）投资中国共享机遇 侨界与中国经济同行",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网重庆12月27日电 (马佳欣)26日，装载两个锂电池储能柜的列车从重庆出发，驶往福建省厦门市东孚站，储能柜抵达后将转海运发往中东地区。",
+      "summaryZh": "中新社北京12月27日电 (记者 门睿)回望2026年，从引资引智投资中国，到精准助力中企出海，再到在华创业共享机遇，侨界力量以多种方式参与中国经济发展，助力中外经贸往来。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
-      "publishedAt": "2026-12-27T01:04:06.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml",
+      "publishedAt": "2026-12-27T13:38:13.000Z",
       "day": "2026-12-27",
       "impactScore": 36,
       "heatScore": 55,
@@ -749,8 +752,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
-          "publishedAt": "2026-12-27T01:04:06.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml",
+          "publishedAt": "2026-12-27T13:38:13.000Z",
           "isOfficial": false
         }
       ],
@@ -760,56 +763,96 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1akpaml",
+      "id": "gb-1uevkr2",
       "category": "finance",
-      "titleZh": "德国数字化部长警告在人工智能领域依赖美国和中国",
+      "titleZh": "启动、开通、开工建设……重大工程项目刷新“进度条” 中国经济“新”潮澎湃",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "据德国电视一台报道：在人工智能（AI）发展方面，美国和中国正以很快的速度向前推进。德国数字化部长卡斯滕·维尔德贝格（Karsten Wildberger）警告称，如果欧洲实施过多监管，就可能拖慢自身的发展步伐，进而失去竞争优势，并危及就业岗位。",
+      "summaryZh": "央视网消息：27日，中核集团江苏徐圩核能供热发电厂一期工程2号机组核岛建设全面启动，标志着该项目正式迈入双堆型、多机组并行建设新阶段。",
       "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%BE%B7%E5%9B%BD%E6%95%B0%E5%AD%97%E5%8C%96%E9%83%A8%E9%95%BF%E8%AD%A6%E5%91%8A%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E4%BE%9D%E8%B5%96%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD",
-      "publishedAt": "2026-12-26T18:56:18.000Z",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755691.shtml",
+      "publishedAt": "2026-12-27T12:59:21.000Z",
       "day": "2026-12-27",
-      "impactScore": 39,
-      "heatScore": 46,
-      "compositeScore": 42,
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体",
-        "牵涉 3 个主要经济体/热点地区"
+        "主流财经/时政媒体"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态"
+        "近 3 小时最新进展",
+        "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "RFI中文",
+          "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%BE%B7%E5%9B%BD%E6%95%B0%E5%AD%97%E5%8C%96%E9%83%A8%E9%95%BF%E8%AD%A6%E5%91%8A%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E4%BE%9D%E8%B5%96%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD",
-          "publishedAt": "2026-12-26T18:56:18.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755691.shtml",
+          "publishedAt": "2026-12-27T12:59:21.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "RFI中文"
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1ck20j7",
+      "id": "gb-hweq0f",
       "category": "finance",
-      "titleZh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？",
-      "originalTitle": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "primaryLang": "en",
-      "summaryZh": "美国国家安全局警告称，人工智能的自我改进能力可能会压倒当前的安全防御。",
-      "summaryOriginal": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "primarySource": "MarketWatch",
-      "primaryUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-26T18:45:00.000Z",
+      "titleZh": "海阔扬帆——外贸蓄能突围的增长答卷",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "新华社北京12月27日电 题：海阔扬帆——外贸蓄能突围的增长答卷",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755690.shtml",
+      "publishedAt": "2026-12-27T12:58:05.000Z",
+      "day": "2026-12-27",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755690.shtml",
+          "publishedAt": "2026-12-27T12:58:05.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-6yujwn",
+      "category": "finance",
+      "titleZh": "中国商务部：将适时公布对美两起贸易壁垒调查结论",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月27日电 中国商务部新闻发言人27日就对美两起贸易壁垒调查有关情况答记者问时表示，商务部已依法得出最终调查结论，将适时公布。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755667.shtml",
+      "publishedAt": "2026-12-27T12:23:41.000Z",
       "day": "2026-12-27",
       "impactScore": 36,
       "heatScore": 51,
@@ -827,17 +870,17 @@
       ],
       "sources": [
         {
-          "name": "MarketWatch",
-          "lang": "en",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-26T18:45:00.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755667.shtml",
+          "publishedAt": "2026-12-27T12:23:41.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "MarketWatch"
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     }
   ]
 }

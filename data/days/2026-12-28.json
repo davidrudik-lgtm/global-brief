@@ -1,0 +1,707 @@
+{
+  "date": "2026-12-28",
+  "edition": "morning",
+  "editionLabel": "晨报",
+  "updatedAt": "2026-12-27T17:27:33.920Z",
+  "candidateCount": 19,
+  "clusterCount": 17,
+  "financeCount": 1,
+  "politicsCount": 16,
+  "stories": [
+    {
+      "id": "gb-1knj6nz",
+      "category": "politics",
+      "titleZh": "欧洲国家报告无人机坠毁和入侵事件，俄罗斯袭击乌克兰12人死亡",
+      "originalTitle": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+      "primaryLang": "en",
+      "summaryZh": "由于前线的行动陷入停滞，俄罗斯和乌克兰都越来越依赖远程空中打击。",
+      "summaryOriginal": "Both Russia and Ukraine have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+      "publishedAt": "2026-12-27T16:42:46.000Z",
+      "day": "2026-12-28",
+      "impactScore": 55,
+      "heatScore": 75,
+      "compositeScore": 63,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+          "publishedAt": "2026-12-27T16:42:46.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+          "publishedAt": "2026-12-27T16:30:35.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-e7nt1",
+      "category": "politics",
+      "titleZh": "克里姆林宫对乌克兰的战争跨越国界",
+      "originalTitle": "Kremlin’s war against Ukraine spills across borders",
+      "primaryLang": "en",
+      "summaryZh": "芬兰击落疑似俄罗斯巡航导弹后，波兰和摩尔多瓦报告无人机在其境内坠毁",
+      "summaryOriginal": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42",
+      "publishedAt": "2026-12-27T17:03:44.000Z",
+      "day": "2026-12-28",
+      "impactScore": 55,
+      "heatScore": 55,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42",
+          "publishedAt": "2026-12-27T17:03:44.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "FT"
+    },
+    {
+      "id": "gb-nkvya0",
+      "category": "politics",
+      "titleZh": "中国现在可以从太空攻击美国",
+      "originalTitle": "China can now attack the US from space",
+      "primaryLang": "en",
+      "summaryZh": "如果爆发战争，第一枪几乎肯定会在太空中打响。",
+      "summaryOriginal": "Should there be a war, the first shots will almost certainly be fired in space.",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "day": "2026-12-28",
+      "impactScore": 56,
+      "heatScore": 50,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/",
+          "publishedAt": "2026-12-27T16:00:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-l21dmm",
+      "category": "politics",
+      "titleZh": "为在以色列袭击中丧生的真主党指挥官举行葬礼",
+      "originalTitle": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "primaryLang": "en",
+      "summaryZh": "这是自本月早些时候加迪·艾森科特就任总理以来以色列对真主党发动的最严重的袭击。",
+      "summaryOriginal": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T16:28:24.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 75,
+      "compositeScore": 52,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T16:28:24.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+          "publishedAt": "2026-12-27T16:17:30.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1idsa9c",
+      "category": "politics",
+      "titleZh": "加沙流离失所的儿童分享他们对 2027 年的愿望",
+      "originalTitle": "Gaza’s displaced children share their wishes for 2027",
+      "primaryLang": "en",
+      "summaryZh": "加沙流离失所的巴勒斯坦儿童写下了 2027 年的愿望，希望以色列的种族灭绝战争能够结束。",
+      "summaryOriginal": "Displaced Palestinian children in Gaza have written their wishes for 2027, hoping for an end to Israel’s genocidal war.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+      "publishedAt": "2026-12-27T16:31:03.000Z",
+      "day": "2026-12-28",
+      "impactScore": 46,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+          "publishedAt": "2026-12-27T16:31:03.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-1xwulh2",
+      "category": "politics",
+      "titleZh": "塞尔维亚总统选举投票，学生推翻武契奇部分权力结构",
+      "originalTitle": "Serbia votes in presidential election as students remove parts of Vucic's power structure",
+      "primaryLang": "en",
+      "summaryZh": "65 岁的化学学者拉多米尔·赛西奇 (Radomir Saicic) 正在竞选学生名单，他被视为总统竞选的领跑者。",
+      "summaryOriginal": "Radomir Saicic, a 65-year-old chemistry academic running for the Students List, is seen as the front-runner in the presidential race.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+      "publishedAt": "2026-12-27T16:10:01.000Z",
+      "day": "2026-12-28",
+      "impactScore": 43,
+      "heatScore": 55,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+          "publishedAt": "2026-12-27T16:10:01.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-rbi1h1",
+      "category": "politics",
+      "titleZh": "塞尔维亚新政府会与俄罗斯较量吗？",
+      "originalTitle": "Will Serbia’s New Government Take On Russia?",
+      "primaryLang": "en",
+      "summaryZh": "周日的选举可能会迎来塞尔维亚新的政治秩序。对莫斯科轰炸塞尔维亚一家工厂的指控将构成其首要挑战之一。",
+      "summaryOriginal": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "publishedAt": "2026-12-27T16:54:42.000Z",
+      "day": "2026-12-28",
+      "impactScore": 45,
+      "heatScore": 50,
+      "compositeScore": 47,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+          "publishedAt": "2026-12-27T16:54:42.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "NYT"
+    },
+    {
+      "id": "gb-25jljd",
+      "category": "finance",
+      "titleZh": "以色列央行行长任职八年后将于三月初辞职",
+      "originalTitle": "Israel's central bank governor to step down early in March after eight years",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+      "publishedAt": "2026-12-27T16:45:43.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+          "publishedAt": "2026-12-27T16:45:43.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Reuters"
+    },
+    {
+      "id": "gb-395od7",
+      "category": "politics",
+      "titleZh": "“这是一种反抗的表现”：人群聚集参加真主党指挥官的送葬队伍",
+      "originalTitle": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "primaryLang": "en",
+      "summaryZh": "葬礼是在以色列军方在贝鲁特南部的一次空袭中暗杀真主党最高军事指挥官之后举行的。",
+      "summaryOriginal": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T16:40:24.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T16:40:24.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1a8ezks",
+      "category": "politics",
+      "titleZh": "英国电信公司沃达丰表示数字业务受到网络攻击",
+      "originalTitle": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
+      "publishedAt": "2026-12-27T16:29:10.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
+          "publishedAt": "2026-12-27T16:29:10.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "AP News"
+    },
+    {
+      "id": "gb-2b4el5",
+      "category": "politics",
+      "titleZh": "艾森科特发誓在暴力反政府抗议和其他中东新闻后将采取“坚定的手段”",
+      "originalTitle": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
+      "publishedAt": "2026-12-27T16:29:10.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
+          "publishedAt": "2026-12-27T16:29:10.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "AP News"
+    },
+    {
+      "id": "gb-12fw98l",
+      "category": "politics",
+      "titleZh": "以色列在杀害真主党军事指挥官后对黎巴嫩东部发动一波袭击",
+      "originalTitle": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+      "publishedAt": "2026-12-27T16:27:08.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+          "publishedAt": "2026-12-27T16:27:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Reuters"
+    },
+    {
+      "id": "gb-1onkb9v",
+      "category": "politics",
+      "titleZh": "沃达丰表示圣诞节前遭受网络攻击",
+      "originalTitle": "Vodafone says it was hit by cyberattack before Christmas",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5",
+      "publishedAt": "2026-12-27T16:15:21.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5",
+          "publishedAt": "2026-12-27T16:15:21.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Reuters"
+    },
+    {
+      "id": "gb-1xeisf2",
+      "category": "politics",
+      "titleZh": "内塔尼亚胡支持者发起更多暴力抗议后，艾森科特承诺“坚决采取行动”",
+      "originalTitle": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+      "primaryLang": "en",
+      "summaryZh": "前领导人告诉示威者继续抗议，直到以色列新政府垮台，示威者与警方发生冲突。以色列新总理加迪·艾森科特在本雅明·内塔尼亚胡的支持者在特拉维夫举行新一晚的暴力示威后，承诺“对那些诉诸暴力、伤害人民和从事危险煽动的人采取坚决行动”。内塔尼亚胡在不确定的结果后失去了权力......",
+      "summaryOriginal": "Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of violent demonstrations in Tel Aviv by supporters of Benjamin Netanyahu. Netanyahu, who lost power after an inconclusive…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "publishedAt": "2026-12-27T17:13:32.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+          "publishedAt": "2026-12-27T17:13:32.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-1rzfrwb",
+      "category": "politics",
+      "titleZh": "克洛布彻在捍卫明尼苏达州时与特朗普合作：“你必须做这两件事”",
+      "originalTitle": "Klobuchar on working with Trump while defending Minnesota: ‘You’ve got to do both things’",
+      "primaryLang": "en",
+      "summaryZh": "明尼苏达州民主党参议员艾米·克洛布查尔周日表示，她作为该州下一任州长的角色将包括抵制特朗普总统并与他合作。 “你必须做这两件事。你必须站起来，我在华盛顿的时候确实学到了这一点，”克洛布查尔在“国家……”节目中告诉美国有线电视新闻网的达纳·巴什。",
+      "summaryOriginal": "Sen. Amy Klobuchar (D-Minn.) said Sunday her role as the next governor of her state will include both pushing back against President Trump and working with him. “You've got to do both things. You have to stand up, and I've certainly learned that in my time in Washington,” Klobuchar told CNN’s Dana Bash on “State...",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/",
+      "publishedAt": "2026-12-27T17:11:25.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/",
+          "publishedAt": "2026-12-27T17:11:25.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-2c6q5i",
+      "category": "politics",
+      "titleZh": "爱沙尼亚外长查克纳：“普京像青蛙一样让欧洲沸腾”",
+      "originalTitle": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+      "primaryLang": "en",
+      "summaryZh": "爱沙尼亚外交部长马古斯·查克纳表示，欧洲“现在无法”全力支持乌克兰对抗俄罗斯。",
+      "summaryOriginal": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+          "publishedAt": "2026-12-27T17:00:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-1x4mdq1",
+      "category": "politics",
+      "titleZh": "特朗普威胁美国对以色列军事援助的未来存疑",
+      "originalTitle": "Future of US military assistance to Israel in doubt with Trump threats",
+      "primaryLang": "en",
+      "summaryZh": "随着美国选民对以色列的负面情绪不断加深，美国和以色列之间的军事和安全关系正处于重大转变的边缘，特朗普总统提出了终止数十亿美元军事援助的可能性。特朗普尚未承诺履行美国和以色列备忘录的最后两年......",
+      "summaryOriginal": "The military and security relationship between the U.S. and Israel is on the brink of a major transformation amid deepening negative feelings about Israel among American voters, with President Trump raising the possibility of ending billions in military assistance. Trump has not committed to fulfilling the final two years of the U.S. and Israel memorandum...",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/",
+          "publishedAt": "2026-12-27T17:00:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    }
+  ]
+}

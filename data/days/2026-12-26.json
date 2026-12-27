@@ -2,9 +2,9 @@
   "date": "2026-12-26",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-27T02:43:45.812Z",
-  "candidateCount": 121,
-  "clusterCount": 102,
+  "updatedAt": "2026-12-27T17:27:33.920Z",
+  "candidateCount": 102,
+  "clusterCount": 84,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -44,6 +44,13 @@
           "isOfficial": false
         },
         {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+          "publishedAt": "2026-12-26T14:39:23.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "AP News",
           "lang": "en",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
@@ -69,13 +76,6 @@
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
           "publishedAt": "2026-12-26T11:13:29.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-          "publishedAt": "2026-12-26T14:39:23.000Z",
           "isOfficial": false
         }
       ],
@@ -133,6 +133,13 @@
           "isOfficial": false
         },
         {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
+          "publishedAt": "2026-12-25T17:12:47.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "CNBC",
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
@@ -144,13 +151,6 @@
           "lang": "en",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
           "publishedAt": "2026-12-25T16:05:24.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
-          "publishedAt": "2026-12-25T17:12:47.000Z",
           "isOfficial": false
         }
       ],
@@ -195,17 +195,17 @@
           "isOfficial": false
         },
         {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-          "publishedAt": "2026-12-25T22:54:57.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "PBS/AP",
           "lang": "en",
           "url": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
           "publishedAt": "2026-12-25T23:00:45.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+          "publishedAt": "2026-12-25T22:54:57.000Z",
           "isOfficial": false
         }
       ],
@@ -528,9 +528,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-26/10755183.shtml",
       "publishedAt": "2026-12-26T04:44:09.000Z",
       "day": "2026-12-26",
-      "impactScore": 59,
-      "heatScore": 47,
-      "compositeScore": 54,
+      "impactScore": 61,
+      "heatScore": 42,
+      "compositeScore": 53,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -541,8 +541,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -837,46 +836,6 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-xwmf50",
-      "category": "finance",
-      "titleZh": "“票根经济”带热全域消费 江苏盱眙滑雪场开板",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网南京12月26日电 (冯楠 徐素素)江苏首个设在主城区的户外滑雪场——盱眙县第一山滑雪场25日正式开板。以“一张票根游遍盱眙”为纽带，盱眙同步发布元旦文旅系列活动，推动冰雪“冷资源”释放消费“热效应”。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
-      "publishedAt": "2026-12-26T10:23:38.000Z",
-      "day": "2026-12-26",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
-          "publishedAt": "2026-12-26T10:23:38.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
       "id": "gb-btn9s5",
       "category": "finance",
       "titleZh": "广州论坛发布五项成果 研判2027全球政经形势",
@@ -907,6 +866,45 @@
           "lang": "zh",
           "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755360.shtml",
           "publishedAt": "2026-12-26T12:02:37.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-xwmf50",
+      "category": "finance",
+      "titleZh": "“票根经济”带热全域消费 江苏盱眙滑雪场开板",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网南京12月26日电 (冯楠 徐素素)江苏首个设在主城区的户外滑雪场——盱眙县第一山滑雪场25日正式开板。以“一张票根游遍盱眙”为纽带，盱眙同步发布元旦文旅系列活动，推动冰雪“冷资源”释放消费“热效应”。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
+      "publishedAt": "2026-12-26T10:23:38.000Z",
+      "day": "2026-12-26",
+      "impactScore": 36,
+      "heatScore": 46,
+      "compositeScore": 40,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
+          "publishedAt": "2026-12-26T10:23:38.000Z",
           "isOfficial": false
         }
       ],

@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-27T02:43:45.812Z",
+  "updatedAt": "2026-12-27T17:27:33.920Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -120,14 +120,14 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 52
+      "count": 54
     },
     {
       "id": "cnbc-top",
       "name": "CNBC",
       "lang": "en",
       "tier": 2,
-      "count": 30
+      "count": 29
     },
     {
       "id": "cnbc-finance",
@@ -162,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 31
+      "count": 24
     },
     {
       "id": "guardian-business",
@@ -253,14 +253,14 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 95
+      "count": 99
     },
     {
       "id": "dw-chinese",
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 60
+      "count": 57
     },
     {
       "id": "rfi-chinese",
@@ -293,13 +293,22 @@
   ],
   "days": [
     {
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "edition": "morning",
       "editionLabel": "晨报",
+      "storyCount": 17,
+      "financeCount": 1,
+      "politicsCount": 16,
+      "leadTitle": "欧洲国家报告无人机坠毁和入侵事件，俄罗斯袭击乌克兰12人死亡"
+    },
+    {
+      "date": "2026-12-27",
+      "edition": "archive",
+      "editionLabel": "归档",
       "storyCount": 20,
-      "financeCount": 7,
-      "politicsCount": 13,
-      "leadTitle": "圣诞节停火结束后俄罗斯重击基辅"
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "伊朗表示将继续“比以前更强大”的核活动"
     },
     {
       "date": "2026-12-26",
@@ -309,15 +318,6 @@
       "financeCount": 10,
       "politicsCount": 10,
       "leadTitle": "第一次圣诞节停火结束后不久，俄罗斯用导弹袭击基辅"
-    },
-    {
-      "date": "2026-12-25",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "芬兰总统称坠落物体可能是俄罗斯巡航导弹"
     }
   ]
 }
