@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-26T16:55:32.367Z",
+  "updatedAt": "2026-12-27T02:43:45.812Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -120,14 +120,14 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 54
+      "count": 52
     },
     {
       "id": "cnbc-top",
       "name": "CNBC",
       "lang": "en",
       "tier": 2,
-      "count": 29
+      "count": 30
     },
     {
       "id": "cnbc-finance",
@@ -162,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 27
+      "count": 31
     },
     {
       "id": "guardian-business",
@@ -260,7 +260,7 @@
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 59
+      "count": 60
     },
     {
       "id": "rfi-chinese",
@@ -296,10 +296,10 @@
       "date": "2026-12-27",
       "edition": "morning",
       "editionLabel": "晨报",
-      "storyCount": 9,
-      "financeCount": 0,
-      "politicsCount": 9,
-      "leadTitle": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved"
+      "storyCount": 20,
+      "financeCount": 7,
+      "politicsCount": 13,
+      "leadTitle": "圣诞节停火结束后俄罗斯重击基辅"
     },
     {
       "date": "2026-12-26",
@@ -308,7 +308,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends"
+      "leadTitle": "第一次圣诞节停火结束后不久，俄罗斯用导弹袭击基辅"
     },
     {
       "date": "2026-12-25",
@@ -317,7 +317,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation"
+      "leadTitle": "芬兰总统称坠落物体可能是俄罗斯巡航导弹"
     }
   ]
 }

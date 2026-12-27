@@ -2,27 +2,82 @@
   "date": "2026-12-27",
   "edition": "morning",
   "editionLabel": "晨报",
-  "updatedAt": "2026-12-26T16:55:32.367Z",
-  "candidateCount": 9,
-  "clusterCount": 9,
-  "financeCount": 0,
-  "politicsCount": 9,
+  "updatedAt": "2026-12-27T02:43:45.812Z",
+  "candidateCount": 78,
+  "clusterCount": 71,
+  "financeCount": 7,
+  "politicsCount": 13,
   "stories": [
+    {
+      "id": "gb-1bphtha",
+      "category": "politics",
+      "titleZh": "圣诞节停火结束后俄罗斯重击基辅",
+      "originalTitle": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "primaryLang": "en",
+      "summaryZh": "特朗普政府谈判达成的休战协议是假期期间计划的三项休战协议中的第一项。",
+      "summaryOriginal": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "publishedAt": "2026-12-26T20:05:20.000Z",
+      "day": "2026-12-27",
+      "impactScore": 61,
+      "heatScore": 88,
+      "compositeScore": 72,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 8 小时动态",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "publishedAt": "2026-12-26T17:51:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+          "publishedAt": "2026-12-26T19:14:07.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+          "publishedAt": "2026-12-26T20:05:20.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
     {
       "id": "gb-atdxgn",
       "category": "politics",
-      "titleZh": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
+      "titleZh": "韩国总统表示核潜艇计划正在推进，但美国燃料协议尚未解决",
       "originalTitle": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
       "primaryLang": "en",
-      "summaryZh": "In a post on X, Lee Jae Myung said the government has established a budget to develop a detailed blueprint for the submarine. Seoul still needs to work out how to obtain enriched uranium from the United States to power the vessel's reactor, however.",
+      "summaryZh": "李在明 (Lee Jae Myung) 在 X 上的一篇帖子中表示，政府已制定预算来制定潜艇的详细蓝图。然而，首尔仍需要研究如何从美国获得浓缩铀来为该船的反应堆提供动力。",
       "summaryOriginal": "In a post on X, Lee Jae Myung said the government has established a budget to develop a detailed blueprint for the submarine. Seoul still needs to work out how to obtain enriched uranium from the United States to power the vessel's reactor, however.",
       "primarySource": "PBS/AP",
       "primaryUrl": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
       "publishedAt": "2026-12-26T16:27:07.000Z",
       "day": "2026-12-27",
-      "impactScore": 61,
-      "heatScore": 55,
-      "compositeScore": 59,
+      "impactScore": 63,
+      "heatScore": 42,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -32,9 +87,7 @@
         "主权财政/关税与贸易"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -45,26 +98,323 @@
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-dnwkyg",
+      "id": "gb-1pjq0e",
       "category": "politics",
-      "titleZh": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "originalTitle": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "titleZh": "艾森科特警告不要煽动，以色列对新政府的抗议演变为暴力",
+      "originalTitle": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
       "primaryLang": "en",
-      "summaryZh": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "summaryOriginal": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "summaryZh": "反对总理加迪·艾森科特政府的示威活动包括强烈的反阿拉伯情绪，因为前总理本杰明·内塔尼亚胡及其盟友试图将以色列的巴勒斯坦公民描绘成内部威胁。",
+      "summaryOriginal": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies have sought to portray Israel's Palestinian citizens as an internal threat.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "day": "2026-12-27",
+      "impactScore": 38,
+      "heatScore": 80,
+      "compositeScore": 55,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5",
+          "publishedAt": "2026-12-27T00:00:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/israeli-leader-warns-against-immediate-threat-as-latest-anti-government-protest-begins",
+          "publishedAt": "2026-12-26T20:01:29.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1xf1lw7",
+      "category": "politics",
+      "titleZh": "欧安组织成员国就未来四年轮值主席国安排达成共识",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+      "publishedAt": "2026-12-26T21:31:36.000Z",
+      "day": "2026-12-27",
+      "impactScore": 57,
+      "heatScore": 46,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+          "publishedAt": "2026-12-26T21:31:36.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-3yfvqy",
+      "category": "politics",
+      "titleZh": "两名妇女在利雅得被拦截的胡塞导弹弹片炸死",
+      "originalTitle": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+      "publishedAt": "2026-12-26T17:11:21.000Z",
+      "day": "2026-12-27",
+      "impactScore": 57,
+      "heatScore": 47,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+          "publishedAt": "2026-12-26T17:11:21.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Reuters"
+    },
+    {
+      "id": "gb-1aqz3dn",
+      "category": "politics",
+      "titleZh": "击落俄罗斯导弹后欧盟和北约领导人支持芬兰",
+      "originalTitle": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+      "primaryLang": "en",
+      "summaryZh": "在芬兰确认击落一枚俄罗斯导弹后，欧洲领导人与芬兰站在一起，这是俄罗斯对欧洲的最新一次入侵，也是芬兰的第一次入侵。芬兰周三击落了一个穿越其东部边境的物体，后来表示已与俄罗斯当局联系，但拒绝透露细节。",
+      "summaryOriginal": "European leaders are standing with Finland after the country confirmed it shot down a Russian missile, the latest incursion by Russia into Europe but the first in Finland. Finland shot down an object that crossed its eastern border Wednesday and later said it had been in contact with Russian authorities, but declined to share details....",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+      "publishedAt": "2026-12-26T19:39:27.000Z",
+      "day": "2026-12-27",
+      "impactScore": 56,
+      "heatScore": 46,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+          "publishedAt": "2026-12-26T19:39:27.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-gfqg62",
+      "category": "politics",
+      "titleZh": "沙特首都两名妇女被拦截导弹碎片杀死，胡塞武装被指责",
+      "originalTitle": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+      "publishedAt": "2026-12-26T17:32:20.000Z",
+      "day": "2026-12-27",
+      "impactScore": 55,
+      "heatScore": 47,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5",
+          "publishedAt": "2026-12-26T17:32:20.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "AP News"
+    },
+    {
+      "id": "gb-8eiznk",
+      "category": "politics",
+      "titleZh": "以色列军方称袭击了真主党参谋长",
+      "originalTitle": "Israeli military says it struck Hezbollah's chief of staff",
+      "primaryLang": "en",
+      "summaryZh": "以色列称其目标是黎巴嫩真主党参谋长",
+      "summaryOriginal": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+      "publishedAt": "2026-12-26T21:37:24.000Z",
+      "day": "2026-12-27",
+      "impactScore": 40,
+      "heatScore": 71,
+      "compositeScore": 52,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+          "publishedAt": "2026-12-26T21:26:15.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+          "publishedAt": "2026-12-26T21:37:24.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Reuters"
+    },
+    {
+      "id": "gb-mrpfez",
+      "category": "politics",
+      "titleZh": "参议员表示中国汽车禁令赋予美国制造商重大责任 乔罗根批中国车更好更便宜",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国国会通过法案，计划至少15年禁止与中国、俄罗斯、伊朗及朝鲜有关的汽车进口、制造及销售，并逐步限制相关国家的汽车软硬体进入美国市场。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%82%E8%AE%AE%E5%91%98%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E8%B5%8B%E4%BA%88%E7%BE%8E%E5%9B%BD%E5%88%B6%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E4%B9%94%E7%BD%97%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9B%BD%E8%BD%A6%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C",
+      "publishedAt": "2026-12-26T18:58:15.000Z",
+      "day": "2026-12-27",
+      "impactScore": 54,
+      "heatScore": 46,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%82%E8%AE%AE%E5%91%98%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E8%B5%8B%E4%BA%88%E7%BE%8E%E5%9B%BD%E5%88%B6%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E4%B9%94%E7%BD%97%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9B%BD%E8%BD%A6%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C",
+          "publishedAt": "2026-12-26T18:58:15.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-hq8arx",
+      "category": "politics",
+      "titleZh": "为什么美国和古巴之间现在关系紧张？",
+      "originalTitle": "Why are tensions high between the US and Cuba right now?",
+      "primaryLang": "en",
+      "summaryZh": "一系列经济制裁和特朗普不断升级的军事行动威胁将与古巴的紧张关系推向新高度。",
+      "summaryOriginal": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
       "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T16:48:08.000Z",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T17:10:46.000Z",
       "day": "2026-12-27",
       "impactScore": 51,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "heatScore": 47,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -74,8 +424,86 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
         "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-26T17:10:46.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1w3hcab",
+      "category": "finance",
+      "titleZh": "全球实际房价连续16个季度下跌，中国房价较2021年峰值跌26%",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "据《金融时报》报道，全球实际房价正创下2008年以来最长连跌纪录，已连续16个季度下跌。\"实际房价\"是相较于\"名义房价\"而言的价格指标，市场上实际标出的房价通常没有扣除通胀因素，所以实际房价是指剔除通货膨胀因素后的房价，更能反映房地产真实价值的变化。因此，名义房价即使上涨，实际房价仍可能下跌。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E5%85%A8%E7%90%83%E5%AE%9E%E9%99%85%E6%88%BF%E4%BB%B7%E8%BF%9E%E7%BB%AD16%E4%B8%AA%E5%AD%A3%E5%BA%A6%E4%B8%8B%E8%B7%8C%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%88%BF%E4%BB%B7%E8%BE%832021%E5%B9%B4%E5%B3%B0%E5%80%BC%E8%B7%8C26",
+      "publishedAt": "2026-12-26T18:39:14.000Z",
+      "day": "2026-12-27",
+      "impactScore": 52,
+      "heatScore": 42,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E5%85%A8%E7%90%83%E5%AE%9E%E9%99%85%E6%88%BF%E4%BB%B7%E8%BF%9E%E7%BB%AD16%E4%B8%AA%E5%AD%A3%E5%BA%A6%E4%B8%8B%E8%B7%8C%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%88%BF%E4%BB%B7%E8%BE%832021%E5%B9%B4%E5%B3%B0%E5%80%BC%E8%B7%8C26",
+          "publishedAt": "2026-12-26T18:39:14.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-dnwkyg",
+      "category": "politics",
+      "titleZh": "芬兰在击落可疑导弹几天后指责俄罗斯侵犯领空",
+      "originalTitle": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "primaryLang": "en",
+      "summaryZh": "芬兰国防部长表示，该国严肃对待“涉嫌侵犯领土行为”，并已展开调查。",
+      "summaryOriginal": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-26T16:48:08.000Z",
+      "day": "2026-12-27",
+      "impactScore": 52,
+      "heatScore": 42,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -86,7 +514,7 @@
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "BBC"
@@ -94,14 +522,93 @@
     {
       "id": "gb-1xon1pw",
       "category": "politics",
-      "titleZh": "End the economic war on Iran too",
+      "titleZh": "也结束对伊朗的经济战",
       "originalTitle": "End the economic war on Iran too",
       "primaryLang": "en",
-      "summaryZh": "The author argues that broad economic sanctions against Iran function as collective punishment rather than mere leverage, causing severe humanitarian distress while being used intentionally by U.S. policymakers to force political change.",
+      "summaryZh": "作者认为，对伊朗的广泛经济制裁起到了集体惩罚的作用，而不仅仅是杠杆作用，造成了严重的人道主义困境，同时被美国决策者故意用来迫使政治变革。",
       "summaryOriginal": "The author argues that broad economic sanctions against Iran function as collective punishment rather than mere leverage, causing severe humanitarian distress while being used intentionally by U.S. policymakers to force political change.",
       "primarySource": "The Hill",
       "primaryUrl": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
       "publishedAt": "2026-12-26T16:00:00.000Z",
+      "day": "2026-12-27",
+      "impactScore": 52,
+      "heatScore": 42,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
+          "publishedAt": "2026-12-26T16:00:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-bov5ve",
+      "category": "finance",
+      "titleZh": "即将离任的国会预算记分员预计美国将解决财政僵局。只是不清楚什么时候",
+      "originalTitle": "Congress' outgoing budget scorekeeper expects U.S. will solve fiscal impasse. It's just unclear when",
+      "primaryLang": "en",
+      "summaryZh": "“我们仍然作为一个国家团结起来解决问题，”菲利普·斯瓦格尔说，他在管理该机构七年多后将于下个月离开国会预算办公室。 “也许我们比最理想的情况晚了一点，但我们还是这么做了。”",
+      "summaryOriginal": "\"We still as a nation come together and solve problems,\" said Phillip Swagel, who will leave the Congressional Budget Office next month after running the agency for more than seven years. \"Maybe we do it a little bit later than would be most desirable, but we do it.\"",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
+      "publishedAt": "2026-12-26T17:22:41.000Z",
+      "day": "2026-12-27",
+      "impactScore": 48,
+      "heatScore": 47,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/economy/congress-outgoing-budget-scorekeeper-expects-u-s-will-solve-fiscal-impasse-its-just-unclear-when",
+          "publishedAt": "2026-12-26T17:22:41.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-hjc066",
+      "category": "politics",
+      "titleZh": "苏丹东部战线是否会引发更广泛的地区冲突？",
+      "originalTitle": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "primaryLang": "en",
+      "summaryZh": "边境冲突引发了人们的担忧，即苏丹的战争可能会使埃塞俄比亚和其他地区大国陷入更广泛的对抗。",
+      "summaryOriginal": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "publishedAt": "2026-12-27T02:30:37.000Z",
       "day": "2026-12-27",
       "impactScore": 46,
       "heatScore": 50,
@@ -119,152 +626,193 @@
       ],
       "sources": [
         {
-          "name": "The Hill",
+          "name": "Al Jazeera",
           "lang": "en",
-          "url": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
-          "publishedAt": "2026-12-26T16:00:00.000Z",
+          "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+          "publishedAt": "2026-12-27T02:30:37.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "The Hill"
+      "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-m2sj4a",
-      "category": "politics",
-      "titleZh": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-      "originalTitle": "Congo's fastest-growing Ebola outbreak tops 7,000 deaths as violence hinders response",
-      "primaryLang": "en",
-      "summaryZh": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack.",
-      "summaryOriginal": "Efforts to contain the virus have been hampered by violence in mineral-rich eastern Congo, where government forces have been fighting rebel groups and civilians and health workers have come under attack.",
-      "primarySource": "PBS/AP",
-      "primaryUrl": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
-      "publishedAt": "2026-12-26T16:15:23.000Z",
+      "id": "gb-1caeco4",
+      "category": "finance",
+      "titleZh": "国家统计局：1—11月份规模以上工业企业利润继续较快增长",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网12月27日电 据国家统计局网站消息，国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据：",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml",
+      "publishedAt": "2026-12-27T01:52:59.000Z",
       "day": "2026-12-27",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response",
-          "publishedAt": "2026-12-26T16:15:23.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-130rlig",
-      "category": "politics",
-      "titleZh": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "originalTitle": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "primaryLang": "en",
-      "summaryZh": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "summaryOriginal": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-26T16:14:23.000Z",
-      "day": "2026-12-27",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T16:14:23.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-12v217n",
-      "category": "politics",
-      "titleZh": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
-      "originalTitle": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
-      "primaryLang": "en",
-      "summaryZh": "Arkansas Gov. Sarah Huckabee Sanders (R) said Republicans should look back to their conservative ways as top figures in the party are already articulating their vision post-President Trump for the 2028 election. In an interview with The Wall Street Journal, Sanders, who previously served as Trump's press secretary in his first term, touted her economic...",
-      "summaryOriginal": "Arkansas Gov. Sarah Huckabee Sanders (R) said Republicans should look back to their conservative ways as top figures in the party are already articulating their vision post-President Trump for the 2028 election. In an interview with The Wall Street Journal, Sanders, who previously served as Trump's press secretary in his first term, touted her economic...",
-      "primarySource": "The Hill",
-      "primaryUrl": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
-      "publishedAt": "2026-12-26T16:01:09.000Z",
-      "day": "2026-12-27",
-      "impactScore": 39,
-      "heatScore": 50,
-      "compositeScore": 43,
+      "heatScore": 60,
+      "compositeScore": 46,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "全球峰会/选举与政局"
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展"
+        "近 3 小时最新进展",
+        "多频道头条推荐"
       ],
       "sources": [
         {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
-          "publishedAt": "2026-12-26T16:01:09.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml",
+          "publishedAt": "2026-12-27T01:33:34.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "The Hill"
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-12p9kwh",
-      "category": "politics",
-      "titleZh": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
-      "originalTitle": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
-      "primaryLang": "en",
-      "summaryZh": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting , as thousands gathered for traditional Boxing Day hunts. More than 100 hunts took place across the UK on Boxing Day, one of the most important days in the industry’s calendar,…",
-      "summaryOriginal": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting , as thousands gathered for traditional Boxing Day hunts. More than 100 hunts took place across the UK on Boxing Day, one of the most important days in the industry’s calendar,…",
-      "primarySource": "Guardian",
-      "primaryUrl": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-      "publishedAt": "2026-12-26T16:44:55.000Z",
+      "id": "gb-l1b43u",
+      "category": "finance",
+      "titleZh": "今年以来全国省际贸易持续向好",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "央视网消息(新闻联播)：国家税务总局发布的最新发票数据显示，今年以来，全国省际贸易持续向好，国内区域间商品要素流动更加顺畅，全国统一大市场建设稳步推进。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755479.shtml",
+      "publishedAt": "2026-12-27T02:28:29.000Z",
       "day": "2026-12-27",
       "impactScore": 36,
-      "heatScore": 50,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755479.shtml",
+          "publishedAt": "2026-12-27T02:28:29.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-12or6w6",
+      "category": "finance",
+      "titleZh": "锂电池储能柜铁路试运全国首发 重庆铜梁产储能柜“坐”上火车出海",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网重庆12月27日电 (马佳欣)26日，装载两个锂电池储能柜的列车从重庆出发，驶往福建省厦门市东孚站，储能柜抵达后将转海运发往中东地区。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
+      "publishedAt": "2026-12-27T01:04:06.000Z",
+      "day": "2026-12-27",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755446.shtml",
+          "publishedAt": "2026-12-27T01:04:06.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1akpaml",
+      "category": "finance",
+      "titleZh": "德国数字化部长警告在人工智能领域依赖美国和中国",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "据德国电视一台报道：在人工智能（AI）发展方面，美国和中国正以很快的速度向前推进。德国数字化部长卡斯滕·维尔德贝格（Karsten Wildberger）警告称，如果欧洲实施过多监管，就可能拖慢自身的发展步伐，进而失去竞争优势，并危及就业岗位。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%BE%B7%E5%9B%BD%E6%95%B0%E5%AD%97%E5%8C%96%E9%83%A8%E9%95%BF%E8%AD%A6%E5%91%8A%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E4%BE%9D%E8%B5%96%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD",
+      "publishedAt": "2026-12-26T18:56:18.000Z",
+      "day": "2026-12-27",
+      "impactScore": 39,
+      "heatScore": 46,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%BE%B7%E5%9B%BD%E6%95%B0%E5%AD%97%E5%8C%96%E9%83%A8%E9%95%BF%E8%AD%A6%E5%91%8A%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E4%BE%9D%E8%B5%96%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD",
+          "publishedAt": "2026-12-26T18:56:18.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-1ck20j7",
+      "category": "finance",
+      "titleZh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？",
+      "originalTitle": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "primaryLang": "en",
+      "summaryZh": "美国国家安全局警告称，人工智能的自我改进能力可能会压倒当前的安全防御。",
+      "summaryOriginal": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-26T18:45:00.000Z",
+      "day": "2026-12-27",
+      "impactScore": 36,
+      "heatScore": 51,
       "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
@@ -274,99 +822,22 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展"
+        "近 8 小时动态",
+        "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "Guardian",
+          "name": "MarketWatch",
           "lang": "en",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
-          "publishedAt": "2026-12-26T16:44:55.000Z",
+          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-26T18:45:00.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Guardian"
-    },
-    {
-      "id": "gb-1l2perx",
-      "category": "politics",
-      "titleZh": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "originalTitle": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "primaryLang": "en",
-      "summaryZh": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said the Houthis were carrying out…",
-      "summaryOriginal": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the Saudi-backed Yemeni government forces, Majed Abdullah al-Nuzaily, said the Houthis were carrying out…",
-      "primarySource": "Guardian",
-      "primaryUrl": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "publishedAt": "2026-12-26T16:23:08.000Z",
-      "day": "2026-12-27",
-      "impactScore": 36,
-      "heatScore": 50,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-          "publishedAt": "2026-12-26T16:23:08.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": false,
       "bodyLang": "en",
-      "bodySource": "Guardian"
-    },
-    {
-      "id": "gb-1b9mxu4",
-      "category": "politics",
-      "titleZh": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
-      "originalTitle": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
-      "primaryLang": "en",
-      "summaryZh": "U.S. Ambassador to the United Nations Mike Waltz criticized Cuba on Saturday amid escalating threats from the Trump administration to launch a military intervention in the country. “The regime is losing its footing, it’s shaky,” Waltz said in a video shared on social media. “It’s the most diplomatically isolated that it has ever been, and...",
-      "summaryOriginal": "U.S. Ambassador to the United Nations Mike Waltz criticized Cuba on Saturday amid escalating threats from the Trump administration to launch a military intervention in the country. “The regime is losing its footing, it’s shaky,” Waltz said in a video shared on social media. “It’s the most diplomatically isolated that it has ever been, and...",
-      "primarySource": "The Hill",
-      "primaryUrl": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
-      "publishedAt": "2026-12-26T16:14:11.000Z",
-      "day": "2026-12-27",
-      "impactScore": 36,
-      "heatScore": 50,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
-          "publishedAt": "2026-12-26T16:14:11.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "The Hill"
+      "bodySource": "MarketWatch"
     }
   ]
 }

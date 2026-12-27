@@ -2,32 +2,32 @@
   "date": "2026-12-26",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-26T16:55:32.367Z",
-  "candidateCount": 158,
-  "clusterCount": 135,
+  "updatedAt": "2026-12-27T02:43:45.812Z",
+  "candidateCount": 121,
+  "clusterCount": 102,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
       "id": "gb-7b1azo",
       "category": "politics",
-      "titleZh": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "titleZh": "第一次圣诞节停火结束后不久，俄罗斯用导弹袭击基辅",
       "originalTitle": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
       "primaryLang": "en",
-      "summaryZh": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+      "summaryZh": "特朗普政府谈判达成的休战协议是假期期间计划的三项休战协议中的第一项。",
       "summaryOriginal": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
       "primarySource": "Reuters",
       "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
       "publishedAt": "2026-12-26T14:44:42.000Z",
       "day": "2026-12-26",
-      "impactScore": 66,
+      "impactScore": 61,
       "heatScore": 98,
-      "compositeScore": 79,
+      "compositeScore": 76,
       "sourceCount": 6,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
@@ -51,6 +51,13 @@
           "isOfficial": false
         },
         {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+          "publishedAt": "2026-12-26T13:58:34.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "NYT",
           "lang": "en",
           "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
@@ -70,30 +77,23 @@
           "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
           "publishedAt": "2026-12-26T14:39:23.000Z",
           "isOfficial": false
-        },
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
-          "publishedAt": "2026-12-26T13:58:34.000Z",
-          "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-bzyuo8",
+      "id": "gb-1uk85hq",
       "category": "politics",
-      "titleZh": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "titleZh": "芬兰称坠落物体“可能”是俄罗斯巡航导弹",
       "originalTitle": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
       "primaryLang": "en",
       "summaryZh": "总统亚历山大·斯塔布表示，这似乎不是一次蓄意的袭击。这并不是俄罗斯和乌克兰战争第一次蔓延到其他国家。",
       "summaryOriginal": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "primarySource": "联合早报",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbUc5ajFxeEVCRUl6dHlwSnpUcW0xMjJ2R3RRN3AtR3dqSGU2aXVYak5kcUJpYmExSzFjWlFuWnBlTmp4cHhLMk5GRENHU0VGV3NlNDRuT3J6cGNnRFJxaWdXLVNtZnc4RmNOQUNKQ0FLN0gtbEZDWjFyRHFJeWtwOWM4QllTeFJyR1dFTm1SV1VXV3hwemppMEp3UFFsTHNPUHo5d2VodENfNVZLRnp5ek5VcF82VFFTNHFNSms5cWVjQWk2LU5PVnM4ckhILUZSa3ZndUZ4SnRYVWcy?oc=5",
       "publishedAt": "2026-12-26T02:27:46.000Z",
       "day": "2026-12-26",
       "impactScore": 61,
@@ -112,13 +112,6 @@
       ],
       "sources": [
         {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-          "publishedAt": "2026-12-25T17:47:16.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "联合早报",
           "lang": "en",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbUc5ajFxeEVCRUl6dHlwSnpUcW0xMjJ2R3RRN3AtR3dqSGU2aXVYak5kcUJpYmExSzFjWlFuWnBlTmp4cHhLMk5GRENHU0VGV3NlNDRuT3J6cGNnRFJxaWdXLVNtZnc4RmNOQUNKQ0FLN0gtbEZDWjFyRHFJeWtwOWM4QllTeFJyR1dFTm1SV1VXV3hwemppMEp3UFFsTHNPUHo5d2VodENfNVZLRnp5ek5VcF82VFFTNHFNSms5cWVjQWk2LU5PVnM4ckhILUZSa3ZndUZ4SnRYVWcy?oc=5",
@@ -133,6 +126,20 @@
           "isOfficial": false
         },
         {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+          "publishedAt": "2026-12-25T17:47:16.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+          "publishedAt": "2026-12-25T16:38:12.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "Reuters",
           "lang": "en",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
@@ -142,70 +149,70 @@
         {
           "name": "PBS/AP",
           "lang": "en",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
-          "publishedAt": "2026-12-25T23:00:45.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
-          "publishedAt": "2026-12-25T16:38:12.000Z",
+          "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile",
+          "publishedAt": "2026-12-25T17:12:47.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "CNBC"
+      "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-rr5ynj",
+      "id": "gb-1q2bjof",
       "category": "politics",
-      "titleZh": "Russia launches missile strikes on Ukraine as ceasefire ends",
-      "originalTitle": "Russia launches missile strikes on Ukraine as ceasefire ends",
+      "titleZh": "自乌克兰战争爆发以来，芬兰首次在其领空击落疑似俄罗斯巡航导弹",
+      "originalTitle": "Finland shoots down suspected Russian cruise missile in its airspace in first since Ukraine war began",
       "primaryLang": "en",
-      "summaryZh": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
-      "summaryOriginal": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-      "publishedAt": "2026-12-26T13:23:33.000Z",
+      "summaryZh": "联盟秘书长表示，在入侵后，它将“继续加强”东侧的安全。在芬兰报告两天前侵犯领空的事件很可能是俄罗斯巡航导弹后，北约表示将继续加强东部防御。 “虽然芬兰空军安全并成功拦截了威胁，但这又是一起危险事件……",
+      "summaryOriginal": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident…",
+      "primarySource": "联合早报",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbjdSVnVJeUNqaGtWczMzZUhfR3pqQS14enRyZXM5RkNOamo3M3JndUZ6Q210Q1E0TU1rQmhmOWNKR1dhTHVkM1BTMU9Bd2JpaFZINHpkLTVGUmc2eF9ubjBIRldnXzNKRG5uSDJkNFZNN3owbTM1QWVVQW81VjBkTGYtamRPdklYdmJQczc1ak41T3BiR2o2UjJkR1BIUE9CUEVQTU11UnhCdFhEbmlMNURFLU5wLU4yTk1NYjlHYnNqOE9oLTg5Rg?oc=5",
+      "publishedAt": "2026-12-26T13:41:08.000Z",
       "day": "2026-12-26",
-      "impactScore": 60,
-      "heatScore": 80,
-      "compositeScore": 68,
-      "sourceCount": 2,
+      "impactScore": 61,
+      "heatScore": 92,
+      "compositeScore": 73,
+      "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
+        "3 家独立信源印证",
         "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
         {
-          "name": "FT",
+          "name": "联合早报",
           "lang": "en",
-          "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-          "publishedAt": "2026-12-26T13:23:33.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbjdSVnVJeUNqaGtWczMzZUhfR3pqQS14enRyZXM5RkNOamo3M3JndUZ6Q210Q1E0TU1rQmhmOWNKR1dhTHVkM1BTMU9Bd2JpaFZINHpkLTVGUmc2eF9ubjBIRldnXzNKRG5uSDJkNFZNN3owbTM1QWVVQW81VjBkTGYtamRPdklYdmJQczc1ak41T3BiR2o2UjJkR1BIUE9CUEVQTU11UnhCdFhEbmlMNURFLU5wLU4yTk1NYjlHYnNqOE9oLTg5Rg?oc=5",
+          "publishedAt": "2026-12-26T13:41:08.000Z",
           "isOfficial": false
         },
         {
-          "name": "BBC",
+          "name": "Guardian",
           "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-26T13:05:14.000Z",
+          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+          "publishedAt": "2026-12-25T22:54:57.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-finland-says-object-shot-down-in-its-airspace-was-likely-a-russian-missile",
+          "publishedAt": "2026-12-25T23:00:45.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "BBC"
+      "bodySource": "Guardian"
     },
     {
       "id": "gb-199rnbi",
@@ -259,54 +266,6 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-1q2bjof",
-      "category": "politics",
-      "titleZh": "Finland shoots down suspected Russian cruise missile in its airspace in first since Ukraine war began",
-      "originalTitle": "Finland shoots down suspected Russian cruise missile in its airspace in first since Ukraine war began",
-      "primaryLang": "en",
-      "summaryZh": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident…",
-      "summaryOriginal": "Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile. “While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident…",
-      "primarySource": "联合早报",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbjdSVnVJeUNqaGtWczMzZUhfR3pqQS14enRyZXM5RkNOamo3M3JndUZ6Q210Q1E0TU1rQmhmOWNKR1dhTHVkM1BTMU9Bd2JpaFZINHpkLTVGUmc2eF9ubjBIRldnXzNKRG5uSDJkNFZNN3owbTM1QWVVQW81VjBkTGYtamRPdklYdmJQczc1ak41T3BiR2o2UjJkR1BIUE9CUEVQTU11UnhCdFhEbmlMNURFLU5wLU4yTk1NYjlHYnNqOE9oLTg5Rg?oc=5",
-      "publishedAt": "2026-12-26T13:41:08.000Z",
-      "day": "2026-12-26",
-      "impactScore": 54,
-      "heatScore": 75,
-      "compositeScore": 62,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "联合早报",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbjdSVnVJeUNqaGtWczMzZUhfR3pqQS14enRyZXM5RkNOamo3M3JndUZ6Q210Q1E0TU1rQmhmOWNKR1dhTHVkM1BTMU9Bd2JpaFZINHpkLTVGUmc2eF9ubjBIRldnXzNKRG5uSDJkNFZNN3owbTM1QWVVQW81VjBkTGYtamRPdklYdmJQczc1ak41T3BiR2o2UjJkR1BIUE9CUEVQTU11UnhCdFhEbmlMNURFLU5wLU4yTk1NYjlHYnNqOE9oLTg5Rg?oc=5",
-          "publishedAt": "2026-12-26T13:41:08.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
-          "publishedAt": "2026-12-25T22:54:57.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Guardian"
     },
     {
       "id": "gb-1xcoqvd",
@@ -485,8 +444,8 @@
       "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
       "publishedAt": "2026-12-26T13:51:32.000Z",
       "day": "2026-12-26",
-      "impactScore": 59,
-      "heatScore": 55,
+      "impactScore": 61,
+      "heatScore": 50,
       "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
@@ -499,8 +458,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -528,9 +486,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-26/10755301.shtml",
       "publishedAt": "2026-12-26T09:33:47.000Z",
       "day": "2026-12-26",
-      "impactScore": 59,
-      "heatScore": 51,
-      "compositeScore": 56,
+      "impactScore": 61,
+      "heatScore": 46,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -542,8 +500,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -551,6 +508,48 @@
           "lang": "zh",
           "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755301.shtml",
           "publishedAt": "2026-12-26T09:33:47.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-1wyuf5n",
+      "category": "politics",
+      "titleZh": "日本防卫预算连续第15年创新高 暴露“再军事化”野心",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "12月25日，日本政府在内阁会议上通过2027财年预算案，其中防卫费达到13.3891万亿日元，约合人民币5530亿元，连续第15年创新高，是去年同期公布的2026财年防卫预算的约1.5倍。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-26/10755183.shtml",
+      "publishedAt": "2026-12-26T04:44:09.000Z",
+      "day": "2026-12-26",
+      "impactScore": 59,
+      "heatScore": 47,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755183.shtml",
+          "publishedAt": "2026-12-26T04:44:09.000Z",
           "isOfficial": false
         }
       ],
@@ -651,8 +650,8 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755260.shtml",
       "publishedAt": "2026-12-26T08:23:49.000Z",
       "day": "2026-12-26",
-      "impactScore": 45,
-      "heatScore": 51,
+      "impactScore": 47,
+      "heatScore": 46,
       "compositeScore": 47,
       "sourceCount": 1,
       "crossLang": false,
@@ -663,8 +662,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -732,8 +730,8 @@
       "publishedAt": "2026-12-26T14:35:58.000Z",
       "day": "2026-12-26",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -743,8 +741,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -773,8 +770,8 @@
       "publishedAt": "2026-12-26T13:10:57.000Z",
       "day": "2026-12-26",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -783,8 +780,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -813,8 +809,8 @@
       "publishedAt": "2026-12-26T12:37:33.000Z",
       "day": "2026-12-26",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -824,8 +820,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -833,6 +828,46 @@
           "lang": "zh",
           "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755358.shtml",
           "publishedAt": "2026-12-26T12:37:33.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-xwmf50",
+      "category": "finance",
+      "titleZh": "“票根经济”带热全域消费 江苏盱眙滑雪场开板",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网南京12月26日电 (冯楠 徐素素)江苏首个设在主城区的户外滑雪场——盱眙县第一山滑雪场25日正式开板。以“一张票根游遍盱眙”为纽带，盱眙同步发布元旦文旅系列活动，推动冰雪“冷资源”释放消费“热效应”。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
+      "publishedAt": "2026-12-26T10:23:38.000Z",
+      "day": "2026-12-26",
+      "impactScore": 36,
+      "heatScore": 51,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755325.shtml",
+          "publishedAt": "2026-12-26T10:23:38.000Z",
           "isOfficial": false
         }
       ],
@@ -854,8 +889,8 @@
       "publishedAt": "2026-12-26T12:02:37.000Z",
       "day": "2026-12-26",
       "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
+      "heatScore": 46,
+      "compositeScore": 40,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -864,8 +899,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -873,46 +907,6 @@
           "lang": "zh",
           "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755360.shtml",
           "publishedAt": "2026-12-26T12:02:37.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1hsnsv8",
-      "category": "finance",
-      "titleZh": "聚焦智能穿戴产业 江西南昌拓展科技消费新空间",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网南昌12月26日电 (卢梦梦)2026中国(南昌)智能穿戴产业对接活动26日在江西省南昌市红谷滩区举办。为促进智能穿戴产业链上下游交流合作，活动现场，主办方围绕智能穿戴产业协同、科技创新与消费应用三大方向组织专场对接，助力南昌智能穿戴产业高质量发展。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
-      "publishedAt": "2026-12-26T11:33:49.000Z",
-      "day": "2026-12-26",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755343.shtml",
-          "publishedAt": "2026-12-26T11:33:49.000Z",
           "isOfficial": false
         }
       ],

@@ -2,27 +2,27 @@
   "date": "2026-12-25",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-26T16:55:32.367Z",
-  "candidateCount": 97,
-  "clusterCount": 85,
+  "updatedAt": "2026-12-27T02:43:45.812Z",
+  "candidateCount": 77,
+  "clusterCount": 68,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-rn4qap",
+      "id": "gb-1s6ggw5",
       "category": "politics",
-      "titleZh": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-      "originalTitle": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+      "titleZh": "芬兰总统称坠落物体可能是俄罗斯巡航导弹",
+      "originalTitle": "Finnish president says downed object was likely a Russian cruise missile",
       "primaryLang": "en",
       "summaryZh": "芬兰召见俄罗斯大使，芬兰总统称没有证据表明该国成为蓄意攻击目标。",
       "summaryOriginal": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
       "publishedAt": "2026-12-25T15:15:00.000Z",
       "day": "2026-12-25",
-      "impactScore": 66,
+      "impactScore": 64,
       "heatScore": 98,
-      "compositeScore": 79,
+      "compositeScore": 78,
       "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
@@ -36,13 +36,6 @@
         "多频道头条推荐"
       ],
       "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-          "publishedAt": "2026-12-25T10:58:00.000Z",
-          "isOfficial": false
-        },
         {
           "name": "AP News",
           "lang": "en",
@@ -63,9 +56,16 @@
           "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
           "publishedAt": "2026-12-25T12:58:02.000Z",
           "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+          "publishedAt": "2026-12-25T10:58:00.000Z",
+          "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "Al Jazeera"
@@ -303,53 +303,6 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-rtj0j9",
-      "category": "politics",
-      "titleZh": "特朗普将对中国人工智能芯片实施出口管制",
-      "originalTitle": "Trump set to impose export controls on AI chips to China",
-      "primaryLang": "en",
-      "summaryZh": "总统表示，他不会否决该立法，尽管这会在脆弱的贸易休战中“造成很多问题”",
-      "summaryOriginal": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
-      "publishedAt": "2026-12-24T22:09:34.000Z",
-      "day": "2026-12-25",
-      "impactScore": 50,
-      "heatScore": 69,
-      "compositeScore": 58,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "全球峰会/选举与政局"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
-          "publishedAt": "2026-12-24T22:09:34.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
-          "publishedAt": "2026-12-24T19:51:30.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
       "id": "gb-1hvdiha",
       "category": "politics",
       "titleZh": "特朗普改口称将签芯片法案 中国回应“必将坚决反制”",
@@ -434,6 +387,53 @@
       "bodySource": "RFI中文"
     },
     {
+      "id": "gb-rtj0j9",
+      "category": "politics",
+      "titleZh": "特朗普将对中国人工智能芯片实施出口管制",
+      "originalTitle": "Trump set to impose export controls on AI chips to China",
+      "primaryLang": "en",
+      "summaryZh": "总统表示，他不会否决该立法，尽管这会在脆弱的贸易休战中“造成很多问题”",
+      "summaryOriginal": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
+      "publishedAt": "2026-12-24T22:09:34.000Z",
+      "day": "2026-12-25",
+      "impactScore": 50,
+      "heatScore": 64,
+      "compositeScore": 56,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2",
+          "publishedAt": "2026-12-24T22:09:34.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+          "publishedAt": "2026-12-24T19:51:30.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
       "id": "gb-1jlhbf2",
       "category": "politics",
       "titleZh": "特朗普说数周内决定是否动武 古巴称已高度战备",
@@ -445,9 +445,9 @@
       "primaryUrl": "https://www.dw.com/zh/%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E6%95%B0%E5%91%A8%E5%86%85%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E5%8A%A8%E6%AD%A6-%E5%8F%A4%E5%B7%B4%E7%A7%B0%E5%B7%B2%E9%AB%98%E5%BA%A6%E6%88%98%E5%A4%87/a-80295738?maca=chi-rss-chi-all-1127-xml-mrss",
       "publishedAt": "2026-12-25T12:52:00.000Z",
       "day": "2026-12-25",
-      "impactScore": 57,
+      "impactScore": 59,
       "heatScore": 50,
-      "compositeScore": 54,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
