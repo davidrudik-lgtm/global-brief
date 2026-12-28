@@ -2,12 +2,87 @@
   "date": "2026-12-27",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-27T17:27:33.920Z",
-  "candidateCount": 139,
-  "clusterCount": 127,
+  "updatedAt": "2026-12-28T03:05:53.664Z",
+  "candidateCount": 105,
+  "clusterCount": 92,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
+    {
+      "id": "gb-7b1azp",
+      "category": "politics",
+      "titleZh": "第一次圣诞节停火结束后不久，俄罗斯用导弹袭击基辅",
+      "originalTitle": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "primaryLang": "en",
+      "summaryZh": "特朗普政府谈判达成的休战协议是假期期间计划的三项休战协议中的第一项。",
+      "summaryOriginal": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+      "publishedAt": "2026-12-27T00:15:16.000Z",
+      "day": "2026-12-27",
+      "impactScore": 66,
+      "heatScore": 98,
+      "compositeScore": 79,
+      "sourceCount": 6,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "6 家独立信源印证",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+          "publishedAt": "2026-12-26T20:23:38.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+          "publishedAt": "2026-12-26T20:29:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "publishedAt": "2026-12-26T17:51:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+          "publishedAt": "2026-12-26T19:14:07.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "联合早报",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkQySkZTNnZIcTBFNmhIUjZNakZrQzRVUE1ITDY1UTRwR01DWDZscFNfUEs3bm1hZUR0VFh4cFBXcjAxTmt4OVZlTVBQLXp1N3YwLXUxNDdzQjVIbHpBaFVKUkdWNzEzRmQ0elJYU2N2UWh2YmVHUW1jMG1vNkpfMU11YkVhZHh0dWNvRnlFdEx4Ny16aTRfMlk0SW5jYk1QankybjdwUmNkR3FZcDRxR2JQb0tqWHphNWd3NEE5QnBNZmxHd01QTVJDSENuV2ZRREIzeGk1TQ?oc=5",
+          "publishedAt": "2026-12-27T00:15:16.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+          "publishedAt": "2026-12-26T20:05:20.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
     {
       "id": "gb-7o4ln5",
       "category": "politics",
@@ -20,14 +95,14 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
       "publishedAt": "2026-12-27T14:09:41.000Z",
       "day": "2026-12-27",
-      "impactScore": 66,
+      "impactScore": 61,
       "heatScore": 92,
-      "compositeScore": 76,
+      "compositeScore": 73,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
@@ -64,108 +139,6 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-1bphtha",
-      "category": "politics",
-      "titleZh": "圣诞节停火结束后俄罗斯重击基辅",
-      "originalTitle": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-      "primaryLang": "en",
-      "summaryZh": "特朗普政府谈判达成的休战协议是假期期间计划的三项休战协议中的第一项。",
-      "summaryOriginal": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "publishedAt": "2026-12-26T20:05:20.000Z",
-      "day": "2026-12-27",
-      "impactScore": 61,
-      "heatScore": 81,
-      "compositeScore": 69,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-          "publishedAt": "2026-12-26T17:51:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-          "publishedAt": "2026-12-26T19:14:07.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-          "publishedAt": "2026-12-26T20:05:20.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-3yfvqz",
-      "category": "politics",
-      "titleZh": "两名妇女在利雅得被拦截的胡塞导弹弹片炸死",
-      "originalTitle": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-      "primaryLang": "en",
-      "summaryZh": "这是沙特首都自十月以来与伊朗支持的叛乱组织交战以来首次发生的死亡事件。",
-      "summaryOriginal": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-      "publishedAt": "2026-12-27T12:01:12.000Z",
-      "day": "2026-12-27",
-      "impactScore": 57,
-      "heatScore": 71,
-      "compositeScore": 63,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-          "publishedAt": "2026-12-26T17:11:21.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T12:01:12.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
       "id": "gb-6c3auo",
       "category": "finance",
       "titleZh": "路透独家：英伟达在华受挫之际，英特尔获得中国AI芯片大额采购承诺",
@@ -177,9 +150,9 @@
       "primaryUrl": "https://www.dw.com/zh/%E8%B7%AF%E9%80%8F%E7%8B%AC%E5%AE%B6%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9C%A8%E5%8D%8E%E5%8F%97%E6%8C%AB%E4%B9%8B%E9%99%85%EF%BC%8C%E8%8B%B1%E7%89%B9%E5%B0%94%E8%8E%B7%E5%BE%97%E4%B8%AD%E5%9B%BDai%E8%8A%AF%E7%89%87%E5%A4%A7%E9%A2%9D%E9%87%87%E8%B4%AD%E6%89%BF%E8%AF%BA/a-80284611?maca=chi-rss-chi-all-1127-xml-mrss",
       "publishedAt": "2026-12-27T08:19:00.000Z",
       "day": "2026-12-27",
-      "impactScore": 69,
+      "impactScore": 71,
       "heatScore": 46,
-      "compositeScore": 60,
+      "compositeScore": 61,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -209,58 +182,51 @@
       "bodySource": "DW中文"
     },
     {
-      "id": "gb-nj9rec",
+      "id": "gb-17bh5ro",
       "category": "politics",
-      "titleZh": "以色列军方称袭击了真主党参谋长",
-      "originalTitle": "Israeli military says it struck Hezbollah's chief of staff",
+      "titleZh": "两名妇女在利雅得被拦截的胡塞导弹弹片炸死",
+      "originalTitle": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
       "primaryLang": "en",
-      "summaryZh": "以色列称其目标是黎巴嫩真主党参谋长",
-      "summaryOriginal": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "primarySource": "Al Jazeera",
-      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-      "publishedAt": "2026-12-27T07:53:10.000Z",
+      "summaryZh": "这是沙特首都自十月以来与伊朗支持的叛乱组织交战以来首次发生的死亡事件。",
+      "summaryOriginal": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T12:01:12.000Z",
       "day": "2026-12-27",
-      "impactScore": 39,
-      "heatScore": 83,
-      "compositeScore": 57,
-      "sourceCount": 3,
+      "impactScore": 57,
+      "heatScore": 66,
+      "compositeScore": 61,
+      "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体"
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "3 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "2 家独立信源印证",
+        "近 8 小时动态"
       ],
       "sources": [
         {
-          "name": "Al Jazeera",
+          "name": "BBC",
           "lang": "en",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-          "publishedAt": "2026-12-26T21:37:24.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T12:01:12.000Z",
           "isOfficial": false
         },
         {
           "name": "Reuters",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-          "publishedAt": "2026-12-26T21:26:15.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
-          "publishedAt": "2026-12-27T07:53:10.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+          "publishedAt": "2026-12-26T17:11:21.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "CNBC"
+      "bodySource": "BBC"
     },
     {
       "id": "gb-1mo5gxy",
@@ -274,9 +240,9 @@
       "primaryUrl": "https://www.dw.com/zh/%E6%97%A5%E6%9C%AC%E6%96%B0%E8%B4%A2%E5%B9%B4%E9%A2%84%E7%AE%97%E5%8D%87%E8%87%B3151-7%E4%B8%87%E4%BA%BF%E6%97%A5%E5%85%83-%E5%8E%86%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%AB%98/a-80288163?maca=chi-rss-chi-all-1127-xml-mrss",
       "publishedAt": "2026-12-27T08:21:00.000Z",
       "day": "2026-12-27",
-      "impactScore": 59,
+      "impactScore": 61,
       "heatScore": 46,
-      "compositeScore": 54,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -296,6 +262,101 @@
           "lang": "zh",
           "url": "https://www.dw.com/zh/%E6%97%A5%E6%9C%AC%E6%96%B0%E8%B4%A2%E5%B9%B4%E9%A2%84%E7%AE%97%E5%8D%87%E8%87%B3151-7%E4%B8%87%E4%BA%BF%E6%97%A5%E5%85%83-%E5%8E%86%E5%8F%B2%E4%B8%8A%E6%9C%80%E9%AB%98/a-80288163?maca=chi-rss-chi-all-1127-xml-mrss",
           "publishedAt": "2026-12-27T08:21:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-1dgwdg2",
+      "category": "politics",
+      "titleZh": "以色列军方称袭击了真主党参谋长",
+      "originalTitle": "Israeli military says it struck Hezbollah's chief of staff",
+      "primaryLang": "en",
+      "summaryZh": "以色列称其目标是黎巴嫩真主党参谋长",
+      "summaryOriginal": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+      "publishedAt": "2026-12-27T07:53:10.000Z",
+      "day": "2026-12-27",
+      "impactScore": 39,
+      "heatScore": 78,
+      "compositeScore": 55,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+          "publishedAt": "2026-12-27T07:53:10.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+          "publishedAt": "2026-12-26T21:37:24.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+          "publishedAt": "2026-12-26T21:26:15.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-efyukb",
+      "category": "finance",
+      "titleZh": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "根据美国人口普查局（U.S. Census Bureau）官方网页公布的贸易数据，今年前十个月，美国从台湾进口的货物商品总额已经超过2480亿美元，同期从中国进口的货物商品总额超过2470亿美元。台湾对美贸易顺差已累计超过1980亿美元。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-27T10:38:00.000Z",
+      "day": "2026-12-27",
+      "impactScore": 60,
+      "heatScore": 46,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "牵涉 3 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-27T10:38:00.000Z",
           "isOfficial": false
         }
       ],
@@ -385,90 +446,6 @@
       "bodySource": "The Hill"
     },
     {
-      "id": "gb-efyukb",
-      "category": "finance",
-      "titleZh": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "根据美国人口普查局（U.S. Census Bureau）官方网页公布的贸易数据，今年前十个月，美国从台湾进口的货物商品总额已经超过2480亿美元，同期从中国进口的货物商品总额超过2470亿美元。台湾对美贸易顺差已累计超过1980亿美元。",
-      "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-27T10:38:00.000Z",
-      "day": "2026-12-27",
-      "impactScore": 58,
-      "heatScore": 46,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购",
-        "牵涉 3 个主要经济体/热点地区",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "DW中文",
-          "lang": "zh",
-          "url": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-27T10:38:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "DW中文"
-    },
-    {
-      "id": "gb-udmys8",
-      "category": "politics",
-      "titleZh": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "美国国会众议院日前通过《2026年联网汽车安全法案》，禁止来自中国以及其他被美方列为“外国对手”的相关汽车进入美国市场，禁令期限至少持续至2042年。澳大利亚经济学家史蒂夫·基恩12月26日在社交媒体上分析称，美国此举戳破了其“自由贸易”说辞背后的谎言：如今自由贸易对中国有利，美国反倒关上了自由贸易的大门。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
-      "publishedAt": "2026-12-27T12:52:43.000Z",
-      "day": "2026-12-27",
-      "impactScore": 50,
-      "heatScore": 55,
-      "compositeScore": 52,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "全球峰会/选举与政局",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
-          "publishedAt": "2026-12-27T12:52:43.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
       "id": "gb-md148j",
       "category": "politics",
       "titleZh": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
@@ -480,9 +457,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
       "publishedAt": "2026-12-27T13:58:43.000Z",
       "day": "2026-12-27",
-      "impactScore": 47,
+      "impactScore": 49,
       "heatScore": 60,
-      "compositeScore": 52,
+      "compositeScore": 53,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -508,53 +485,6 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-8ajkgb",
-      "category": "politics",
-      "titleZh": "由于对军事打击的担忧加剧，美国军舰在古巴附近被发现",
-      "originalTitle": "US warship spotted off Cuba as fears of military strike mount",
-      "primaryLang": "en",
-      "summaryZh": "平安夜，游轮乘客在古巴附近发现了一艘美国海军舰艇，当时美国官员正在权衡可能的军事选择。",
-      "summaryOriginal": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-      "publishedAt": "2026-12-27T08:43:44.000Z",
-      "day": "2026-12-27",
-      "impactScore": 40,
-      "heatScore": 71,
-      "compositeScore": 52,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-          "publishedAt": "2026-12-27T08:43:44.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-          "publishedAt": "2026-12-26T21:04:40.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
     },
     {
       "id": "gb-1et8851",
@@ -602,6 +532,87 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "BBC"
+    },
+    {
+      "id": "gb-udmys8",
+      "category": "politics",
+      "titleZh": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国国会众议院日前通过《2026年联网汽车安全法案》，禁止来自中国以及其他被美方列为“外国对手”的相关汽车进入美国市场，禁令期限至少持续至2042年。澳大利亚经济学家史蒂夫·基恩12月26日在社交媒体上分析称，美国此举戳破了其“自由贸易”说辞背后的谎言：如今自由贸易对中国有利，美国反倒关上了自由贸易的大门。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
+      "publishedAt": "2026-12-27T12:52:43.000Z",
+      "day": "2026-12-27",
+      "impactScore": 52,
+      "heatScore": 50,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
+          "publishedAt": "2026-12-27T12:52:43.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-1xf1lw7",
+      "category": "politics",
+      "titleZh": "欧安组织成员国就未来四年轮值主席国安排达成共识",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+      "publishedAt": "2026-12-26T21:31:36.000Z",
+      "day": "2026-12-27",
+      "impactScore": 57,
+      "heatScore": 39,
+      "compositeScore": 50,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+          "publishedAt": "2026-12-26T21:31:36.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
     },
     {
       "id": "gb-1w3hcab",
@@ -695,8 +706,8 @@
       "publishedAt": "2026-12-27T15:56:04.000Z",
       "day": "2026-12-27",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -705,8 +716,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -735,8 +745,8 @@
       "publishedAt": "2026-12-27T13:38:13.000Z",
       "day": "2026-12-27",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -745,8 +755,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -775,8 +784,8 @@
       "publishedAt": "2026-12-27T12:59:21.000Z",
       "day": "2026-12-27",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -785,8 +794,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -815,8 +823,8 @@
       "publishedAt": "2026-12-27T12:58:05.000Z",
       "day": "2026-12-27",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 50,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -825,8 +833,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -843,44 +850,43 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-6yujwn",
+      "id": "gb-1mfwez3",
       "category": "finance",
-      "titleZh": "中国商务部：将适时公布对美两起贸易壁垒调查结论",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社北京12月27日电 中国商务部新闻发言人27日就对美两起贸易壁垒调查有关情况答记者问时表示，商务部已依法得出最终调查结论，将适时公布。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-27/10755667.shtml",
-      "publishedAt": "2026-12-27T12:23:41.000Z",
+      "titleZh": "从破产到帮助别人摆脱金钱困境的女人",
+      "originalTitle": "The woman who went from bankruptcy to helping others with money woes",
+      "primaryLang": "en",
+      "summaryZh": "来自哈德斯菲尔德的乔伊·爱德华兹 (Joy Edwards) 表示，在自己的现金困难之后，她希望“将这笔钱传下去”。",
+      "summaryOriginal": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T07:22:19.000Z",
       "day": "2026-12-27",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
+      "impactScore": 41,
+      "heatScore": 42,
+      "compositeScore": 41,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体"
+        "主流财经/时政媒体",
+        "核心市场与重大并购"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755667.shtml",
-          "publishedAt": "2026-12-27T12:23:41.000Z",
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T07:22:19.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "native",
+      "translationStatus": "translated",
       "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
+      "bodyLang": "en",
+      "bodySource": "BBC"
     }
   ]
 }

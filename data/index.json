@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-27T17:27:33.920Z",
+  "updatedAt": "2026-12-28T03:05:53.664Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -120,7 +120,7 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 54
+      "count": 53
     },
     {
       "id": "cnbc-top",
@@ -253,7 +253,7 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 99
+      "count": 98
     },
     {
       "id": "dw-chinese",
@@ -296,10 +296,10 @@
       "date": "2026-12-28",
       "edition": "morning",
       "editionLabel": "晨报",
-      "storyCount": 17,
-      "financeCount": 1,
-      "politicsCount": 16,
-      "leadTitle": "欧洲国家报告无人机坠毁和入侵事件，俄罗斯袭击乌克兰12人死亡"
+      "storyCount": 20,
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "特朗普称中国出口管制法案无需他签署即可成为法律"
     },
     {
       "date": "2026-12-27",
@@ -308,7 +308,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "伊朗表示将继续“比以前更强大”的核活动"
+      "leadTitle": "第一次圣诞节停火结束后不久，俄罗斯用导弹袭击基辅"
     },
     {
       "date": "2026-12-26",
