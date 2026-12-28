@@ -1,15 +1,15 @@
 {
   "date": "2026-12-28",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2026-12-28T03:05:53.664Z",
-  "candidateCount": 124,
-  "clusterCount": 111,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2026-12-28T21:36:53.601Z",
+  "candidateCount": 184,
+  "clusterCount": 164,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-1aviwc0",
+      "id": "gb-1aviwcf",
       "category": "politics",
       "titleZh": "特朗普称中国出口管制法案无需他签署即可成为法律",
       "originalTitle": "Trump says China export controls bill will become law without his signature",
@@ -18,23 +18,23 @@
       "summaryOriginal": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
       "primarySource": "FT",
       "primaryUrl": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d",
-      "publishedAt": "2026-12-27T23:35:47.000Z",
+      "publishedAt": "2026-12-28T14:21:13.000Z",
       "day": "2026-12-28",
-      "impactScore": 80,
-      "heatScore": 88,
+      "impactScore": 77,
+      "heatScore": 92,
       "compositeScore": 83,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "主权财政/关税与贸易",
         "全球峰会/选举与政局",
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
         "3 家独立信源印证",
-        "近 8 小时动态",
+        "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
@@ -49,7 +49,7 @@
           "name": "CNBC",
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-          "publishedAt": "2026-12-27T22:58:31.000Z",
+          "publishedAt": "2026-12-28T14:21:13.000Z",
           "isOfficial": false
         },
         {
@@ -77,20 +77,19 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
       "publishedAt": "2026-12-28T00:53:00.000Z",
       "day": "2026-12-28",
-      "impactScore": 64,
-      "heatScore": 98,
-      "compositeScore": 78,
+      "impactScore": 61,
+      "heatScore": 92,
+      "compositeScore": 73,
       "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "全球峰会/选举与政局",
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "4 家独立信源印证",
-        "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
@@ -109,17 +108,17 @@
           "isOfficial": false
         },
         {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
-          "publishedAt": "2026-12-27T16:10:01.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "Al Jazeera",
           "lang": "en",
           "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
           "publishedAt": "2026-12-27T20:50:19.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure",
+          "publishedAt": "2026-12-27T16:10:01.000Z",
           "isOfficial": false
         }
       ],
@@ -129,52 +128,130 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-317d2c",
-      "category": "finance",
-      "titleZh": "特朗普表示他不会签署严格限制人工智能芯片出口的法案",
-      "originalTitle": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "primaryLang": "en",
-      "summaryZh": "唐纳德·特朗普表示，该法案将损害美国与中国的关系，但他仍将允许该法案在没有他签署的情况下继续推进。",
-      "summaryOriginal": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T22:57:46.000Z",
+      "id": "gb-9fddhq",
+      "category": "politics",
+      "titleZh": "中国谴责美国管制芯片出口立法“严重损害双边关系”重申“坚决反制”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国国会本月通过了一项旨在收紧半导体出口规定的法案后，中国政府周一表示，华盛顿的贸易政策不仅损害了其自身盟友的利益，还扰乱了全球供应链。美国总统特朗普周日表示，他不会签署该法案，但会任由其生效。他形容该法案“具有敌意和侮辱性”，可能重燃中美贸易战。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E4%B8%AD%E5%9B%BD%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E7%AE%A1%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AB%8B%E6%B3%95-%E4%B8%A5%E9%87%8D%E6%8D%9F%E5%AE%B3%E5%8F%8C%E8%BE%B9%E5%85%B3%E7%B3%BB-%E9%87%8D%E7%94%B3-%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6",
+      "publishedAt": "2026-12-28T13:07:08.000Z",
       "day": "2026-12-28",
-      "impactScore": 64,
-      "heatScore": 66,
-      "compositeScore": 65,
-      "sourceCount": 2,
+      "impactScore": 63,
+      "heatScore": 50,
+      "compositeScore": 58,
+      "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
         "主权财政/关税与贸易",
+        "全球峰会/选举与政局",
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E4%B8%AD%E5%9B%BD%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E7%AE%A1%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AB%8B%E6%B3%95-%E4%B8%A5%E9%87%8D%E6%8D%9F%E5%AE%B3%E5%8F%8C%E8%BE%B9%E5%85%B3%E7%B3%BB-%E9%87%8D%E7%94%B3-%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6",
+          "publishedAt": "2026-12-28T13:07:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-1how95r",
+      "category": "politics",
+      "titleZh": "台湾，法国工业巨头的新黄金国",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "周一出版的法国各大全国性报纸主要关注法国国内新闻。《针对穆斯林兄弟会：国家瞄准其财务根基》是右派“费加罗报”关注的重点，指出当局正密切监控一些运作不透明的“捐赠基金”——这些基金堪称穆斯林兄弟会运动名副其实的“摇钱树”。目前，已有数家此类实体被法院下令解散。左派解放报关注《总统选举：（称）勒庞令欧洲感到不安》，指出在布鲁塞尔、柏林、罗马、伦敦和基辅，极右翼候选人可能在明年春天执掌法国的前景引发了广泛担忧。尽管“国民联盟”（RN）已不再提及“法国脱欧”（Frexit），但扬言将与欧盟机构展开对抗。《预算问题：对家庭的沉重打击》则占据了经济类《回声报》头版头条的位置，指出法国家庭将不得不面临抉择：是选择为在读子女申领住房补助（APL），还是选择将子女纳入家庭纳税单位以享受税收优惠。在明年的新学年伊始，近8万名学生可能会失去住房补助。与此同时，取消学费税收减免政策将直接影响到320万个家庭。天主教的十字架吧关注《希望是力量的源泉…",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261228-%E5%8F%B0%E6%B9%BE%EF%BC%8C%E6%B3%95%E5%9B%BD%E5%B7%A5%E4%B8%9A%E5%B7%A8%E5%A4%B4%E7%9A%84%E6%9C%80%E6%96%B0%E9%BB%84%E9%87%91%E5%9B%BD",
+      "publishedAt": "2026-12-28T12:44:04.000Z",
+      "day": "2026-12-28",
+      "impactScore": 63,
+      "heatScore": 50,
+      "compositeScore": 58,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261228-%E5%8F%B0%E6%B9%BE%EF%BC%8C%E6%B3%95%E5%9B%BD%E5%B7%A5%E4%B8%9A%E5%B7%A8%E5%A4%B4%E7%9A%84%E6%9C%80%E6%96%B0%E9%BB%84%E9%87%91%E5%9B%BD",
+          "publishedAt": "2026-12-28T12:44:04.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-imfk7y",
+      "category": "politics",
+      "titleZh": "特朗普称不会签署对华芯片出口管制法案但会任其成为法律",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普周日表示，他将允许一项旨在限制中国获取先进人工智能芯片的法案在未经其签署的情况下生效，这与三天前他表示将签署该法案的立场相悖，他并警告称该法案将损害美中关系和美农利益。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%8D%E4%BC%9A%E7%AD%BE%E7%BD%B2%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%BD%86%E4%BC%9A%E4%BB%BB%E5%85%B6%E6%88%90%E4%B8%BA%E6%B3%95%E5%BE%8B",
+      "publishedAt": "2026-12-28T11:42:04.000Z",
+      "day": "2026-12-28",
+      "impactScore": 63,
+      "heatScore": 46,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
         "近 8 小时动态"
       ],
       "sources": [
         {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T22:57:46.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
-          "publishedAt": "2026-12-27T22:55:46.000Z",
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%8D%E4%BC%9A%E7%AD%BE%E7%BD%B2%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%BD%86%E4%BC%9A%E4%BB%BB%E5%85%B6%E6%88%90%E4%B8%BA%E6%B3%95%E5%BE%8B",
+          "publishedAt": "2026-12-28T11:42:04.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
     },
     {
       "id": "gb-3yka12",
@@ -188,9 +265,9 @@
       "primaryUrl": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
       "publishedAt": "2026-12-28T02:29:02.000Z",
       "day": "2026-12-28",
-      "impactScore": 61,
-      "heatScore": 55,
-      "compositeScore": 59,
+      "impactScore": 64,
+      "heatScore": 42,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -200,9 +277,7 @@
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -219,27 +294,110 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-jp601h",
+      "id": "gb-jbuqyv",
       "category": "politics",
-      "titleZh": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
+      "titleZh": "中国收紧微型喷气发动机出口 乌克兰称比俄罗斯更受冲击",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。",
+      "summaryZh": "中国加强微型喷气发动机出口管制正对俄乌战场产生影响。据英国《金融时报》报道，乌克兰国防制造商和官员表示，新限制令乌方更难获得制造攻击型及拦截型无人机所需的发动机，而俄罗斯似乎仍能大量采购。",
       "summaryOriginal": "",
-      "primarySource": "BBC中文",
-      "primaryUrl": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T02:55:28.000Z",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%94%B6%E7%B4%A7%E5%BE%AE%E5%9E%8B%E5%96%B7%E6%B0%94%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%87%BA%E5%8F%A3-%E4%B9%8C%E5%85%8B%E5%85%B0%E7%A7%B0%E6%AF%94%E4%BF%84%E7%BD%97%E6%96%AF%E6%9B%B4%E5%8F%97%E5%86%B2%E5%87%BB/a-80306863?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-28T13:05:00.000Z",
       "day": "2026-12-28",
-      "impactScore": 56,
-      "heatScore": 55,
-      "compositeScore": 56,
+      "impactScore": 59,
+      "heatScore": 50,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
         "主权财政/关税与贸易",
-        "全球峰会/选举与政局"
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%94%B6%E7%B4%A7%E5%BE%AE%E5%9E%8B%E5%96%B7%E6%B0%94%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%87%BA%E5%8F%A3-%E4%B9%8C%E5%85%8B%E5%85%B0%E7%A7%B0%E6%AF%94%E4%BF%84%E7%BD%97%E6%96%AF%E6%9B%B4%E5%8F%97%E5%86%B2%E5%87%BB/a-80306863?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-28T13:05:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-efyuk4",
+      "category": "finance",
+      "titleZh": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "根据美国人口普查局（U.S. Census Bureau）官方网页公布的贸易数据，今年前十个月，美国从台湾进口的货物商品总额已经超过2480亿美元，同期从中国进口的货物商品总额超过2470亿美元。台湾对美贸易顺差已累计超过1980亿美元。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-28T14:22:00.000Z",
+      "day": "2026-12-28",
+      "impactScore": 58,
+      "heatScore": 50,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "牵涉 3 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-28T14:22:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-bsxbw",
+      "category": "politics",
+      "titleZh": "特朗普可能于 1 月 1 日将对加拿大汽车和汽车零部件的关税提高至 50%",
+      "originalTitle": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "primaryLang": "en",
+      "summaryZh": "由于两国之间的贸易谈判缺乏进展，唐纳德·特朗普总统在 8 月份的《真相社会》帖子中宣布了 1 月 1 日的最后期限。",
+      "summaryOriginal": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "publishedAt": "2026-12-28T13:00:41.000Z",
+      "day": "2026-12-28",
+      "impactScore": 54,
+      "heatScore": 55,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -248,17 +406,17 @@
       ],
       "sources": [
         {
-          "name": "BBC中文",
-          "lang": "zh",
-          "url": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T02:55:28.000Z",
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+          "publishedAt": "2026-12-28T13:00:41.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "native",
+      "translationStatus": "translated",
       "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "BBC中文"
+      "bodyLang": "en",
+      "bodySource": "CNBC"
     },
     {
       "id": "gb-nkvya0",
@@ -273,8 +431,8 @@
       "publishedAt": "2026-12-27T16:00:00.000Z",
       "day": "2026-12-28",
       "impactScore": 62,
-      "heatScore": 42,
-      "compositeScore": 54,
+      "heatScore": 39,
+      "compositeScore": 53,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -301,6 +459,182 @@
       "bodySource": "The Hill"
     },
     {
+      "id": "gb-1o1mb5s",
+      "category": "finance",
+      "titleZh": "德语媒体：光靠关税挡不住中国竞争",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "德国工业联合会驻华代表在《商报》撰文指出，欧洲不能仅靠贸易保护应对中国的竞争。《焦点》杂志分析称，中国车企利润大幅下滑，反而可能加剧德国车企面临的竞争压力。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E5%85%89%E9%9D%A0%E5%85%B3%E7%A8%8E%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%AD%E5%9B%BD%E7%AB%9E%E4%BA%89/a-80308050?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-28T15:22:00.000Z",
+      "day": "2026-12-28",
+      "impactScore": 55,
+      "heatScore": 50,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E5%85%89%E9%9D%A0%E5%85%B3%E7%A8%8E%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%AD%E5%9B%BD%E7%AB%9E%E4%BA%89/a-80308050?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-28T15:22:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-s9bj80",
+      "category": "finance",
+      "titleZh": "特朗普表示他不会签署严格限制人工智能芯片出口的法案",
+      "originalTitle": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "primaryLang": "en",
+      "summaryZh": "唐纳德·特朗普表示，该法案将损害美国与中国的关系，但他仍将允许该法案在没有他签署的情况下继续推进。",
+      "summaryOriginal": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
+      "publishedAt": "2026-12-28T08:29:23.000Z",
+      "day": "2026-12-28",
+      "impactScore": 45,
+      "heatScore": 66,
+      "compositeScore": 53,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
+          "publishedAt": "2026-12-27T22:55:46.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T08:29:23.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-175ucsw",
+      "category": "politics",
+      "titleZh": "特朗普袭击古巴的目标和理由尚不清楚",
+      "originalTitle": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
+      "primaryLang": "en",
+      "summaryZh": "在总统新闻发布会之前，政府有许多关于这个岛国威胁的问题需要回答。",
+      "summaryOriginal": "Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
+      "publishedAt": "2026-12-28T14:40:06.000Z",
+      "day": "2026-12-28",
+      "impactScore": 36,
+      "heatScore": 75,
+      "compositeScore": 52,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+          "publishedAt": "2026-12-28T10:27:35.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/nation/watch-live-trump-holds-news-conference-after-u-s-military-strike-on-cuba",
+          "publishedAt": "2026-12-28T14:27:24.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1r7yj4y",
+      "category": "politics",
+      "titleZh": "特朗普涉台发言「台湾就是中国」 外交部重申：台美合作为和平基石但台湾就是台湾",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普近日针对晶片管制法案屡次发表争议言论，并宣称台湾属于中国。台湾外交部28日回应，相关错误言论无助于台美共同确保超级智慧民主供应链领先地位。且台湾就是台湾，台湾与中国互不隶属。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E6%B6%89%E5%8F%B0%E5%8F%91%E8%A8%80-%E5%8F%B0%E6%B9%BE%E5%B0%B1%E6%98%AF%E4%B8%AD%E5%9B%BD-%E5%A4%96%E4%BA%A4%E9%83%A8%E9%87%8D%E7%94%B3-%E5%8F%B0%E7%BE%8E%E5%90%88%E4%BD%9C%E4%B8%BA%E5%92%8C%E5%B9%B3%E5%9F%BA%E7%9F%B3%E4%BD%86%E5%8F%B0%E6%B9%BE%E5%B0%B1%E6%98%AF%E5%8F%B0%E6%B9%BE",
+      "publishedAt": "2026-12-28T08:12:48.000Z",
+      "day": "2026-12-28",
+      "impactScore": 54,
+      "heatScore": 46,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E6%B6%89%E5%8F%B0%E5%8F%91%E8%A8%80-%E5%8F%B0%E6%B9%BE%E5%B0%B1%E6%98%AF%E4%B8%AD%E5%9B%BD-%E5%A4%96%E4%BA%A4%E9%83%A8%E9%87%8D%E7%94%B3-%E5%8F%B0%E7%BE%8E%E5%90%88%E4%BD%9C%E4%B8%BA%E5%92%8C%E5%B9%B3%E5%9F%BA%E7%9F%B3%E4%BD%86%E5%8F%B0%E6%B9%BE%E5%B0%B1%E6%98%AF%E5%8F%B0%E6%B9%BE",
+          "publishedAt": "2026-12-28T08:12:48.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
       "id": "gb-sj6lyf",
       "category": "finance",
       "titleZh": "国家统计局：经最终核实2025年GDP现价总量为1400573亿元",
@@ -312,9 +646,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10755777.shtml",
       "publishedAt": "2026-12-28T02:10:39.000Z",
       "day": "2026-12-28",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -324,9 +658,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -354,9 +686,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10755766.shtml",
       "publishedAt": "2026-12-28T01:52:56.000Z",
       "day": "2026-12-28",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -366,9 +698,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -385,51 +715,86 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-16h3f4y",
-      "category": "politics",
-      "titleZh": "政府称刚果埃博拉确诊病例突破14,000例",
-      "originalTitle": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-      "primaryLang": "en",
-      "summaryZh": "这次疫情是由罕见的本迪布焦病毒引起的，目前尚无批准的疫苗或具体治疗方法，但试验正在进行中。",
-      "summaryOriginal": "The outbreak is caused by the rare Bundibugyo virus, for which there is no approved vaccine or specific treatment, but trials are underway.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8?oc=5",
-      "publishedAt": "2026-12-27T19:08:05.000Z",
+      "id": "gb-1dxdkiz",
+      "category": "finance",
+      "titleZh": "中国即将调整部分商品关税税率税目",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月28日电 (记者 赵建华)中国国务院关税税则委员会28日宣布，自2027年1月1日起调整部分商品关税税率税目。调整后，税则共包括本国子目8982项。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10756228.shtml",
+      "publishedAt": "2026-12-28T13:27:54.000Z",
       "day": "2026-12-28",
-      "impactScore": 38,
-      "heatScore": 76,
-      "compositeScore": 53,
-      "sourceCount": 2,
+      "impactScore": 45,
+      "heatScore": 55,
+      "compositeScore": 49,
+      "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发"
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "多频道头条推荐"
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8?oc=5",
-          "publishedAt": "2026-12-27T17:22:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-          "publishedAt": "2026-12-27T19:08:05.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756228.shtml",
+          "publishedAt": "2026-12-28T13:27:54.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-z3f9n2",
+      "category": "finance",
+      "titleZh": "中国两部门明确土地出让环节有关契税政策",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月28日电 (记者 赵建华)中国财政部、国家税务总局28日发布《关于明确契税有关事项的公告》，进一步明确土地出让环节有关契税政策。公告自2027年1月1日起施行。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10756269.shtml",
+      "publishedAt": "2026-12-28T13:24:46.000Z",
+      "day": "2026-12-28",
+      "impactScore": 45,
+      "heatScore": 55,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756269.shtml",
+          "publishedAt": "2026-12-28T13:24:46.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
       "id": "gb-n5glqk",
@@ -443,9 +808,9 @@
       "primaryUrl": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
       "publishedAt": "2026-12-28T02:01:54.000Z",
       "day": "2026-12-28",
-      "impactScore": 49,
-      "heatScore": 55,
-      "compositeScore": 51,
+      "impactScore": 52,
+      "heatScore": 42,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -455,9 +820,7 @@
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -474,402 +837,26 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-rz1trd",
-      "category": "politics",
-      "titleZh": "随着特朗普加强威胁，立法者对与古巴的潜在战争感到畏惧",
-      "originalTitle": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-      "primaryLang": "en",
-      "summaryZh": "下周将在众议院和参议院掌权的民主党人将强力反击任何新的军事冲突。",
-      "summaryOriginal": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-      "publishedAt": "2026-12-27T22:45:36.000Z",
+      "id": "gb-1vmz16r",
+      "category": "finance",
+      "titleZh": "前11月广州外贸进出口超1.2万亿元 创历史同期新高",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社广州12月28日电 (记者 许青青)据广州海关28日发布的统计，今年前11月，广州市外贸进出口总值达1.21万亿元(人民币，下同)，同比(下同)增长6.7%，创历史同期新高。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10756198.shtml",
+      "publishedAt": "2026-12-28T13:00:12.000Z",
       "day": "2026-12-28",
-      "impactScore": 49,
-      "heatScore": 51,
-      "compositeScore": 50,
+      "impactScore": 44,
+      "heatScore": 55,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
-          "publishedAt": "2026-12-27T22:45:36.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-12fw98l",
-      "category": "politics",
-      "titleZh": "以色列在杀害真主党军事指挥官后对黎巴嫩东部发动一波袭击",
-      "originalTitle": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-      "primaryLang": "en",
-      "summaryZh": "真主党表示，其军事指挥官阿布·伊萨（全名穆罕默德·阿里·沙夫）在以色列对黎巴嫩山的袭击中丧生。",
-      "summaryOriginal": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-      "publishedAt": "2026-12-27T19:33:03.000Z",
-      "day": "2026-12-28",
-      "impactScore": 36,
-      "heatScore": 71,
-      "compositeScore": 50,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-          "publishedAt": "2026-12-27T16:27:08.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
-          "publishedAt": "2026-12-27T19:33:03.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-2b4el5",
-      "category": "politics",
-      "titleZh": "艾森科特发誓在暴力反政府抗议和其他中东新闻后将采取“坚定的手段”",
-      "originalTitle": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
-      "primaryLang": "en",
-      "summaryZh": "这是周日来自中东的最新消息。",
-      "summaryOriginal": "Here is the latest news from the Middle East on Sunday.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
-      "publishedAt": "2026-12-27T19:29:30.000Z",
-      "day": "2026-12-28",
-      "impactScore": 36,
-      "heatScore": 71,
-      "compositeScore": 50,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXZYTnVzS1NWVGRXQ0dvNWdEWDl0VjBDNm1qeDNoN2NpajI4amVWMEk2RFJaZHRwajlNd00tS1RDSWZaSGpFaVhjM1NKcVlRVEVSbDEtMUVzU1BaZE03LTJRSm9WVXkta3QwV2JMUGRVSTVUNE9OWnVaOWp5YUVTcnJQZVV3RTZTeHM5WTA1MS15U1FZQ3l2YlA5MGhUazhmU2ZzS25WYVZfSWM0aXluVVhVVQ?oc=5",
-          "publishedAt": "2026-12-27T16:29:10.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
-          "publishedAt": "2026-12-27T19:29:30.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-dwhie1",
-      "category": "politics",
-      "titleZh": "古巴国家主席：古巴不寻求战争，也不惧怕战争",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网12月28日电 据土耳其阿纳多卢通讯社报道，当地时间12月27日，古巴国家主席迪亚斯-卡内尔表示，古巴不寻求战争，但也不惧怕战争，将捍卫国家主权和领土完整。他还称，古巴感谢国际社会反对军事威胁的声援。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-28/10755722.shtml",
-      "publishedAt": "2026-12-27T23:25:46.000Z",
-      "day": "2026-12-28",
-      "impactScore": 47,
-      "heatScore": 51,
-      "compositeScore": 49,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755722.shtml",
-          "publishedAt": "2026-12-27T23:25:46.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-10p1ee4",
-      "category": "politics",
-      "titleZh": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "公开飞行数据显示，26日有超过20架美国空军飞机从美国多座军事基地抵达佛罗里达州，该州与古巴的最近距离约150公里。这一部署正值多方披露美国正酝酿针对古巴的行动预案之时，外界关于美国或对古巴采取军事行动的猜测持续升温。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
-      "publishedAt": "2026-12-27T22:40:44.000Z",
-      "day": "2026-12-28",
-      "impactScore": 47,
-      "heatScore": 51,
-      "compositeScore": 49,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
-          "publishedAt": "2026-12-27T22:40:44.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-o6kyq6",
-      "category": "finance",
-      "titleZh": "新版家用清洁机器人性能测试国家标准发布",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "记者今天了解到，市场监管总局近日批准发布新版《表面清洁器具 第7部分：家用和类似用途干式清洁机器人 性能测试方法》国家标准。该标准统一家用干式清洁机器人性能评价标尺，为行业技术迭代、消费者选购产品提供技术依据。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10755835.shtml",
-      "publishedAt": "2026-12-28T02:40:11.000Z",
-      "day": "2026-12-28",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755835.shtml",
-          "publishedAt": "2026-12-28T02:40:11.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-12kv7qj",
-      "category": "finance",
-      "titleZh": "前11个月我国物流供给规模平稳增长",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中国物流与采购联合会今天(28日)发布今年1—11月物流运行数据。今年1—11月，我国物流供给规模稳步增长，物流市场活力稳步释放。各细分领域提质增效、协同联动，为产业链供应链稳定运行、国内国际双循环畅通提供坚实支撑。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10755830.shtml",
-      "publishedAt": "2026-12-28T02:36:47.000Z",
-      "day": "2026-12-28",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755830.shtml",
-          "publishedAt": "2026-12-28T02:36:47.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1hjzhd6",
-      "category": "finance",
-      "titleZh": "A股周一开盘：超4000只个股飘绿，三大指数集体低开",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "A股周一开盘：超4000只个股飘绿，三大指数集体低开；通信设备、房地产、半导体下跌；油气、银行上涨",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10755802.shtml",
-      "publishedAt": "2026-12-28T02:18:40.000Z",
-      "day": "2026-12-28",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755802.shtml",
-          "publishedAt": "2026-12-28T02:18:40.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-chgow8",
-      "category": "finance",
-      "titleZh": "价格法修正草案提请审议",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "12月28日，价格法修正草案提请十四届全国人大常委会第二十六次会议初次审议。修正草案共11条，旨在进一步规范价格行为，强化价格监管，维护正常价格秩序。除补充总体要求外，修正草案健全价格治理机制，坚决整治低价无序竞争；完善政府定价程序，保障政府定价科学合理；补充完善法律责任。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10755796.shtml",
-      "publishedAt": "2026-12-28T02:04:38.000Z",
-      "day": "2026-12-28",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755796.shtml",
-          "publishedAt": "2026-12-28T02:04:38.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1bkofi8",
-      "category": "finance",
-      "titleZh": "前11个月全国社会物流总额352.6万亿元 同比增长4.7%",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中国物流与采购联合会今天(28日)发布今年1—11月物流运行数据。前11个月，物流需求规模继续扩大，需求结构转换提速，新动能拉动作用进一步增强。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10755752.shtml",
-      "publishedAt": "2026-12-28T01:12:47.000Z",
-      "day": "2026-12-28",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
+        "核心市场与重大并购",
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
@@ -881,8 +868,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755752.shtml",
-          "publishedAt": "2026-12-28T01:12:47.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756198.shtml",
+          "publishedAt": "2026-12-28T13:00:12.000Z",
           "isOfficial": false
         }
       ],

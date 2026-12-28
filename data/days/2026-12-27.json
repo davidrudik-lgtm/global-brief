@@ -2,32 +2,32 @@
   "date": "2026-12-27",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-28T03:05:53.664Z",
-  "candidateCount": 105,
-  "clusterCount": 92,
+  "updatedAt": "2026-12-28T21:36:53.601Z",
+  "candidateCount": 59,
+  "clusterCount": 48,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-7b1azp",
+      "id": "gb-1seyaih",
       "category": "politics",
       "titleZh": "第一次圣诞节停火结束后不久，俄罗斯用导弹袭击基辅",
       "originalTitle": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
       "primaryLang": "en",
       "summaryZh": "特朗普政府谈判达成的休战协议是假期期间计划的三项休战协议中的第一项。",
       "summaryOriginal": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+      "primarySource": "联合早报",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkQySkZTNnZIcTBFNmhIUjZNakZrQzRVUE1ITDY1UTRwR01DWDZscFNfUEs3bm1hZUR0VFh4cFBXcjAxTmt4OVZlTVBQLXp1N3YwLXUxNDdzQjVIbHpBaFVKUkdWNzEzRmQ0elJYU2N2UWh2YmVHUW1jMG1vNkpfMU11YkVhZHh0dWNvRnlFdEx4Ny16aTRfMlk0SW5jYk1QankybjdwUmNkR3FZcDRxR2JQb0tqWHphNWd3NEE5QnBNZmxHd01QTVJDSENuV2ZRREIzeGk1TQ?oc=5",
       "publishedAt": "2026-12-27T00:15:16.000Z",
       "day": "2026-12-27",
-      "impactScore": 66,
+      "impactScore": 61,
       "heatScore": 98,
-      "compositeScore": 79,
+      "compositeScore": 76,
       "sourceCount": 6,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
@@ -36,10 +36,10 @@
       ],
       "sources": [
         {
-          "name": "Reuters",
+          "name": "联合早报",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-          "publishedAt": "2026-12-26T20:23:38.000Z",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkQySkZTNnZIcTBFNmhIUjZNakZrQzRVUE1ITDY1UTRwR01DWDZscFNfUEs3bm1hZUR0VFh4cFBXcjAxTmt4OVZlTVBQLXp1N3YwLXUxNDdzQjVIbHpBaFVKUkdWNzEzRmQ0elJYU2N2UWh2YmVHUW1jMG1vNkpfMU11YkVhZHh0dWNvRnlFdEx4Ny16aTRfMlk0SW5jYk1QankybjdwUmNkR3FZcDRxR2JQb0tqWHphNWd3NEE5QnBNZmxHd01QTVJDSENuV2ZRREIzeGk1TQ?oc=5",
+          "publishedAt": "2026-12-27T00:15:16.000Z",
           "isOfficial": false
         },
         {
@@ -50,10 +50,10 @@
           "isOfficial": false
         },
         {
-          "name": "NYT",
+          "name": "Reuters",
           "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-          "publishedAt": "2026-12-26T17:51:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
+          "publishedAt": "2026-12-26T20:23:38.000Z",
           "isOfficial": false
         },
         {
@@ -64,10 +64,10 @@
           "isOfficial": false
         },
         {
-          "name": "联合早报",
+          "name": "NYT",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkQySkZTNnZIcTBFNmhIUjZNakZrQzRVUE1ITDY1UTRwR01DWDZscFNfUEs3bm1hZUR0VFh4cFBXcjAxTmt4OVZlTVBQLXp1N3YwLXUxNDdzQjVIbHpBaFVKUkdWNzEzRmQ0elJYU2N2UWh2YmVHUW1jMG1vNkpfMU11YkVhZHh0dWNvRnlFdEx4Ny16aTRfMlk0SW5jYk1QankybjdwUmNkR3FZcDRxR2JQb0tqWHphNWd3NEE5QnBNZmxHd01QTVJDSENuV2ZRREIzeGk1TQ?oc=5",
-          "publishedAt": "2026-12-27T00:15:16.000Z",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+          "publishedAt": "2026-12-26T17:51:00.000Z",
           "isOfficial": false
         },
         {
@@ -446,92 +446,44 @@
       "bodySource": "The Hill"
     },
     {
-      "id": "gb-md148j",
+      "id": "gb-1xf1lw7",
       "category": "politics",
-      "titleZh": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
+      "titleZh": "欧安组织成员国就未来四年轮值主席国安排达成共识",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网12月27日电 据《以色列时报》26日报道，以色列军方26日在黎巴嫩首都贝鲁特以南发动空袭，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。该媒体报道指出，这是本月早些时候以色列新任总理艾森科特领导的政府上台以来“一项重大的军事行动“。",
+      "summaryZh": "欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。",
       "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
-      "publishedAt": "2026-12-27T13:58:43.000Z",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+      "publishedAt": "2026-12-26T21:31:36.000Z",
       "day": "2026-12-27",
-      "impactScore": 49,
-      "heatScore": 60,
-      "compositeScore": 53,
+      "impactScore": 59,
+      "heatScore": 39,
+      "compositeScore": 51,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "重大地缘/战争与条约"
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
-          "name": "中新网国际",
+          "name": "RFI中文",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
-          "publishedAt": "2026-12-27T13:58:43.000Z",
+          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+          "publishedAt": "2026-12-26T21:31:36.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-1et8851",
-      "category": "politics",
-      "titleZh": "支持内塔尼亚胡的抗议者与以色列警察发生冲突，造成数十人受伤",
-      "originalTitle": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "primaryLang": "en",
-      "summaryZh": "当数百名示威者冲破路障进入特拉维夫的主要高速公路时，防暴警察使用了眩晕手榴弹。",
-      "summaryOriginal": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T09:13:58.000Z",
-      "day": "2026-12-27",
-      "impactScore": 36,
-      "heatScore": 76,
-      "compositeScore": 52,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T09:13:58.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
-          "publishedAt": "2026-12-27T07:11:01.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
+      "bodySource": "RFI中文"
     },
     {
       "id": "gb-udmys8",
@@ -575,44 +527,92 @@
       "bodySource": "中新网国际"
     },
     {
-      "id": "gb-1xf1lw7",
+      "id": "gb-md148j",
       "category": "politics",
-      "titleZh": "欧安组织成员国就未来四年轮值主席国安排达成共识",
+      "titleZh": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。",
+      "summaryZh": "中新网12月27日电 据《以色列时报》26日报道，以色列军方26日在黎巴嫩首都贝鲁特以南发动空袭，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。该媒体报道指出，这是本月早些时候以色列新任总理艾森科特领导的政府上台以来“一项重大的军事行动“。",
       "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
-      "publishedAt": "2026-12-26T21:31:36.000Z",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
+      "publishedAt": "2026-12-27T13:58:43.000Z",
       "day": "2026-12-27",
-      "impactScore": 57,
-      "heatScore": 39,
-      "compositeScore": 50,
+      "impactScore": 49,
+      "heatScore": 55,
+      "compositeScore": 51,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
+        "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "单一首发信源追踪"
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "RFI中文",
+          "name": "中新网国际",
           "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
-          "publishedAt": "2026-12-26T21:31:36.000Z",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
+          "publishedAt": "2026-12-27T13:58:43.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "RFI中文"
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-1et8851",
+      "category": "politics",
+      "titleZh": "支持内塔尼亚胡的抗议者与以色列警察发生冲突，造成数十人受伤",
+      "originalTitle": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "primaryLang": "en",
+      "summaryZh": "当数百名示威者冲破路障进入特拉维夫的主要高速公路时，防暴警察使用了眩晕手榴弹。",
+      "summaryOriginal": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T09:13:58.000Z",
+      "day": "2026-12-27",
+      "impactScore": 36,
+      "heatScore": 71,
+      "compositeScore": 50,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T09:13:58.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
+          "publishedAt": "2026-12-27T07:11:01.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
     },
     {
       "id": "gb-1w3hcab",
@@ -692,6 +692,45 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1mfwez3",
+      "category": "finance",
+      "titleZh": "从破产到帮助别人摆脱金钱困境的女人",
+      "originalTitle": "The woman who went from bankruptcy to helping others with money woes",
+      "primaryLang": "en",
+      "summaryZh": "来自哈德斯菲尔德的乔伊·爱德华兹 (Joy Edwards) 表示，在自己的现金困难之后，她希望“将这笔钱传下去”。",
+      "summaryOriginal": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-27T07:22:19.000Z",
+      "day": "2026-12-27",
+      "impactScore": 42,
+      "heatScore": 42,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-27T07:22:19.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
     },
     {
       "id": "gb-1j9j152",
@@ -848,45 +887,6 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1mfwez3",
-      "category": "finance",
-      "titleZh": "从破产到帮助别人摆脱金钱困境的女人",
-      "originalTitle": "The woman who went from bankruptcy to helping others with money woes",
-      "primaryLang": "en",
-      "summaryZh": "来自哈德斯菲尔德的乔伊·爱德华兹 (Joy Edwards) 表示，在自己的现金困难之后，她希望“将这笔钱传下去”。",
-      "summaryOriginal": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T07:22:19.000Z",
-      "day": "2026-12-27",
-      "impactScore": 41,
-      "heatScore": 42,
-      "compositeScore": 41,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T07:22:19.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
     }
   ]
 }
