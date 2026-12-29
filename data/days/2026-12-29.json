@@ -2,28 +2,28 @@
   "date": "2026-12-29",
   "edition": "morning",
   "editionLabel": "晨报",
-  "updatedAt": "2026-12-28T21:36:53.601Z",
-  "candidateCount": 91,
-  "clusterCount": 82,
+  "updatedAt": "2026-12-29T04:48:08.546Z",
+  "candidateCount": 170,
+  "clusterCount": 151,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-1miajgr",
+      "id": "gb-14ra9qn",
       "category": "politics",
-      "titleZh": "俄罗斯对乌克兰的空袭造成 4 人死亡，并在计划停火之前造成新的停电",
-      "originalTitle": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+      "titleZh": "加沙卫生部称，以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达75,000人",
+      "originalTitle": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
       "primaryLang": "en",
-      "summaryZh": "袭击发生在第二次假期休战即将生效的几天前。",
-      "summaryOriginal": "The attacks come days before a second temporary truce for the holiday season is due to take effect.",
+      "summaryZh": "加沙卫生部周一表示，以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达 75,000 人，尽管停火协议脆弱，以色列总理加迪·艾森科特领导的新政府仍继续采取军事行动。",
+      "summaryOriginal": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
       "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
-      "publishedAt": "2026-12-28T18:30:25.000Z",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
+      "publishedAt": "2026-12-29T02:16:42.000Z",
       "day": "2026-12-29",
-      "impactScore": 60,
-      "heatScore": 76,
-      "compositeScore": 66,
-      "sourceCount": 2,
+      "impactScore": 64,
+      "heatScore": 92,
+      "compositeScore": 75,
+      "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
@@ -31,23 +31,30 @@
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
         {
           "name": "AP News",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
-          "publishedAt": "2026-12-28T18:28:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
+          "publishedAt": "2026-12-28T20:50:00.000Z",
           "isOfficial": false
         },
         {
           "name": "PBS/AP",
           "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
-          "publishedAt": "2026-12-28T18:30:25.000Z",
+          "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+          "publishedAt": "2026-12-28T22:04:33.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "联合早报",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVY3czRGWmt0RnpiUlZ4UjlvZkdCUkthNlRVZU1nazF3cGkzZHlNV01TTDBPVGtlaGlHUWp0N18zQTN2TXpBS1c3MnVrRU5yMW96aGRVRUpJSWFqbTFkVmxtd2E3cXdfdDhhSm8yT21mTXJGVTRucU5rSXNlRGhYUlkwWGNPUEdmUFdHSHJJUVhPbXBhWUh0amNB?oc=5",
+          "publishedAt": "2026-12-29T02:16:42.000Z",
           "isOfficial": false
         }
       ],
@@ -55,6 +62,333 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1b9ioyk",
+      "category": "politics",
+      "titleZh": "特朗普袭击古巴的决定立即遭到国会谴责",
+      "originalTitle": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+      "primaryLang": "en",
+      "summaryZh": "就在民主党掌权几天前，这次未经国会授权而进行的军事行动引发了另一场围绕总统战争权力的斗争。",
+      "summaryOriginal": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+      "publishedAt": "2026-12-28T22:48:02.000Z",
+      "day": "2026-12-29",
+      "impactScore": 61,
+      "heatScore": 78,
+      "compositeScore": 68,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+          "publishedAt": "2026-12-28T22:48:02.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+          "publishedAt": "2026-12-28T22:34:25.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/newsletters/defense-national-security/6305071-trumps-surprise-strike-cuba-what-to-know/",
+          "publishedAt": "2026-12-28T22:33:33.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-1ieufd9",
+      "category": "politics",
+      "titleZh": "特朗普将就古巴袭击问题与国会摊牌",
+      "originalTitle": "Trump set for showdown with Congress over Cuba strikes",
+      "primaryLang": "en",
+      "summaryZh": "民主党承诺削减军事力量，引发总统权力冲突",
+      "summaryOriginal": "Democrats promise motion to curtail military force, setting up clash over president’s powers",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17",
+      "publishedAt": "2026-12-29T00:52:44.000Z",
+      "day": "2026-12-29",
+      "impactScore": 52,
+      "heatScore": 88,
+      "compositeScore": 66,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 8 小时动态",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038",
+          "publishedAt": "2026-12-28T21:28:34.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+          "publishedAt": "2026-12-28T22:42:55.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/senate/6304937-cruz-cotton-support-trump-cuba-strikes/",
+          "publishedAt": "2026-12-28T21:29:56.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-x59lya",
+      "category": "politics",
+      "titleZh": "俄罗斯对乌克兰的空袭造成 4 人死亡，并在计划停火之前造成新的停电",
+      "originalTitle": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+      "primaryLang": "en",
+      "summaryZh": "袭击发生在第二次假期休战即将生效的几天前。",
+      "summaryOriginal": "The attacks come days before a second temporary truce for the holiday season is due to take effect.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+      "publishedAt": "2026-12-28T18:30:25.000Z",
+      "day": "2026-12-29",
+      "impactScore": 57,
+      "heatScore": 72,
+      "compositeScore": 63,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire",
+          "publishedAt": "2026-12-28T18:30:25.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
+          "publishedAt": "2026-12-28T18:28:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-olqe4b",
+      "category": "politics",
+      "titleZh": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网12月29日电 据美国Axios新闻网当地时间12月27日报道，美国总统特朗普称不会签署针对中国的芯片出口管制法案。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-29/10756494.shtml",
+      "publishedAt": "2026-12-29T04:05:57.000Z",
+      "day": "2026-12-29",
+      "impactScore": 67,
+      "heatScore": 55,
+      "compositeScore": 62,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756494.shtml",
+          "publishedAt": "2026-12-29T04:05:57.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-v97u0l",
+      "category": "politics",
+      "titleZh": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国对古巴首都哈瓦那发动军事打击周一(12月28日）遭到国际社会广泛谴责。在中俄要求下，联合国安理会将于周二召开紧急会议；法国总统马克龙谴责美国军事行动违反国际法，联合国呼吁缓和局势，通过外交途径解决争端。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
+      "publishedAt": "2026-12-28T21:27:44.000Z",
+      "day": "2026-12-29",
+      "impactScore": 67,
+      "heatScore": 46,
+      "compositeScore": 59,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
+          "publishedAt": "2026-12-28T21:27:44.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-nb5yi2",
+      "category": "politics",
+      "titleZh": "普京称俄罗斯导弹进入芬兰是“无意”事件",
+      "originalTitle": "Putin calls Russian missile crossing into Finland an 'unintentional' incident",
+      "primaryLang": "en",
+      "summaryZh": "俄罗斯总统弗拉基米尔·普京证实，一枚俄罗斯巡航导弹上周进入芬兰，他称之为“无意”事件。",
+      "summaryOriginal": "Russia's President Vladimir Putin has confirmed that a Russian cruise missile crossed into Finland last week in what he called an \"unintentional\" incident.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
+      "publishedAt": "2026-12-28T18:22:33.000Z",
+      "day": "2026-12-29",
+      "impactScore": 57,
+      "heatScore": 62,
+      "compositeScore": 59,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
+          "publishedAt": "2026-12-28T18:22:33.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+          "publishedAt": "2026-12-28T18:15:48.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1synemc",
+      "category": "politics",
+      "titleZh": "特朗普称美联储是美国比中国和俄罗斯更大的敌人",
+      "originalTitle": "Trump says Fed a bigger enemy to US than China, Russia",
+      "primaryLang": "en",
+      "summaryZh": "特朗普总统周日再次抨击美联储加息，称美联储是美国比中国或俄罗斯更大的敌人。 “我们应该支付世界上最低的利率，因为几乎所有支付比我们低的利率的国家都在大幅......",
+      "summaryOriginal": "President Trump on Sunday again blasted the Federal Reserve for raising interest rates, calling the central bank a greater enemy to the U.S. than China or Russia. “We should pay the lowest Interest Rates in the World because almost all of these countries that are paying a lower Interest Rate than us, are being substantially...",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+      "publishedAt": "2026-12-28T17:42:39.000Z",
+      "day": "2026-12-29",
+      "impactScore": 68,
+      "heatScore": 42,
+      "compositeScore": 58,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+          "publishedAt": "2026-12-28T17:42:39.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
     },
     {
       "id": "gb-1a6mn4d",
@@ -68,18 +402,17 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
       "publishedAt": "2026-12-28T19:44:00.000Z",
       "day": "2026-12-29",
-      "impactScore": 42,
-      "heatScore": 92,
-      "compositeScore": 62,
+      "impactScore": 39,
+      "heatScore": 84,
+      "compositeScore": 57,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发"
+        "主流财经/时政媒体"
       ],
       "heatReasons": [
         "3 家独立信源印证",
-        "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
@@ -111,137 +444,6 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-nb5yi2",
-      "category": "politics",
-      "titleZh": "普京称俄罗斯导弹进入芬兰是“无意”事件",
-      "originalTitle": "Putin calls Russian missile crossing into Finland an 'unintentional' incident",
-      "primaryLang": "en",
-      "summaryZh": "俄罗斯总统弗拉基米尔·普京证实，一枚俄罗斯巡航导弹上周进入芬兰，他称之为“无意”事件。",
-      "summaryOriginal": "Russia's President Vladimir Putin has confirmed that a Russian cruise missile crossed into Finland last week in what he called an \"unintentional\" incident.",
-      "primarySource": "PBS/AP",
-      "primaryUrl": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
-      "publishedAt": "2026-12-28T18:22:33.000Z",
-      "day": "2026-12-29",
-      "impactScore": 55,
-      "heatScore": 71,
-      "compositeScore": 61,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
-          "publishedAt": "2026-12-28T18:22:33.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-          "publishedAt": "2026-12-28T18:15:48.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-v97u0l",
-      "category": "politics",
-      "titleZh": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "美国对古巴首都哈瓦那发动军事打击周一(12月28日）遭到国际社会广泛谴责。在中俄要求下，联合国安理会将于周二召开紧急会议；法国总统马克龙谴责美国军事行动违反国际法，联合国呼吁缓和局势，通过外交途径解决争端。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
-      "publishedAt": "2026-12-28T21:27:44.000Z",
-      "day": "2026-12-29",
-      "impactScore": 65,
-      "heatScore": 50,
-      "compositeScore": 59,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "全球峰会/选举与政局",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
-          "publishedAt": "2026-12-28T21:27:44.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
-      "id": "gb-1synemc",
-      "category": "politics",
-      "titleZh": "特朗普称美联储是美国比中国和俄罗斯更大的敌人",
-      "originalTitle": "Trump says Fed a bigger enemy to US than China, Russia",
-      "primaryLang": "en",
-      "summaryZh": "特朗普总统周日再次抨击美联储加息，称美联储是美国比中国或俄罗斯更大的敌人。 “我们应该支付世界上最低的利率，因为几乎所有支付比我们低的利率的国家都在大幅......",
-      "summaryOriginal": "President Trump on Sunday again blasted the Federal Reserve for raising interest rates, calling the central bank a greater enemy to the U.S. than China or Russia. “We should pay the lowest Interest Rates in the World because almost all of these countries that are paying a lower Interest Rate than us, are being substantially...",
-      "primarySource": "The Hill",
-      "primaryUrl": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-      "publishedAt": "2026-12-28T17:42:39.000Z",
-      "day": "2026-12-29",
-      "impactScore": 62,
-      "heatScore": 46,
-      "compositeScore": 56,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "牵涉 3 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-          "publishedAt": "2026-12-28T17:42:39.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "The Hill"
-    },
-    {
       "id": "gb-3u0p0e",
       "category": "politics",
       "titleZh": "欧洲多地爆发声援古巴示威 数千人抗议美国军事打击",
@@ -253,8 +455,8 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261228-%E6%AC%A7%E6%B4%B2%E5%A4%9A%E5%9C%B0%E7%88%86%E5%8F%91%E5%A3%B0%E6%8F%B4%E5%8F%A4%E5%B7%B4%E7%A4%BA%E5%A8%81-%E6%95%B0%E5%8D%83%E4%BA%BA%E6%8A%97%E8%AE%AE%E7%BE%8E%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB",
       "publishedAt": "2026-12-28T21:32:28.000Z",
       "day": "2026-12-29",
-      "impactScore": 57,
-      "heatScore": 50,
+      "impactScore": 59,
+      "heatScore": 46,
       "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
@@ -266,7 +468,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -283,135 +485,6 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-eaa17r",
-      "category": "politics",
-      "titleZh": "美国空袭古巴：关于美国所称的“无人机项目”知多少？",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "美国总统称于2026年12月28日星期一对古巴的无人机项目发动了精准空袭。据唐纳德·特朗普称，空袭目标是古巴政权“建造、组装和测试各种攻击型无人机”的军事设施。但事实上，尽管有报道称古巴从伊朗和俄罗斯购买了无人机，但关于古巴可能存在的“无人机项目”的公开信息却少之又少。那么，我们对古巴是否存在无人机究竟了解多少？",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4-%E5%85%B3%E4%BA%8E%E7%BE%8E%E5%9B%BD%E6%89%80%E7%A7%B0%E7%9A%84-%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%A1%B9%E7%9B%AE-%E7%9F%A5%E5%A4%9A%E5%B0%91",
-      "publishedAt": "2026-12-28T16:59:32.000Z",
-      "day": "2026-12-29",
-      "impactScore": 57,
-      "heatScore": 46,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4-%E5%85%B3%E4%BA%8E%E7%BE%8E%E5%9B%BD%E6%89%80%E7%A7%B0%E7%9A%84-%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%A1%B9%E7%9B%AE-%E7%9F%A5%E5%A4%9A%E5%B0%91",
-          "publishedAt": "2026-12-28T16:59:32.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
-      "id": "gb-6qahgs",
-      "category": "politics",
-      "titleZh": "在美国发动袭击后，特朗普给了古巴一个“短暂”的谈判窗口",
-      "originalTitle": "Trump gives Cuba a ‘short’ window to negotiate after US strikes",
-      "primaryLang": "en",
-      "summaryZh": "总统拒绝提出他的要求，但表示如果哈瓦那不同意谈判，他将下令采取进一步的军事行动",
-      "summaryOriginal": "President declines to set out his demands but says he will order further military action if Havana does not agree to talks",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10",
-      "publishedAt": "2026-12-28T18:48:58.000Z",
-      "day": "2026-12-29",
-      "impactScore": 38,
-      "heatScore": 75,
-      "compositeScore": 53,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10",
-          "publishedAt": "2026-12-28T18:48:58.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/policy/defense/6304518-cuba-attack-trump-bomb-havana-dod/",
-          "publishedAt": "2026-12-28T17:32:05.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "The Hill"
-    },
-    {
-      "id": "gb-gagtue",
-      "category": "finance",
-      "titleZh": "特朗普称美联储是美国最大的敌人。这就是原因——以及为什么他无法阻止加息。",
-      "originalTitle": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-      "primaryLang": "en",
-      "summaryZh": "唐纳德·特朗普总统表示，美国面临的最大危险是美联储。但有人在听吗？华尔街已经对总统的攻击置若罔闻，民主党人发誓要阻止特朗普施加影响力的任何举动。",
-      "summaryOriginal": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
-      "primarySource": "MarketWatch",
-      "primaryUrl": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-28T20:59:00.000Z",
-      "day": "2026-12-29",
-      "impactScore": 50,
-      "heatScore": 55,
-      "compositeScore": 52,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "lang": "en",
-          "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-28T20:59:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "MarketWatch"
-    },
-    {
       "id": "gb-pg2u6b",
       "category": "finance",
       "titleZh": "从人工智能押注到石油冲击：六张图表中的动荡 2026 年",
@@ -423,9 +496,9 @@
       "primaryUrl": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
       "publishedAt": "2026-12-28T17:31:11.000Z",
       "day": "2026-12-29",
-      "impactScore": 51,
-      "heatScore": 51,
-      "compositeScore": 51,
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -434,9 +507,7 @@
         "央行/系统性政策信号"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -453,26 +524,27 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-slzri1",
+      "id": "gb-1cg0juu",
       "category": "finance",
-      "titleZh": "美元因芯片限制和古巴罢工而攀升",
-      "originalTitle": "Dollar climbs on chip curbs, Cuba strikes",
-      "primaryLang": "en",
-      "summaryZh": "",
+      "titleZh": "打造关中东部公铁联运核心枢纽 陕西渭南国际现代物流港项目开工",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网陕西渭南12月29日电 (杨英琦 郭艳 任振东)渭南国际现代物流港项目27日在陕西省渭南市高新区开工。该项目总投资约63亿元人民币，是《西安铁路枢纽规划(2016—2030年)》货运系统布局的重要组成部分、西渭融合重点合作项目，也是中欧班列西安集结中心疏解承接载体。",
       "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
-      "publishedAt": "2026-12-28T20:18:02.000Z",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml",
+      "publishedAt": "2026-12-29T04:11:24.000Z",
       "day": "2026-12-29",
-      "impactScore": 47,
+      "impactScore": 44,
       "heatScore": 55,
-      "compositeScore": 50,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
-        "核心市场与重大并购"
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -481,198 +553,192 @@
       ],
       "sources": [
         {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
-          "publishedAt": "2026-12-28T20:18:02.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "Reuters"
-    },
-    {
-      "id": "gb-ne1hxu",
-      "category": "politics",
-      "titleZh": "特朗普称美国袭击岛屿后古巴对我们的祖国构成“直接威胁”",
-      "originalTitle": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-      "primaryLang": "en",
-      "summaryZh": "特朗普称对古巴的袭击“取得了圆满成功”，但暗示美国仍在考虑采取进一步的军事行动。",
-      "summaryOriginal": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "publishedAt": "2026-12-28T18:11:48.000Z",
-      "day": "2026-12-29",
-      "impactScore": 36,
-      "heatScore": 71,
-      "compositeScore": 50,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-          "publishedAt": "2026-12-28T18:11:48.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
-          "publishedAt": "2026-12-28T17:52:55.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-11g81g5",
-      "category": "finance",
-      "titleZh": "美国对古巴的袭击给世界股市带来压力，提振美元",
-      "originalTitle": "US attack on Cuba pressures world stocks, lifts dollar",
-      "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-      "publishedAt": "2026-12-28T18:35:06.000Z",
-      "day": "2026-12-29",
-      "impactScore": 47,
-      "heatScore": 51,
-      "compositeScore": 49,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "核心市场与重大并购"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-          "publishedAt": "2026-12-28T18:35:06.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "Reuters"
-    },
-    {
-      "id": "gb-18k0i6v",
-      "category": "politics",
-      "titleZh": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "据日本《每日新闻》12月28日报道，日本政府正在全国范围内推进用于储存枪弹、导弹等的弹药库扩建工作。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-29/10756334.shtml",
-      "publishedAt": "2026-12-28T16:24:51.000Z",
-      "day": "2026-12-29",
-      "impactScore": 47,
-      "heatScore": 51,
-      "compositeScore": 49,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
+          "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756334.shtml",
-          "publishedAt": "2026-12-28T16:24:51.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml",
+          "publishedAt": "2026-12-29T04:11:24.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "中新网国际"
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-xfxhdc",
+      "id": "gb-1ejlyh0",
       "category": "finance",
-      "titleZh": "新加坡就 Nvidia 芯片转移案向 Megaspeed 收取费用",
-      "originalTitle": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-      "primaryLang": "en",
-      "summaryZh": "这个城邦国家面临着越来越大的压力，需要证明它不是华盛顿试图阻止中国掌握的美国先进技术的渠道。",
-      "summaryOriginal": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
-      "publishedAt": "2026-12-28T19:03:14.000Z",
+      "titleZh": "明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利？",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "每逢年末，我国会依据经济社会发展的新形势、新变化，对部分进出口商品关税税率税目作出优化调整。国务院关税税则委员会昨天就发布了关于2027年关税调整方案的公告，明确自明年1月1日起，对部分商品的进口关税税率和税目进行调整。这次公布的方案中，调整了哪些商品的进口关税？税目的设置进行了怎样的优化？又会给我们的生活带来哪些实惠和便利？",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
+      "publishedAt": "2026-12-28T23:33:56.000Z",
       "day": "2026-12-29",
-      "impactScore": 40,
-      "heatScore": 50,
+      "impactScore": 45,
+      "heatScore": 51,
+      "compositeScore": 47,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
+          "publishedAt": "2026-12-28T23:33:56.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-hi40y4",
+      "category": "finance",
+      "titleZh": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红；网络安全概念走强，通信设备、半导体大涨；锂电池、煤炭、房地产下跌",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
+      "publishedAt": "2026-12-29T03:40:06.000Z",
+      "day": "2026-12-29",
+      "impactScore": 36,
+      "heatScore": 60,
+      "compositeScore": 46,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
+          "publishedAt": "2026-12-29T03:40:06.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-u77pr4",
+      "category": "finance",
+      "titleZh": "美企高管：中国成为企业全球创新策源地 规划新一轮在华投资",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网12月29日电(记者 宫宏宇)“我们规划了新一轮在华千万人民币的投资。面向市场新需求，要深化本土创新与产业协同，让中国创新不仅服务中国市场，也走向全球。”近日，丹纳赫中国生命科学平台总裁胡翔宇接受中新网记者专访时表示。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756416.shtml",
+      "publishedAt": "2026-12-29T02:08:48.000Z",
+      "day": "2026-12-29",
+      "impactScore": 37,
+      "heatScore": 55,
       "compositeScore": 44,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "牵涉 2 个主要经济体/热点地区"
+        "核心市场与重大并购"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展"
+        "近 3 小时最新进展",
+        "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
-          "publishedAt": "2026-12-28T19:03:14.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756416.shtml",
+          "publishedAt": "2026-12-29T02:08:48.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "NYT"
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-5yoeti",
+      "id": "gb-t904n",
       "category": "finance",
-      "titleZh": "摆脱美国对古巴的打击，油价小幅走低",
-      "originalTitle": "Oil prices edge lower, shaking off U.S. strike on Cuba",
-      "primaryLang": "en",
-      "summaryZh": "尽管美国对古巴进行军事打击后油价短暂上涨，但周一油价还是下跌。",
-      "summaryOriginal": "Oil prices ‌dropped on Monday despite a brief spike following the U.S. military strike on Cuba.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
-      "publishedAt": "2026-12-28T21:22:53.000Z",
+      "titleZh": "中国贸促会：11月份累计签发各类证书同比增长9.35%",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "在今天举行的中国贸促会月度发布会上，中国贸促会还对外公布了今年11月份全国贸促系统签发原产地证书、商事证明书等各类证书的情况。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756488.shtml",
+      "publishedAt": "2026-12-29T03:58:37.000Z",
+      "day": "2026-12-29",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756488.shtml",
+          "publishedAt": "2026-12-29T03:58:37.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-4tz5kz",
+      "category": "finance",
+      "titleZh": "智能穿戴消费升温，南昌如何抢占新赛道？",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网南昌12月29日电 (朱莹)智能手表监测睡眠，AI眼镜完成导航、翻译和拍照，柔性传感器织入服装，外骨骼助力老人行走……在近日举行的2026中国(南昌)智能穿戴产业对接活动及同期举办的智能经济展示体验活动上，穿戴设备正在突破传统消费电子的边界，向医疗健康、养老照护、工业生产等更多场景延伸。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756473.shtml",
+      "publishedAt": "2026-12-29T03:24:23.000Z",
       "day": "2026-12-29",
       "impactScore": 36,
       "heatScore": 55,
@@ -690,29 +756,29 @@
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
-          "publishedAt": "2026-12-28T21:22:53.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756473.shtml",
+          "publishedAt": "2026-12-29T03:24:23.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-13vhla0",
+      "id": "gb-squr6r",
       "category": "finance",
-      "titleZh": "“道指狗”多年来一直落后于标准普尔 500 指数。这种蓝筹策略表现更好。",
-      "originalTitle": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-      "primaryLang": "en",
-      "summaryZh": "选择股息股票时，不要仅仅关注收益率",
-      "summaryOriginal": "When picking dividend stocks, look beyond simply the yield",
-      "primarySource": "MarketWatch",
-      "primaryUrl": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-28T19:31:00.000Z",
+      "titleZh": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "记者今天了解到，市场监管总局近日批准发布《物流企业数字化 第2部分：业务平台要求》《物流企业数字化 第3部分：数据管理要求》两项国家标准，将自2027年6月1日起正式实施。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756462.shtml",
+      "publishedAt": "2026-12-29T03:14:48.000Z",
       "day": "2026-12-29",
       "impactScore": 36,
       "heatScore": 55,
@@ -730,113 +796,33 @@
       ],
       "sources": [
         {
-          "name": "MarketWatch",
-          "lang": "en",
-          "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-28T19:31:00.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756462.shtml",
+          "publishedAt": "2026-12-29T03:14:48.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "MarketWatch"
-    },
-    {
-      "id": "gb-vuudlq",
-      "category": "finance",
-      "titleZh": "不仅仅是芯片——对中国出口的新控制将如何影响更广泛的人工智能贸易",
-      "originalTitle": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-      "primaryLang": "en",
-      "summaryZh": "由于特朗普有关限制人工智能芯片出口法案的言论可能引发中国的报复，光学股正在下跌，稀土股正在上涨。",
-      "summaryOriginal": "Optical stocks are falling and rare earth stocks are rallying as Trump’s comments about the bill to restrict AI chip exports could spark retaliation from China.",
-      "primarySource": "MarketWatch",
-      "primaryUrl": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-      "publishedAt": "2026-12-28T18:13:00.000Z",
-      "day": "2026-12-29",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "lang": "en",
-          "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-          "publishedAt": "2026-12-28T18:13:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "MarketWatch"
-    },
-    {
-      "id": "gb-1xkdiow",
-      "category": "finance",
-      "titleZh": "新加坡指控 Nvidia 前客户 Megaspeed 涉嫌犯罪所得逾 1.62 亿美元",
-      "originalTitle": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "primaryLang": "en",
-      "summaryZh": "Megaspeed 被指控密谋转让 576 台 Nvidia 驱动的服务器，价值 1.6184 亿美元，检察官称这些服务器是犯罪所得。",
-      "summaryOriginal": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "publishedAt": "2026-12-28T17:16:45.000Z",
-      "day": "2026-12-29",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-          "publishedAt": "2026-12-28T17:16:45.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1qa110f",
+      "id": "gb-r4o7mo",
       "category": "finance",
-      "titleZh": "Nvidia 可能是一个螺旋弹簧。以下是 Mike Khouw 的交易方式",
-      "originalTitle": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-      "primaryLang": "en",
-      "summaryZh": "Nvidia 可能是 2027 年令人惊讶的“逆向”选择",
-      "summaryOriginal": "Nvidia could be the surprise 'contrarian' pick of 2027",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-      "publishedAt": "2026-12-28T16:59:21.000Z",
+      "titleZh": "体验消费“火”到仓库里？“淘瓷”成为年轻人的新乐趣",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "近日，捡瓷、拼豆等体验式消费在社交平台持续升温，从线上讨论火到线下卖场。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756452.shtml",
+      "publishedAt": "2026-12-29T02:44:56.000Z",
       "day": "2026-12-29",
       "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
+      "heatScore": 55,
+      "compositeScore": 44,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -845,22 +831,62 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
+        "近 3 小时最新进展",
         "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-          "publishedAt": "2026-12-28T16:59:21.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756452.shtml",
+          "publishedAt": "2026-12-29T02:44:56.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-ce3z4x",
+      "category": "finance",
+      "titleZh": "加快动能转换，推动经济转型发展",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "加快动能转换，推动经济转型发展(稳中求进，做好2027年经济工作)",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756389.shtml",
+      "publishedAt": "2026-12-29T01:57:47.000Z",
+      "day": "2026-12-29",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756389.shtml",
+          "publishedAt": "2026-12-29T01:57:47.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     }
   ]
 }

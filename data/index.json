@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-28T21:36:53.601Z",
+  "updatedAt": "2026-12-29T04:48:08.546Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -120,7 +120,7 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 56
+      "count": 53
     },
     {
       "id": "cnbc-top",
@@ -299,7 +299,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "俄罗斯对乌克兰的空袭造成 4 人死亡，并在计划停火之前造成新的停电"
+      "leadTitle": "加沙卫生部称，以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达75,000人"
     },
     {
       "date": "2026-12-28",

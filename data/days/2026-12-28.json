@@ -2,9 +2,9 @@
   "date": "2026-12-28",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-28T21:36:53.601Z",
-  "candidateCount": 184,
-  "clusterCount": 164,
+  "updatedAt": "2026-12-29T04:48:08.546Z",
+  "candidateCount": 128,
+  "clusterCount": 116,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -139,9 +139,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E4%B8%AD%E5%9B%BD%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%E7%AE%A1%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AB%8B%E6%B3%95-%E4%B8%A5%E9%87%8D%E6%8D%9F%E5%AE%B3%E5%8F%8C%E8%BE%B9%E5%85%B3%E7%B3%BB-%E9%87%8D%E7%94%B3-%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6",
       "publishedAt": "2026-12-28T13:07:08.000Z",
       "day": "2026-12-28",
-      "impactScore": 63,
+      "impactScore": 65,
       "heatScore": 50,
-      "compositeScore": 58,
+      "compositeScore": 59,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -181,9 +181,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261228-%E5%8F%B0%E6%B9%BE%EF%BC%8C%E6%B3%95%E5%9B%BD%E5%B7%A5%E4%B8%9A%E5%B7%A8%E5%A4%B4%E7%9A%84%E6%9C%80%E6%96%B0%E9%BB%84%E9%87%91%E5%9B%BD",
       "publishedAt": "2026-12-28T12:44:04.000Z",
       "day": "2026-12-28",
-      "impactScore": 63,
+      "impactScore": 65,
       "heatScore": 50,
-      "compositeScore": 58,
+      "compositeScore": 59,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -223,9 +223,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%8D%E4%BC%9A%E7%AD%BE%E7%BD%B2%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E4%BD%86%E4%BC%9A%E4%BB%BB%E5%85%B6%E6%88%90%E4%B8%BA%E6%B3%95%E5%BE%8B",
       "publishedAt": "2026-12-28T11:42:04.000Z",
       "day": "2026-12-28",
-      "impactScore": 63,
+      "impactScore": 65,
       "heatScore": 46,
-      "compositeScore": 56,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -252,6 +252,89 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-jbuqyv",
+      "category": "politics",
+      "titleZh": "中国收紧微型喷气发动机出口 乌克兰称比俄罗斯更受冲击",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中国加强微型喷气发动机出口管制正对俄乌战场产生影响。据英国《金融时报》报道，乌克兰国防制造商和官员表示，新限制令乌方更难获得制造攻击型及拦截型无人机所需的发动机，而俄罗斯似乎仍能大量采购。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%94%B6%E7%B4%A7%E5%BE%AE%E5%9E%8B%E5%96%B7%E6%B0%94%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%87%BA%E5%8F%A3-%E4%B9%8C%E5%85%8B%E5%85%B0%E7%A7%B0%E6%AF%94%E4%BF%84%E7%BD%97%E6%96%AF%E6%9B%B4%E5%8F%97%E5%86%B2%E5%87%BB/a-80306863?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-28T13:05:00.000Z",
+      "day": "2026-12-28",
+      "impactScore": 61,
+      "heatScore": 50,
+      "compositeScore": 57,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%94%B6%E7%B4%A7%E5%BE%AE%E5%9E%8B%E5%96%B7%E6%B0%94%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%87%BA%E5%8F%A3-%E4%B9%8C%E5%85%8B%E5%85%B0%E7%A7%B0%E6%AF%94%E4%BF%84%E7%BD%97%E6%96%AF%E6%9B%B4%E5%8F%97%E5%86%B2%E5%87%BB/a-80306863?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-28T13:05:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-efyuk4",
+      "category": "finance",
+      "titleZh": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "根据美国人口普查局（U.S. Census Bureau）官方网页公布的贸易数据，今年前十个月，美国从台湾进口的货物商品总额已经超过2480亿美元，同期从中国进口的货物商品总额超过2470亿美元。台湾对美贸易顺差已累计超过1980亿美元。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-28T14:22:00.000Z",
+      "day": "2026-12-28",
+      "impactScore": 60,
+      "heatScore": 50,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "牵涉 3 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-28T14:22:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
     },
     {
       "id": "gb-3yka12",
@@ -294,27 +377,27 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-jbuqyv",
-      "category": "politics",
-      "titleZh": "中国收紧微型喷气发动机出口 乌克兰称比俄罗斯更受冲击",
+      "id": "gb-1o1mb5s",
+      "category": "finance",
+      "titleZh": "德语媒体：光靠关税挡不住中国竞争",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中国加强微型喷气发动机出口管制正对俄乌战场产生影响。据英国《金融时报》报道，乌克兰国防制造商和官员表示，新限制令乌方更难获得制造攻击型及拦截型无人机所需的发动机，而俄罗斯似乎仍能大量采购。",
+      "summaryZh": "德国工业联合会驻华代表在《商报》撰文指出，欧洲不能仅靠贸易保护应对中国的竞争。《焦点》杂志分析称，中国车企利润大幅下滑，反而可能加剧德国车企面临的竞争压力。",
       "summaryOriginal": "",
       "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%94%B6%E7%B4%A7%E5%BE%AE%E5%9E%8B%E5%96%B7%E6%B0%94%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%87%BA%E5%8F%A3-%E4%B9%8C%E5%85%8B%E5%85%B0%E7%A7%B0%E6%AF%94%E4%BF%84%E7%BD%97%E6%96%AF%E6%9B%B4%E5%8F%97%E5%86%B2%E5%87%BB/a-80306863?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-28T13:05:00.000Z",
+      "primaryUrl": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E5%85%89%E9%9D%A0%E5%85%B3%E7%A8%8E%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%AD%E5%9B%BD%E7%AB%9E%E4%BA%89/a-80308050?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-28T15:22:00.000Z",
       "day": "2026-12-28",
-      "impactScore": 59,
+      "impactScore": 57,
       "heatScore": 50,
-      "compositeScore": 55,
+      "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
         "主权财政/关税与贸易",
-        "牵涉 3 个主要经济体/热点地区"
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -324,50 +407,8 @@
         {
           "name": "DW中文",
           "lang": "zh",
-          "url": "https://www.dw.com/zh/%E4%B8%AD%E5%9B%BD%E6%94%B6%E7%B4%A7%E5%BE%AE%E5%9E%8B%E5%96%B7%E6%B0%94%E5%8F%91%E5%8A%A8%E6%9C%BA%E5%87%BA%E5%8F%A3-%E4%B9%8C%E5%85%8B%E5%85%B0%E7%A7%B0%E6%AF%94%E4%BF%84%E7%BD%97%E6%96%AF%E6%9B%B4%E5%8F%97%E5%86%B2%E5%87%BB/a-80306863?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-28T13:05:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "DW中文"
-    },
-    {
-      "id": "gb-efyuk4",
-      "category": "finance",
-      "titleZh": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "根据美国人口普查局（U.S. Census Bureau）官方网页公布的贸易数据，今年前十个月，美国从台湾进口的货物商品总额已经超过2480亿美元，同期从中国进口的货物商品总额超过2470亿美元。台湾对美贸易顺差已累计超过1980亿美元。",
-      "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-28T14:22:00.000Z",
-      "day": "2026-12-28",
-      "impactScore": 58,
-      "heatScore": 50,
-      "compositeScore": 55,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购",
-        "牵涉 3 个主要经济体/热点地区",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "DW中文",
-          "lang": "zh",
-          "url": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-28T14:22:00.000Z",
+          "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E5%85%89%E9%9D%A0%E5%85%B3%E7%A8%8E%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%AD%E5%9B%BD%E7%AB%9E%E4%BA%89/a-80308050?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-28T15:22:00.000Z",
           "isOfficial": false
         }
       ],
@@ -388,8 +429,8 @@
       "primaryUrl": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
       "publishedAt": "2026-12-28T13:00:41.000Z",
       "day": "2026-12-28",
-      "impactScore": 54,
-      "heatScore": 55,
+      "impactScore": 57,
+      "heatScore": 50,
       "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
@@ -401,8 +442,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -459,47 +499,6 @@
       "bodySource": "The Hill"
     },
     {
-      "id": "gb-1o1mb5s",
-      "category": "finance",
-      "titleZh": "德语媒体：光靠关税挡不住中国竞争",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "德国工业联合会驻华代表在《商报》撰文指出，欧洲不能仅靠贸易保护应对中国的竞争。《焦点》杂志分析称，中国车企利润大幅下滑，反而可能加剧德国车企面临的竞争压力。",
-      "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E5%85%89%E9%9D%A0%E5%85%B3%E7%A8%8E%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%AD%E5%9B%BD%E7%AB%9E%E4%BA%89/a-80308050?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-28T15:22:00.000Z",
-      "day": "2026-12-28",
-      "impactScore": 55,
-      "heatScore": 50,
-      "compositeScore": 53,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "DW中文",
-          "lang": "zh",
-          "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E5%85%89%E9%9D%A0%E5%85%B3%E7%A8%8E%E6%8C%A1%E4%B8%8D%E4%BD%8F%E4%B8%AD%E5%9B%BD%E7%AB%9E%E4%BA%89/a-80308050?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-28T15:22:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "DW中文"
-    },
-    {
       "id": "gb-s9bj80",
       "category": "finance",
       "titleZh": "特朗普表示他不会签署严格限制人工智能芯片出口的法案",
@@ -547,53 +546,6 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-175ucsw",
-      "category": "politics",
-      "titleZh": "特朗普袭击古巴的目标和理由尚不清楚",
-      "originalTitle": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
-      "primaryLang": "en",
-      "summaryZh": "在总统新闻发布会之前，政府有许多关于这个岛国威胁的问题需要回答。",
-      "summaryOriginal": "Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
-      "publishedAt": "2026-12-28T14:40:06.000Z",
-      "day": "2026-12-28",
-      "impactScore": 36,
-      "heatScore": 75,
-      "compositeScore": 52,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
-          "publishedAt": "2026-12-28T10:27:35.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/nation/watch-live-trump-holds-news-conference-after-u-s-military-strike-on-cuba",
-          "publishedAt": "2026-12-28T14:27:24.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
       "id": "gb-1r7yj4y",
       "category": "politics",
       "titleZh": "特朗普涉台发言「台湾就是中国」 外交部重申：台美合作为和平基石但台湾就是台湾",
@@ -605,9 +557,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%89%B9%E6%9C%97%E6%99%AE%E6%B6%89%E5%8F%B0%E5%8F%91%E8%A8%80-%E5%8F%B0%E6%B9%BE%E5%B0%B1%E6%98%AF%E4%B8%AD%E5%9B%BD-%E5%A4%96%E4%BA%A4%E9%83%A8%E9%87%8D%E7%94%B3-%E5%8F%B0%E7%BE%8E%E5%90%88%E4%BD%9C%E4%B8%BA%E5%92%8C%E5%B9%B3%E5%9F%BA%E7%9F%B3%E4%BD%86%E5%8F%B0%E6%B9%BE%E5%B0%B1%E6%98%AF%E5%8F%B0%E6%B9%BE",
       "publishedAt": "2026-12-28T08:12:48.000Z",
       "day": "2026-12-28",
-      "impactScore": 54,
+      "impactScore": 56,
       "heatScore": 46,
-      "compositeScore": 51,
+      "compositeScore": 52,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -633,6 +585,47 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-jp601h",
+      "category": "politics",
+      "titleZh": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。",
+      "summaryOriginal": "",
+      "primarySource": "BBC中文",
+      "primaryUrl": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-28T02:55:28.000Z",
+      "day": "2026-12-28",
+      "impactScore": 56,
+      "heatScore": 47,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC中文",
+          "lang": "zh",
+          "url": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-28T02:55:28.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "BBC中文"
     },
     {
       "id": "gb-sj6lyf",
@@ -715,88 +708,6 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1dxdkiz",
-      "category": "finance",
-      "titleZh": "中国即将调整部分商品关税税率税目",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社北京12月28日电 (记者 赵建华)中国国务院关税税则委员会28日宣布，自2027年1月1日起调整部分商品关税税率税目。调整后，税则共包括本国子目8982项。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10756228.shtml",
-      "publishedAt": "2026-12-28T13:27:54.000Z",
-      "day": "2026-12-28",
-      "impactScore": 45,
-      "heatScore": 55,
-      "compositeScore": 49,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756228.shtml",
-          "publishedAt": "2026-12-28T13:27:54.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-z3f9n2",
-      "category": "finance",
-      "titleZh": "中国两部门明确土地出让环节有关契税政策",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社北京12月28日电 (记者 赵建华)中国财政部、国家税务总局28日发布《关于明确契税有关事项的公告》，进一步明确土地出让环节有关契税政策。公告自2027年1月1日起施行。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10756269.shtml",
-      "publishedAt": "2026-12-28T13:24:46.000Z",
-      "day": "2026-12-28",
-      "impactScore": 45,
-      "heatScore": 55,
-      "compositeScore": 49,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756269.shtml",
-          "publishedAt": "2026-12-28T13:24:46.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
       "id": "gb-n5glqk",
       "category": "finance",
       "titleZh": "日本大型银行在印度信贷繁荣上押注数十亿美元",
@@ -837,6 +748,86 @@
       "bodySource": "CNBC"
     },
     {
+      "id": "gb-1dxdkiz",
+      "category": "finance",
+      "titleZh": "中国即将调整部分商品关税税率税目",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月28日电 (记者 赵建华)中国国务院关税税则委员会28日宣布，自2027年1月1日起调整部分商品关税税率税目。调整后，税则共包括本国子目8982项。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10756228.shtml",
+      "publishedAt": "2026-12-28T13:27:54.000Z",
+      "day": "2026-12-28",
+      "impactScore": 47,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756228.shtml",
+          "publishedAt": "2026-12-28T13:27:54.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-z3f9n2",
+      "category": "finance",
+      "titleZh": "中国两部门明确土地出让环节有关契税政策",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月28日电 (记者 赵建华)中国财政部、国家税务总局28日发布《关于明确契税有关事项的公告》，进一步明确土地出让环节有关契税政策。公告自2027年1月1日起施行。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10756269.shtml",
+      "publishedAt": "2026-12-28T13:24:46.000Z",
+      "day": "2026-12-28",
+      "impactScore": 47,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756269.shtml",
+          "publishedAt": "2026-12-28T13:24:46.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
       "id": "gb-1vmz16r",
       "category": "finance",
       "titleZh": "前11月广州外贸进出口超1.2万亿元 创历史同期新高",
@@ -848,8 +839,8 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-28/10756198.shtml",
       "publishedAt": "2026-12-28T13:00:12.000Z",
       "day": "2026-12-28",
-      "impactScore": 44,
-      "heatScore": 55,
+      "impactScore": 46,
+      "heatScore": 50,
       "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
@@ -861,8 +852,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {

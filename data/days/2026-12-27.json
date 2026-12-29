@@ -2,9 +2,9 @@
   "date": "2026-12-27",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-28T21:36:53.601Z",
-  "candidateCount": 59,
-  "clusterCount": 48,
+  "updatedAt": "2026-12-29T04:48:08.546Z",
+  "candidateCount": 54,
+  "clusterCount": 43,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -57,6 +57,13 @@
           "isOfficial": false
         },
         {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+          "publishedAt": "2026-12-26T20:05:20.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "PBS/AP",
           "lang": "en",
           "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
@@ -68,13 +75,6 @@
           "lang": "en",
           "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
           "publishedAt": "2026-12-26T17:51:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-          "publishedAt": "2026-12-26T20:05:20.000Z",
           "isOfficial": false
         }
       ],
@@ -539,8 +539,8 @@
       "publishedAt": "2026-12-27T13:58:43.000Z",
       "day": "2026-12-27",
       "impactScore": 49,
-      "heatScore": 55,
-      "compositeScore": 51,
+      "heatScore": 50,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -550,8 +550,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -566,53 +565,6 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-1et8851",
-      "category": "politics",
-      "titleZh": "支持内塔尼亚胡的抗议者与以色列警察发生冲突，造成数十人受伤",
-      "originalTitle": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "primaryLang": "en",
-      "summaryZh": "当数百名示威者冲破路障进入特拉维夫的主要高速公路时，防暴警察使用了眩晕手榴弹。",
-      "summaryOriginal": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-27T09:13:58.000Z",
-      "day": "2026-12-27",
-      "impactScore": 36,
-      "heatScore": 71,
-      "compositeScore": 50,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-27T09:13:58.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
-          "publishedAt": "2026-12-27T07:11:01.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
     },
     {
       "id": "gb-1w3hcab",
@@ -653,6 +605,46 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-wn9tg0",
+      "category": "politics",
+      "titleZh": "美国对古巴施压升级 古巴总统誓言绝不投降",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "几个月来，美国与古巴的关系日趋紧张。特朗普政府不断加大对古巴的经济制裁力度，并威胁采取军事行动。古巴总统迪亚斯-卡内尔表示，古巴已做好应对军事攻击的准备，绝不会投降。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%96%BD%E5%8E%8B%E5%8D%87%E7%BA%A7-%E5%8F%A4%E5%B7%B4%E6%80%BB%E7%BB%9F%E8%AA%93%E8%A8%80%E7%BB%9D%E4%B8%8D%E6%8A%95%E9%99%8D/a-80301523?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-27T15:35:00.000Z",
+      "day": "2026-12-27",
+      "impactScore": 47,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E6%96%BD%E5%8E%8B%E5%8D%87%E7%BA%A7-%E5%8F%A4%E5%B7%B4%E6%80%BB%E7%BB%9F%E8%AA%93%E8%A8%80%E7%BB%9D%E4%B8%8D%E6%8A%95%E9%99%8D/a-80301523?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-27T15:35:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
     },
     {
       "id": "gb-bov5ve",
