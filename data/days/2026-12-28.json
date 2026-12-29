@@ -2,9 +2,9 @@
   "date": "2026-12-28",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-29T04:48:08.546Z",
-  "candidateCount": 128,
-  "clusterCount": 116,
+  "updatedAt": "2026-12-29T18:57:59.913Z",
+  "candidateCount": 87,
+  "clusterCount": 77,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -377,6 +377,53 @@
       "bodySource": "CNBC"
     },
     {
+      "id": "gb-1a6mn4d",
+      "category": "politics",
+      "titleZh": "关于美国对古巴的军事打击，您需要了解以下内容",
+      "originalTitle": "Here’s what to know about the US military strikes on Cuba",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
+      "publishedAt": "2026-12-28T15:14:26.000Z",
+      "day": "2026-12-28",
+      "impactScore": 38,
+      "heatScore": 80,
+      "compositeScore": 55,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
+          "publishedAt": "2026-12-28T15:14:26.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "联合早报",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbnpTSHNLOUpSdEVIaE44ejlONFNmNTllRjJGVmxTM1ItTkdBTV9Xa29FVFE4endNbjRSZWdjdlBiVkpNb3UxZXJMTFB2RWNWdTFiR1hROUI3bDlLMTJfdFFqWEY2OEhBNUFGZ190SC1pc3B0U21CY0d2ZXFMd28tNUQ5b1hFRVJJRTB3WFRiR1l6VGQ2b0lBdkdWTDZxcVBKNGU4?oc=5",
+          "publishedAt": "2026-12-28T07:35:41.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
       "id": "gb-1o1mb5s",
       "category": "finance",
       "titleZh": "德语媒体：光靠关税挡不住中国竞争",
@@ -585,47 +632,6 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "RFI中文"
-    },
-    {
-      "id": "gb-jp601h",
-      "category": "politics",
-      "titleZh": "特朗普稱不會簽署晶片出口管制法案「免損中美關係」",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "唐納德·特朗普表示，這項法案將損害美國與中國的關係，但他仍會允許法案在沒有他簽署的情況下繼續推進。",
-      "summaryOriginal": "",
-      "primarySource": "BBC中文",
-      "primaryUrl": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-28T02:55:28.000Z",
-      "day": "2026-12-28",
-      "impactScore": 56,
-      "heatScore": 47,
-      "compositeScore": 52,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "全球峰会/选举与政局"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC中文",
-          "lang": "zh",
-          "url": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-28T02:55:28.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "BBC中文"
     },
     {
       "id": "gb-sj6lyf",

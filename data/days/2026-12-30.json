@@ -1,0 +1,843 @@
+{
+  "date": "2026-12-30",
+  "edition": "morning",
+  "editionLabel": "晨报",
+  "updatedAt": "2026-12-29T18:57:59.913Z",
+  "candidateCount": 56,
+  "clusterCount": 53,
+  "financeCount": 10,
+  "politicsCount": 10,
+  "stories": [
+    {
+      "id": "gb-1hk4wzm",
+      "category": "politics",
+      "titleZh": "俄罗斯和中国谴责美国对古巴的袭击",
+      "originalTitle": "Russia and China condemn US strikes on Cuba",
+      "primaryLang": "en",
+      "summaryZh": "普京在联合国安理会召开紧急会议期间致电古巴领导人表示声援",
+      "summaryOriginal": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd",
+      "publishedAt": "2026-12-29T18:18:13.000Z",
+      "day": "2026-12-30",
+      "impactScore": 84,
+      "heatScore": 75,
+      "compositeScore": 80,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "央行/系统性政策信号",
+        "全球峰会/选举与政局",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd",
+          "publishedAt": "2026-12-29T18:18:13.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/senate/6305810-china-taiwan-risk-cuba-intervention/",
+          "publishedAt": "2026-12-29T16:10:24.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-1abs4ii",
+      "category": "politics",
+      "titleZh": "美国和古巴高级外交官在联合国安理会紧急会议上就空袭发生争执",
+      "originalTitle": "Top US and Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
+      "primaryLang": "en",
+      "summaryZh": "{beacon} 今天是星期二，也是今年最后一个玉米卷星期二。相应地庆祝一下。 🌮 在今天的一期中：联合国安理会谴责美国库恩斯呼吁卢比奥为普京的“无意事件”作证 教皇的新狗 🌎 国际新闻 这需要召开紧急会议：美联社照片/亚历克斯·布兰登 联合国安理会举行了......",
+      "summaryOriginal": "{beacon} It’s Tuesday, and the last Taco Tuesday of the year. Celebrate accordingly. 🌮 In today's issue: UN Security Council condemns U.S. Coons calls on Rubio to testify Putin's \"unintentional incident\" The pope's new pooch 🌎 IN INTERNATIONAL NEWS This calls for an emergency meeting: AP Photo/Alex Brandon The United Nations Security Council held...",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
+      "publishedAt": "2026-12-29T17:56:17.000Z",
+      "day": "2026-12-30",
+      "impactScore": 70,
+      "heatScore": 75,
+      "compositeScore": 72,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "央行/系统性政策信号",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
+          "publishedAt": "2026-12-29T17:56:17.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/newsletters/1230-report/6306127-what-to-know-from-the-un-security-councils-emergency-meeting/",
+          "publishedAt": "2026-12-29T17:30:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-14cyusf",
+      "category": "finance",
+      "titleZh": "投资者期待美联储会议纪要，美国国债收益率上升，10年期国债收益率突破5%",
+      "originalTitle": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+      "primaryLang": "en",
+      "summaryZh": "由于投资者等待周三公布的美联储 12 月会议纪要，美国国债收益率周二上涨。",
+      "summaryOriginal": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "publishedAt": "2026-12-29T18:48:34.000Z",
+      "day": "2026-12-30",
+      "impactScore": 57,
+      "heatScore": 50,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+          "publishedAt": "2026-12-29T18:48:34.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-hcplv1",
+      "category": "politics",
+      "titleZh": "民意调查显示美国人反对古巴罢工的比例接近2比1",
+      "originalTitle": "Poll finds Americans oppose Cuba strikes by nearly 2 to 1 margin",
+      "primaryLang": "en",
+      "summaryZh": "一项新的民意调查发现，大多数美国人反对美国对古巴武器设施进行空袭，这表明选民在对伊朗战争状况持续数月不满后，基本上没有兴趣再爆发新的外国冲突。周一早些时候哈瓦那袭击事件发生后，《华盛顿邮报》通过短信进行的一项民意调查显示，58%...",
+      "summaryOriginal": "Most Americans oppose U.S. airstrikes on Cuban weapons facilities, a new poll found, showing voters largely do not have an appetite for a new foreign conflict after months of dissatisfaction with the state of the Iran war. A Washington Post poll fielded by text message after the strikes on Havana early Monday found 58 percent...",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/",
+      "publishedAt": "2026-12-29T17:03:26.000Z",
+      "day": "2026-12-30",
+      "impactScore": 56,
+      "heatScore": 50,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/",
+          "publishedAt": "2026-12-29T17:03:26.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-x4ozb2",
+      "category": "politics",
+      "titleZh": "特朗普将未能达成伊朗协议归咎于民主党的攻击",
+      "originalTitle": "Trump blames Democratic attacks for failure to reach Iran deal",
+      "primaryLang": "en",
+      "summaryZh": "特朗普总统周二将伊朗战争的延续归咎于民主党，并表示他们没有与共和党团结起来努力结束冲突。 “伊朗迫切希望达成一项协议，这对美国乃至全世界来说都将是一个传奇，但他们坚持的理由是……",
+      "summaryOriginal": "President Trump on Tuesday blamed Democrats for the continuation of the Iran war and said they are not united with Republicans in efforts to bring an end to the conflict. “Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on...",
+      "primarySource": "The Hill",
+      "primaryUrl": "https://thehill.com/homenews/administration/6305899-donald-trump-democrats-iran-deal-failures/",
+      "publishedAt": "2026-12-29T16:22:36.000Z",
+      "day": "2026-12-30",
+      "impactScore": 56,
+      "heatScore": 50,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/administration/6305899-donald-trump-democrats-iran-deal-failures/",
+          "publishedAt": "2026-12-29T16:22:36.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "The Hill"
+    },
+    {
+      "id": "gb-6n6w73",
+      "category": "politics",
+      "titleZh": "观看直播：联合国安理会就美国袭击古巴问题召开紧急会议",
+      "originalTitle": "WATCH LIVE: United Nations Security Council holds emergency meeting on U.S. strike in Cuba",
+      "primaryLang": "en",
+      "summaryZh": "联合国秘书长安东尼奥·古特雷斯周二在美国袭击古巴首都海军造船厂后敦促各方保持克制，同时联合国召开了安理会紧急会议以应对空袭。",
+      "summaryOriginal": "U.N. Secretary-General António Guterres urged restraint Tuesday in the aftermath of a U.S. attack on a naval shipyard in Cuba's capital as the global body convened an emergency Security Council meeting to respond to the airstrikes.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba",
+      "publishedAt": "2026-12-29T16:03:13.000Z",
+      "day": "2026-12-30",
+      "impactScore": 52,
+      "heatScore": 55,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba",
+          "publishedAt": "2026-12-29T16:03:13.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-5i4z8j",
+      "category": "politics",
+      "titleZh": "芬兰总统告诉BBC普京如何为击落俄罗斯导弹道歉",
+      "originalTitle": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "primaryLang": "en",
+      "summaryZh": "亚历山大·斯塔布表示，弗拉基米尔·普京发表这样的道歉“相当罕见”。",
+      "summaryOriginal": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T16:44:33.000Z",
+      "day": "2026-12-30",
+      "impactScore": 51,
+      "heatScore": 55,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-29T16:44:33.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-15uethr",
+      "category": "politics",
+      "titleZh": "俄罗斯和乌克兰本周将交换 700 名战俘",
+      "originalTitle": "Russia and Ukraine set to swap 700 more POWs this week",
+      "primaryLang": "en",
+      "summaryZh": "交流计划于周三进行。此前，12 月中旬，这场近 5 年战争中规模最大的一次交火发生在两天内，当时的交火量仅超过 2,000 人。",
+      "summaryOriginal": "The exchange is planned for Wednesday. It follows the largest exchange of the nearly 5-year-old war in mid-December when just over 2,000 were exchanged over two days.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+      "publishedAt": "2026-12-29T18:25:21.000Z",
+      "day": "2026-12-30",
+      "impactScore": 50,
+      "heatScore": 55,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+          "publishedAt": "2026-12-29T18:25:21.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-hlfceb",
+      "category": "politics",
+      "titleZh": "无人机和门罗主义是特朗普和官员为古巴空袭辩护的理由之一",
+      "originalTitle": "Drones and Monroe Doctrine among reasons Trump and officials give to justify Cuban airstrikes",
+      "primaryLang": "en",
+      "summaryZh": "唐纳德·特朗普总统和政府高级官员为政府袭击古巴海军造船厂提供了一系列理由，主要依据是这个贫穷的岛国正在建造威胁美国的无人机和导弹计划。",
+      "summaryOriginal": "President Donald Trump and top administration officials have offered a range of justifications for the administration's strike on a naval shipyard in Cuba, leaning heavily on allegations that the impoverished island nation was building a drone and missile program that threatened the United States.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes",
+      "publishedAt": "2026-12-29T16:27:04.000Z",
+      "day": "2026-12-30",
+      "impactScore": 50,
+      "heatScore": 55,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes",
+          "publishedAt": "2026-12-29T16:27:04.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-yh3p5f",
+      "category": "finance",
+      "titleZh": "净零经济？到 2026 年底，GDP 可能不会出现增长——但别被愚弄了。",
+      "originalTitle": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+      "primaryLang": "en",
+      "summaryZh": "在经历了三年来最快的增长速度之后，美国经济似乎将在 2026 年的最后几个月出现大幅下滑：可能根本没有增长。",
+      "summaryOriginal": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-29T18:43:00.000Z",
+      "day": "2026-12-30",
+      "impactScore": 46,
+      "heatScore": 55,
+      "compositeScore": 50,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-29T18:43:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "MarketWatch"
+    },
+    {
+      "id": "gb-en93wz",
+      "category": "politics",
+      "titleZh": "特朗普政府要求最高法院允许对价值 40 亿美元的无家可归者计划进行全面改革",
+      "originalTitle": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+      "primaryLang": "en",
+      "summaryZh": "下级法院早些时候否认了住房部门推动在“连续护理”计划中重新分配资金的努力。在下级法院裁定不能改革一项价值超过 40 亿美元的解决无家可归问题的计划后，特朗普政府正在请求最高法院批准该计划。问题在于住房和城市发展部 (HUD) 试图在“连续性……”内重新分配约 13 亿美元。",
+      "summaryOriginal": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ program The Trump administration is asking the supreme court for permission to overhaul a more than $4bn program to combat homelessness after a lower court ruled that it could not. At issue is the Department of Housing and Urban Development’s (HUD) attempt to reallocate roughly $1.3bn within the “Continuum of…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+      "publishedAt": "2026-12-29T16:59:41.000Z",
+      "day": "2026-12-30",
+      "impactScore": 48,
+      "heatScore": 50,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+          "publishedAt": "2026-12-29T16:59:41.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-1nrtwfg",
+      "category": "politics",
+      "titleZh": "普京称俄导弹“误入”芬兰领空且事件系“意外”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "俄罗斯总统普京承认，上周一枚俄罗斯巡航导弹进入芬兰领空，但强调这是技术故障造成的“意外事件”。俄方还证实，一架俄罗斯军用运输机曾短暂侵犯芬兰领空。分析人士认为，莫斯科罕见承认失误，可能是为了避免与北约的紧张关系进一步升级。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E6%99%AE%E4%BA%AC%E7%A7%B0%E4%BF%84%E5%AF%BC%E5%BC%B9-%E8%AF%AF%E5%85%A5-%E8%8A%AC%E5%85%B0%E9%A2%86%E7%A9%BA%E4%B8%94%E4%BA%8B%E4%BB%B6%E7%B3%BB-%E6%84%8F%E5%A4%96/a-80316499?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-29T16:19:00.000Z",
+      "day": "2026-12-30",
+      "impactScore": 47,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E6%99%AE%E4%BA%AC%E7%A7%B0%E4%BF%84%E5%AF%BC%E5%BC%B9-%E8%AF%AF%E5%85%A5-%E8%8A%AC%E5%85%B0%E9%A2%86%E7%A9%BA%E4%B8%94%E4%BA%8B%E4%BB%B6%E7%B3%BB-%E6%84%8F%E5%A4%96/a-80316499?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-29T16:19:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-1t11n51",
+      "category": "finance",
+      "titleZh": "2027年股市最终会崩盘吗？",
+      "originalTitle": "Will the stock market crash at last in 2027?",
+      "primaryLang": "en",
+      "summaryZh": "未必。但利润增长看起来不可持续",
+      "summaryOriginal": "Not necessarily. But growth in profits looks unsustainably hot",
+      "primarySource": "Economist",
+      "primaryUrl": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
+      "publishedAt": "2026-12-29T17:53:05.000Z",
+      "day": "2026-12-30",
+      "impactScore": 44,
+      "heatScore": 50,
+      "compositeScore": 46,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "核心市场与重大并购"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Economist",
+          "lang": "en",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027",
+          "publishedAt": "2026-12-29T17:53:05.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Economist"
+    },
+    {
+      "id": "gb-1pyaayz",
+      "category": "finance",
+      "titleZh": "哪里可以快速借到 500 美元？",
+      "originalTitle": "Where can you borrow up to $500 fast?",
+      "primaryLang": "en",
+      "summaryZh": "大多数贷方的贷款限额为数千，但我们已经寻找了银行、信用合作社、现金预支应用程序和其他小额贷款选择。",
+      "summaryOriginal": "Most lenders have loan limits in the thousands but we've scouted banks, credit unions, cash advance apps and other options for small-dollar loans.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/select/how-to-borrow-500-dollars/",
+      "publishedAt": "2026-12-29T18:57:39.000Z",
+      "day": "2026-12-30",
+      "impactScore": 39,
+      "heatScore": 55,
+      "compositeScore": 45,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/select/how-to-borrow-500-dollars/",
+          "publishedAt": "2026-12-29T18:57:39.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-109o7rp",
+      "category": "finance",
+      "titleZh": "安波福投资者收到更多坏消息。华尔街仍然认为该股可以起飞。",
+      "originalTitle": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
+      "primaryLang": "en",
+      "summaryZh": "安波福今年的股票抛售刚刚从标准普尔 500 指数中剔除出来，一路下跌到标准普尔小盘 600 指数中。",
+      "summaryOriginal": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-29T17:26:00.000Z",
+      "day": "2026-12-30",
+      "impactScore": 38,
+      "heatScore": 55,
+      "compositeScore": 45,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-29T17:26:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "MarketWatch"
+    },
+    {
+      "id": "gb-16fw3hx",
+      "category": "finance",
+      "titleZh": "谷歌称攻击者在网络漏洞中窃取了 Gemini AI 模型的代码",
+      "originalTitle": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "primaryLang": "en",
+      "summaryZh": "谷歌在一份文件中表示，上周，一名攻击者使用员工凭证从测试环境中窃取了其两个流行人工智能模型的代码。",
+      "summaryOriginal": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "publishedAt": "2026-12-29T18:51:49.000Z",
+      "day": "2026-12-30",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "publishedAt": "2026-12-29T18:51:49.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-d6soe1",
+      "category": "finance",
+      "titleZh": "周二涨幅最大的股票：Moderna、Alphabet、SpaceX、Fortinet 等",
+      "originalTitle": "Stocks making the biggest moves Tuesday: Moderna, Alphabet, SpaceX, Fortinet & more",
+      "primaryLang": "en",
+      "summaryZh": "跟随 CNBC 重点报道当天的最大动向。",
+      "summaryOriginal": "Follow along as CNBC highlights the biggest moves of the day.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
+      "publishedAt": "2026-12-29T17:59:37.000Z",
+      "day": "2026-12-30",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
+          "publishedAt": "2026-12-29T17:59:37.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-wmi46c",
+      "category": "finance",
+      "titleZh": "我购买法拉利股票是为了获得很少有公司可以比拟的竞争优势",
+      "originalTitle": "I'm buying Ferrari stock for a competitive edge few companies can match",
+      "primaryLang": "en",
+      "summaryZh": "法拉利有限的产量和忠实的客户群为这家豪华汽车制造商提供了竞争优势，并为其实现长期增长奠定了基础。投资者 Sarat Sethi 正在买入。",
+      "summaryOriginal": "Ferrari's limited production and loyal customer base give the luxury automaker a competitive edge and position it for long-term growth. Investor Sarat Sethi is buying.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
+      "publishedAt": "2026-12-29T17:58:57.000Z",
+      "day": "2026-12-30",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
+          "publishedAt": "2026-12-29T17:58:57.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-p8p5j8",
+      "category": "finance",
+      "titleZh": "亚马逊股价正在做一些不寻常的事情",
+      "originalTitle": "Amazon shares are doing something unusual",
+      "primaryLang": "en",
+      "summaryZh": "与标的股票的走势相比，亚马逊的期权非常丰富。以下是如何获利。",
+      "summaryOriginal": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "publishedAt": "2026-12-29T16:55:33.000Z",
+      "day": "2026-12-30",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+          "publishedAt": "2026-12-29T16:55:33.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-4quoht",
+      "category": "finance",
+      "titleZh": "企业利润增长14.8%，电子行业利润翻番",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "1至11月，规模以上工业企业利润同比增长14.8%；营业收入利润率为5.68%，同比提高0.41个百分点……国家统计局最新数据显示，前11月，我国工业生产平稳，新动能加快成长壮大。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10756947.shtml",
+      "publishedAt": "2026-12-29T16:26:22.000Z",
+      "day": "2026-12-30",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756947.shtml",
+          "publishedAt": "2026-12-29T16:26:22.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    }
+  ]
+}

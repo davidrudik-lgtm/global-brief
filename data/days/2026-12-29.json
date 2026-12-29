@@ -1,46 +1,45 @@
 {
   "date": "2026-12-29",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2026-12-29T04:48:08.546Z",
-  "candidateCount": 170,
-  "clusterCount": 151,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2026-12-29T18:57:59.913Z",
+  "candidateCount": 204,
+  "clusterCount": 183,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-14ra9qn",
+      "id": "gb-1lz5up8",
       "category": "politics",
       "titleZh": "加沙卫生部称，以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达75,000人",
       "originalTitle": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
       "primaryLang": "en",
       "summaryZh": "加沙卫生部周一表示，以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达 75,000 人，尽管停火协议脆弱，以色列总理加迪·艾森科特领导的新政府仍继续采取军事行动。",
       "summaryOriginal": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
+      "primarySource": "联合早报",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVY3czRGWmt0RnpiUlZ4UjlvZkdCUkthNlRVZU1nazF3cGkzZHlNV01TTDBPVGtlaGlHUWp0N18zQTN2TXpBS1c3MnVrRU5yMW96aGRVRUpJSWFqbTFkVmxtd2E3cXdfdDhhSm8yT21mTXJGVTRucU5rSXNlRGhYUlkwWGNPUEdmUFdHSHJJUVhPbXBhWUh0amNB?oc=5",
       "publishedAt": "2026-12-29T02:16:42.000Z",
       "day": "2026-12-29",
-      "impactScore": 64,
-      "heatScore": 92,
-      "compositeScore": 75,
+      "impactScore": 61,
+      "heatScore": 84,
+      "compositeScore": 70,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
         "3 家独立信源印证",
-        "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
         {
-          "name": "AP News",
+          "name": "联合早报",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
-          "publishedAt": "2026-12-28T20:50:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVY3czRGWmt0RnpiUlZ4UjlvZkdCUkthNlRVZU1nazF3cGkzZHlNV01TTDBPVGtlaGlHUWp0N18zQTN2TXpBS1c3MnVrRU5yMW96aGRVRUpJSWFqbTFkVmxtd2E3cXdfdDhhSm8yT21mTXJGVTRucU5rSXNlRGhYUlkwWGNPUEdmUFdHSHJJUVhPbXBhWUh0amNB?oc=5",
+          "publishedAt": "2026-12-29T02:16:42.000Z",
           "isOfficial": false
         },
         {
@@ -51,10 +50,10 @@
           "isOfficial": false
         },
         {
-          "name": "联合早报",
+          "name": "AP News",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcVY3czRGWmt0RnpiUlZ4UjlvZkdCUkthNlRVZU1nazF3cGkzZHlNV01TTDBPVGtlaGlHUWp0N18zQTN2TXpBS1c3MnVrRU5yMW96aGRVRUpJSWFqbTFkVmxtd2E3cXdfdDhhSm8yT21mTXJGVTRucU5rSXNlRGhYUlkwWGNPUEdmUFdHSHJJUVhPbXBhWUh0amNB?oc=5",
-          "publishedAt": "2026-12-29T02:16:42.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
+          "publishedAt": "2026-12-28T20:50:00.000Z",
           "isOfficial": false
         }
       ],
@@ -62,6 +61,53 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-3evnv4",
+      "category": "politics",
+      "titleZh": "古巴袭击促使民主党人寻求限制特朗普的战争权力",
+      "originalTitle": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
+      "primaryLang": "en",
+      "summaryZh": "民主党高层表示，他们对特朗普政府发动袭击的理由不满意，并威胁要限制军事资助。",
+      "summaryOriginal": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
+      "publishedAt": "2026-12-29T01:41:10.000Z",
+      "day": "2026-12-29",
+      "impactScore": 62,
+      "heatScore": 72,
+      "compositeScore": 66,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
+          "publishedAt": "2026-12-28T21:41:01.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-29T01:41:10.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
     },
     {
       "id": "gb-1b9ioyk",
@@ -76,8 +122,8 @@
       "publishedAt": "2026-12-28T22:48:02.000Z",
       "day": "2026-12-29",
       "impactScore": 61,
-      "heatScore": 78,
-      "compositeScore": 68,
+      "heatScore": 71,
+      "compositeScore": 65,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
@@ -86,8 +132,7 @@
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "3 家独立信源印证",
-        "近 8 小时动态"
+        "3 家独立信源印证"
       ],
       "sources": [
         {
@@ -118,59 +163,46 @@
       "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-1ieufd9",
+      "id": "gb-1v38to0",
       "category": "politics",
-      "titleZh": "特朗普将就古巴袭击问题与国会摊牌",
-      "originalTitle": "Trump set for showdown with Congress over Cuba strikes",
+      "titleZh": "古巴与俄罗斯和中国有什么关系？他们能采取行动吗？",
+      "originalTitle": "What ties does Cuba have to Russia and China, and could they act?",
       "primaryLang": "en",
-      "summaryZh": "民主党承诺削减军事力量，引发总统权力冲突",
-      "summaryOriginal": "Democrats promise motion to curtail military force, setting up clash over president’s powers",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17",
-      "publishedAt": "2026-12-29T00:52:44.000Z",
+      "summaryZh": "莫斯科和北京已请求召开联合国安理会紧急会议，讨论美国对其长期盟友的袭击。",
+      "summaryOriginal": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+      "publishedAt": "2026-12-29T12:46:45.000Z",
       "day": "2026-12-29",
-      "impactScore": 52,
-      "heatScore": 88,
-      "compositeScore": 66,
-      "sourceCount": 3,
+      "impactScore": 70,
+      "heatScore": 50,
+      "compositeScore": 62,
+      "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
-        "牵涉 2 个主要经济体/热点地区"
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "全球峰会/选举与政局",
+        "牵涉 3 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "3 家独立信源印证",
-        "近 8 小时动态",
-        "多频道头条推荐"
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
-          "name": "FT",
+          "name": "Al Jazeera",
           "lang": "en",
-          "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038",
-          "publishedAt": "2026-12-28T21:28:34.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-          "publishedAt": "2026-12-28T22:42:55.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/homenews/senate/6304937-cruz-cotton-support-trump-cuba-strikes/",
-          "publishedAt": "2026-12-28T21:29:56.000Z",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+          "publishedAt": "2026-12-29T12:46:45.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "The Hill"
+      "bodySource": "Al Jazeera"
     },
     {
       "id": "gb-x59lya",
@@ -185,8 +217,8 @@
       "publishedAt": "2026-12-28T18:30:25.000Z",
       "day": "2026-12-29",
       "impactScore": 57,
-      "heatScore": 72,
-      "compositeScore": 63,
+      "heatScore": 69,
+      "compositeScore": 62,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -220,6 +252,48 @@
       "bodySource": "PBS/AP"
     },
     {
+      "id": "gb-1j944dw",
+      "category": "politics",
+      "titleZh": "【世界说】日本创纪录防卫预算背后的裂痕：广岛不安与冲绳之痛",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中国日报网12月28日电 日本正以前所未有的速度推进军事扩张，而这一进程的代价与阴影，正深深投射在那些最接近军事设施、也最清楚战争代价的普通民众身上。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-29/10756402.shtml",
+      "publishedAt": "2026-12-29T05:13:50.000Z",
+      "day": "2026-12-29",
+      "impactScore": 68,
+      "heatScore": 47,
+      "compositeScore": 60,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756402.shtml",
+          "publishedAt": "2026-12-29T05:13:50.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
       "id": "gb-olqe4b",
       "category": "politics",
       "titleZh": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”",
@@ -231,9 +305,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-29/10756494.shtml",
       "publishedAt": "2026-12-29T04:05:57.000Z",
       "day": "2026-12-29",
-      "impactScore": 67,
-      "heatScore": 55,
-      "compositeScore": 62,
+      "impactScore": 69,
+      "heatScore": 42,
+      "compositeScore": 58,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -244,9 +318,7 @@
         "牵涉 3 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -263,48 +335,6 @@
       "bodySource": "中新网国际"
     },
     {
-      "id": "gb-v97u0l",
-      "category": "politics",
-      "titleZh": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "美国对古巴首都哈瓦那发动军事打击周一(12月28日）遭到国际社会广泛谴责。在中俄要求下，联合国安理会将于周二召开紧急会议；法国总统马克龙谴责美国军事行动违反国际法，联合国呼吁缓和局势，通过外交途径解决争端。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
-      "publishedAt": "2026-12-28T21:27:44.000Z",
-      "day": "2026-12-29",
-      "impactScore": 67,
-      "heatScore": 46,
-      "compositeScore": 59,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "全球峰会/选举与政局",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
-          "publishedAt": "2026-12-28T21:27:44.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
       "id": "gb-nb5yi2",
       "category": "politics",
       "titleZh": "普京称俄罗斯导弹进入芬兰是“无意”事件",
@@ -317,8 +347,8 @@
       "publishedAt": "2026-12-28T18:22:33.000Z",
       "day": "2026-12-29",
       "impactScore": 57,
-      "heatScore": 62,
-      "compositeScore": 59,
+      "heatScore": 59,
+      "compositeScore": 58,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -363,8 +393,8 @@
       "publishedAt": "2026-12-28T17:42:39.000Z",
       "day": "2026-12-29",
       "impactScore": 68,
-      "heatScore": 42,
-      "compositeScore": 58,
+      "heatScore": 39,
+      "compositeScore": 56,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -391,91 +421,38 @@
       "bodySource": "The Hill"
     },
     {
-      "id": "gb-1a6mn4d",
+      "id": "gb-v97u0l",
       "category": "politics",
-      "titleZh": "关于美国对古巴的军事打击，您需要了解以下内容",
-      "originalTitle": "Here’s what to know about the US military strikes on Cuba",
-      "primaryLang": "en",
-      "summaryZh": "这次袭击极大地升级了特朗普政府推翻古巴共产党政府的行动。",
-      "summaryOriginal": "The attack drastically escalated the Trump administration’s campaign to topple Cuba’s Communist government.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
-      "publishedAt": "2026-12-28T19:44:00.000Z",
-      "day": "2026-12-29",
-      "impactScore": 39,
-      "heatScore": 84,
-      "compositeScore": 57,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
-          "publishedAt": "2026-12-28T19:44:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-          "publishedAt": "2026-12-28T19:11:02.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba",
-          "publishedAt": "2026-12-28T18:36:25.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-3u0p0e",
-      "category": "politics",
-      "titleZh": "欧洲多地爆发声援古巴示威 数千人抗议美国军事打击",
+      "titleZh": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "应左翼及极左翼政党号召，数千名示威者周一（12月28日）晚间在巴黎及欧洲多个国家的首都举行集会，声援遭到美国空袭的古巴，谴责美国的“侵略”行径。",
+      "summaryZh": "美国对古巴首都哈瓦那发动军事打击周一(12月28日）遭到国际社会广泛谴责。在中俄要求下，联合国安理会将于周二召开紧急会议；法国总统马克龙谴责美国军事行动违反国际法，联合国呼吁缓和局势，通过外交途径解决争端。",
       "summaryOriginal": "",
       "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261228-%E6%AC%A7%E6%B4%B2%E5%A4%9A%E5%9C%B0%E7%88%86%E5%8F%91%E5%A3%B0%E6%8F%B4%E5%8F%A4%E5%B7%B4%E7%A4%BA%E5%A8%81-%E6%95%B0%E5%8D%83%E4%BA%BA%E6%8A%97%E8%AE%AE%E7%BE%8E%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB",
-      "publishedAt": "2026-12-28T21:32:28.000Z",
+      "primaryUrl": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
+      "publishedAt": "2026-12-28T21:27:44.000Z",
       "day": "2026-12-29",
-      "impactScore": 59,
-      "heatScore": 46,
-      "compositeScore": 54,
+      "impactScore": 67,
+      "heatScore": 39,
+      "compositeScore": 56,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
         "重大地缘/战争与条约",
+        "全球峰会/选举与政局",
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
           "name": "RFI中文",
           "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261228-%E6%AC%A7%E6%B4%B2%E5%A4%9A%E5%9C%B0%E7%88%86%E5%8F%91%E5%A3%B0%E6%8F%B4%E5%8F%A4%E5%B7%B4%E7%A4%BA%E5%A8%81-%E6%95%B0%E5%8D%83%E4%BA%BA%E6%8A%97%E8%AE%AE%E7%BE%8E%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%89%93%E5%87%BB",
-          "publishedAt": "2026-12-28T21:32:28.000Z",
+          "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
+          "publishedAt": "2026-12-28T21:27:44.000Z",
           "isOfficial": false
         }
       ],
@@ -483,6 +460,212 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-glsi08",
+      "category": "finance",
+      "titleZh": "浙江力争2030年专利密集型产业增加值占GDP比重达25%",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网杭州12月29日电(蓝伊旎)12月29日，浙江省“十五五”市场监管现代化规划新闻发布会在杭州召开。浙江省市场监管局党委书记、局长谢小云在会上表示，浙江将做强质量、标准、品牌、知识产权等支撑，赋能全球先进制造业基地建设。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756931.shtml",
+      "publishedAt": "2026-12-29T15:18:48.000Z",
+      "day": "2026-12-29",
+      "impactScore": 52,
+      "heatScore": 55,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756931.shtml",
+          "publishedAt": "2026-12-29T15:18:48.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1dlyzjg",
+      "category": "finance",
+      "titleZh": "消费品以旧换新政策突出精准化精细化",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月29日电 (记者 王恩博)中国国家发改委、财政部印发的《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》29日对外公布，明确2027年“两新”政策的支持范围、补助标准、实施方式等。官方称，明年“两新”政策突出精准化精细化要求。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756917.shtml",
+      "publishedAt": "2026-12-29T14:44:42.000Z",
+      "day": "2026-12-29",
+      "impactScore": 45,
+      "heatScore": 60,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
+          "publishedAt": "2026-12-29T12:45:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1jbieka",
+      "category": "finance",
+      "titleZh": "从航空燃油紧缩到人工智能热潮：定义全球市场这一年的 8 张图表",
+      "originalTitle": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+      "primaryLang": "en",
+      "summaryZh": "从石油和航空燃油到英伟达、黄金和政府债券，八张图表展示了伊朗战争和人工智能热潮如何重塑 2026 年的全球市场。",
+      "summaryOriginal": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+      "publishedAt": "2026-12-29T12:03:33.000Z",
+      "day": "2026-12-29",
+      "impactScore": 49,
+      "heatScore": 51,
+      "compositeScore": 50,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+          "publishedAt": "2026-12-29T12:03:33.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1mknnpn",
+      "category": "finance",
+      "titleZh": "多家支付机构银企直联业务端口遭AI入侵 公安机关提示风险",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网北京12月29日电 公安部刑侦局29日称，近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
+      "publishedAt": "2026-12-29T11:53:31.000Z",
+      "day": "2026-12-29",
+      "impactScore": 47,
+      "heatScore": 51,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
+          "publishedAt": "2026-12-29T11:53:31.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1lffrq8",
+      "category": "finance",
+      "titleZh": "（经济观察）中国优化“两新”突出精准施策",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月29日电 (记者 王恩博)中国国家发改委、财政部印发的《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》29日对外公布。让资金精准投向更需要的领域，成为明年优化“两新”政策的重点。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756892.shtml",
+      "publishedAt": "2026-12-29T13:41:50.000Z",
+      "day": "2026-12-29",
+      "impactScore": 45,
+      "heatScore": 55,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756892.shtml",
+          "publishedAt": "2026-12-29T13:41:50.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
       "id": "gb-pg2u6b",
@@ -497,8 +680,8 @@
       "publishedAt": "2026-12-28T17:31:11.000Z",
       "day": "2026-12-29",
       "impactScore": 54,
-      "heatScore": 42,
-      "compositeScore": 49,
+      "heatScore": 39,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -524,16 +707,16 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-1cg0juu",
+      "id": "gb-1m2cgh2",
       "category": "finance",
-      "titleZh": "打造关中东部公铁联运核心枢纽 陕西渭南国际现代物流港项目开工",
+      "titleZh": "2026年广东游戏营收首破3000亿元",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网陕西渭南12月29日电 (杨英琦 郭艳 任振东)渭南国际现代物流港项目27日在陕西省渭南市高新区开工。该项目总投资约63亿元人民币，是《西安铁路枢纽规划(2016—2030年)》货运系统布局的重要组成部分、西渭融合重点合作项目，也是中欧班列西安集结中心疏解承接载体。",
+      "summaryZh": "中新社广州12月29日电 (记者 郭军)《2026广东游戏产业发展报告》(以下简称《报告》)29日在广州发布。《报告》显示，2026年，广东游戏营收规模首次突破3000亿元(人民币，下同)大关，达到3007.75亿元，同比增长6.05%，规模占全国的80.98%。其中，广东游戏出海营收达525.79亿元，同比增长13.25%。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml",
-      "publishedAt": "2026-12-29T04:11:24.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756894.shtml",
+      "publishedAt": "2026-12-29T13:43:54.000Z",
       "day": "2026-12-29",
       "impactScore": 44,
       "heatScore": 55,
@@ -555,8 +738,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml",
-          "publishedAt": "2026-12-29T04:11:24.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756894.shtml",
+          "publishedAt": "2026-12-29T13:43:54.000Z",
           "isOfficial": false
         }
       ],
@@ -566,16 +749,16 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1ejlyh0",
+      "id": "gb-vdecum",
       "category": "finance",
-      "titleZh": "明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利？",
+      "titleZh": "中国六部门：延续并优化实施财政金融协同促内需政策",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "每逢年末，我国会依据经济社会发展的新形势、新变化，对部分进出口商品关税税率税目作出优化调整。国务院关税税则委员会昨天就发布了关于2027年关税调整方案的公告，明确自明年1月1日起，对部分商品的进口关税税率和税目进行调整。这次公布的方案中，调整了哪些商品的进口关税？税目的设置进行了怎样的优化？又会给我们的生活带来哪些实惠和便利？",
+      "summaryZh": "中新社北京12月29日电 (记者 赵建华)中国财政部、国家发改委、工业和信息化部、商务部、中国人民银行、国家金融监管总局等六部门29日宣布，延续并优化实施财政金融协同促内需政策。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
-      "publishedAt": "2026-12-28T23:33:56.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756805.shtml",
+      "publishedAt": "2026-12-29T12:05:32.000Z",
       "day": "2026-12-29",
       "impactScore": 45,
       "heatScore": 51,
@@ -596,290 +779,88 @@
         {
           "name": "中新网财经",
           "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756805.shtml",
+          "publishedAt": "2026-12-29T12:05:32.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1o8iijm",
+      "category": "finance",
+      "titleZh": "2027年“两新”政策“上新”",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "记者12月29日从国家发展改革委获悉，近日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756771.shtml",
+      "publishedAt": "2026-12-29T10:50:19.000Z",
+      "day": "2026-12-29",
+      "impactScore": 45,
+      "heatScore": 51,
+      "compositeScore": 47,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756771.shtml",
+          "publishedAt": "2026-12-29T10:50:19.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1ejlyh0",
+      "category": "finance",
+      "titleZh": "明年1月1日起部分商品关税将调整 会给我们带来哪些实惠和便利？",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "每逢年末，我国会依据经济社会发展的新形势、新变化，对部分进出口商品关税税率税目作出优化调整。国务院关税税则委员会昨天就发布了关于2027年关税调整方案的公告，明确自明年1月1日起，对部分商品的进口关税税率和税目进行调整。这次公布的方案中，调整了哪些商品的进口关税？税目的设置进行了怎样的优化？又会给我们的生活带来哪些实惠和便利？",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
+      "publishedAt": "2026-12-28T23:33:56.000Z",
+      "day": "2026-12-29",
+      "impactScore": 47,
+      "heatScore": 42,
+      "compositeScore": 45,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
           "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
           "publishedAt": "2026-12-28T23:33:56.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-hi40y4",
-      "category": "finance",
-      "titleZh": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "A股午评：科技爆发日，三大指数集体收涨，超3400只个股飘红；网络安全概念走强，通信设备、半导体大涨；锂电池、煤炭、房地产下跌",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
-      "publishedAt": "2026-12-29T03:40:06.000Z",
-      "day": "2026-12-29",
-      "impactScore": 36,
-      "heatScore": 60,
-      "compositeScore": 46,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756483.shtml",
-          "publishedAt": "2026-12-29T03:40:06.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-u77pr4",
-      "category": "finance",
-      "titleZh": "美企高管：中国成为企业全球创新策源地 规划新一轮在华投资",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网12月29日电(记者 宫宏宇)“我们规划了新一轮在华千万人民币的投资。面向市场新需求，要深化本土创新与产业协同，让中国创新不仅服务中国市场，也走向全球。”近日，丹纳赫中国生命科学平台总裁胡翔宇接受中新网记者专访时表示。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756416.shtml",
-      "publishedAt": "2026-12-29T02:08:48.000Z",
-      "day": "2026-12-29",
-      "impactScore": 37,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756416.shtml",
-          "publishedAt": "2026-12-29T02:08:48.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-t904n",
-      "category": "finance",
-      "titleZh": "中国贸促会：11月份累计签发各类证书同比增长9.35%",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "在今天举行的中国贸促会月度发布会上，中国贸促会还对外公布了今年11月份全国贸促系统签发原产地证书、商事证明书等各类证书的情况。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756488.shtml",
-      "publishedAt": "2026-12-29T03:58:37.000Z",
-      "day": "2026-12-29",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756488.shtml",
-          "publishedAt": "2026-12-29T03:58:37.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-4tz5kz",
-      "category": "finance",
-      "titleZh": "智能穿戴消费升温，南昌如何抢占新赛道？",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网南昌12月29日电 (朱莹)智能手表监测睡眠，AI眼镜完成导航、翻译和拍照，柔性传感器织入服装，外骨骼助力老人行走……在近日举行的2026中国(南昌)智能穿戴产业对接活动及同期举办的智能经济展示体验活动上，穿戴设备正在突破传统消费电子的边界，向医疗健康、养老照护、工业生产等更多场景延伸。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756473.shtml",
-      "publishedAt": "2026-12-29T03:24:23.000Z",
-      "day": "2026-12-29",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756473.shtml",
-          "publishedAt": "2026-12-29T03:24:23.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-squr6r",
-      "category": "finance",
-      "titleZh": "聚焦业务平台、数据管理 两项物流数字化国家标准发布",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "记者今天了解到，市场监管总局近日批准发布《物流企业数字化 第2部分：业务平台要求》《物流企业数字化 第3部分：数据管理要求》两项国家标准，将自2027年6月1日起正式实施。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756462.shtml",
-      "publishedAt": "2026-12-29T03:14:48.000Z",
-      "day": "2026-12-29",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756462.shtml",
-          "publishedAt": "2026-12-29T03:14:48.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-r4o7mo",
-      "category": "finance",
-      "titleZh": "体验消费“火”到仓库里？“淘瓷”成为年轻人的新乐趣",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "近日，捡瓷、拼豆等体验式消费在社交平台持续升温，从线上讨论火到线下卖场。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756452.shtml",
-      "publishedAt": "2026-12-29T02:44:56.000Z",
-      "day": "2026-12-29",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756452.shtml",
-          "publishedAt": "2026-12-29T02:44:56.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-ce3z4x",
-      "category": "finance",
-      "titleZh": "加快动能转换，推动经济转型发展",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "加快动能转换，推动经济转型发展(稳中求进，做好2027年经济工作)",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756389.shtml",
-      "publishedAt": "2026-12-29T01:57:47.000Z",
-      "day": "2026-12-29",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756389.shtml",
-          "publishedAt": "2026-12-29T01:57:47.000Z",
           "isOfficial": false
         }
       ],

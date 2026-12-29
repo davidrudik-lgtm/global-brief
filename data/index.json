@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-29T04:48:08.546Z",
+  "updatedAt": "2026-12-29T18:57:59.913Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -113,14 +113,14 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 50
+      "count": 49
     },
     {
       "id": "nyt-world",
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 53
+      "count": 56
     },
     {
       "id": "cnbc-top",
@@ -162,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 23
+      "count": 27
     },
     {
       "id": "guardian-business",
@@ -253,14 +253,14 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 100
+      "count": 98
     },
     {
       "id": "dw-chinese",
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 56
+      "count": 53
     },
     {
       "id": "rfi-chinese",
@@ -293,9 +293,18 @@
   ],
   "days": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "edition": "morning",
       "editionLabel": "晨报",
+      "storyCount": 20,
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "俄罗斯和中国谴责美国对古巴的袭击"
+    },
+    {
+      "date": "2026-12-29",
+      "edition": "archive",
+      "editionLabel": "归档",
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
@@ -309,15 +318,6 @@
       "financeCount": 10,
       "politicsCount": 10,
       "leadTitle": "特朗普称中国出口管制法案无需他签署即可成为法律"
-    },
-    {
-      "date": "2026-12-27",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "第一次圣诞节停火结束后不久，俄罗斯用导弹袭击基辅"
     }
   ]
 }
