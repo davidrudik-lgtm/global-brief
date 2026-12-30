@@ -1,50 +1,41 @@
 {
   "date": "2026-12-30",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2026-12-30T03:38:42.020Z",
-  "candidateCount": 161,
-  "clusterCount": 143,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2026-12-30T18:36:53.339Z",
+  "candidateCount": 210,
+  "clusterCount": 183,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-wl0tj9",
+      "id": "gb-1pakeb2",
       "category": "politics",
-      "titleZh": "第一财经：俄罗斯和中国在联合国紧急会议上谴责特朗普对古巴的袭击",
-      "originalTitle": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
+      "titleZh": "美国引用古巴与俄罗斯和中国的关系，但特朗普与他们的领导人成为朋友",
+      "originalTitle": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
       "primaryLang": "en",
-      "summaryZh": "今天的时事通讯中还包括：FBI 调查 Google 的网络攻击，Anthropic 禁用隐藏的 Claude 欺诈测试",
-      "summaryOriginal": "Also in today’s newsletter: FBI investigates cyber attack at Google and Anthropic disables hidden Claude fraud test",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481",
+      "summaryZh": "总统希望与弗拉基米尔·普京和习近平建立联系，这导致了严厉的外交政策，从而增加了风险。",
+      "summaryOriginal": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
       "publishedAt": "2026-12-30T01:21:28.000Z",
       "day": "2026-12-30",
-      "impactScore": 88,
-      "heatScore": 98,
-      "compositeScore": 92,
+      "impactScore": 73,
+      "heatScore": 92,
+      "compositeScore": 81,
       "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "央行/系统性政策信号",
-        "全球峰会/选举与政局",
-        "牵涉 3 个主要经济体/热点地区"
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
         "4 家独立信源印证",
-        "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
-        {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481",
-          "publishedAt": "2026-12-29T22:00:17.000Z",
-          "isOfficial": false
-        },
         {
           "name": "NYT",
           "lang": "en",
@@ -53,17 +44,24 @@
           "isOfficial": false
         },
         {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/homenews/senate/6305810-china-taiwan-risk-cuba-intervention/",
-          "publishedAt": "2026-12-29T16:10:24.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "BBC",
           "lang": "en",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-30T01:21:28.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481",
+          "publishedAt": "2026-12-29T22:00:17.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/senate/6305810-china-taiwan-risk-cuba-intervention/",
+          "publishedAt": "2026-12-29T16:10:24.000Z",
           "isOfficial": false
         }
       ],
@@ -73,39 +71,101 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-1wtlmqb",
+      "id": "gb-1cv3dip",
+      "category": "politics",
+      "titleZh": "卢比奥和特朗普攻势古巴的政治危险",
+      "originalTitle": "Rubio and the political perils of Trump’s Cuba offensive",
+      "primaryLang": "en",
+      "summaryZh": "美国国务卿长达数十年的反政权运动可能会使 2028 年总统竞选变得更加复杂",
+      "summaryOriginal": "US secretary of state’s decades-long campaign against regime could complicate campaign for presidency in 2028",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5",
+      "publishedAt": "2026-12-30T13:48:53.000Z",
+      "day": "2026-12-30",
+      "impactScore": 78,
+      "heatScore": 80,
+      "compositeScore": 79,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5",
+          "publishedAt": "2026-12-30T05:00:23.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+          "publishedAt": "2026-12-30T13:48:53.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-74cpgg",
       "category": "politics",
       "titleZh": "美国对古巴的打击在联合国安理会紧急会议上受到严厉批评。",
       "originalTitle": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
       "primaryLang": "en",
       "summaryZh": "{beacon} 今天是星期二，也是今年最后一个玉米卷星期二。相应地庆祝一下。 🌮 在今天的一期中：联合国安理会谴责美国库恩斯呼吁卢比奥为普京的“无意事件”作证 教皇的新狗 🌎 国际新闻 这需要召开紧急会议：美联社照片/亚历克斯·布兰登 联合国安理会举行了......",
       "summaryOriginal": "{beacon} It’s Tuesday, and the last Taco Tuesday of the year. Celebrate accordingly. 🌮 In today's issue: UN Security Council condemns U.S. Coons calls on Rubio to testify Putin's \"unintentional incident\" The pope's new pooch 🌎 IN INTERNATIONAL NEWS This calls for an emergency meeting: AP Photo/Alex Brandon The United Nations Security Council held...",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
       "publishedAt": "2026-12-30T00:19:55.000Z",
       "day": "2026-12-30",
-      "impactScore": 85,
-      "heatScore": 92,
-      "compositeScore": 88,
+      "impactScore": 71,
+      "heatScore": 88,
+      "compositeScore": 78,
       "sourceCount": 5,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
         "央行/系统性政策信号",
-        "全球峰会/选举与政局",
-        "牵涉 3 个主要经济体/热点地区"
+        "全球峰会/选举与政局"
       ],
       "heatReasons": [
-        "5 家独立信源印证",
-        "近 8 小时动态"
+        "5 家独立信源印证"
       ],
       "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+          "publishedAt": "2026-12-30T00:19:55.000Z",
+          "isOfficial": false
+        },
         {
           "name": "NYT",
           "lang": "en",
           "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
           "publishedAt": "2026-12-29T22:45:09.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+          "publishedAt": "2026-12-29T19:15:05.000Z",
           "isOfficial": false
         },
         {
@@ -121,26 +181,115 @@
           "url": "https://thehill.com/newsletters/1230-report/6306127-what-to-know-from-the-un-security-councils-emergency-meeting/",
           "publishedAt": "2026-12-29T17:30:00.000Z",
           "isOfficial": false
-        },
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-nutcbs",
+      "category": "politics",
+      "titleZh": "俄罗斯在新年休战前攻击乌克兰，基辅和莫斯科交换战俘",
+      "originalTitle": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
+      "primaryLang": "en",
+      "summaryZh": "交流计划于周三进行。此前，12 月中旬，这场近 5 年战争中规模最大的一次交火发生在两天内，当时的交火量仅超过 2,000 人。",
+      "summaryOriginal": "The exchange is planned for Wednesday. It follows the largest exchange of the nearly 5-year-old war in mid-December when just over 2,000 were exchanged over two days.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+      "publishedAt": "2026-12-30T15:48:17.000Z",
+      "day": "2026-12-30",
+      "impactScore": 62,
+      "heatScore": 80,
+      "compositeScore": 69,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
         {
-          "name": "Guardian",
+          "name": "Reuters",
           "lang": "en",
-          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-          "publishedAt": "2026-12-30T00:19:55.000Z",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+          "publishedAt": "2026-12-30T15:48:17.000Z",
           "isOfficial": false
         },
         {
-          "name": "Al Jazeera",
+          "name": "PBS/AP",
           "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-          "publishedAt": "2026-12-29T19:15:05.000Z",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week",
+          "publishedAt": "2026-12-29T18:25:21.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "Al Jazeera"
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1cd1ebi",
+      "category": "politics",
+      "titleZh": "五角大楼表示，中国提出了攻击台湾的方案",
+      "originalTitle": "China advanced options to assault Taiwan, says Pentagon",
+      "primaryLang": "en",
+      "summaryZh": "报告警告解放军在军队现代化和增强武力夺岛能力方面取得了长足进步",
+      "summaryOriginal": "Report warns PLA made strides towards modernising its military and bolstering ability to take island by force",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d",
+      "publishedAt": "2026-12-30T15:16:47.000Z",
+      "day": "2026-12-30",
+      "impactScore": 52,
+      "heatScore": 92,
+      "compositeScore": 68,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d",
+          "publishedAt": "2026-12-30T15:16:47.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2thcmVLNmwtZTRPTTFzWFhEYlc3OWpNdjZSMVUweC1oYUJNM3FlaW83UmsyWWVjOXk4YzNlODhNTzVNdUZBSFdEUnozbFgwcTVXX3dPWW4xdmdlOTNtRUh2NU8zVWk3M1ExUThWcjdlS1BKdHpzcHIyRzhiT3FmUDJHeS1YNl83a1JYMmNMbXJWSF9aejJTYTBzcC0yYk9iTHBfaE9fQ2ZXS2M?oc=5",
+          "publishedAt": "2026-12-30T10:47:47.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan",
+          "publishedAt": "2026-12-30T14:45:41.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-os4l1w",
@@ -154,20 +303,18 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
       "publishedAt": "2026-12-30T02:09:00.000Z",
       "day": "2026-12-30",
-      "impactScore": 66,
-      "heatScore": 87,
-      "compositeScore": 74,
+      "impactScore": 63,
+      "heatScore": 74,
+      "compositeScore": 67,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "央行/系统性政策信号"
       ],
       "heatReasons": [
-        "3 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "3 家独立信源印证"
       ],
       "sources": [
         {
@@ -178,17 +325,17 @@
           "isOfficial": false
         },
         {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-          "publishedAt": "2026-12-29T21:59:52.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "The Hill",
           "lang": "en",
           "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
           "publishedAt": "2026-12-29T23:05:16.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+          "publishedAt": "2026-12-29T21:59:52.000Z",
           "isOfficial": false
         }
       ],
@@ -209,19 +356,18 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5",
       "publishedAt": "2026-12-30T00:45:00.000Z",
       "day": "2026-12-30",
-      "impactScore": 60,
-      "heatScore": 80,
-      "compositeScore": 68,
+      "impactScore": 57,
+      "heatScore": 72,
+      "compositeScore": 63,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
         "2 家独立信源印证",
-        "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
@@ -246,175 +392,7 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-jm7l17",
-      "category": "politics",
-      "titleZh": "军事袭击后，美国联邦航空局放宽了对美国航空公司的古巴领空限制",
-      "originalTitle": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
-      "primaryLang": "en",
-      "summaryZh": "美国联邦航空管理局（FAA）周一在美国袭击古巴领空后禁止美国商业航班在古巴领空飞行，周二放松了一些限制。该机构周一发布限制措施，禁止商业飞行员在哈瓦那地区的所有高度飞行，因为“与正在进行的军事行动相关的安全风险......",
-      "summaryOriginal": "The Federal Aviation Administration (FAA) eased some restrictions Tuesday after it prohibited American commercial flights from flying in Cuban airspace Monday following the U.S. strikes on the island nation. The agency issued restrictions Monday that barred commercial pilots from flying at all altitudes in the Havana region because of safety risks “associated with ongoing military...",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
-      "publishedAt": "2026-12-30T02:56:31.000Z",
-      "day": "2026-12-30",
-      "impactScore": 40,
-      "heatScore": 80,
-      "compositeScore": 56,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
-          "publishedAt": "2026-12-30T02:56:31.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/policy/transportation/6306956-faa-eases-cuba-flight-restrictions/",
-          "publishedAt": "2026-12-29T22:48:51.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "The Hill"
-    },
-    {
-      "id": "gb-hcplv1",
-      "category": "politics",
-      "titleZh": "民意调查显示美国人反对古巴罢工的比例接近2比1",
-      "originalTitle": "Poll finds Americans oppose Cuba strikes by nearly 2 to 1 margin",
-      "primaryLang": "en",
-      "summaryZh": "一项新的民意调查发现，大多数美国人反对美国对古巴武器设施进行空袭，这表明选民在对伊朗战争状况持续数月不满后，基本上没有兴趣再爆发新的外国冲突。周一早些时候哈瓦那袭击事件发生后，《华盛顿邮报》通过短信进行的一项民意调查显示，58%...",
-      "summaryOriginal": "Most Americans oppose U.S. airstrikes on Cuban weapons facilities, a new poll found, showing voters largely do not have an appetite for a new foreign conflict after months of dissatisfaction with the state of the Iran war. A Washington Post poll fielded by text message after the strikes on Havana early Monday found 58 percent...",
-      "primarySource": "The Hill",
-      "primaryUrl": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/",
-      "publishedAt": "2026-12-29T17:03:26.000Z",
-      "day": "2026-12-30",
-      "impactScore": 62,
-      "heatScore": 42,
-      "compositeScore": 54,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/policy/defense/6306057-americans-oppose-cuban-strikes-poll/",
-          "publishedAt": "2026-12-29T17:03:26.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "The Hill"
-    },
-    {
-      "id": "gb-x4ozb2",
-      "category": "politics",
-      "titleZh": "特朗普将未能达成伊朗协议归咎于民主党的攻击",
-      "originalTitle": "Trump blames Democratic attacks for failure to reach Iran deal",
-      "primaryLang": "en",
-      "summaryZh": "特朗普总统周二将伊朗战争的延续归咎于民主党，并表示他们没有与共和党团结起来努力结束冲突。 “伊朗迫切希望达成一项协议，这对美国乃至全世界来说都将是一个传奇，但他们坚持的理由是……",
-      "summaryOriginal": "President Trump on Tuesday blamed Democrats for the continuation of the Iran war and said they are not united with Republicans in efforts to bring an end to the conflict. “Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on...",
-      "primarySource": "The Hill",
-      "primaryUrl": "https://thehill.com/homenews/administration/6305899-donald-trump-democrats-iran-deal-failures/",
-      "publishedAt": "2026-12-29T16:22:36.000Z",
-      "day": "2026-12-30",
-      "impactScore": 62,
-      "heatScore": 42,
-      "compositeScore": 54,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/homenews/administration/6305899-donald-trump-democrats-iran-deal-failures/",
-          "publishedAt": "2026-12-29T16:22:36.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "The Hill"
-    },
-    {
-      "id": "gb-1jgbvx2",
-      "category": "politics",
-      "titleZh": "古巴的强烈反对导致美国和欧洲盟友之间的距离",
-      "originalTitle": "Cuba backlash puts distance between US and European allies",
-      "primaryLang": "en",
-      "summaryZh": "BBC 的汤姆·贝特曼 (Tom Bateman) 解释了联合国紧急会议如何拉开了美国与其欧洲盟友之间的距离。",
-      "summaryOriginal": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T01:33:11.000Z",
-      "day": "2026-12-30",
-      "impactScore": 53,
-      "heatScore": 55,
-      "compositeScore": 54,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T01:33:11.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-14cyusf",
+      "id": "gb-14cyuuv",
       "category": "finance",
       "titleZh": "投资者期待美联储会议纪要，美国国债收益率上升，10年期国债收益率突破5%",
       "originalTitle": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
@@ -423,11 +401,11 @@
       "summaryOriginal": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
       "primarySource": "CNBC",
       "primaryUrl": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "publishedAt": "2026-12-29T18:48:34.000Z",
+      "publishedAt": "2026-12-30T13:48:35.000Z",
       "day": "2026-12-30",
       "impactScore": 61,
-      "heatScore": 42,
-      "compositeScore": 53,
+      "heatScore": 55,
+      "compositeScore": 59,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -437,7 +415,9 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪"
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
       ],
       "sources": [
         {
@@ -454,7 +434,7 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-v0qsyb",
+      "id": "gb-v0qt17",
       "category": "politics",
       "titleZh": "联合国安理会成员谴责对古巴的袭击，美国陷入孤立",
       "originalTitle": "US isolated as UN security council members condemn attack on Cuba",
@@ -463,11 +443,11 @@
       "summaryOriginal": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a…",
       "primarySource": "Guardian",
       "primaryUrl": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-      "publishedAt": "2026-12-29T21:44:29.000Z",
+      "publishedAt": "2026-12-30T13:16:09.000Z",
       "day": "2026-12-30",
-      "impactScore": 58,
-      "heatScore": 46,
-      "compositeScore": 53,
+      "impactScore": 62,
+      "heatScore": 50,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -478,7 +458,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -495,46 +475,86 @@
       "bodySource": "Guardian"
     },
     {
-      "id": "gb-f859hv",
+      "id": "gb-1flfoil",
       "category": "politics",
-      "titleZh": "英法在安理会反对美国打击古巴 外媒：凸显跨大西洋同盟裂痕",
+      "titleZh": "就在空袭古巴前几个小时，特朗普“涉台”帖文为习近平送上新年大礼",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网12月30日电 据路透社报道，当地时间29日，联合国安理会就古巴局势举行紧急会议，英国、法国在内的多国代表谴责或反对美国此次军事行动。",
+      "summaryZh": "大家好，欢迎收听法国报纸摘要，周三12月30日出刊的法国主流日报头版议题显得分散，但美国空袭古巴的后续则依然是各报国际版的关注焦点，据《费加罗报》报道，北京周二呼吁华盛顿停止对古巴的军事行动，并警告称这可能导致紧张局势升级。中国外交部还重申了对古巴主权的支持。除此之外《十字架报》国际版刊登分析文章指出，就在美军空袭古巴前几个小时，12月27日星期天，美国总统特朗普在其社媒平台Truth Social上发帖，明确称台湾是中国的一部分。",
       "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-30/10756980.shtml",
-      "publishedAt": "2026-12-30T00:21:10.000Z",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261230-%E5%B0%B1%E5%9C%A8%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%89%8D%E5%87%A0%E4%B8%AA%E5%B0%8F%E6%97%B6%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE-%E6%B6%89%E5%8F%B0-%E5%B8%96%E6%96%87%E4%B8%BA%E4%B9%A0%E8%BF%91%E5%B9%B3%E9%80%81%E4%B8%8A%E6%96%B0%E5%B9%B4%E5%A4%A7%E7%A4%BC",
+      "publishedAt": "2026-12-30T10:56:46.000Z",
       "day": "2026-12-30",
-      "impactScore": 54,
-      "heatScore": 51,
-      "compositeScore": 53,
+      "impactScore": 61,
+      "heatScore": 46,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "全球峰会/选举与政局",
-        "牵涉 3 个主要经济体/热点地区"
+        "重大地缘/战争与条约",
+        "牵涉 4 个主要经济体/热点地区"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
-          "name": "中新网国际",
+          "name": "RFI中文",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756980.shtml",
-          "publishedAt": "2026-12-30T00:21:10.000Z",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261230-%E5%B0%B1%E5%9C%A8%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%89%8D%E5%87%A0%E4%B8%AA%E5%B0%8F%E6%97%B6%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE-%E6%B6%89%E5%8F%B0-%E5%B8%96%E6%96%87%E4%B8%BA%E4%B9%A0%E8%BF%91%E5%B9%B3%E9%80%81%E4%B8%8A%E6%96%B0%E5%B9%B4%E5%A4%A7%E7%A4%BC",
+          "publishedAt": "2026-12-30T10:56:46.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "中新网国际"
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-7qbcyr",
+      "category": "politics",
+      "titleZh": "美国防部发布「2026中国军力报告」北京持续增强军武且未改变对台动武方针",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国国防部发布2026年「中国军力报告」，报告虽未提及中国是否具备于2027年入侵并占领台湾的军事能力，但指出北京正寻求依其偏好时程推进统一，包括在必要时「动用武力」的选项。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261230-%E7%BE%8E%E5%9B%BD%E9%98%B2%E9%83%A8%E5%8F%91%E5%B8%83-2026%E4%B8%AD%E5%9B%BD%E5%86%9B%E5%8A%9B%E6%8A%A5%E5%91%8A-%E5%8C%97%E4%BA%AC%E6%8C%81%E7%BB%AD%E5%A2%9E%E5%BC%BA%E5%86%9B%E6%AD%A6%E4%B8%94%E6%9C%AA%E6%94%B9%E5%8F%98%E5%AF%B9%E5%8F%B0%E5%8A%A8%E6%AD%A6%E6%96%B9%E9%92%88",
+      "publishedAt": "2026-12-30T08:35:38.000Z",
+      "day": "2026-12-30",
+      "impactScore": 61,
+      "heatScore": 46,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261230-%E7%BE%8E%E5%9B%BD%E9%98%B2%E9%83%A8%E5%8F%91%E5%B8%83-2026%E4%B8%AD%E5%9B%BD%E5%86%9B%E5%8A%9B%E6%8A%A5%E5%91%8A-%E5%8C%97%E4%BA%AC%E6%8C%81%E7%BB%AD%E5%A2%9E%E5%BC%BA%E5%86%9B%E6%AD%A6%E4%B8%94%E6%9C%AA%E6%94%B9%E5%8F%98%E5%AF%B9%E5%8F%B0%E5%8A%A8%E6%AD%A6%E6%96%B9%E9%92%88",
+          "publishedAt": "2026-12-30T08:35:38.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
     },
     {
       "id": "gb-avl5kb",
@@ -548,9 +568,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757119.shtml",
       "publishedAt": "2026-12-30T03:19:41.000Z",
       "day": "2026-12-30",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -560,9 +580,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -579,16 +597,16 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1piqk1v",
+      "id": "gb-u1061v",
       "category": "finance",
-      "titleZh": "专家：2027年“两新”政策重在精准提效",
+      "titleZh": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网北京12月30日电 (记者 赵建华)国家发展改革委、财政部近日印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》(下称《通知》)，设备更新聚焦民生改善、绿色低碳、产业升级、安全韧性，消费品以旧换新突出精准化精细化。国家发展改革委国家信息中心经济预测部政策仿真实验室主任肖宏伟接受采访时表示，2027年“两新”政策重点放在精准上，衡量政策关键看补贴补得准不准、更新是否取得实效。",
+      "summaryZh": "央视网消息：国家统计局29日发布2025年全国数字经济核心产业增加值、文化及相关产业增加值等多项数据占GDP比重情况。数据显示，多项产业增加值占GDP比重有所提升。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757100.shtml",
-      "publishedAt": "2026-12-30T03:06:26.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
+      "publishedAt": "2026-12-30T15:20:28.000Z",
       "day": "2026-12-30",
       "impactScore": 45,
       "heatScore": 55,
@@ -604,6 +622,213 @@
         "单一首发信源追踪",
         "近 3 小时最新进展",
         "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
+          "publishedAt": "2026-12-30T15:20:28.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-frstt2",
+      "category": "finance",
+      "titleZh": "中国经济圆桌会｜专家：形成各方合力落实就业优先战略",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "新华社北京12月30日电(记者张晓洁)中国人事科学研究院院长柳学智在新华社12月30日推出的“中国经济圆桌会”大型全媒体访谈节目中说，切实落实就业优先战略，就要加快构建“大就业”工作格局，在重大政策出台前加强就业影响评估，强化财政、货币、产业等政策的就业优先导向，形成各方合力。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757545.shtml",
+      "publishedAt": "2026-12-30T13:22:01.000Z",
+      "day": "2026-12-30",
+      "impactScore": 45,
+      "heatScore": 55,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757545.shtml",
+          "publishedAt": "2026-12-30T13:22:01.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-ckv4ng",
+      "category": "finance",
+      "titleZh": "中国经济圆桌会丨专家：明年财政政策既要加力又要提效",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "新华社北京12月30日电(记者申铖)中国财政科学研究院院长杨志勇在新华社12月30日推出的“中国经济圆桌会”大型全媒体访谈节目中表示，中央经济工作会议提出要实施更加积极有效的财政政策，在此前“更加积极”的基础上加了“有效”，表明2027年财政政策扩张力度不减，同时更加强调政策的有效性。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757538.shtml",
+      "publishedAt": "2026-12-30T13:12:26.000Z",
+      "day": "2026-12-30",
+      "impactScore": 45,
+      "heatScore": 55,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757538.shtml",
+          "publishedAt": "2026-12-30T13:12:26.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-zkx6pe",
+      "category": "finance",
+      "titleZh": "华尔街寻找下次加息的线索",
+      "originalTitle": "Wall Street looks for clues on next rate hike",
+      "primaryLang": "en",
+      "summaryZh": "随着圣诞老人涨势失去动力以及交易员等待美联储会议纪要的发布，股指期货徘徊在平线上方。",
+      "summaryOriginal": "Stock futures are hovering above the flatline as the Santa rally loses steam and traders brace for the release of the Federal Reserve minutes.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+      "publishedAt": "2026-12-30T11:43:20.000Z",
+      "day": "2026-12-30",
+      "impactScore": 50,
+      "heatScore": 46,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+          "publishedAt": "2026-12-30T11:43:20.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-16fw3hx",
+      "category": "finance",
+      "titleZh": "谷歌称攻击者在网络漏洞中窃取了 Gemini AI 模型的代码",
+      "originalTitle": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "primaryLang": "en",
+      "summaryZh": "谷歌在一份文件中表示，上周，一名攻击者使用员工凭证从测试环境中窃取了其两个流行人工智能模型的代码。",
+      "summaryOriginal": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "publishedAt": "2026-12-29T21:08:46.000Z",
+      "day": "2026-12-30",
+      "impactScore": 36,
+      "heatScore": 64,
+      "compositeScore": 47,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "publishedAt": "2026-12-29T21:08:46.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+          "publishedAt": "2026-12-29T17:50:11.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1piqk1v",
+      "category": "finance",
+      "titleZh": "专家：2027年“两新”政策重在精准提效",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网北京12月30日电 (记者 赵建华)国家发展改革委、财政部近日印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》(下称《通知》)，设备更新聚焦民生改善、绿色低碳、产业升级、安全韧性，消费品以旧换新突出精准化精细化。国家发展改革委国家信息中心经济预测部政策仿真实验室主任肖宏伟接受采访时表示，2027年“两新”政策重点放在精准上，衡量政策关键看补贴补得准不准、更新是否取得实效。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757100.shtml",
+      "publishedAt": "2026-12-30T03:06:26.000Z",
+      "day": "2026-12-30",
+      "impactScore": 47,
+      "heatScore": 42,
+      "compositeScore": 45,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -631,9 +856,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10756978.shtml",
       "publishedAt": "2026-12-30T00:12:49.000Z",
       "day": "2026-12-30",
-      "impactScore": 45,
-      "heatScore": 51,
-      "compositeScore": 47,
+      "impactScore": 47,
+      "heatScore": 42,
+      "compositeScore": 45,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -642,9 +867,7 @@
         "主权财政/关税与贸易"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -661,98 +884,18 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1g0cuhz",
+      "id": "gb-vue6gy",
       "category": "finance",
-      "titleZh": "工信部批准《汽车动力系统控制芯片技术规范》等200项行业标准",
+      "titleZh": "（年终特稿）年内金价大起大落 短期承压与长期配置价值并存",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网12月30日电 据工业和信息化部网站消息，近日，工业和信息化部批准《汽车动力系统控制芯片技术规范》等200项行业标准。其中，化工行业7项、黑色冶金行业8项、有色金属行业5项、黄金行业1项、建材行业9项、稀土行业10项、机械行业42项、汽车行业20项、航空行业19项、轻工行业55项、电子行业24项。批准《通用汽油机 第1部分：技术规范》等9项行业标准外文版。其中，机械行业5项、轻工行业4项。",
+      "summaryZh": "中新社北京12月30日电 (陶思阅)今年黄金价格走势可谓跌宕起伏。回顾年初，国际现货黄金价格一路上行，一度突破每盎司5500美元，刷新历史高点；随后金价开始震荡走低，11月曾跌破每盎司3500美元。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757072.shtml",
-      "publishedAt": "2026-12-30T03:25:53.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757514.shtml",
+      "publishedAt": "2026-12-30T12:54:47.000Z",
       "day": "2026-12-30",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757072.shtml",
-          "publishedAt": "2026-12-30T03:25:53.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-16iawv6",
-      "category": "finance",
-      "titleZh": "西藏资本市场举行合规廉洁文化知识竞赛活动",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网拉萨12月30日电 (卢鑫)由西藏证监局指导，西藏自治区证券业协会主办，东方财富证券股份有限公司承办的“践行中国特色金融文化暨西藏资本市场合规廉洁文化知识竞赛活动”29日在拉萨举行。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757101.shtml",
-      "publishedAt": "2026-12-30T03:09:04.000Z",
-      "day": "2026-12-30",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757101.shtml",
-          "publishedAt": "2026-12-30T03:09:04.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1hncugb",
-      "category": "finance",
-      "titleZh": "国家发改委：2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网12月30日电 据国家发展改革委微信公众号消息，为认真贯彻落实党中央和国务院关于实施“两新”政策的决策部署，推动政策有效衔接和平稳有序实施，近日，国家发展改革委会同有关部门，下达2027年第一批超长期特别国债支持设备更新项目清单，共安排约490亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约2500个项目；下达2027年第一批400亿元超长期特别国债支持消费品以旧换新资金，支持地方抓紧启动实施2027年以旧换新政策，更好满足元旦、春节假期群众消费需求。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757090.shtml",
-      "publishedAt": "2026-12-30T02:51:31.000Z",
-      "day": "2026-12-30",
-      "impactScore": 36,
+      "impactScore": 37,
       "heatScore": 55,
       "compositeScore": 44,
       "sourceCount": 1,
@@ -760,7 +903,7 @@
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "含明确量化金额或幅度"
+        "核心市场与重大并购"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -771,8 +914,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757090.shtml",
-          "publishedAt": "2026-12-30T02:51:31.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757514.shtml",
+          "publishedAt": "2026-12-30T12:54:47.000Z",
           "isOfficial": false
         }
       ],
@@ -780,126 +923,6 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1gbnaxs",
-      "category": "finance",
-      "titleZh": "从有房住到住好房，“好房子”激活消费新动能",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "原标题：新华视点·2026年度盘点｜从“有房住”到“住好房”，“好房子”激活消费新动能",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757046.shtml",
-      "publishedAt": "2026-12-30T02:34:14.000Z",
-      "day": "2026-12-30",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757046.shtml",
-          "publishedAt": "2026-12-30T02:34:14.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-koxjmx",
-      "category": "finance",
-      "titleZh": "我国平台经济领域首个强制性国家标准发布",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网12月30日电 据“市说新语”微信公众号消息，为进一步压实网络交易平台在平台内经营者资质审核与公示等方面的主体责任，规范平台内经营者的经营行为，维护广大消费者和经营者合法权益，近日，市场监管总局委托全国平台经济治理标准化技术委员会(SAC/TC611)研制的《网络交易平台履行主体资质审核公示义务基本要求》(以下简称《基本要求》)强制性国家标准发布，此项标准为我国平台经济领域第一个强制性国家标准。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757038.shtml",
-      "publishedAt": "2026-12-30T02:28:12.000Z",
-      "day": "2026-12-30",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757038.shtml",
-          "publishedAt": "2026-12-30T02:28:12.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1kt12s4",
-      "category": "finance",
-      "titleZh": "亚洲银行网络攻击导致 2000 万美元未经授权的转账。 2027 年可能会发生什么变化",
-      "originalTitle": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-      "primaryLang": "en",
-      "summaryZh": "针对亚洲银行的四次攻击导致约 2000 万美元的未经授权转账。 2027 年，客户可能会面临更严格的限制和更长的等待时间。",
-      "summaryOriginal": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-      "publishedAt": "2026-12-30T01:46:12.000Z",
-      "day": "2026-12-30",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-          "publishedAt": "2026-12-30T01:46:12.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
     }
   ]
 }

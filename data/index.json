@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-30T03:38:42.020Z",
+  "updatedAt": "2026-12-30T18:36:53.339Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -113,14 +113,14 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 47
+      "count": 43
     },
     {
       "id": "nyt-world",
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 58
+      "count": 55
     },
     {
       "id": "cnbc-top",
@@ -162,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 28
+      "count": 32
     },
     {
       "id": "guardian-business",
@@ -253,14 +253,14 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 98
+      "count": 100
     },
     {
       "id": "dw-chinese",
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 53
+      "count": 52
     },
     {
       "id": "rfi-chinese",
@@ -293,13 +293,22 @@
   ],
   "days": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "edition": "morning",
       "editionLabel": "晨报",
       "storyCount": 20,
+      "financeCount": 9,
+      "politicsCount": 11,
+      "leadTitle": "从门罗到唐罗主义：特朗普如何复兴美国的古老教条"
+    },
+    {
+      "date": "2026-12-30",
+      "edition": "archive",
+      "editionLabel": "归档",
+      "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "第一财经：俄罗斯和中国在联合国紧急会议上谴责特朗普对古巴的袭击"
+      "leadTitle": "美国引用古巴与俄罗斯和中国的关系，但特朗普与他们的领导人成为朋友"
     },
     {
       "date": "2026-12-29",
@@ -308,16 +317,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "普京承认俄罗斯导弹上周在“无意”事件中进入芬兰"
-    },
-    {
-      "date": "2026-12-28",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "特朗普称中国出口管制法案无需他签署即可成为法律"
+      "leadTitle": "加沙卫生部称，以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达75,000人"
     }
   ]
 }

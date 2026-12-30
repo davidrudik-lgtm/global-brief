@@ -2,66 +2,12 @@
   "date": "2026-12-29",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-30T03:38:42.020Z",
-  "candidateCount": 149,
-  "clusterCount": 134,
+  "updatedAt": "2026-12-30T18:36:53.339Z",
+  "candidateCount": 91,
+  "clusterCount": 79,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
-    {
-      "id": "gb-1o94g6i",
-      "category": "politics",
-      "titleZh": "普京承认俄罗斯导弹上周在“无意”事件中进入芬兰",
-      "originalTitle": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
-      "primaryLang": "en",
-      "summaryZh": "俄罗斯总统弗拉基米尔·普京证实，一枚俄罗斯巡航导弹上周进入芬兰，他称之为“无意”事件。",
-      "summaryOriginal": "Russia's President Vladimir Putin has confirmed that a Russian cruise missile crossed into Finland last week in what he called an \"unintentional\" incident.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
-      "publishedAt": "2026-12-29T00:07:00.000Z",
-      "day": "2026-12-29",
-      "impactScore": 64,
-      "heatScore": 79,
-      "compositeScore": 70,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
-          "publishedAt": "2026-12-29T00:07:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
-          "publishedAt": "2026-12-28T18:22:33.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-          "publishedAt": "2026-12-28T18:15:48.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
     {
       "id": "gb-1lz5up8",
       "category": "politics",
@@ -157,6 +103,59 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-1o94g6i",
+      "category": "politics",
+      "titleZh": "普京承认俄罗斯导弹上周在“无意”事件中进入芬兰",
+      "originalTitle": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
+      "primaryLang": "en",
+      "summaryZh": "俄罗斯总统弗拉基米尔·普京证实，一枚俄罗斯巡航导弹上周进入芬兰，他称之为“无意”事件。",
+      "summaryOriginal": "Russia's President Vladimir Putin has confirmed that a Russian cruise missile crossed into Finland last week in what he called an \"unintentional\" incident.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+      "publishedAt": "2026-12-29T00:07:00.000Z",
+      "day": "2026-12-29",
+      "impactScore": 61,
+      "heatScore": 74,
+      "compositeScore": 66,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+          "publishedAt": "2026-12-29T00:07:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
+          "publishedAt": "2026-12-28T18:22:33.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+          "publishedAt": "2026-12-28T18:15:48.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-1b9ioyk",
@@ -550,47 +549,6 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-1tm440f",
-      "category": "finance",
-      "titleZh": "消费品以旧换新政策突出精准化精细化",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社北京12月29日电 (记者 王恩博)中国国家发改委、财政部印发的《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》29日对外公布，明确2027年“两新”政策的支持范围、补助标准、实施方式等。官方称，明年“两新”政策突出精准化精细化要求。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
-      "publishedAt": "2026-12-29T12:45:08.000Z",
-      "day": "2026-12-29",
-      "impactScore": 47,
-      "heatScore": 55,
-      "compositeScore": 50,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
-          "publishedAt": "2026-12-29T12:45:08.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
       "id": "gb-pg2u6b",
       "category": "finance",
       "titleZh": "从人工智能押注到石油冲击：六张图表中的动荡 2026 年",
@@ -701,6 +659,46 @@
           "lang": "zh",
           "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756892.shtml",
           "publishedAt": "2026-12-29T13:41:50.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1tm440f",
+      "category": "finance",
+      "titleZh": "消费品以旧换新政策突出精准化精细化",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月29日电 (记者 王恩博)中国国家发改委、财政部印发的《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》29日对外公布，明确2027年“两新”政策的支持范围、补助标准、实施方式等。官方称，明年“两新”政策突出精准化精细化要求。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
+      "publishedAt": "2026-12-29T12:45:08.000Z",
+      "day": "2026-12-29",
+      "impactScore": 47,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
+          "publishedAt": "2026-12-29T12:45:08.000Z",
           "isOfficial": false
         }
       ],
