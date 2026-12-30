@@ -2,12 +2,66 @@
   "date": "2026-12-29",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-29T18:57:59.913Z",
-  "candidateCount": 204,
-  "clusterCount": 183,
+  "updatedAt": "2026-12-30T03:38:42.020Z",
+  "candidateCount": 149,
+  "clusterCount": 134,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
+    {
+      "id": "gb-1o94g6i",
+      "category": "politics",
+      "titleZh": "普京承认俄罗斯导弹上周在“无意”事件中进入芬兰",
+      "originalTitle": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
+      "primaryLang": "en",
+      "summaryZh": "俄罗斯总统弗拉基米尔·普京证实，一枚俄罗斯巡航导弹上周进入芬兰，他称之为“无意”事件。",
+      "summaryOriginal": "Russia's President Vladimir Putin has confirmed that a Russian cruise missile crossed into Finland last week in what he called an \"unintentional\" incident.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+      "publishedAt": "2026-12-29T00:07:00.000Z",
+      "day": "2026-12-29",
+      "impactScore": 64,
+      "heatScore": 79,
+      "compositeScore": 70,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5",
+          "publishedAt": "2026-12-29T00:07:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
+          "publishedAt": "2026-12-28T18:22:33.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+          "publishedAt": "2026-12-28T18:15:48.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
     {
       "id": "gb-1lz5up8",
       "category": "politics",
@@ -63,51 +117,46 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-3evnv4",
+      "id": "gb-1v38to0",
       "category": "politics",
-      "titleZh": "古巴袭击促使民主党人寻求限制特朗普的战争权力",
-      "originalTitle": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
+      "titleZh": "古巴与俄罗斯和中国有什么关系？他们能采取行动吗？",
+      "originalTitle": "What ties does Cuba have to Russia and China, and could they act?",
       "primaryLang": "en",
-      "summaryZh": "民主党高层表示，他们对特朗普政府发动袭击的理由不满意，并威胁要限制军事资助。",
-      "summaryOriginal": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
-      "publishedAt": "2026-12-29T01:41:10.000Z",
+      "summaryZh": "莫斯科和北京已请求召开联合国安理会紧急会议，讨论美国对其长期盟友的袭击。",
+      "summaryOriginal": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+      "publishedAt": "2026-12-29T12:46:45.000Z",
       "day": "2026-12-29",
-      "impactScore": 62,
-      "heatScore": 72,
+      "impactScore": 76,
+      "heatScore": 50,
       "compositeScore": 66,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约"
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "全球峰会/选举与政局",
+        "牵涉 3 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "多频道头条推荐"
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
-          "name": "Reuters",
+          "name": "Al Jazeera",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
-          "publishedAt": "2026-12-28T21:41:01.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-29T01:41:10.000Z",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+          "publishedAt": "2026-12-29T12:46:45.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "BBC"
+      "bodySource": "Al Jazeera"
     },
     {
       "id": "gb-1b9ioyk",
@@ -163,46 +212,51 @@
       "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-1v38to0",
+      "id": "gb-14ud69i",
       "category": "politics",
-      "titleZh": "古巴与俄罗斯和中国有什么关系？他们能采取行动吗？",
-      "originalTitle": "What ties does Cuba have to Russia and China, and could they act?",
+      "titleZh": "古巴袭击促使民主党人寻求限制特朗普的战争权力",
+      "originalTitle": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
       "primaryLang": "en",
-      "summaryZh": "莫斯科和北京已请求召开联合国安理会紧急会议，讨论美国对其长期盟友的袭击。",
-      "summaryOriginal": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
-      "primarySource": "Al Jazeera",
-      "primaryUrl": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
-      "publishedAt": "2026-12-29T12:46:45.000Z",
+      "summaryZh": "民主党高层表示，他们对特朗普政府发动袭击的理由不满意，并威胁要限制军事资助。",
+      "summaryOriginal": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-29T01:41:10.000Z",
       "day": "2026-12-29",
-      "impactScore": 70,
-      "heatScore": 50,
-      "compositeScore": 62,
-      "sourceCount": 1,
+      "impactScore": 57,
+      "heatScore": 72,
+      "compositeScore": 63,
+      "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "全球峰会/选举与政局",
-        "牵涉 3 个主要经济体/热点地区"
+        "重大地缘/战争与条约"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
+        "2 家独立信源印证",
+        "多频道头条推荐"
       ],
       "sources": [
         {
-          "name": "Al Jazeera",
+          "name": "BBC",
           "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
-          "publishedAt": "2026-12-29T12:46:45.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-29T01:41:10.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
+          "publishedAt": "2026-12-28T21:41:01.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "Al Jazeera"
+      "bodySource": "BBC"
     },
     {
       "id": "gb-x59lya",
@@ -263,9 +317,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-29/10756402.shtml",
       "publishedAt": "2026-12-29T05:13:50.000Z",
       "day": "2026-12-29",
-      "impactScore": 68,
-      "heatScore": 47,
-      "compositeScore": 60,
+      "impactScore": 70,
+      "heatScore": 42,
+      "compositeScore": 59,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -276,8 +330,7 @@
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -333,52 +386,6 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-nb5yi2",
-      "category": "politics",
-      "titleZh": "普京称俄罗斯导弹进入芬兰是“无意”事件",
-      "originalTitle": "Putin calls Russian missile crossing into Finland an 'unintentional' incident",
-      "primaryLang": "en",
-      "summaryZh": "俄罗斯总统弗拉基米尔·普京证实，一枚俄罗斯巡航导弹上周进入芬兰，他称之为“无意”事件。",
-      "summaryOriginal": "Russia's President Vladimir Putin has confirmed that a Russian cruise missile crossed into Finland last week in what he called an \"unintentional\" incident.",
-      "primarySource": "PBS/AP",
-      "primaryUrl": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
-      "publishedAt": "2026-12-28T18:22:33.000Z",
-      "day": "2026-12-29",
-      "impactScore": 57,
-      "heatScore": 59,
-      "compositeScore": 58,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证"
-      ],
-      "sources": [
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/putin-calls-russian-missile-crossing-into-finland-an-unintentional-incident",
-          "publishedAt": "2026-12-28T18:22:33.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
-          "publishedAt": "2026-12-28T18:15:48.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-1synemc",
@@ -473,9 +480,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756931.shtml",
       "publishedAt": "2026-12-29T15:18:48.000Z",
       "day": "2026-12-29",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 54,
+      "heatScore": 50,
+      "compositeScore": 52,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -486,8 +493,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -495,47 +501,6 @@
           "lang": "zh",
           "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756931.shtml",
           "publishedAt": "2026-12-29T15:18:48.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1dlyzjg",
-      "category": "finance",
-      "titleZh": "消费品以旧换新政策突出精准化精细化",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社北京12月29日电 (记者 王恩博)中国国家发改委、财政部印发的《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》29日对外公布，明确2027年“两新”政策的支持范围、补助标准、实施方式等。官方称，明年“两新”政策突出精准化精细化要求。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756917.shtml",
-      "publishedAt": "2026-12-29T14:44:42.000Z",
-      "day": "2026-12-29",
-      "impactScore": 45,
-      "heatScore": 60,
-      "compositeScore": 51,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
-          "publishedAt": "2026-12-29T12:45:08.000Z",
           "isOfficial": false
         }
       ],
@@ -556,8 +521,8 @@
       "primaryUrl": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
       "publishedAt": "2026-12-29T12:03:33.000Z",
       "day": "2026-12-29",
-      "impactScore": 49,
-      "heatScore": 51,
+      "impactScore": 52,
+      "heatScore": 46,
       "compositeScore": 50,
       "sourceCount": 1,
       "crossLang": false,
@@ -568,8 +533,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -586,61 +550,20 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-1mknnpn",
+      "id": "gb-1tm440f",
       "category": "finance",
-      "titleZh": "多家支付机构银企直联业务端口遭AI入侵 公安机关提示风险",
+      "titleZh": "消费品以旧换新政策突出精准化精细化",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网北京12月29日电 公安部刑侦局29日称，近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。",
+      "summaryZh": "中新社北京12月29日电 (记者 王恩博)中国国家发改委、财政部印发的《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》29日对外公布，明确2027年“两新”政策的支持范围、补助标准、实施方式等。官方称，明年“两新”政策突出精准化精细化要求。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
-      "publishedAt": "2026-12-29T11:53:31.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
+      "publishedAt": "2026-12-29T12:45:08.000Z",
       "day": "2026-12-29",
       "impactScore": 47,
-      "heatScore": 51,
-      "compositeScore": 49,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
-          "publishedAt": "2026-12-29T11:53:31.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1lffrq8",
-      "category": "finance",
-      "titleZh": "（经济观察）中国优化“两新”突出精准施策",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社北京12月29日电 (记者 王恩博)中国国家发改委、财政部印发的《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》29日对外公布。让资金精准投向更需要的领域，成为明年优化“两新”政策的重点。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756892.shtml",
-      "publishedAt": "2026-12-29T13:41:50.000Z",
-      "day": "2026-12-29",
-      "impactScore": 45,
       "heatScore": 55,
-      "compositeScore": 49,
+      "compositeScore": 50,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -657,8 +580,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756892.shtml",
-          "publishedAt": "2026-12-29T13:41:50.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756851.shtml",
+          "publishedAt": "2026-12-29T12:45:08.000Z",
           "isOfficial": false
         }
       ],
@@ -707,6 +630,86 @@
       "bodySource": "CNBC"
     },
     {
+      "id": "gb-1mknnpn",
+      "category": "finance",
+      "titleZh": "多家支付机构银企直联业务端口遭AI入侵 公安机关提示风险",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网北京12月29日电 公安部刑侦局29日称，近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
+      "publishedAt": "2026-12-29T11:53:31.000Z",
+      "day": "2026-12-29",
+      "impactScore": 49,
+      "heatScore": 46,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756778.shtml",
+          "publishedAt": "2026-12-29T11:53:31.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1lffrq8",
+      "category": "finance",
+      "titleZh": "（经济观察）中国优化“两新”突出精准施策",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月29日电 (记者 王恩博)中国国家发改委、财政部印发的《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》29日对外公布。让资金精准投向更需要的领域，成为明年优化“两新”政策的重点。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756892.shtml",
+      "publishedAt": "2026-12-29T13:41:50.000Z",
+      "day": "2026-12-29",
+      "impactScore": 47,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756892.shtml",
+          "publishedAt": "2026-12-29T13:41:50.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
       "id": "gb-1m2cgh2",
       "category": "finance",
       "titleZh": "2026年广东游戏营收首破3000亿元",
@@ -718,8 +721,8 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756894.shtml",
       "publishedAt": "2026-12-29T13:43:54.000Z",
       "day": "2026-12-29",
-      "impactScore": 44,
-      "heatScore": 55,
+      "impactScore": 46,
+      "heatScore": 50,
       "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
@@ -731,8 +734,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -760,8 +762,8 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756805.shtml",
       "publishedAt": "2026-12-29T12:05:32.000Z",
       "day": "2026-12-29",
-      "impactScore": 45,
-      "heatScore": 51,
+      "impactScore": 47,
+      "heatScore": 46,
       "compositeScore": 47,
       "sourceCount": 1,
       "crossLang": false,
@@ -772,8 +774,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -801,8 +802,8 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-29/10756771.shtml",
       "publishedAt": "2026-12-29T10:50:19.000Z",
       "day": "2026-12-29",
-      "impactScore": 45,
-      "heatScore": 51,
+      "impactScore": 47,
+      "heatScore": 46,
       "compositeScore": 47,
       "sourceCount": 1,
       "crossLang": false,
@@ -813,8 +814,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {

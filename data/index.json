@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-29T18:57:59.913Z",
+  "updatedAt": "2026-12-30T03:38:42.020Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -113,14 +113,14 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 49
+      "count": 47
     },
     {
       "id": "nyt-world",
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 56
+      "count": 58
     },
     {
       "id": "cnbc-top",
@@ -155,14 +155,14 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 50
+      "count": 49
     },
     {
       "id": "bbc-world",
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 27
+      "count": 28
     },
     {
       "id": "guardian-business",
@@ -299,7 +299,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "俄罗斯和中国谴责美国对古巴的袭击"
+      "leadTitle": "第一财经：俄罗斯和中国在联合国紧急会议上谴责特朗普对古巴的袭击"
     },
     {
       "date": "2026-12-29",
@@ -308,7 +308,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "加沙卫生部称，以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达75,000人"
+      "leadTitle": "普京承认俄罗斯导弹上周在“无意”事件中进入芬兰"
     },
     {
       "date": "2026-12-28",
