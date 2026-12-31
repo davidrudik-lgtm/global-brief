@@ -2,9 +2,9 @@
   "date": "2026-12-30",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-31T03:48:20.970Z",
-  "candidateCount": 148,
-  "clusterCount": 129,
+  "updatedAt": "2026-12-31T18:55:19.814Z",
+  "candidateCount": 97,
+  "clusterCount": 83,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -77,56 +77,7 @@
       "bodySource": "Guardian"
     },
     {
-      "id": "gb-1a07bra",
-      "category": "politics",
-      "titleZh": "《纽约时报》如何就特朗普对古巴的袭击进行事实核查",
-      "originalTitle": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-      "primaryLang": "en",
-      "summaryZh": "我们的记者和视觉调查记者正在利用消息来源、照片、卫星图像和其他信息来揭示美国对古巴袭击的新情况。",
-      "summaryOriginal": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-      "publishedAt": "2026-12-30T13:48:53.000Z",
-      "day": "2026-12-30",
-      "impactScore": 65,
-      "heatScore": 75,
-      "compositeScore": 69,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "全球峰会/选举与政局"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-          "publishedAt": "2026-12-29T20:01:57.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-          "publishedAt": "2026-12-30T13:48:53.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-iz4ovu",
+      "id": "gb-nutcbs",
       "category": "politics",
       "titleZh": "特朗普表示，他与普京就俄罗斯袭击乌克兰的囚犯交换问题进行了交谈",
       "originalTitle": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine",
@@ -134,17 +85,17 @@
       "summaryZh": "交流计划于周三进行。此前，12 月中旬，这场近 5 年战争中规模最大的一次交火发生在两天内，当时的交火量仅超过 2,000 人。",
       "summaryOriginal": "The exchange is planned for Wednesday. It follows the largest exchange of the nearly 5-year-old war in mid-December when just over 2,000 were exchanged over two days.",
       "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUF4d3FwdkZNaElnNTNibEFDcXVXMG5Yc2hhd0tlZlZiU0dTN3NzNTRENHlLNzhDM0tzUWk4QkhRaVpNZWlzcUllRHpvUW03Q1lvZEd5MW9sd1FMMV9rcGR1REdCUjIweEJJTkpkNEpKdGFTbnZEd1NuQjRZUFZJMDNTRE1uaWYyN3FQRHhfbFBQQ2c0V1BHaE1YUGZ5V3JHQTEyaVVLYVRSYWpHVTNTcjAtTTg2NmY4?oc=5",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
       "publishedAt": "2026-12-30T15:48:17.000Z",
       "day": "2026-12-30",
-      "impactScore": 62,
+      "impactScore": 57,
       "heatScore": 80,
-      "compositeScore": 69,
+      "compositeScore": 66,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
@@ -430,9 +381,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261230-%E8%B7%AF%E9%80%8F%E7%8B%AC%E5%AE%B6-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8D%AE%E6%8A%A5%E6%9B%BE%E7%9C%8B%E5%88%B0%E5%8F%A4%E5%B7%B4%E6%88%96%E6%9E%84%E6%88%90%E5%A8%81%E8%83%81%E7%9A%84%E4%BB%A5%E8%89%B2%E5%88%97%E6%83%85%E6%8A%A5",
       "publishedAt": "2026-12-30T12:38:08.000Z",
       "day": "2026-12-30",
-      "impactScore": 57,
+      "impactScore": 59,
       "heatScore": 50,
-      "compositeScore": 54,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -538,6 +489,47 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-y5x8us",
+      "category": "politics",
+      "titleZh": "俄罗斯和乌克兰在短暂假期停火开始前交换更多囚犯",
+      "originalTitle": "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
+      "primaryLang": "en",
+      "summaryZh": "官员们称，俄罗斯和乌克兰周三在白俄罗斯的一次行动中交换了双方 350 名战俘，而此时距离莫斯科和基辅发动远程轰炸几小时，又在另一次假期停火之前。",
+      "summaryOriginal": "Russia and Ukraine exchanged 350 prisoners of war from each side Wednesday during an operation in Belarus, officials said, hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+      "publishedAt": "2026-12-30T14:15:59.000Z",
+      "day": "2026-12-30",
+      "impactScore": 50,
+      "heatScore": 55,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+          "publishedAt": "2026-12-30T14:15:59.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-zkx6pe",

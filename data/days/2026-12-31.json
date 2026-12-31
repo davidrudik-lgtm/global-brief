@@ -1,24 +1,88 @@
 {
   "date": "2026-12-31",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2026-12-31T03:48:20.970Z",
-  "candidateCount": 156,
-  "clusterCount": 139,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2026-12-31T18:55:19.814Z",
+  "candidateCount": 199,
+  "clusterCount": 175,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-ghc0e",
+      "id": "gb-1dt32tg",
+      "category": "politics",
+      "titleZh": "特朗普签署立法至少到2042年禁止中国汽车",
+      "originalTitle": "Trump signs legislation to ban Chinese cars through at least 2042",
+      "primaryLang": "en",
+      "summaryZh": "这项措施是华盛顿几十年来最大的汽车行业行动之一，是出于对国家安全和就业的担忧而采取的。",
+      "summaryOriginal": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+      "publishedAt": "2026-12-31T11:13:48.000Z",
+      "day": "2026-12-31",
+      "impactScore": 82,
+      "heatScore": 96,
+      "compositeScore": 88,
+      "sourceCount": 4,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "主权财政/关税与贸易",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "4 家独立信源印证",
+        "近 8 小时动态",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+          "publishedAt": "2026-12-31T11:13:48.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T07:20:23.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+          "publishedAt": "2026-12-31T10:17:27.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "publishedAt": "2026-12-31T10:27:05.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-iqcrm9",
       "category": "finance",
       "titleZh": "美联储会议纪要：几乎所有官员预计未来将继续加息",
-      "originalTitle": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+      "originalTitle": "Fed rate hike fears drag gold towards worst annual loss since 2013",
       "primaryLang": "en",
       "summaryZh": "中新社华盛顿12月30日电 (记者 沙晗汀)美国联邦储备委员会12月30日公布的2026年12月货币政策会议纪要显示，几乎所有与会官员均认为，进一步提高联邦基金利率目标区间可能是“合适的”。",
       "summaryOriginal": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
       "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-      "publishedAt": "2026-12-31T03:30:48.000Z",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+      "publishedAt": "2026-12-31T13:45:03.000Z",
       "day": "2026-12-31",
       "impactScore": 79,
       "heatScore": 98,
@@ -53,17 +117,17 @@
           "isOfficial": false
         },
         {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/",
+          "publishedAt": "2026-12-30T22:53:38.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "CNBC",
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
           "publishedAt": "2026-12-30T19:43:41.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-          "publishedAt": "2026-12-30T21:20:02.000Z",
           "isOfficial": false
         },
         {
@@ -81,10 +145,10 @@
           "isOfficial": false
         },
         {
-          "name": "The Hill",
+          "name": "Guardian",
           "lang": "en",
-          "url": "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/",
-          "publishedAt": "2026-12-30T22:53:38.000Z",
+          "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+          "publishedAt": "2026-12-30T21:20:02.000Z",
           "isOfficial": false
         }
       ],
@@ -94,16 +158,121 @@
       "bodySource": "中新网国际"
     },
     {
-      "id": "gb-ogv1v3",
+      "id": "gb-zc1m8d",
       "category": "politics",
-      "titleZh": "俄罗斯和乌克兰在新年停火前发动致命袭击",
-      "originalTitle": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "titleZh": "尽管相互攻击，俄罗斯和乌克兰在短暂停火开始之前交换了更多囚犯",
+      "originalTitle": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
       "primaryLang": "en",
-      "summaryZh": "袭击发生之际，莫斯科和基辅之间即将进行大规模囚犯交换。",
-      "summaryOriginal": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "summaryZh": "乌克兰哈尔科夫市市长表示，在 48 小时休战的第一天，一名青少年在乌克兰城市哈尔科夫被一架俄罗斯无人机炸死。",
+      "summaryOriginal": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+      "publishedAt": "2026-12-31T14:55:56.000Z",
+      "day": "2026-12-31",
+      "impactScore": 64,
+      "heatScore": 92,
+      "compositeScore": 75,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+          "publishedAt": "2026-12-30T18:54:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T14:55:56.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
+          "publishedAt": "2026-12-30T23:40:09.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-ev2xs3",
+      "category": "politics",
+      "titleZh": "据报道，特朗普正在权衡美国的重大打击，伊朗警告称其已“上膛”",
+      "originalTitle": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "primaryLang": "en",
+      "summaryZh": "有报道称美国总统在周三的会议上讨论恢复重大作战行动，油价上涨逾 6%。",
+      "summaryOriginal": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
       "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T01:03:04.000Z",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T12:33:17.000Z",
+      "day": "2026-12-31",
+      "impactScore": 73,
+      "heatScore": 75,
+      "compositeScore": 74,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T12:33:17.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+          "publishedAt": "2026-12-31T11:43:09.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-6d9oeq",
+      "category": "politics",
+      "titleZh": "伊朗外长表示，特朗普考虑重新发动袭击，伊朗“已做好战争准备”",
+      "originalTitle": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+      "primaryLang": "en",
+      "summaryZh": "伊朗部长阿巴斯·阿拉格奇发表此番言论之前，有报道称特朗普总统正在考虑采取新的军事行动。",
+      "summaryOriginal": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+      "publishedAt": "2026-12-31T15:08:32.000Z",
       "day": "2026-12-31",
       "impactScore": 57,
       "heatScore": 75,
@@ -122,17 +291,106 @@
       ],
       "sources": [
         {
-          "name": "BBC",
+          "name": "NYT",
           "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T17:46:28.000Z",
+          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+          "publishedAt": "2026-12-31T15:08:32.000Z",
           "isOfficial": false
         },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html",
+          "publishedAt": "2026-12-31T12:29:06.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1849mac",
+      "category": "politics",
+      "titleZh": "豪猪法案生效 对台140亿美元军售仍待批",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普签署“豪猪法案”，简化对台军售程序，使台湾在部分军售审批中享有与北约成员国同等的待遇。不过，这并不意味着特朗普已经批准搁置数月、价值约140亿美元的新一批对台军售。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E8%B1%AA%E7%8C%AA%E6%B3%95%E6%A1%88%E7%94%9F%E6%95%88-%E5%AF%B9%E5%8F%B0140%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%9B%E5%94%AE%E4%BB%8D%E5%BE%85%E6%89%B9/a-80325269?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-31T12:48:00.000Z",
+      "day": "2026-12-31",
+      "impactScore": 72,
+      "heatScore": 50,
+      "compositeScore": 63,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E8%B1%AA%E7%8C%AA%E6%B3%95%E6%A1%88%E7%94%9F%E6%95%88-%E5%AF%B9%E5%8F%B0140%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%9B%E5%94%AE%E4%BB%8D%E5%BE%85%E6%89%B9/a-80325269?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-31T12:48:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-jjg217",
+      "category": "politics",
+      "titleZh": "俄罗斯和乌克兰在新年停火前发动致命袭击",
+      "originalTitle": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "primaryLang": "en",
+      "summaryZh": "袭击发生之际，莫斯科和基辅之间即将进行大规模囚犯交换。",
+      "summaryOriginal": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "primarySource": "联合早报",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNTlBWGZfS0VFdkRLU0pSMlE5X1otMFdKTzAyRkxsWnVwQmFUNEtDQjIyU1NCR2M1dDI4RzNjbThlMGM1VGZTaFVQOUxkR3A3Z0EwRjNqbWRhbmxfd1NUU3JYZ29taE51bURtTHVMaFlCRUxCcGJPZm50OFA4MFItckFULXBPNjZpc2dZWDJVQWRVNGJhQzEteVdQdzN5d1E?oc=5",
+      "publishedAt": "2026-12-31T01:03:04.000Z",
+      "day": "2026-12-31",
+      "impactScore": 57,
+      "heatScore": 62,
+      "compositeScore": 59,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证"
+      ],
+      "sources": [
         {
           "name": "联合早报",
           "lang": "en",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNTlBWGZfS0VFdkRLU0pSMlE5X1otMFdKTzAyRkxsWnVwQmFUNEtDQjIyU1NCR2M1dDI4RzNjbThlMGM1VGZTaFVQOUxkR3A3Z0EwRjNqbWRhbmxfd1NUU3JYZ29taE51bURtTHVMaFlCRUxCcGJPZm50OFA4MFItckFULXBPNjZpc2dZWDJVQWRVNGJhQzEteVdQdzN5d1E?oc=5",
           "publishedAt": "2026-12-31T01:03:04.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T17:46:28.000Z",
           "isOfficial": false
         }
       ],
@@ -154,8 +412,8 @@
       "publishedAt": "2026-12-30T16:14:22.000Z",
       "day": "2026-12-31",
       "impactScore": 71,
-      "heatScore": 42,
-      "compositeScore": 59,
+      "heatScore": 39,
+      "compositeScore": 58,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -183,129 +441,111 @@
       "bodySource": "RFI中文"
     },
     {
-      "id": "gb-fspzte",
+      "id": "gb-1fqou00",
       "category": "politics",
-      "titleZh": "克里姆林宫表示，美国正致力于一月份举行新一轮俄罗斯-乌克兰和平谈判",
-      "originalTitle": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
-      "primaryLang": "en",
-      "summaryZh": "弗拉基米尔·普京总统致电特朗普总统，告诉他他希望达成“全面”解决方案，而不仅仅是暂停。",
-      "summaryOriginal": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
-      "publishedAt": "2026-12-30T20:26:15.000Z",
-      "day": "2026-12-31",
-      "impactScore": 50,
-      "heatScore": 71,
-      "compositeScore": 58,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
-          "publishedAt": "2026-12-30T17:11:43.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-          "publishedAt": "2026-12-30T20:26:15.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Al Jazeera"
-    },
-    {
-      "id": "gb-fkq4vp",
-      "category": "politics",
-      "titleZh": "特朗普已正式向国会通报古巴袭击事件，称袭击是“有限的、有节制的、有计划的”",
-      "originalTitle": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
-      "primaryLang": "en",
-      "summaryZh": "唐纳德·特朗普总统已正式向国会通报他在古巴的军事行动，称对哈瓦那海军造船厂的空袭“符合我保护美国人和美国国内外利益以及促进美国国家安全的责任”。",
-      "summaryOriginal": "President Donald Trump has formally notified Congress of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security.\"",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5",
-      "publishedAt": "2026-12-31T00:47:30.000Z",
-      "day": "2026-12-31",
-      "impactScore": 42,
-      "heatScore": 83,
-      "compositeScore": 58,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5",
-          "publishedAt": "2026-12-30T22:41:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
-          "publishedAt": "2026-12-31T00:47:30.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
-          "publishedAt": "2026-12-30T23:16:10.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-1q52fzm",
-      "category": "politics",
-      "titleZh": "外媒：特朗普召开内阁级会议 讨论是否重启对伊朗空袭",
+      "titleZh": "2027如期而至 全球局势波诡云谲",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网12月31日电 据美国阿克西奥斯新闻网站、《今日美国》等外媒援引美国官员报道，当地时间12月30日，美国总统特朗普将召开内阁级会议，讨论是否重启针对伊朗的大规模军事行动。",
+      "summaryZh": "辞旧迎新之际，俄乌冲突、中东战争与恶劣气候造成的旧伤尚未抚平，美国突袭古巴再度引发国际公愤。亚洲媒体就“美中俄可能就共享全球势力范围达成默契”、 “国际机制缺乏强制力” 等话题进行广泛讨论之际，印度亮出7.8%经济增长率领跑亚洲，使这一地区被视为新年度全球经济发展的重要引擎。",
       "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml",
-      "publishedAt": "2026-12-31T00:24:13.000Z",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F/20261231-2027%E5%A6%82%E6%9C%9F%E8%80%8C%E8%87%B3-%E5%85%A8%E7%90%83%E5%B1%80%E5%8A%BF%E6%B3%A2%E8%AF%A1%E4%BA%91%E8%B0%B2",
+      "publishedAt": "2026-12-31T11:27:03.000Z",
       "day": "2026-12-31",
-      "impactScore": 57,
-      "heatScore": 51,
-      "compositeScore": 55,
+      "impactScore": 64,
+      "heatScore": 46,
+      "compositeScore": 57,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
         "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F/20261231-2027%E5%A6%82%E6%9C%9F%E8%80%8C%E8%87%B3-%E5%85%A8%E7%90%83%E5%B1%80%E5%8A%BF%E6%B3%A2%E8%AF%A1%E4%BA%91%E8%B0%B2",
+          "publishedAt": "2026-12-31T11:27:03.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-9ozmla",
+      "category": "politics",
+      "titleZh": "德语媒体：特朗普牺牲台湾 德国无力应对",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "2026年行将落幕，台海安全却再添变数。德国《焦点》周刊认为，特朗普为了美国自身利益而牺牲台湾，却又不希望台海爆发战争。瑞士媒体则指出，美国对古巴动武可能削弱华盛顿在台湾问题上的可信度，加剧台海局势的不确定性。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E7%89%BA%E7%89%B2%E5%8F%B0%E6%B9%BE-%E5%BE%B7%E5%9B%BD%E6%97%A0%E5%8A%9B%E5%BA%94%E5%AF%B9/a-80325645?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-31T12:52:00.000Z",
+      "day": "2026-12-31",
+      "impactScore": 61,
+      "heatScore": 50,
+      "compositeScore": 57,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E7%89%BA%E7%89%B2%E5%8F%B0%E6%B9%BE-%E5%BE%B7%E5%9B%BD%E6%97%A0%E5%8A%9B%E5%BA%94%E5%AF%B9/a-80325645?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-31T12:52:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-1nzlewc",
+      "category": "finance",
+      "titleZh": "1-11月中国发行地方政府债券合计103865亿元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月31日电 (记者 赵建华)中国财政部12月31日公布的数据显示，2026年1-11月，全国发行新增地方政府债券50589亿元(人民币，下同)，其中一般债券7251亿元、专项债券43338亿元。全国发行再融资债券53276亿元，全国发行地方政府债券合计103865亿元。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10758177.shtml",
+      "publishedAt": "2026-12-31T12:19:47.000Z",
+      "day": "2026-12-31",
+      "impactScore": 59,
+      "heatScore": 51,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -314,57 +554,184 @@
       ],
       "sources": [
         {
-          "name": "中新网国际",
+          "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml",
-          "publishedAt": "2026-12-31T00:24:13.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758177.shtml",
+          "publishedAt": "2026-12-31T12:19:47.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "中新网国际"
+      "bodySource": "中新网财经"
     },
     {
-      "id": "gb-9f6k2d",
+      "id": "gb-vplf9x",
       "category": "politics",
-      "titleZh": "特朗普表示普京希望和平，乌克兰遭受大规模导弹和无人机袭击",
-      "originalTitle": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
-      "primaryLang": "en",
-      "summaryZh": "袭击发生之际，美国总统表示，与俄罗斯外长的新通话让他“强烈感觉到”莫斯科希望结束战争。俄罗斯在圣诞节和新年假期期间的三次短暂停火中的第二次前夕对乌克兰发动了大规模导弹和无人机袭击，停火将于周三晚些时候开始。尽管美国总统……，俄罗斯最新的致命袭击仍在继续。",
-      "summaryOriginal": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefires marking the Christmas and new year holidays, which was due to start later on Wednesday. The latest deadly Russian strikes were continuing even as the US president,…",
-      "primarySource": "Guardian",
-      "primaryUrl": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-      "publishedAt": "2026-12-30T16:02:46.000Z",
+      "titleZh": "2027年，乌克兰、伊朗、古巴……战争乌云挥之不去，那么中国会否入侵台湾？",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "大家好，法国主流日报头版在2026年的最后一天12月31日推出的议题各有千秋，例如《解放报》封面呼吁「别再扔了」！该报指出，尽管付出了努力，生活垃圾的总量减少得太慢，而且我们“灰色垃圾桶”中三分之二的物品本不该出现在那里。大家少买点，修一修，翻新一下吧……「乌克兰、伊朗、古巴… 2027年仍将笼罩在战争阴影下」则是《费加罗报》年终警句，该报认为，2026年的种种威胁将在新的一年里继续笼罩世界，而特朗普意图的不确定性以及普京针对北约的挑衅行为，都更将加剧这种局势。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261231-2027%E5%B9%B4%EF%BC%8C%E4%B9%8C%E5%85%8B%E5%85%B0-%E4%BC%8A%E6%9C%97-%E5%8F%A4%E5%B7%B4-%E6%88%98%E4%BA%89%E4%B9%8C%E4%BA%91%E6%8C%A5%E4%B9%8B%E4%B8%8D%E5%8E%BB%EF%BC%8C%E9%82%A3%E4%B9%88%E4%B8%AD%E5%9B%BD%E4%BC%9A%E5%90%A6%E5%85%A5%E4%BE%B5%E5%8F%B0%E6%B9%BE",
+      "publishedAt": "2026-12-31T11:17:48.000Z",
       "day": "2026-12-31",
-      "impactScore": 62,
-      "heatScore": 42,
-      "compositeScore": 54,
+      "impactScore": 61,
+      "heatScore": 46,
+      "compositeScore": 55,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
         "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
+        "牵涉 3 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪"
+        "单一首发信源追踪",
+        "近 8 小时动态"
       ],
       "sources": [
         {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-          "publishedAt": "2026-12-30T16:02:46.000Z",
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261231-2027%E5%B9%B4%EF%BC%8C%E4%B9%8C%E5%85%8B%E5%85%B0-%E4%BC%8A%E6%9C%97-%E5%8F%A4%E5%B7%B4-%E6%88%98%E4%BA%89%E4%B9%8C%E4%BA%91%E6%8C%A5%E4%B9%8B%E4%B8%8D%E5%8E%BB%EF%BC%8C%E9%82%A3%E4%B9%88%E4%B8%AD%E5%9B%BD%E4%BC%9A%E5%90%A6%E5%85%A5%E4%BE%B5%E5%8F%B0%E6%B9%BE",
+          "publishedAt": "2026-12-31T11:17:48.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Guardian"
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-efyujg",
+      "category": "finance",
+      "titleZh": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "根据美国人口普查局（U.S. Census Bureau）官方网页公布的贸易数据，今年前十个月，美国从台湾进口的货物商品总额已经超过2480亿美元，同期从中国进口的货物商品总额超过2470亿美元。台湾对美贸易顺差已累计超过1980亿美元。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-31T11:14:00.000Z",
+      "day": "2026-12-31",
+      "impactScore": 58,
+      "heatScore": 46,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "牵涉 3 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-31T11:14:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
+    },
+    {
+      "id": "gb-gtlrkc",
+      "category": "finance",
+      "titleZh": "前11月中国国有企业利润总额同比增长1.4%",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月31日电 (记者 赵建华)中国财政部2026年12月31日公布的数据显示，2026年1至11月，全国国有及国有控股企业(以下称国有企业)营业总收入同比下降3.3%，利润总额同比增长1.4%。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10758122.shtml",
+      "publishedAt": "2026-12-31T11:28:18.000Z",
+      "day": "2026-12-31",
+      "impactScore": 52,
+      "heatScore": 51,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758122.shtml",
+          "publishedAt": "2026-12-31T11:28:18.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-88n8gw",
+      "category": "finance",
+      "titleZh": "海南自贸港药械“零关税”政策落地两年 免税超9000万元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网海口12月31日电 (王子谦 苏丹)海南自贸港药品、医疗器械“零关税”政策自2024年12月31日落地以来，政策效应持续释放。海口海关31日披露，政策实施满两年累计进口“零关税”药械货值6.7亿元，免税超9000万元。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10758094.shtml",
+      "publishedAt": "2026-12-31T10:23:12.000Z",
+      "day": "2026-12-31",
+      "impactScore": 52,
+      "heatScore": 51,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758094.shtml",
+          "publishedAt": "2026-12-31T10:23:12.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     },
     {
       "id": "gb-132fmi2",
@@ -378,9 +745,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10757787.shtml",
       "publishedAt": "2026-12-31T03:24:32.000Z",
       "day": "2026-12-31",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -390,9 +757,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -420,9 +785,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10757710.shtml",
       "publishedAt": "2026-12-31T02:31:47.000Z",
       "day": "2026-12-31",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -432,9 +797,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -462,9 +825,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10757707.shtml",
       "publishedAt": "2026-12-31T02:31:35.000Z",
       "day": "2026-12-31",
-      "impactScore": 52,
-      "heatScore": 55,
-      "compositeScore": 53,
+      "impactScore": 54,
+      "heatScore": 42,
+      "compositeScore": 49,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -474,9 +837,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -493,46 +854,6 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-bvw3aq",
-      "category": "politics",
-      "titleZh": "俄乌再交换700名战俘 俄停火前大规模空袭乌克兰",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "俄罗斯与乌克兰周三再度交换战俘，双方各释放350人，是美国斡旋下最新一轮换俘行动。不过，在新年48小时停火生效前数小时，俄罗斯仍对乌克兰发动大规模导弹及无人机攻击，造成多人死伤及全国多地停电。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261230-%E4%BF%84%E4%B9%8C%E5%86%8D%E4%BA%A4%E6%8D%A2700%E5%90%8D%E6%88%98%E4%BF%98-%E4%BF%84%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%E4%B9%8C%E5%85%8B%E5%85%B0",
-      "publishedAt": "2026-12-30T16:18:59.000Z",
-      "day": "2026-12-31",
-      "impactScore": 59,
-      "heatScore": 42,
-      "compositeScore": 52,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261230-%E4%BF%84%E4%B9%8C%E5%86%8D%E4%BA%A4%E6%8D%A2700%E5%90%8D%E6%88%98%E4%BF%98-%E4%BF%84%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%E4%B9%8C%E5%85%8B%E5%85%B0",
-          "publishedAt": "2026-12-30T16:18:59.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
       "id": "gb-fb8mak",
       "category": "finance",
       "titleZh": "随着投资者评估美联储会议纪要，短期国债收益率小幅走低",
@@ -544,9 +865,9 @@
       "primaryUrl": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "publishedAt": "2026-12-30T21:17:47.000Z",
       "day": "2026-12-31",
-      "impactScore": 51,
-      "heatScore": 51,
-      "compositeScore": 51,
+      "impactScore": 54,
+      "heatScore": 39,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -555,9 +876,7 @@
         "央行/系统性政策信号"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -574,281 +893,26 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-arr0bx",
-      "category": "politics",
-      "titleZh": "乌克兰与俄罗斯第二次48小时停火生效",
-      "originalTitle": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "primaryLang": "en",
-      "summaryZh": "双方发动致命袭击后，新年休战协议将持续到 1 月 1 日晚上。",
-      "summaryOriginal": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-30T21:03:27.000Z",
-      "day": "2026-12-31",
-      "impactScore": 51,
-      "heatScore": 51,
-      "compositeScore": 51,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T21:03:27.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-kf4071",
-      "category": "politics",
-      "titleZh": "马萨诸塞州选民表示，他们希望政府提高透明度。立法者说不适合他们。",
-      "originalTitle": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
-      "primaryLang": "en",
-      "summaryZh": "开放政府倡导者长期以来一直指出，马萨诸塞州是该国唯一一个州长办公室、立法机关和司法机关在很大程度上不受公共记录要求约束的州。",
-      "summaryOriginal": "Open government advocates have long pointed out that Massachusetts is the only state in the country where the governor's office, Legislature and judiciary are all largely exempt from public records requirements.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMXlvdWxLSUZHQ284enUwZmxKWlpWZnZpTjJ6WS1ZZktzcGRHM05kN3doNzFqUzNjUkIwRklTdGdaeks3TFFhdVFnUWU4b19MWlVMZFB6ZEVuZXhEaTRHZkhGMm9EV0pJeERuRHlMUXlQdlZSUmFWaGNxa1o0NkhseGIyQXZXVlVscWhfaGVYU2VlN01iYlNTdloxRW1SR1Z5WHJzbzZR?oc=5",
-      "publishedAt": "2026-12-30T20:07:28.000Z",
-      "day": "2026-12-31",
-      "impactScore": 38,
-      "heatScore": 71,
-      "compositeScore": 51,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMXlvdWxLSUZHQ284enUwZmxKWlpWZnZpTjJ6WS1ZZktzcGRHM05kN3doNzFqUzNjUkIwRklTdGdaeks3TFFhdVFnUWU4b19MWlVMZFB6ZEVuZXhEaTRHZkhGMm9EV0pJeERuRHlMUXlQdlZSUmFWaGNxa1o0NkhseGIyQXZXVlVscWhfaGVYU2VlN01iYlNTdloxRW1SR1Z5WHJzbzZR?oc=5",
-          "publishedAt": "2026-12-30T19:23:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them",
-          "publishedAt": "2026-12-30T20:07:28.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
-      "id": "gb-s7wpbp",
-      "category": "politics",
-      "titleZh": "国际锐评丨认清日本海外“洗脑”工程的深层图谋",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "近日，有媒体曝光，日本在菲律宾推动修建多处纪念“神风特攻队”的设施，多次公开举办所谓“慰灵祭”，企图把侵略扩张、残害受害国民众包装为所谓“为国捐躯”。与此同时，在新加坡，一座设有侵华日军甲级战犯寺内寿一的衣冠冢以及葬有135名日本战犯的墓园被包装成“网红公园”，还被纳入日新文化交流活动。这些绝非孤立的民间纪念行为，而是日本右翼势力长期推进系统性历史认知渗透工程的重要一环，目的是为战争罪行翻案、为军国主义招魂、为“再军事化”开道。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-31/10757723.shtml",
-      "publishedAt": "2026-12-31T02:21:52.000Z",
-      "day": "2026-12-31",
-      "impactScore": 47,
-      "heatScore": 55,
-      "compositeScore": 50,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757723.shtml",
-          "publishedAt": "2026-12-31T02:21:52.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-j83j71",
+      "id": "gb-1uslc95",
       "category": "finance",
-      "titleZh": "2026 年加密货币黑客损失增加两倍多，创历史新高，盗窃总额达 100 亿美元",
-      "originalTitle": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "titleZh": "华尔街2026年的最后考验",
+      "originalTitle": "Wall Street's last test of 2026",
       "primaryLang": "en",
-      "summaryZh": "2026 年，加密货币黑客攻击造成的损失增加了两倍以上，达到创纪录的 91 亿美元。币安占据了大部分损失，但损失也超出了最大的黑客攻击。",
-      "summaryOriginal": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+      "summaryZh": "美联储12月会议纪要的发布凸显了政策制定者的鹰派立场。",
+      "summaryOriginal": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
       "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-      "publishedAt": "2026-12-31T03:26:20.000Z",
+      "primaryUrl": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+      "publishedAt": "2026-12-31T11:22:00.000Z",
       "day": "2026-12-31",
-      "impactScore": 46,
-      "heatScore": 55,
-      "compositeScore": 50,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-          "publishedAt": "2026-12-31T03:26:20.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-19agafi",
-      "category": "finance",
-      "titleZh": "海南多措并举吸引航运保险资源集聚",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网海口12月31日电 (张月和)推进航运服务业高质量发展，航运保险是重要支撑。海南省委金融办协调服务处处长付伟华30日在海口表示，海南省委金融办将会同省交通运输厅、省财政厅等相关单位，完善航运保险保障体系，以吸引航运保险资源集聚。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10757792.shtml",
-      "publishedAt": "2026-12-31T03:14:09.000Z",
-      "day": "2026-12-31",
-      "impactScore": 45,
-      "heatScore": 55,
-      "compositeScore": 49,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757792.shtml",
-          "publishedAt": "2026-12-31T03:14:09.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-g4pi90",
-      "category": "finance",
-      "titleZh": "2026年三季度我国外债延续总体平稳态势",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "国家外汇管理局昨天(30日)发布的数据显示，截至今年9月末，我国全口径(含本外币)外债余额为173301亿元人民币，三季度我国外债延续总体平稳态势。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10757666.shtml",
-      "publishedAt": "2026-12-31T00:52:26.000Z",
-      "day": "2026-12-31",
-      "impactScore": 44,
-      "heatScore": 55,
+      "impactScore": 50,
+      "heatScore": 46,
       "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "核心市场与重大并购",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757666.shtml",
-          "publishedAt": "2026-12-31T00:52:26.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-rw78k6",
-      "category": "finance",
-      "titleZh": "因将古驰顶级客户比作“可不断挤奶的奶牛”，开云集团CEO公开道歉",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "法国奢侈品集团开云（Kering）首席执行官卢卡·德梅奥（Luca de Meo）周三就此前将古驰（Gucci）最富有的客户称为“疯子”，并称可以像“挤奶牛一样”从他们身上榨取利润的言论公开道歉。据金融时报此前的报道，今年以来，由于中国消费者支出疲软以及人工智能驱动的股市波动抑制了对高端鞋包的需求，欧洲顶级奢侈品集团的市值已蒸发约 2500 亿欧元，其中就包括古驰的母公司开运集团。",
-      "summaryOriginal": "",
-      "primarySource": "RFI中文",
-      "primaryUrl": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261230-%E5%9B%A0%E5%B0%86%E5%8F%A4%E9%A9%B0%E9%A1%B6%E7%BA%A7%E5%AE%A2%E6%88%B7%E6%AF%94%E4%BD%9C-%E5%8F%AF%E4%B8%8D%E6%96%AD%E6%8C%A4%E5%A5%B6%E7%9A%84%E5%A5%B6%E7%89%9B-%EF%BC%8C%E5%BC%80%E4%BA%91%E9%9B%86%E5%9B%A2ceo%E5%85%AC%E5%BC%80%E9%81%93%E6%AD%89",
-      "publishedAt": "2026-12-30T20:02:53.000Z",
-      "day": "2026-12-31",
-      "impactScore": 42,
-      "heatScore": 46,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "牵涉 2 个主要经济体/热点地区",
-        "含明确量化金额或幅度"
+        "央行/系统性政策信号"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -856,58 +920,17 @@
       ],
       "sources": [
         {
-          "name": "RFI中文",
-          "lang": "zh",
-          "url": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261230-%E5%9B%A0%E5%B0%86%E5%8F%A4%E9%A9%B0%E9%A1%B6%E7%BA%A7%E5%AE%A2%E6%88%B7%E6%AF%94%E4%BD%9C-%E5%8F%AF%E4%B8%8D%E6%96%AD%E6%8C%A4%E5%A5%B6%E7%9A%84%E5%A5%B6%E7%89%9B-%EF%BC%8C%E5%BC%80%E4%BA%91%E9%9B%86%E5%9B%A2ceo%E5%85%AC%E5%BC%80%E9%81%93%E6%AD%89",
-          "publishedAt": "2026-12-30T20:02:53.000Z",
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+          "publishedAt": "2026-12-31T11:22:00.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "native",
+      "translationStatus": "translated",
       "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "RFI中文"
-    },
-    {
-      "id": "gb-gjdymc",
-      "category": "finance",
-      "titleZh": "2026中国经济回眸｜激活“大”的潜能",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "“我国是有14亿多人口的超大规模市场，多层次差异化的需求潜力巨大。随着经济的持续发展和人民生活水平的提高，商品和服务供给的不断优化，新业态新场景持续涌现，我国消费市场的潜力有望逐步释放。”国家统计局新闻发言人王冠华在国新办10月19日举行的新闻发布会上回答记者提问时这样说。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10757754.shtml",
-      "publishedAt": "2026-12-31T03:10:09.000Z",
-      "day": "2026-12-31",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757754.shtml",
-          "publishedAt": "2026-12-31T03:10:09.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
+      "bodyLang": "en",
+      "bodySource": "CNBC"
     }
   ]
 }

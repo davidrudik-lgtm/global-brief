@@ -1,0 +1,873 @@
+{
+  "date": "2027-01-01",
+  "edition": "morning",
+  "editionLabel": "晨报",
+  "updatedAt": "2026-12-31T18:55:19.814Z",
+  "candidateCount": 60,
+  "clusterCount": 52,
+  "financeCount": 10,
+  "politicsCount": 10,
+  "stories": [
+    {
+      "id": "gb-1dc1p6k",
+      "category": "finance",
+      "titleZh": "特朗普对精炼铜进口征收15%关税",
+      "originalTitle": "Trump hits refined copper imports with 15% tariff",
+      "primaryLang": "en",
+      "summaryZh": "特朗普从 1 月 1 日起对美国精炼铜进口征收 15% 的关税后，铜期货上涨。该关税将于 2028 年升至 30%。",
+      "summaryOriginal": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+      "publishedAt": "2026-12-31T18:04:43.000Z",
+      "day": "2027-01-01",
+      "impactScore": 78,
+      "heatScore": 92,
+      "compositeScore": 84,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+          "publishedAt": "2026-12-31T16:44:05.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5",
+          "publishedAt": "2026-12-31T17:17:47.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "publishedAt": "2026-12-31T18:04:43.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1w2c0n5",
+      "category": "finance",
+      "titleZh": "市场下跌、油价飙升、国债收益率上升，为动荡的 2026 年画上句号",
+      "originalTitle": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+      "primaryLang": "en",
+      "summaryZh": "随着投资者权衡通胀、加息和政治风险，美国贷款的主要基准将于年底自 2001 年以来首次超过 5%。",
+      "summaryOriginal": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
+      "publishedAt": "2026-12-31T17:19:31.000Z",
+      "day": "2027-01-01",
+      "impactScore": 72,
+      "heatScore": 75,
+      "compositeScore": 73,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
+          "publishedAt": "2026-12-31T16:30:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+          "publishedAt": "2026-12-31T17:19:31.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1kzdlpl",
+      "category": "politics",
+      "titleZh": "俄罗斯和乌克兰进入为期两天的新年停火并交换数百名囚犯",
+      "originalTitle": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+      "primaryLang": "en",
+      "summaryZh": "俄罗斯报告前线战斗有所减少，但结束战争的努力仍然停滞不前。",
+      "summaryOriginal": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+      "publishedAt": "2026-12-31T17:40:00.000Z",
+      "day": "2027-01-01",
+      "impactScore": 60,
+      "heatScore": 75,
+      "compositeScore": 66,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+          "publishedAt": "2026-12-31T17:40:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+          "publishedAt": "2026-12-31T16:05:31.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-h7u4ew",
+      "category": "politics",
+      "titleZh": "据称特朗普正在考虑对伊朗实施新的打击，油价上涨",
+      "originalTitle": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "primaryLang": "en",
+      "summaryZh": "据报道，总统会见国家安全助手唐纳德·特朗普在与美国安全官员会面讨论在霍尔木兹海峡大规模袭击伊朗的可能性后，布伦特原油价格有望比 2026 年初上涨 45%。国际石油基准布伦特原油价格周四上涨逾 6%，至每盎司 90 美元左右。",
+      "summaryOriginal": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "publishedAt": "2026-12-31T17:05:15.000Z",
+      "day": "2027-01-01",
+      "impactScore": 60,
+      "heatScore": 70,
+      "compositeScore": 64,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "publishedAt": "2026-12-31T17:05:15.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+          "publishedAt": "2026-12-31T16:52:54.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-l593x4",
+      "category": "politics",
+      "titleZh": "特朗普签署法案，禁止中国汽车进入美国至少15年，美国汽车制造商获胜",
+      "originalTitle": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+      "primaryLang": "en",
+      "summaryZh": "该法案被称为《联网车辆安全法案》，于 12 月在两党支持下获得通过。",
+      "summaryOriginal": "Known as the Connected Vehicle Security Act, the bill was passed with bipartisan support in December.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+      "publishedAt": "2026-12-31T17:46:35.000Z",
+      "day": "2027-01-01",
+      "impactScore": 48,
+      "heatScore": 75,
+      "compositeScore": 59,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+          "publishedAt": "2026-12-31T17:46:35.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/administration/6310107-trump-chinese-car-ban-national-security/",
+          "publishedAt": "2026-12-31T16:58:38.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1n73w1d",
+      "category": "politics",
+      "titleZh": "特朗普宣布对进口精炼铜征收15%关税，国际铜价一度飙升超9%，AI产业成本恐将继续上涨",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普周三（12月30日）宣布，自2027年1月1日起对进口精炼铜征收15%的关税，推动国际铜价大幅上涨。根据这一决定，相关关税税率将在2028年进一步翻倍至30%。铜广泛用于制造电路，受到能源转型、国防开支增加，以及人工智能和数据中心蓬勃发展的共同推动，铜的需求正与日俱增。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%A3%E5%B8%83%E5%AF%B9%E8%BF%9B%E5%8F%A3%E7%B2%BE%E7%82%BC%E9%93%9C%E5%BE%81%E6%94%B615-%E5%85%B3%E7%A8%8E%EF%BC%8C%E5%9B%BD%E9%99%85%E9%93%9C%E4%BB%B7%E4%B8%80%E5%BA%A6%E9%A3%99%E5%8D%87%E8%B6%859-%EF%BC%8Cai%E4%BA%A7%E4%B8%9A%E6%88%90%E6%9C%AC%E6%81%90%E5%B0%86%E7%BB%A7%E7%BB%AD%E4%B8%8A%E6%B6%A8",
+      "publishedAt": "2026-12-31T18:15:23.000Z",
+      "day": "2027-01-01",
+      "impactScore": 59,
+      "heatScore": 50,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%A3%E5%B8%83%E5%AF%B9%E8%BF%9B%E5%8F%A3%E7%B2%BE%E7%82%BC%E9%93%9C%E5%BE%81%E6%94%B615-%E5%85%B3%E7%A8%8E%EF%BC%8C%E5%9B%BD%E9%99%85%E9%93%9C%E4%BB%B7%E4%B8%80%E5%BA%A6%E9%A3%99%E5%8D%87%E8%B6%859-%EF%BC%8Cai%E4%BA%A7%E4%B8%9A%E6%88%90%E6%9C%AC%E6%81%90%E5%B0%86%E7%BB%A7%E7%BB%AD%E4%B8%8A%E6%B6%A8",
+          "publishedAt": "2026-12-31T18:15:23.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-vb1owp",
+      "category": "politics",
+      "titleZh": "2026 年回顾：战争、选举和今年最大的事件",
+      "originalTitle": "2026 in review: Wars, elections and the year’s biggest stories",
+      "primaryLang": "en",
+      "summaryZh": "从美国对委内瑞拉的袭击到对古巴的袭击，涉及伊朗的战争，加沙和乌克兰正在进行的种族灭绝。",
+      "summaryOriginal": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+      "publishedAt": "2026-12-31T17:06:28.000Z",
+      "day": "2027-01-01",
+      "impactScore": 56,
+      "heatScore": 50,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+          "publishedAt": "2026-12-31T17:06:28.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-a1li2f",
+      "category": "finance",
+      "titleZh": "2027年塑造美国经济的三件大事",
+      "originalTitle": "Three big things that will shape the U.S. economy in 2027",
+      "primaryLang": "en",
+      "summaryZh": "通胀会放缓吗？人工智能热潮结束了吗？ “低雇佣、低解雇”的劳动力市场又如何呢？",
+      "summaryOriginal": "Will inflation slow? Is the AI boom over? What about the “low-hire, low-fire” labor market?",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-31T16:52:00.000Z",
+      "day": "2027-01-01",
+      "impactScore": 46,
+      "heatScore": 55,
+      "compositeScore": 50,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-31T16:52:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "MarketWatch"
+    },
+    {
+      "id": "gb-145ldfb",
+      "category": "politics",
+      "titleZh": "出于美国安全担忧，特朗普签署针对中国汽车技术的法律",
+      "originalTitle": "Trump signs law targeting Chinese vehicle technology over US security fears",
+      "primaryLang": "en",
+      "summaryZh": "新立法扩大了对外资参与美国汽车行业的限制，招致北京方面的批评。",
+      "summaryOriginal": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+      "publishedAt": "2026-12-31T18:20:35.000Z",
+      "day": "2027-01-01",
+      "impactScore": 49,
+      "heatScore": 50,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+          "publishedAt": "2026-12-31T18:20:35.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-ruzdmz",
+      "category": "politics",
+      "titleZh": "2027 年能源投资展望：值得关注的四大主题",
+      "originalTitle": "Energy investing outlook for 2027: Four themes to watch",
+      "primaryLang": "en",
+      "summaryZh": "2027 年太阳能、风能、核能和电池存储股能否吸引买家回归？股票屏幕显示所选股票比分析师的中位价格目标低多少。",
+      "summaryOriginal": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "publishedAt": "2026-12-31T17:02:05.000Z",
+      "day": "2027-01-01",
+      "impactScore": 48,
+      "heatScore": 50,
+      "compositeScore": 49,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+          "publishedAt": "2026-12-31T17:02:05.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-rz7w6k",
+      "category": "politics",
+      "titleZh": "俄乌新年停火协议总体得到遵守，乌克兰称2026年收复失地创四年新高",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "综合法新社和路透社的报导，乌克兰与俄罗斯之间的新年停火协议周四（12月31日）似乎总体上得到了遵守，为饱受战争之苦的民众带来难得的喘息机会。尤其是在乌克兰首都基辅，当天没有响起任何防空警报。此外，同一天，乌克兰军方最高指挥官表示，乌军2026年从俄罗斯手中收复的失地面积创下四年来新高。乌方同时强调，俄军目前在战场上几乎已无法取得实质性进展。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E4%BF%84%E4%B9%8C%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E6%80%BB%E4%BD%93%E5%BE%97%E5%88%B0%E9%81%B5%E5%AE%88%EF%BC%8C%E4%B9%8C%E5%85%8B%E5%85%B0%E7%A7%B02026%E5%B9%B4%E6%94%B6%E5%A4%8D%E5%A4%B1%E5%9C%B0%E5%88%9B%E5%9B%9B%E5%B9%B4%E6%96%B0%E9%AB%98",
+      "publishedAt": "2026-12-31T18:38:09.000Z",
+      "day": "2027-01-01",
+      "impactScore": 47,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E4%BF%84%E4%B9%8C%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E6%80%BB%E4%BD%93%E5%BE%97%E5%88%B0%E9%81%B5%E5%AE%88%EF%BC%8C%E4%B9%8C%E5%85%8B%E5%85%B0%E7%A7%B02026%E5%B9%B4%E6%94%B6%E5%A4%8D%E5%A4%B1%E5%9C%B0%E5%88%9B%E5%9B%9B%E5%B9%B4%E6%96%B0%E9%AB%98",
+          "publishedAt": "2026-12-31T18:38:09.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-1i3ml0p",
+      "category": "politics",
+      "titleZh": "2026 年俄罗斯与乌克兰最后一次交换释放 700 名囚犯",
+      "originalTitle": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+      "primaryLang": "en",
+      "summaryZh": "俄罗斯和乌克兰完成重大战俘交换，两天内释放700名军人",
+      "summaryOriginal": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+      "publishedAt": "2026-12-31T16:03:24.000Z",
+      "day": "2027-01-01",
+      "impactScore": 46,
+      "heatScore": 50,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+          "publishedAt": "2026-12-31T16:03:24.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-1s4kjse",
+      "category": "finance",
+      "titleZh": "Groq 寻求驳回针对 200 亿美元 Nvidia 授权协议的员工诉讼",
+      "originalTitle": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+      "primaryLang": "en",
+      "summaryZh": "半导体初创公司表示，“收购雇佣”交易是一笔意外之财，传统并购法不适用",
+      "summaryOriginal": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d",
+      "publishedAt": "2026-12-31T17:32:38.000Z",
+      "day": "2027-01-01",
+      "impactScore": 40,
+      "heatScore": 55,
+      "compositeScore": 46,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d",
+          "publishedAt": "2026-12-31T17:32:38.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "FT"
+    },
+    {
+      "id": "gb-1bpvv8q",
+      "category": "politics",
+      "titleZh": "五角大楼称，中国已演练让美军介入台湾冲突",
+      "originalTitle": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "primaryLang": "en",
+      "summaryZh": "据五角大楼称，中国在扩大打击、封锁或夺取台湾岛屿的选择范围之际，已经演练了让美军介入台湾冲突的方法。",
+      "summaryOriginal": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "publishedAt": "2026-12-31T17:03:21.000Z",
+      "day": "2027-01-01",
+      "impactScore": 37,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+          "publishedAt": "2026-12-31T17:03:21.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1e6uf99",
+      "category": "finance",
+      "titleZh": "投资者 Dan Niles 在 2027 年看好这四只股票，并且看好现金。这就是为什么",
+      "originalTitle": "Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why",
+      "primaryLang": "en",
+      "summaryZh": "奈尔斯投资管理公司创始人丹·奈尔斯建议投资者购买一些三个月期国债，并买入谷歌、苹果、亚马逊和 Meta 的股票。",
+      "summaryOriginal": "Niles Investment Management founder Dan Niles recommends investors buy some three-month T-bills and pick up shares of Google, Apple, Amazon and Meta.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/31/investor-dan-niles-likes-these-stocks-in-2027-and-cash-heres-why.html",
+      "publishedAt": "2026-12-31T18:48:04.000Z",
+      "day": "2027-01-01",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/investor-dan-niles-likes-these-stocks-in-2027-and-cash-heres-why.html",
+          "publishedAt": "2026-12-31T18:48:04.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1d9gtm2",
+      "category": "finance",
+      "titleZh": "债券市场对 2027 年股市和经济发出 5% 的警告",
+      "originalTitle": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "primaryLang": "en",
+      "summaryZh": "一位经济学家表示：“到了某个时候，某些东西就会崩溃”，而那时债券市场就会反弹。",
+      "summaryOriginal": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-31T18:43:00.000Z",
+      "day": "2027-01-01",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-31T18:43:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "MarketWatch"
+    },
+    {
+      "id": "gb-uhzv8j",
+      "category": "finance",
+      "titleZh": "失业救济申请略有增加，但仍接近历史低点",
+      "originalTitle": "Unemployment benefit applications rise slightly but stay near historic lows",
+      "primaryLang": "en",
+      "summaryZh": "尽管人们普遍担心人工智能的采用会导致裁员，但今年就业市场仍然稳定，失业率处于历史低位4%。",
+      "summaryOriginal": "Despite widespread fears of layoffs stemming from the adoption of AI, the job market has been stable this year, with the unemployment rate at an historically low 4%.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows",
+      "publishedAt": "2026-12-31T18:39:13.000Z",
+      "day": "2027-01-01",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/economy/unemployment-benefit-applications-rise-slightly-but-stay-near-historic-lows",
+          "publishedAt": "2026-12-31T18:39:13.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1tp8l89",
+      "category": "finance",
+      "titleZh": "周四涨幅最大的股票：Moderna、Freeport-McMoRan、Anthropic、联合航空等",
+      "originalTitle": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
+      "primaryLang": "en",
+      "summaryZh": "跟随 CNBC 重点报道当天的最大动向。",
+      "summaryOriginal": "Follow along as CNBC highlights the biggest moves of the day.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+      "publishedAt": "2026-12-31T18:23:08.000Z",
+      "day": "2027-01-01",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+          "publishedAt": "2026-12-31T18:23:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-gx6itc",
+      "category": "finance",
+      "titleZh": "进入 2027 年股市将如何转型",
+      "originalTitle": "How the stock market has been transformed heading into 2027",
+      "primaryLang": "en",
+      "summaryZh": "周末还可以阅读：就业市场活跃、住房价格便宜的地区，以及金钱主义者关于退休后如何减少忧虑的建议。",
+      "summaryOriginal": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+      "publishedAt": "2026-12-31T18:16:00.000Z",
+      "day": "2027-01-01",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+          "publishedAt": "2026-12-31T18:16:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "MarketWatch"
+    },
+    {
+      "id": "gb-1dsia0j",
+      "category": "finance",
+      "titleZh": "随着七大股票失去动力而产生额外收入的方法",
+      "originalTitle": "A way to generate extra income as Magnificent Seven stocks lose momentum",
+      "primaryLang": "en",
+      "summaryZh": "托德·戈登分享了一种从科技股中赚取收入的方法，而无需预测市场的下一步走势。",
+      "summaryOriginal": "Todd Gordon shares a way to generate income from tech stocks without having to predict the market's next move.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
+      "publishedAt": "2026-12-31T17:56:19.000Z",
+      "day": "2027-01-01",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
+          "publishedAt": "2026-12-31T17:56:19.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    }
+  ]
+}

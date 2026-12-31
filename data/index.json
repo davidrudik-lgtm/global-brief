@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-31T03:48:20.970Z",
+  "updatedAt": "2026-12-31T18:55:19.814Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -113,14 +113,14 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 43
+      "count": 42
     },
     {
       "id": "nyt-world",
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 55
+      "count": 56
     },
     {
       "id": "cnbc-top",
@@ -162,14 +162,14 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 27
+      "count": 34
     },
     {
       "id": "guardian-business",
       "name": "Guardian",
       "lang": "en",
       "tier": 2,
-      "count": 18
+      "count": 19
     },
     {
       "id": "guardian-world",
@@ -253,14 +253,14 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 100
+      "count": 98
     },
     {
       "id": "dw-chinese",
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 52
+      "count": 55
     },
     {
       "id": "rfi-chinese",
@@ -293,13 +293,22 @@
   ],
   "days": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "edition": "morning",
       "editionLabel": "晨报",
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "美联储会议纪要：几乎所有官员预计未来将继续加息"
+      "leadTitle": "特朗普对精炼铜进口征收15%关税"
+    },
+    {
+      "date": "2026-12-31",
+      "edition": "archive",
+      "editionLabel": "归档",
+      "storyCount": 20,
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "特朗普签署立法至少到2042年禁止中国汽车"
     },
     {
       "date": "2026-12-30",
@@ -309,15 +318,6 @@
       "financeCount": 10,
       "politicsCount": 10,
       "leadTitle": "美国对古巴的打击在联合国安理会紧急会议上受到严厉批评。"
-    },
-    {
-      "date": "2026-12-29",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "加沙卫生部称，以色列与哈马斯战争造成的巴勒斯坦人死亡人数已达75,000人"
     }
   ]
 }
