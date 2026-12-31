@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-30T18:36:53.339Z",
+  "updatedAt": "2026-12-31T03:48:20.970Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -162,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 32
+      "count": 27
     },
     {
       "id": "guardian-business",
@@ -297,9 +297,9 @@
       "edition": "morning",
       "editionLabel": "晨报",
       "storyCount": 20,
-      "financeCount": 9,
-      "politicsCount": 11,
-      "leadTitle": "从门罗到唐罗主义：特朗普如何复兴美国的古老教条"
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "美联储会议纪要：几乎所有官员预计未来将继续加息"
     },
     {
       "date": "2026-12-30",
@@ -308,7 +308,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "美国引用古巴与俄罗斯和中国的关系，但特朗普与他们的领导人成为朋友"
+      "leadTitle": "美国对古巴的打击在联合国安理会紧急会议上受到严厉批评。"
     },
     {
       "date": "2026-12-29",

@@ -2,124 +2,12 @@
   "date": "2026-12-30",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-30T18:36:53.339Z",
-  "candidateCount": 210,
-  "clusterCount": 183,
+  "updatedAt": "2026-12-31T03:48:20.970Z",
+  "candidateCount": 148,
+  "clusterCount": 129,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
-    {
-      "id": "gb-1pakeb2",
-      "category": "politics",
-      "titleZh": "美国引用古巴与俄罗斯和中国的关系，但特朗普与他们的领导人成为朋友",
-      "originalTitle": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-      "primaryLang": "en",
-      "summaryZh": "总统希望与弗拉基米尔·普京和习近平建立联系，这导致了严厉的外交政策，从而增加了风险。",
-      "summaryOriginal": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-      "publishedAt": "2026-12-30T01:21:28.000Z",
-      "day": "2026-12-30",
-      "impactScore": 73,
-      "heatScore": 92,
-      "compositeScore": 81,
-      "sourceCount": 4,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "4 家独立信源印证",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-          "publishedAt": "2026-12-30T01:13:03.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-30T01:21:28.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481",
-          "publishedAt": "2026-12-29T22:00:17.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "The Hill",
-          "lang": "en",
-          "url": "https://thehill.com/homenews/senate/6305810-china-taiwan-risk-cuba-intervention/",
-          "publishedAt": "2026-12-29T16:10:24.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-1cv3dip",
-      "category": "politics",
-      "titleZh": "卢比奥和特朗普攻势古巴的政治危险",
-      "originalTitle": "Rubio and the political perils of Trump’s Cuba offensive",
-      "primaryLang": "en",
-      "summaryZh": "美国国务卿长达数十年的反政权运动可能会使 2028 年总统竞选变得更加复杂",
-      "summaryOriginal": "US secretary of state’s decades-long campaign against regime could complicate campaign for presidency in 2028",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5",
-      "publishedAt": "2026-12-30T13:48:53.000Z",
-      "day": "2026-12-30",
-      "impactScore": 78,
-      "heatScore": 80,
-      "compositeScore": 79,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约",
-        "全球峰会/选举与政局",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "FT",
-          "lang": "en",
-          "url": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5",
-          "publishedAt": "2026-12-30T05:00:23.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-          "publishedAt": "2026-12-30T13:48:53.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
     {
       "id": "gb-74cpgg",
       "category": "politics",
@@ -189,15 +77,64 @@
       "bodySource": "Guardian"
     },
     {
-      "id": "gb-nutcbs",
+      "id": "gb-1a07bra",
       "category": "politics",
-      "titleZh": "俄罗斯在新年休战前攻击乌克兰，基辅和莫斯科交换战俘",
-      "originalTitle": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
+      "titleZh": "《纽约时报》如何就特朗普对古巴的袭击进行事实核查",
+      "originalTitle": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+      "primaryLang": "en",
+      "summaryZh": "我们的记者和视觉调查记者正在利用消息来源、照片、卫星图像和其他信息来揭示美国对古巴袭击的新情况。",
+      "summaryOriginal": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+      "publishedAt": "2026-12-30T13:48:53.000Z",
+      "day": "2026-12-30",
+      "impactScore": 65,
+      "heatScore": 75,
+      "compositeScore": 69,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+          "publishedAt": "2026-12-29T20:01:57.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+          "publishedAt": "2026-12-30T13:48:53.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-iz4ovu",
+      "category": "politics",
+      "titleZh": "特朗普表示，他与普京就俄罗斯袭击乌克兰的囚犯交换问题进行了交谈",
+      "originalTitle": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine",
       "primaryLang": "en",
       "summaryZh": "交流计划于周三进行。此前，12 月中旬，这场近 5 年战争中规模最大的一次交火发生在两天内，当时的交火量仅超过 2,000 人。",
       "summaryOriginal": "The exchange is planned for Wednesday. It follows the largest exchange of the nearly 5-year-old war in mid-December when just over 2,000 were exchanged over two days.",
       "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUF4d3FwdkZNaElnNTNibEFDcXVXMG5Yc2hhd0tlZlZiU0dTN3NzNTRENHlLNzhDM0tzUWk4QkhRaVpNZWlzcUllRHpvUW03Q1lvZEd5MW9sd1FMMV9rcGR1REdCUjIweEJJTkpkNEpKdGFTbnZEd1NuQjRZUFZJMDNTRE1uaWYyN3FQRHhfbFBQQ2c0V1BHaE1YUGZ5V3JHQTEyaVVLYVRSYWpHVTNTcjAtTTg2NmY4?oc=5",
       "publishedAt": "2026-12-30T15:48:17.000Z",
       "day": "2026-12-30",
       "impactScore": 62,
@@ -248,14 +185,14 @@
       "primaryUrl": "https://www.ft.com/content/552872be-eb20-4701-b502-966645aa9b8d",
       "publishedAt": "2026-12-30T15:16:47.000Z",
       "day": "2026-12-30",
-      "impactScore": 52,
+      "impactScore": 49,
       "heatScore": 92,
-      "compositeScore": 68,
+      "compositeScore": 66,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
@@ -292,57 +229,65 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-os4l1w",
+      "id": "gb-1w9mmdj",
       "category": "politics",
-      "titleZh": "法官称特朗普可能违反宪法，将“真相社会”帖子首先发送给华尔街",
-      "originalTitle": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+      "titleZh": "美国引用古巴与俄罗斯和中国的关系，但特朗普与他们的领导人成为朋友",
+      "originalTitle": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
       "primaryLang": "en",
-      "summaryZh": "一位联邦法官周二表示，唐纳德·特朗普允许华尔街公司每月支付 10 万美元，以便比公众更早地在他的 Truth Social 平台上接收影响市场的帖子，这可能违反了宪法。在一份书面裁决中，法官 J Paul Oetken 引用了联邦上诉法院 40...",
-      "summaryOriginal": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said Tuesday. In a written ruling, Judge J Paul Oetken cited a federal appeals court decision from 40…",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
-      "publishedAt": "2026-12-30T02:09:00.000Z",
+      "summaryZh": "总统希望与弗拉基米尔·普京和习近平建立联系，这导致了严厉的外交政策，从而增加了风险。",
+      "summaryOriginal": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-30T01:21:28.000Z",
       "day": "2026-12-30",
-      "impactScore": 63,
-      "heatScore": 74,
-      "compositeScore": 67,
-      "sourceCount": 3,
+      "impactScore": 49,
+      "heatScore": 92,
+      "compositeScore": 66,
+      "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "央行/系统性政策信号"
+        "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "3 家独立信源印证"
+        "4 家独立信源印证",
+        "多频道头条推荐"
       ],
       "sources": [
         {
-          "name": "AP News",
+          "name": "BBC",
           "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
-          "publishedAt": "2026-12-30T02:09:00.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-30T01:21:28.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+          "publishedAt": "2026-12-30T01:13:03.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481",
+          "publishedAt": "2026-12-29T22:00:17.000Z",
           "isOfficial": false
         },
         {
           "name": "The Hill",
           "lang": "en",
-          "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
-          "publishedAt": "2026-12-29T23:05:16.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-          "publishedAt": "2026-12-29T21:59:52.000Z",
+          "url": "https://thehill.com/homenews/senate/6305810-china-taiwan-risk-cuba-intervention/",
+          "publishedAt": "2026-12-29T16:10:24.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "The Hill"
+      "bodySource": "BBC"
     },
     {
       "id": "gb-1ma7rpc",
@@ -392,89 +337,6 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-14cyuuv",
-      "category": "finance",
-      "titleZh": "投资者期待美联储会议纪要，美国国债收益率上升，10年期国债收益率突破5%",
-      "originalTitle": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "primaryLang": "en",
-      "summaryZh": "由于投资者等待周三公布的美联储 12 月会议纪要，美国国债收益率周二上涨。",
-      "summaryOriginal": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "publishedAt": "2026-12-30T13:48:35.000Z",
-      "day": "2026-12-30",
-      "impactScore": 61,
-      "heatScore": 55,
-      "compositeScore": 59,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-          "publishedAt": "2026-12-29T18:48:34.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-v0qt17",
-      "category": "politics",
-      "titleZh": "联合国安理会成员谴责对古巴的袭击，美国陷入孤立",
-      "originalTitle": "US isolated as UN security council members condemn attack on Cuba",
-      "primaryLang": "en",
-      "summaryZh": "盟国和其他世界大国在紧急会议上谴责哈瓦那的袭击违反了国际法 美国对古巴的袭击——最新动态 周二，美国在外交上处于孤立状态，盟国与其他世界大国一起谴责美国对古巴的袭击违反了国际法，并要求拿出证据来证明轰炸的合理性。联合国安理会紧急会议变成了……",
-      "summaryOriginal": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a…",
-      "primarySource": "Guardian",
-      "primaryUrl": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-      "publishedAt": "2026-12-30T13:16:09.000Z",
-      "day": "2026-12-30",
-      "impactScore": 62,
-      "heatScore": 50,
-      "compositeScore": 57,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "全球峰会/选举与政局"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-          "publishedAt": "2026-12-29T21:44:29.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Guardian"
-    },
-    {
       "id": "gb-1flfoil",
       "category": "politics",
       "titleZh": "就在空袭古巴前几个小时，特朗普“涉台”帖文为习近平送上新年大礼",
@@ -486,9 +348,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261230-%E5%B0%B1%E5%9C%A8%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E5%89%8D%E5%87%A0%E4%B8%AA%E5%B0%8F%E6%97%B6%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE-%E6%B6%89%E5%8F%B0-%E5%B8%96%E6%96%87%E4%B8%BA%E4%B9%A0%E8%BF%91%E5%B9%B3%E9%80%81%E4%B8%8A%E6%96%B0%E5%B9%B4%E5%A4%A7%E7%A4%BC",
       "publishedAt": "2026-12-30T10:56:46.000Z",
       "day": "2026-12-30",
-      "impactScore": 61,
+      "impactScore": 63,
       "heatScore": 46,
-      "compositeScore": 55,
+      "compositeScore": 56,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -527,9 +389,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261230-%E7%BE%8E%E5%9B%BD%E9%98%B2%E9%83%A8%E5%8F%91%E5%B8%83-2026%E4%B8%AD%E5%9B%BD%E5%86%9B%E5%8A%9B%E6%8A%A5%E5%91%8A-%E5%8C%97%E4%BA%AC%E6%8C%81%E7%BB%AD%E5%A2%9E%E5%BC%BA%E5%86%9B%E6%AD%A6%E4%B8%94%E6%9C%AA%E6%94%B9%E5%8F%98%E5%AF%B9%E5%8F%B0%E5%8A%A8%E6%AD%A6%E6%96%B9%E9%92%88",
       "publishedAt": "2026-12-30T08:35:38.000Z",
       "day": "2026-12-30",
-      "impactScore": 61,
+      "impactScore": 63,
       "heatScore": 46,
-      "compositeScore": 55,
+      "compositeScore": 56,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -555,6 +417,167 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-8yk26q",
+      "category": "politics",
+      "titleZh": "路透独家：特朗普据报曾看到古巴或构成威胁的以色列情报",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统周一（12月28号）凌晨下令对古巴实施空袭后，当天白宫事实简报指出：“总统果断行动，清除古巴无人机与导弹给美国本土带来的威胁”。路透社周三独家报道引述消息人称，特朗普之前曾看到以色列情报显示古巴构成威胁 ，但也有知情人士称，美国情报部门尚未证实无人机运送物资或伊朗计划袭击美国。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261230-%E8%B7%AF%E9%80%8F%E7%8B%AC%E5%AE%B6-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8D%AE%E6%8A%A5%E6%9B%BE%E7%9C%8B%E5%88%B0%E5%8F%A4%E5%B7%B4%E6%88%96%E6%9E%84%E6%88%90%E5%A8%81%E8%83%81%E7%9A%84%E4%BB%A5%E8%89%B2%E5%88%97%E6%83%85%E6%8A%A5",
+      "publishedAt": "2026-12-30T12:38:08.000Z",
+      "day": "2026-12-30",
+      "impactScore": 57,
+      "heatScore": 50,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261230-%E8%B7%AF%E9%80%8F%E7%8B%AC%E5%AE%B6-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8D%AE%E6%8A%A5%E6%9B%BE%E7%9C%8B%E5%88%B0%E5%8F%A4%E5%B7%B4%E6%88%96%E6%9E%84%E6%88%90%E5%A8%81%E8%83%81%E7%9A%84%E4%BB%A5%E8%89%B2%E5%88%97%E6%83%85%E6%8A%A5",
+          "publishedAt": "2026-12-30T12:38:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-v0qsyb",
+      "category": "politics",
+      "titleZh": "联合国安理会成员谴责对古巴的袭击，美国陷入孤立",
+      "originalTitle": "US isolated as UN security council members condemn attack on Cuba",
+      "primaryLang": "en",
+      "summaryZh": "盟国和其他世界大国在紧急会议上谴责哈瓦那的袭击违反了国际法 美国对古巴的袭击——最新动态 周二，美国在外交上处于孤立状态，盟国与其他世界大国一起谴责美国对古巴的袭击违反了国际法，并要求拿出证据来证明轰炸的合理性。联合国安理会紧急会议变成了……",
+      "summaryOriginal": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "publishedAt": "2026-12-29T21:44:29.000Z",
+      "day": "2026-12-30",
+      "impactScore": 62,
+      "heatScore": 39,
+      "compositeScore": 53,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "publishedAt": "2026-12-29T21:44:29.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-14cyusf",
+      "category": "finance",
+      "titleZh": "投资者期待美联储会议纪要，美国国债收益率上升，10年期国债收益率突破5%",
+      "originalTitle": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+      "primaryLang": "en",
+      "summaryZh": "由于投资者等待周三公布的美联储 12 月会议纪要，美国国债收益率周二上涨。",
+      "summaryOriginal": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "publishedAt": "2026-12-29T18:48:34.000Z",
+      "day": "2026-12-30",
+      "impactScore": 61,
+      "heatScore": 39,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+          "publishedAt": "2026-12-29T18:48:34.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-zkx6pe",
+      "category": "finance",
+      "titleZh": "华尔街寻找下次加息的线索",
+      "originalTitle": "Wall Street looks for clues on next rate hike",
+      "primaryLang": "en",
+      "summaryZh": "随着圣诞老人涨势失去动力以及交易员等待美联储会议纪要的发布，股指期货徘徊在平线上方。",
+      "summaryOriginal": "Stock futures are hovering above the flatline as the Santa rally loses steam and traders brace for the release of the Federal Reserve minutes.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+      "publishedAt": "2026-12-30T11:43:20.000Z",
+      "day": "2026-12-30",
+      "impactScore": 54,
+      "heatScore": 46,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
+          "publishedAt": "2026-12-30T11:43:20.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
     },
     {
       "id": "gb-avl5kb",
@@ -608,9 +631,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
       "publishedAt": "2026-12-30T15:20:28.000Z",
       "day": "2026-12-30",
-      "impactScore": 45,
-      "heatScore": 55,
-      "compositeScore": 49,
+      "impactScore": 47,
+      "heatScore": 50,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -620,8 +643,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -649,9 +671,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757545.shtml",
       "publishedAt": "2026-12-30T13:22:01.000Z",
       "day": "2026-12-30",
-      "impactScore": 45,
-      "heatScore": 55,
-      "compositeScore": 49,
+      "impactScore": 47,
+      "heatScore": 50,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -661,8 +683,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -690,9 +711,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757538.shtml",
       "publishedAt": "2026-12-30T13:12:26.000Z",
       "day": "2026-12-30",
-      "impactScore": 45,
-      "heatScore": 55,
-      "compositeScore": 49,
+      "impactScore": 47,
+      "heatScore": 50,
+      "compositeScore": 48,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -702,8 +723,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -718,92 +738,6 @@
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-zkx6pe",
-      "category": "finance",
-      "titleZh": "华尔街寻找下次加息的线索",
-      "originalTitle": "Wall Street looks for clues on next rate hike",
-      "primaryLang": "en",
-      "summaryZh": "随着圣诞老人涨势失去动力以及交易员等待美联储会议纪要的发布，股指期货徘徊在平线上方。",
-      "summaryOriginal": "Stock futures are hovering above the flatline as the Santa rally loses steam and traders brace for the release of the Federal Reserve minutes.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
-      "publishedAt": "2026-12-30T11:43:20.000Z",
-      "day": "2026-12-30",
-      "impactScore": 50,
-      "heatScore": 46,
-      "compositeScore": 48,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/30/briefing-room-fed-reserve-minutes-rates.html",
-          "publishedAt": "2026-12-30T11:43:20.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-16fw3hx",
-      "category": "finance",
-      "titleZh": "谷歌称攻击者在网络漏洞中窃取了 Gemini AI 模型的代码",
-      "originalTitle": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "primaryLang": "en",
-      "summaryZh": "谷歌在一份文件中表示，上周，一名攻击者使用员工凭证从测试环境中窃取了其两个流行人工智能模型的代码。",
-      "summaryOriginal": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "publishedAt": "2026-12-29T21:08:46.000Z",
-      "day": "2026-12-30",
-      "impactScore": 36,
-      "heatScore": 64,
-      "compositeScore": 47,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-          "publishedAt": "2026-12-29T21:08:46.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-          "publishedAt": "2026-12-29T17:50:11.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
     },
     {
       "id": "gb-1piqk1v",
@@ -884,6 +818,51 @@
       "bodySource": "中新网财经"
     },
     {
+      "id": "gb-16fw3hx",
+      "category": "finance",
+      "titleZh": "谷歌称攻击者在网络漏洞中窃取了 Gemini AI 模型的代码",
+      "originalTitle": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "primaryLang": "en",
+      "summaryZh": "谷歌在一份文件中表示，上周，一名攻击者使用员工凭证从测试环境中窃取了其两个流行人工智能模型的代码。",
+      "summaryOriginal": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "publishedAt": "2026-12-29T21:08:46.000Z",
+      "day": "2026-12-30",
+      "impactScore": 36,
+      "heatScore": 59,
+      "compositeScore": 45,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "publishedAt": "2026-12-29T21:08:46.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+          "publishedAt": "2026-12-29T17:50:11.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
       "id": "gb-vue6gy",
       "category": "finance",
       "titleZh": "（年终特稿）年内金价大起大落 短期承压与长期配置价值并存",
@@ -895,9 +874,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757514.shtml",
       "publishedAt": "2026-12-30T12:54:47.000Z",
       "day": "2026-12-30",
-      "impactScore": 37,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "impactScore": 39,
+      "heatScore": 50,
+      "compositeScore": 43,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -907,8 +886,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
