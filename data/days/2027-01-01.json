@@ -1,55 +1,168 @@
 {
   "date": "2027-01-01",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2027-01-01T03:55:38.201Z",
-  "candidateCount": 134,
-  "clusterCount": 103,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2027-01-01T18:57:11.611Z",
+  "candidateCount": 181,
+  "clusterCount": 150,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-quqb1e",
+      "id": "gb-1bdti0",
+      "category": "politics",
+      "titleZh": "特朗普将提高对加拿大汽车的关税，重燃贸易战",
+      "originalTitle": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+      "primaryLang": "en",
+      "summaryZh": "此举引发了加拿大的挑衅反应，增加了另一次破坏性的针锋相对升级的可能性。",
+      "summaryOriginal": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+      "publishedAt": "2027-01-01T14:16:47.000Z",
+      "day": "2027-01-01",
+      "impactScore": 89,
+      "heatScore": 90,
+      "compositeScore": 89,
+      "sourceCount": 4,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "4 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+          "publishedAt": "2027-01-01T02:39:53.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-01T04:10:27.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+          "publishedAt": "2026-12-31T23:20:27.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+          "publishedAt": "2027-01-01T14:16:47.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-yg4utm",
+      "category": "politics",
+      "titleZh": "特朗普提升加拿大汽车关税至35% 美车企反受影响，中、韩、欧渔人得利",
+      "originalTitle": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普于除夕签署公告，援引《1962年贸易扩张法》第232条，计划将加拿大制汽车及核心汽车零件的关税由25%调高至35%，低于他8月曾威胁的50%。惟白宫并未订出具体生效日期，仅指待商务部在《联邦公报》刊登通知后一周内实施。",
+      "summaryOriginal": "President Donald Trump raised tariffs on cars imported from Canada on Thursday, in the latest round of a trade war the White House has launched against a close neighbor and one of the United States' largest export markets.",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20270101-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E5%8D%87%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BD%A6%E5%85%B3%E7%A8%8E%E8%87%B335-%E7%BE%8E%E8%BD%A6%E4%BC%81%E5%8F%8D%E5%8F%97%E5%BD%B1%E5%93%8D%EF%BC%8C%E4%B8%AD-%E9%9F%A9-%E6%AC%A7%E6%B8%94%E4%BA%BA%E5%BE%97%E5%88%A9",
+      "publishedAt": "2027-01-01T14:26:50.000Z",
+      "day": "2027-01-01",
+      "impactScore": 73,
+      "heatScore": 85,
+      "compositeScore": 78,
+      "sourceCount": 2,
+      "crossLang": true,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "中英文信源共振",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
+          "publishedAt": "2027-01-01T14:23:29.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20270101-%E7%89%B9%E6%9C%97%E6%99%AE%E6%8F%90%E5%8D%87%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%B1%BD%E8%BD%A6%E5%85%B3%E7%A8%8E%E8%87%B335-%E7%BE%8E%E8%BD%A6%E4%BC%81%E5%8F%8D%E5%8F%97%E5%BD%B1%E5%93%8D%EF%BC%8C%E4%B8%AD-%E9%9F%A9-%E6%AC%A7%E6%B8%94%E4%BA%BA%E5%BE%97%E5%88%A9",
+          "publishedAt": "2027-01-01T14:26:50.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-13ajbrp",
       "category": "politics",
       "titleZh": "美国对加拿大汽车加征关税，贸易战加剧",
       "originalTitle": "US raises tariff on Canadian autos, intensifying trade war",
       "primaryLang": "en",
       "summaryZh": "美国总统的决定遭到马克·卡尼的谴责，并有可能加剧负担能力危机",
       "summaryOriginal": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063",
       "publishedAt": "2027-01-01T03:19:36.000Z",
       "day": "2027-01-01",
-      "impactScore": 84,
-      "heatScore": 92,
-      "compositeScore": 87,
+      "impactScore": 72,
+      "heatScore": 84,
+      "compositeScore": 77,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约",
-        "主权财政/关税与贸易",
-        "含明确量化金额或幅度"
+        "主权财政/关税与贸易"
       ],
       "heatReasons": [
         "3 家独立信源印证",
-        "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-          "publishedAt": "2027-01-01T00:31:24.000Z",
-          "isOfficial": false
-        },
         {
           "name": "FT",
           "lang": "en",
           "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063",
           "publishedAt": "2027-01-01T03:19:36.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+          "publishedAt": "2027-01-01T00:31:24.000Z",
           "isOfficial": false
         },
         {
@@ -66,99 +179,34 @@
       "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-1bdti0",
-      "category": "politics",
-      "titleZh": "特朗普将提高对加拿大汽车的关税，重燃贸易战",
-      "originalTitle": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-      "primaryLang": "en",
-      "summaryZh": "此举引发了加拿大的挑衅反应，增加了另一次破坏性的针锋相对升级的可能性。",
-      "summaryOriginal": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-      "publishedAt": "2027-01-01T02:39:53.000Z",
-      "day": "2027-01-01",
-      "impactScore": 89,
-      "heatScore": 82,
-      "compositeScore": 86,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "主权财政/关税与贸易",
-        "牵涉 2 个主要经济体/热点地区",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-          "publishedAt": "2027-01-01T02:39:53.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T23:49:15.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-          "publishedAt": "2026-12-31T23:20:27.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-cpqnog",
+      "id": "gb-iobk7i",
       "category": "politics",
       "titleZh": "特朗普考虑恢复对伊朗的打击，油价飙升 7%",
       "originalTitle": "Oil surges 7% as Trump weighs resuming Iran strikes",
       "primaryLang": "en",
       "summaryZh": "交易商担心中东新一轮敌对行动的爆发",
       "summaryOriginal": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
       "publishedAt": "2026-12-31T23:03:47.000Z",
       "day": "2027-01-01",
-      "impactScore": 73,
-      "heatScore": 96,
-      "compositeScore": 82,
+      "impactScore": 68,
+      "heatScore": 89,
+      "compositeScore": 76,
       "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "核心市场与重大并购",
         "牵涉 2 个主要经济体/热点地区",
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "4 家独立信源印证",
-        "近 8 小时动态",
         "多频道头条推荐"
       ],
       "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-          "publishedAt": "2026-12-31T20:03:15.000Z",
-          "isOfficial": false
-        },
         {
           "name": "FT",
           "lang": "en",
@@ -167,17 +215,24 @@
           "isOfficial": false
         },
         {
-          "name": "Guardian",
+          "name": "Reuters",
           "lang": "en",
-          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-          "publishedAt": "2026-12-31T17:05:15.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+          "publishedAt": "2026-12-31T20:03:15.000Z",
           "isOfficial": false
         },
         {
           "name": "CNBC",
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-          "publishedAt": "2026-12-31T16:52:54.000Z",
+          "publishedAt": "2026-12-31T20:07:56.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+          "publishedAt": "2026-12-31T17:05:15.000Z",
           "isOfficial": false
         }
       ],
@@ -187,46 +242,45 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-rg5sbo",
+      "id": "gb-yg4iwl",
       "category": "finance",
       "titleZh": "特朗普征收新关税后铜价飙升",
       "originalTitle": "Copper surges after Trump imposes new tariff",
       "primaryLang": "en",
       "summaryZh": "1月1日起对精炼金属进口征收15%关税",
       "summaryOriginal": "15% levy on refined metal imports due to take effect from January 1",
-      "primarySource": "FT",
-      "primaryUrl": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
       "publishedAt": "2027-01-01T01:41:26.000Z",
       "day": "2027-01-01",
-      "impactScore": 70,
-      "heatScore": 98,
-      "compositeScore": 81,
-      "sourceCount": 5,
+      "impactScore": 66,
+      "heatScore": 92,
+      "compositeScore": 76,
+      "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "主权财政/关税与贸易",
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "5 家独立信源印证",
-        "近 3 小时最新进展",
+        "4 家独立信源印证",
         "多频道头条推荐"
       ],
       "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+          "publishedAt": "2027-01-01T01:41:26.000Z",
+          "isOfficial": false
+        },
         {
           "name": "FT",
           "lang": "en",
           "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
           "publishedAt": "2026-12-31T20:31:21.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-          "publishedAt": "2026-12-31T18:04:43.000Z",
           "isOfficial": false
         },
         {
@@ -242,13 +296,6 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
           "publishedAt": "2026-12-31T16:44:05.000Z",
           "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-          "publishedAt": "2027-01-01T01:41:26.000Z",
-          "isOfficial": false
         }
       ],
       "translationStatus": "translated",
@@ -257,15 +304,15 @@
       "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-1bgic6h",
+      "id": "gb-b2bejh",
       "category": "politics",
       "titleZh": "俄罗斯和乌克兰进入为期两天的新年停火并交换数百名囚犯",
       "originalTitle": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
       "primaryLang": "en",
       "summaryZh": "俄罗斯报告前线战斗有所减少，但结束战争的努力仍然停滞不前。",
       "summaryOriginal": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+      "primarySource": "联合早报",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNEZpWDZPRHJ3QW9OZWw4a1ItV213bkZvMHRvV0lsU2VxTW5vT0dicVRYbHhVcV9WbmNiNFVHNXZ2b0tka0ZqSG1tazMtVEE3RE4wY2FiRTIwTjRHUE5NNVNOeWRZMUgxcUozWkMxVUh1cmdvVDl2cTZXVENxRWhQV0hkc1FMSTZKdkpGeWpwdEE?oc=5",
       "publishedAt": "2027-01-01T01:38:45.000Z",
       "day": "2027-01-01",
       "impactScore": 61,
@@ -280,10 +327,16 @@
       ],
       "heatReasons": [
         "5 家独立信源印证",
-        "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
+        {
+          "name": "联合早报",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNEZpWDZPRHJ3QW9OZWw4a1ItV213bkZvMHRvV0lsU2VxTW5vT0dicVRYbHhVcV9WbmNiNFVHNXZ2b0tka0ZqSG1tazMtVEE3RE4wY2FiRTIwTjRHUE5NNVNOeWRZMUgxcUozWkMxVUh1cmdvVDl2cTZXVENxRWhQV0hkc1FMSTZKdkpGeWpwdEE?oc=5",
+          "publishedAt": "2027-01-01T01:38:45.000Z",
+          "isOfficial": false
+        },
         {
           "name": "AP News",
           "lang": "en",
@@ -311,13 +364,6 @@
           "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners",
           "publishedAt": "2027-01-01T00:22:07.000Z",
           "isOfficial": false
-        },
-        {
-          "name": "联合早报",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNEZpWDZPRHJ3QW9OZWw4a1ItV213bkZvMHRvV0lsU2VxTW5vT0dicVRYbHhVcV9WbmNiNFVHNXZ2b0tka0ZqSG1tazMtVEE3RE4wY2FiRTIwTjRHUE5NNVNOeWRZMUgxcUozWkMxVUh1cmdvVDl2cTZXVENxRWhQV0hkc1FMSTZKdkpGeWpwdEE?oc=5",
-          "publishedAt": "2027-01-01T01:38:45.000Z",
-          "isOfficial": false
         }
       ],
       "translationStatus": "translated",
@@ -326,150 +372,40 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-18drc6z",
+      "id": "gb-fs9avx",
       "category": "politics",
-      "titleZh": "特朗普敦促联邦调查使用冷战时期禁止共产党的法律",
-      "originalTitle": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+      "titleZh": "特朗普称伊朗“行为不端”，并对古巴和加拿大关税发表评论",
+      "originalTitle": "Trump says Iran ‘misbehaving’, comments on Cuba and Canada tariffs",
       "primaryLang": "en",
-      "summaryZh": "总统备忘录称，美国司法部长将决定如何适用 1954 年《共产党控制法》。",
-      "summaryOriginal": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
-      "publishedAt": "2027-01-01T02:18:25.000Z",
+      "summaryZh": "白宫表示，特朗普针对加拿大的最新关税行动是针对加拿大损害美国国家安全的行为而采取的。",
+      "summaryOriginal": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQU1FMnctM1FNS3I1bkRBYVBPYkJmclpVNWdFOXNQblJsbFM0dVpheml5azRvczRieF9nRzJ6RjZnbnhsb3lLVzMtSWFOZzl2TTBKNTFiRHNJdzdldlhkUXp6MmFZcXZyWE1aLXFBcFR4RVNuTl93bmR6MTFHS1N2U0dra3Zxc1huRkhpenBhby0wVFJURk1ERGllc2tZS0RJeWd5Y3NPNWdaVnoxZUdUdkZYQUZ2aHlGR2tWWkZn?oc=5",
+      "publishedAt": "2027-01-01T05:29:00.000Z",
       "day": "2027-01-01",
-      "impactScore": 62,
-      "heatScore": 75,
-      "compositeScore": 67,
-      "sourceCount": 2,
+      "impactScore": 69,
+      "heatScore": 79,
+      "compositeScore": 73,
+      "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "一线权威信源首发",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
-          "publishedAt": "2027-01-01T02:16:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-          "publishedAt": "2027-01-01T02:18:25.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Al Jazeera"
-    },
-    {
-      "id": "gb-1ovhzq2",
-      "category": "politics",
-      "titleZh": "李泽尔丁被任命为美国驻陷入危机的联合国代理大使",
-      "originalTitle": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
-      "primaryLang": "en",
-      "summaryZh": "泽尔丁是前纽约州议员，曾在众议院外交事务委员会任职，自 2025 年 1 月起担任 EPA 局长。",
-      "summaryOriginal": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
-      "publishedAt": "2026-12-31T23:29:14.000Z",
-      "day": "2027-01-01",
-      "impactScore": 44,
-      "heatScore": 98,
-      "compositeScore": 66,
-      "sourceCount": 5,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发"
-      ],
-      "heatReasons": [
-        "5 家独立信源印证",
-        "近 8 小时动态",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
-          "publishedAt": "2026-12-31T23:29:14.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
-          "publishedAt": "2026-12-31T21:22:35.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
-          "publishedAt": "2026-12-31T22:58:21.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-          "publishedAt": "2026-12-31T22:48:10.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-          "publishedAt": "2026-12-31T22:27:48.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Al Jazeera"
-    },
-    {
-      "id": "gb-1ul35u0",
-      "category": "politics",
-      "titleZh": "特朗普将加拿大汽车关税提高至35%",
-      "originalTitle": "Trump hikes Canada auto tariffs to 35%",
-      "primaryLang": "en",
-      "summaryZh": "白宫表示，特朗普针对加拿大的最新关税行动是针对加拿大损害美国国家安全的行为而采取的。",
-      "summaryOriginal": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-      "publishedAt": "2026-12-31T23:22:08.000Z",
-      "day": "2027-01-01",
-      "impactScore": 59,
-      "heatScore": 71,
-      "compositeScore": 64,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
         "主权财政/关税与贸易",
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
+        "3 家独立信源印证",
         "频道要闻推荐"
       ],
       "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQU1FMnctM1FNS3I1bkRBYVBPYkJmclpVNWdFOXNQblJsbFM0dVpheml5azRvczRieF9nRzJ6RjZnbnhsb3lLVzMtSWFOZzl2TTBKNTFiRHNJdzdldlhkUXp6MmFZcXZyWE1aLXFBcFR4RVNuTl93bmR6MTFHS1N2U0dra3Zxc1huRkhpenBhby0wVFJURk1ERGllc2tZS0RJeWd5Y3NPNWdaVnoxZUdUdkZYQUZ2aHlGR2tWWkZn?oc=5",
+          "publishedAt": "2027-01-01T05:29:00.000Z",
+          "isOfficial": false
+        },
         {
           "name": "CNBC",
           "lang": "en",
@@ -491,6 +427,48 @@
       "bodySource": "NPR"
     },
     {
+      "id": "gb-2e66rz",
+      "category": "politics",
+      "titleZh": "迎接2027年，美国将面临外交与内政多重挑战",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "民主党在2026年期中选举后取得国会参众两院控制权，预料将加强监督总统特朗普（Donald Trump）政府，从对华政策、移民执法到国防及外交决策，都可能成为两党角力焦点。国际方面，美中虽透过领导人会晤维持贸易休战，但人工智能（AI）、先进半导体、稀土供应及台湾问题上的竞争持续升高；特朗普与北约欧洲盟友的关系也因关税及安全政策出现裂痕，俄乌战争则看不到持久和平的明确迹象。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F/20270101-%E8%BF%8E%E6%8E%A52027%E5%B9%B4%EF%BC%8C%E7%BE%8E%E5%9B%BD%E5%B0%86%E9%9D%A2%E4%B8%B4%E5%A4%96%E4%BA%A4%E4%B8%8E%E5%86%85%E6%94%BF%E5%A4%9A%E9%87%8D%E6%8C%91%E6%88%98",
+      "publishedAt": "2027-01-01T12:44:08.000Z",
+      "day": "2027-01-01",
+      "impactScore": 72,
+      "heatScore": 50,
+      "compositeScore": 63,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E7%BE%8E%E5%9B%BD%E4%B8%93%E6%A0%8F/20270101-%E8%BF%8E%E6%8E%A52027%E5%B9%B4%EF%BC%8C%E7%BE%8E%E5%9B%BD%E5%B0%86%E9%9D%A2%E4%B8%B4%E5%A4%96%E4%BA%A4%E4%B8%8E%E5%86%85%E6%94%BF%E5%A4%9A%E9%87%8D%E6%8C%91%E6%88%98",
+          "publishedAt": "2027-01-01T12:44:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
       "id": "gb-2nj0ct",
       "category": "finance",
       "titleZh": "市场下跌、油价飙升、国债收益率上升，为动荡的 2026 年画上句号",
@@ -503,8 +481,8 @@
       "publishedAt": "2026-12-31T17:19:31.000Z",
       "day": "2027-01-01",
       "impactScore": 62,
-      "heatScore": 62,
-      "compositeScore": 62,
+      "heatScore": 59,
+      "compositeScore": 61,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -538,6 +516,119 @@
       "bodySource": "CNBC"
     },
     {
+      "id": "gb-1ovhzq2",
+      "category": "politics",
+      "titleZh": "李泽尔丁被任命为美国驻陷入危机的联合国代理大使",
+      "originalTitle": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
+      "primaryLang": "en",
+      "summaryZh": "泽尔丁是前纽约州议员，曾在众议院外交事务委员会任职，自 2025 年 1 月起担任 EPA 局长。",
+      "summaryOriginal": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
+      "publishedAt": "2026-12-31T23:29:14.000Z",
+      "day": "2027-01-01",
+      "impactScore": 39,
+      "heatScore": 95,
+      "compositeScore": 61,
+      "sourceCount": 5,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "5 家独立信源印证",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
+          "publishedAt": "2026-12-31T23:29:14.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+          "publishedAt": "2026-12-31T22:58:21.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+          "publishedAt": "2026-12-31T22:48:10.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+          "publishedAt": "2026-12-31T22:27:48.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
+          "publishedAt": "2026-12-31T21:22:35.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-vdy1w0",
+      "category": "politics",
+      "titleZh": "特朗普敦促联邦调查使用冷战时期禁止共产党的法律",
+      "originalTitle": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+      "primaryLang": "en",
+      "summaryZh": "总统备忘录称，美国司法部长将决定如何适用 1954 年《共产党控制法》。",
+      "summaryOriginal": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "publishedAt": "2027-01-01T02:18:25.000Z",
+      "day": "2027-01-01",
+      "impactScore": 57,
+      "heatScore": 62,
+      "compositeScore": 59,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+          "publishedAt": "2027-01-01T02:18:25.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+          "publishedAt": "2027-01-01T02:16:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
       "id": "gb-bmi4am",
       "category": "politics",
       "titleZh": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？",
@@ -549,9 +640,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/gj/2027/01-01/10758301.shtml",
       "publishedAt": "2027-01-01T00:29:21.000Z",
       "day": "2027-01-01",
-      "impactScore": 66,
-      "heatScore": 51,
-      "compositeScore": 60,
+      "impactScore": 68,
+      "heatScore": 42,
+      "compositeScore": 58,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -562,9 +653,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -581,94 +670,6 @@
       "bodySource": "中新网国际"
     },
     {
-      "id": "gb-1gn78b6",
-      "category": "politics",
-      "titleZh": "特朗普称美国正在努力将滞留的美国人带出古巴",
-      "originalTitle": "Trump says US working to get stranded Americans out of Cuba",
-      "primaryLang": "en",
-      "summaryZh": "美国总统表示，他已获悉以色列情报，古巴可能会袭击他佛罗里达州的庄园，但以色列前总理否认知情。",
-      "summaryOriginal": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T21:46:27.000Z",
-      "day": "2027-01-01",
-      "impactScore": 44,
-      "heatScore": 71,
-      "compositeScore": 55,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T21:46:27.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-          "publishedAt": "2026-12-31T20:27:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-vb1owp",
-      "category": "politics",
-      "titleZh": "2026 年回顾：战争、选举和今年最大的事件",
-      "originalTitle": "2026 in review: Wars, elections and the year’s biggest stories",
-      "primaryLang": "en",
-      "summaryZh": "从美国对委内瑞拉的袭击到对古巴的袭击，涉及伊朗的战争，加沙和乌克兰正在进行的种族灭绝。",
-      "summaryOriginal": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
-      "primarySource": "Al Jazeera",
-      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-      "publishedAt": "2026-12-31T17:06:28.000Z",
-      "day": "2027-01-01",
-      "impactScore": 62,
-      "heatScore": 42,
-      "compositeScore": 54,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-          "publishedAt": "2026-12-31T17:06:28.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Al Jazeera"
-    },
-    {
       "id": "gb-1epa2om",
       "category": "finance",
       "titleZh": "美国30年期贷款利率升至7.25% 创6周来最高值",
@@ -680,9 +681,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
       "publishedAt": "2026-12-31T21:19:47.000Z",
       "day": "2027-01-01",
-      "impactScore": 56,
-      "heatScore": 51,
-      "compositeScore": 54,
+      "impactScore": 58,
+      "heatScore": 39,
+      "compositeScore": 50,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -692,9 +693,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -722,9 +721,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261231-%E7%BE%8E%E5%9B%BD30%E5%B9%B4%E6%9C%9F%E6%88%BF%E8%B4%B7%E5%88%A9%E7%8E%87%E5%88%9B%E5%85%AD%E5%91%A8%E6%9D%A5%E6%9C%80%E9%AB%98%E6%B0%B4%E5%B9%B3%E8%87%B37-25-%EF%BC%8C%E6%88%BF%E5%9C%B0%E4%BA%A7%E5%B8%82%E5%9C%BA%E6%8C%81%E7%BB%AD%E4%BD%8E%E8%BF%B7",
       "publishedAt": "2026-12-31T20:21:36.000Z",
       "day": "2027-01-01",
-      "impactScore": 56,
-      "heatScore": 46,
-      "compositeScore": 52,
+      "impactScore": 58,
+      "heatScore": 39,
+      "compositeScore": 50,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -734,8 +733,7 @@
         "含明确量化金额或幅度"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -752,6 +750,89 @@
       "bodySource": "RFI中文"
     },
     {
+      "id": "gb-1wqyfll",
+      "category": "finance",
+      "titleZh": "特朗普征收 15% 关税后，铜价创 2025 年 7 月以来最大涨幅",
+      "originalTitle": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "primaryLang": "en",
+      "summaryZh": "特朗普从 1 月 1 日起对美国精炼铜进口征收 15% 的关税后，铜期货上涨。该关税将于 2028 年升至 30%。",
+      "summaryOriginal": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "publishedAt": "2026-12-31T19:21:31.000Z",
+      "day": "2027-01-01",
+      "impactScore": 54,
+      "heatScore": 44,
+      "compositeScore": 50,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+          "publishedAt": "2026-12-31T19:21:31.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-m623sx",
+      "category": "finance",
+      "titleZh": "最大回撤约39%！2027年金价怎么走？最新研判→",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "2026年12月31日收盘，纽商所2027年2月交割的黄金期货价格报每盎司3596.70美元，上涨1.79%。但从全年看，2026年国际金价累计下跌约17%，创2013年以来最大年度跌幅，并终结了自2023年以来连续三年上涨的势头。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
+      "publishedAt": "2027-01-01T15:48:13.000Z",
+      "day": "2027-01-01",
+      "impactScore": 44,
+      "heatScore": 55,
+      "compositeScore": 48,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
+          "publishedAt": "2027-01-01T15:48:13.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
       "id": "gb-9adkco",
       "category": "finance",
       "titleZh": "一片茶叶背后的零关税机遇",
@@ -763,9 +844,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-01/10758324.shtml",
       "publishedAt": "2027-01-01T01:43:04.000Z",
       "day": "2027-01-01",
-      "impactScore": 45,
-      "heatScore": 55,
-      "compositeScore": 49,
+      "impactScore": 47,
+      "heatScore": 42,
+      "compositeScore": 45,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -774,9 +855,7 @@
         "主权财政/关税与贸易"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -793,16 +872,16 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-1rw3gy2",
+      "id": "gb-fytg3z",
       "category": "finance",
-      "titleZh": "《厦门经济特区民营经济促进条例》施行 鼓励深化对台合作",
+      "titleZh": "福建平潭税收新政实施 首票入区退税货物、保税进口货物通关",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新社厦门1月1日电 (吴冠标)厦门2027年1月1日起施行《厦门经济特区民营经济促进条例》(以下简称“条例”)。条例鼓励民营经济组织与台湾地区高等院校、科研机构、企业在先进制造、精致农业、跨境电商、闽南文创等领域深化合作，并支持台湾地区科技人才在厦就业创业。",
+      "summaryZh": "中新社平潭1月1日电 (记者 闫旭)2027年1月1日起，平潭主岛实施货物“一线”放开、“二线”管住的税收政策。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml",
-      "publishedAt": "2027-01-01T02:37:33.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
+      "publishedAt": "2027-01-01T13:31:38.000Z",
       "day": "2027-01-01",
       "impactScore": 36,
       "heatScore": 55,
@@ -822,8 +901,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml",
-          "publishedAt": "2027-01-01T02:37:33.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758772.shtml",
+          "publishedAt": "2027-01-01T13:31:38.000Z",
           "isOfficial": false
         }
       ],
@@ -833,37 +912,38 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-titm7f",
+      "id": "gb-1lnxbk9",
       "category": "finance",
-      "titleZh": "看中国经济三本账：读懂韧性与活力",
+      "titleZh": "浙江义乌市场新年首日忙开单",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "",
+      "summaryZh": "中新社浙江义乌1月1日电 (董易鑫)“有老客户卡着零点给我转了1888元(人民币，下同)，说今年的第一单一定要由他来下。”2027年1月1日，在位于浙江的义乌国际商贸城，商户马雷说。",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-01/10758341.shtml",
-      "publishedAt": "2027-01-01T02:02:41.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-01/10758631.shtml",
+      "publishedAt": "2027-01-01T11:09:01.000Z",
       "day": "2027-01-01",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "impactScore": 37,
+      "heatScore": 51,
+      "compositeScore": 43,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体"
+        "主流财经/时政媒体",
+        "核心市场与重大并购"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
+        "近 8 小时动态",
         "频道要闻推荐"
       ],
       "sources": [
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758341.shtml",
-          "publishedAt": "2027-01-01T02:02:41.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758631.shtml",
+          "publishedAt": "2027-01-01T11:09:01.000Z",
           "isOfficial": false
         }
       ],
@@ -873,56 +953,16 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-w9qle3",
+      "id": "gb-xlbwui",
       "category": "finance",
-      "titleZh": "消费市场暖意升腾释放新动能 假日消费成为拉动经济增长“新引擎”",
+      "titleZh": "扩容提质——消费蓄能增长的焕新答卷",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "央视网消息：为迎接元旦，这两天，山东青岛集市上的花卉和观赏鱼摊位热闹了起来，不少市民前来选购，用来装点家居或馈赠亲友。",
+      "summaryZh": "新华社旗下四大财经媒体看“十五五”开局成绩单｜扩容提质——消费蓄能增长的焕新答卷",
       "summaryOriginal": "",
       "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-01/10758336.shtml",
-      "publishedAt": "2027-01-01T01:57:05.000Z",
-      "day": "2027-01-01",
-      "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758336.shtml",
-          "publishedAt": "2027-01-01T01:57:05.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-1ny26el",
-      "category": "finance",
-      "titleZh": "轻体育带动“顺便消费”",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "当FISE上海站选手们在上海徐汇西岸梦中心坡道上飞舞时，这里没有检票口、没有围挡；它们与上海宝山校园里翻飞的彩绳、上海静安大宁公园罗马广场上的三人篮球，共同指向一个赛道——轻体育正在成为城市消费的新入口。它不靠大型场馆的重资产投入，而是把赛事、运动体验嵌入滨水、商圈、校园和社区，让“顺便运动”的人群成为“顺便消费”的人群。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-01/10758303.shtml",
-      "publishedAt": "2027-01-01T00:35:25.000Z",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-01/10758722.shtml",
+      "publishedAt": "2027-01-01T12:23:52.000Z",
       "day": "2027-01-01",
       "impactScore": 36,
       "heatScore": 51,
@@ -942,48 +982,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758303.shtml",
-          "publishedAt": "2027-01-01T00:35:25.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
-      "id": "gb-19n0z1q",
-      "category": "finance",
-      "titleZh": "千亿消费补贴“续费”，如何释放更大效能？",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "以旧换新撬动万亿销售，新一年政策实施将进一步优化",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
-      "publishedAt": "2027-01-01T00:21:39.000Z",
-      "day": "2027-01-01",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
-          "publishedAt": "2027-01-01T00:21:39.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758722.shtml",
+          "publishedAt": "2027-01-01T12:23:52.000Z",
           "isOfficial": false
         }
       ],

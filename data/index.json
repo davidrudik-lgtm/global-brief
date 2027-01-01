@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2027-01-01T03:55:38.201Z",
+  "updatedAt": "2027-01-01T18:57:11.611Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -113,14 +113,14 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 43
+      "count": 41
     },
     {
       "id": "nyt-world",
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 55
+      "count": 54
     },
     {
       "id": "cnbc-top",
@@ -155,21 +155,21 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 49
+      "count": 51
     },
     {
       "id": "bbc-world",
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 37
+      "count": 41
     },
     {
       "id": "guardian-business",
       "name": "Guardian",
       "lang": "en",
       "tier": 2,
-      "count": 19
+      "count": 18
     },
     {
       "id": "guardian-world",
@@ -253,14 +253,14 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 97
+      "count": 99
     },
     {
       "id": "dw-chinese",
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 55
+      "count": 61
     },
     {
       "id": "rfi-chinese",
@@ -293,13 +293,22 @@
   ],
   "days": [
     {
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "edition": "morning",
       "editionLabel": "晨报",
       "storyCount": 20,
+      "financeCount": 3,
+      "politicsCount": 17,
+      "leadTitle": "乌克兰称俄罗斯袭击造成六人死亡，双方互相指责违反停火"
+    },
+    {
+      "date": "2027-01-01",
+      "edition": "archive",
+      "editionLabel": "归档",
+      "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "美国对加拿大汽车加征关税，贸易战加剧"
+      "leadTitle": "特朗普将提高对加拿大汽车的关税，重燃贸易战"
     },
     {
       "date": "2026-12-31",
@@ -309,15 +318,6 @@
       "financeCount": 10,
       "politicsCount": 10,
       "leadTitle": "特朗普签署立法至少到2042年禁止中国汽车"
-    },
-    {
-      "date": "2026-12-30",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "美国对古巴的打击在联合国安理会紧急会议上受到严厉批评。"
     }
   ]
 }

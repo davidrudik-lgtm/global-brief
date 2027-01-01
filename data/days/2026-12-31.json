@@ -2,9 +2,9 @@
   "date": "2026-12-31",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2027-01-01T03:55:38.201Z",
-  "candidateCount": 149,
-  "clusterCount": 129,
+  "updatedAt": "2027-01-01T18:57:11.611Z",
+  "candidateCount": 120,
+  "clusterCount": 102,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -46,6 +46,13 @@
           "isOfficial": false
         },
         {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+          "publishedAt": "2026-12-31T10:17:27.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "BBC",
           "lang": "en",
           "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -57,13 +64,6 @@
           "lang": "en",
           "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
           "publishedAt": "2026-12-31T10:27:05.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
-          "publishedAt": "2026-12-31T10:17:27.000Z",
           "isOfficial": false
         }
       ],
