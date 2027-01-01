@@ -2,9 +2,9 @@
   "date": "2026-12-30",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-31T18:55:19.814Z",
-  "candidateCount": 97,
-  "clusterCount": 83,
+  "updatedAt": "2027-01-01T03:55:38.201Z",
+  "candidateCount": 84,
+  "clusterCount": 71,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -75,6 +75,55 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-1a07bra",
+      "category": "politics",
+      "titleZh": "《纽约时报》如何就特朗普对古巴的袭击进行事实核查",
+      "originalTitle": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+      "primaryLang": "en",
+      "summaryZh": "我们的记者和视觉调查记者正在利用消息来源、照片、卫星图像和其他信息来揭示美国对古巴袭击的新情况。",
+      "summaryOriginal": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+      "publishedAt": "2026-12-30T13:48:53.000Z",
+      "day": "2026-12-30",
+      "impactScore": 65,
+      "heatScore": 75,
+      "compositeScore": 69,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+          "publishedAt": "2026-12-29T20:01:57.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+          "publishedAt": "2026-12-30T13:48:53.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
     },
     {
       "id": "gb-nutcbs",
@@ -491,47 +540,6 @@
       "bodySource": "CNBC"
     },
     {
-      "id": "gb-y5x8us",
-      "category": "politics",
-      "titleZh": "俄罗斯和乌克兰在短暂假期停火开始前交换更多囚犯",
-      "originalTitle": "Russia and Ukraine swap more prisoners before brief holiday ceasefire begins",
-      "primaryLang": "en",
-      "summaryZh": "官员们称，俄罗斯和乌克兰周三在白俄罗斯的一次行动中交换了双方 350 名战俘，而此时距离莫斯科和基辅发动远程轰炸几小时，又在另一次假期停火之前。",
-      "summaryOriginal": "Russia and Ukraine exchanged 350 prisoners of war from each side Wednesday during an operation in Belarus, officials said, hours after Moscow and Kyiv launched long-range bombardments and ahead of another holiday ceasefire.",
-      "primarySource": "PBS/AP",
-      "primaryUrl": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
-      "publishedAt": "2026-12-30T14:15:59.000Z",
-      "day": "2026-12-30",
-      "impactScore": 50,
-      "heatScore": 55,
-      "compositeScore": 52,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
-          "publishedAt": "2026-12-30T14:15:59.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
-    },
-    {
       "id": "gb-zkx6pe",
       "category": "finance",
       "titleZh": "华尔街寻找下次加息的线索",
@@ -732,6 +740,45 @@
       "bodySource": "中新网财经"
     },
     {
+      "id": "gb-1t1rtoo",
+      "category": "finance",
+      "titleZh": "法官认定，特朗普向华尔街发布“真相社会”帖子可能违反宪法",
+      "originalTitle": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+      "primaryLang": "en",
+      "summaryZh": "一位联邦法官周二表示，唐纳德·特朗普允许华尔街公司每月支付 10 万美元，以便比公众更早地在他的 Truth Social 平台上接收影响市场的帖子，这可能违反了宪法。在一份书面裁决中，法官 J Paul Oetken 引用了联邦上诉法院的裁决……",
+      "summaryOriginal": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is probably violating the constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform sooner than the general public, a federal judge said on Tuesday. In a written ruling, Judge J Paul Oetken cited a federal appeals court decision…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+      "publishedAt": "2026-12-29T21:59:52.000Z",
+      "day": "2026-12-30",
+      "impactScore": 50,
+      "heatScore": 39,
+      "compositeScore": 46,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+          "publishedAt": "2026-12-29T21:59:52.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
       "id": "gb-1piqk1v",
       "category": "finance",
       "titleZh": "专家：2027年“两新”政策重在精准提效",
@@ -853,46 +900,6 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-vue6gy",
-      "category": "finance",
-      "titleZh": "（年终特稿）年内金价大起大落 短期承压与长期配置价值并存",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社北京12月30日电 (陶思阅)今年黄金价格走势可谓跌宕起伏。回顾年初，国际现货黄金价格一路上行，一度突破每盎司5500美元，刷新历史高点；随后金价开始震荡走低，11月曾跌破每盎司3500美元。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757514.shtml",
-      "publishedAt": "2026-12-30T12:54:47.000Z",
-      "day": "2026-12-30",
-      "impactScore": 39,
-      "heatScore": 50,
-      "compositeScore": 43,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "核心市场与重大并购"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757514.shtml",
-          "publishedAt": "2026-12-30T12:54:47.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
     }
   ]
 }

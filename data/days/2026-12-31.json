@@ -2,9 +2,9 @@
   "date": "2026-12-31",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2026-12-31T18:55:19.814Z",
-  "candidateCount": 199,
-  "clusterCount": 175,
+  "updatedAt": "2027-01-01T03:55:38.201Z",
+  "candidateCount": 149,
+  "clusterCount": 129,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -20,14 +20,14 @@
       "primaryUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
       "publishedAt": "2026-12-31T11:13:48.000Z",
       "day": "2026-12-31",
-      "impactScore": 82,
+      "impactScore": 77,
       "heatScore": 96,
-      "compositeScore": 88,
+      "compositeScore": 85,
       "sourceCount": 4,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "主权财政/关税与贸易",
         "全球峰会/选举与政局",
         "牵涉 2 个主要经济体/热点地区"
@@ -53,17 +53,17 @@
           "isOfficial": false
         },
         {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
-          "publishedAt": "2026-12-31T10:17:27.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "Guardian",
           "lang": "en",
           "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
           "publishedAt": "2026-12-31T10:27:05.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+          "publishedAt": "2026-12-31T10:17:27.000Z",
           "isOfficial": false
         }
       ],
@@ -73,42 +73,34 @@
       "bodySource": "BBC"
     },
     {
-      "id": "gb-iqcrm9",
+      "id": "gb-18a6y7y",
       "category": "finance",
       "titleZh": "美联储会议纪要：几乎所有官员预计未来将继续加息",
       "originalTitle": "Fed rate hike fears drag gold towards worst annual loss since 2013",
-      "primaryLang": "en",
+      "primaryLang": "zh",
       "summaryZh": "中新社华盛顿12月30日电 (记者 沙晗汀)美国联邦储备委员会12月30日公布的2026年12月货币政策会议纪要显示，几乎所有与会官员均认为，进一步提高联邦基金利率目标区间可能是“合适的”。",
       "summaryOriginal": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-      "publishedAt": "2026-12-31T13:45:03.000Z",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
+      "publishedAt": "2026-12-31T03:30:48.000Z",
       "day": "2026-12-31",
-      "impactScore": 79,
+      "impactScore": 74,
       "heatScore": 98,
-      "compositeScore": 87,
-      "sourceCount": 7,
+      "compositeScore": 84,
+      "sourceCount": 6,
       "crossLang": true,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "央行/系统性政策信号",
         "主权财政/关税与贸易"
       ],
       "heatReasons": [
-        "7 家独立信源印证",
+        "6 家独立信源印证",
         "中英文信源共振",
-        "近 3 小时最新进展",
         "多频道头条推荐"
       ],
       "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-          "publishedAt": "2026-12-30T20:50:41.000Z",
-          "isOfficial": false
-        },
         {
           "name": "NYT",
           "lang": "en",
@@ -121,6 +113,13 @@
           "lang": "en",
           "url": "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/",
           "publishedAt": "2026-12-30T22:53:38.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+          "publishedAt": "2026-12-30T20:50:41.000Z",
           "isOfficial": false
         },
         {
@@ -143,40 +142,33 @@
           "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
           "publishedAt": "2026-12-30T22:44:00.000Z",
           "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-          "publishedAt": "2026-12-30T21:20:02.000Z",
-          "isOfficial": false
         }
       ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
       "bodySource": "中新网国际"
     },
     {
-      "id": "gb-zc1m8d",
+      "id": "gb-arr0bw",
       "category": "politics",
       "titleZh": "尽管相互攻击，俄罗斯和乌克兰在短暂停火开始之前交换了更多囚犯",
       "originalTitle": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
       "primaryLang": "en",
       "summaryZh": "乌克兰哈尔科夫市市长表示，在 48 小时休战的第一天，一名青少年在乌克兰城市哈尔科夫被一架俄罗斯无人机炸死。",
       "summaryOriginal": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T14:55:56.000Z",
       "day": "2026-12-31",
-      "impactScore": 64,
+      "impactScore": 61,
       "heatScore": 92,
-      "compositeScore": 75,
+      "compositeScore": 73,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "一线权威信源首发",
+        "主流财经/时政媒体",
         "重大地缘/战争与条约"
       ],
       "heatReasons": [
@@ -186,17 +178,17 @@
       ],
       "sources": [
         {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-          "publishedAt": "2026-12-30T18:54:00.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "BBC",
           "lang": "en",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-31T14:55:56.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+          "publishedAt": "2026-12-30T18:54:00.000Z",
           "isOfficial": false
         },
         {
@@ -224,9 +216,9 @@
       "primaryUrl": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-31T12:33:17.000Z",
       "day": "2026-12-31",
-      "impactScore": 73,
-      "heatScore": 75,
-      "compositeScore": 74,
+      "impactScore": 74,
+      "heatScore": 70,
+      "compositeScore": 72,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -238,8 +230,7 @@
       ],
       "heatReasons": [
         "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
@@ -261,6 +252,49 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1849mac",
+      "category": "politics",
+      "titleZh": "豪猪法案生效 对台140亿美元军售仍待批",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普签署“豪猪法案”，简化对台军售程序，使台湾在部分军售审批中享有与北约成员国同等的待遇。不过，这并不意味着特朗普已经批准搁置数月、价值约140亿美元的新一批对台军售。",
+      "summaryOriginal": "",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E8%B1%AA%E7%8C%AA%E6%B3%95%E6%A1%88%E7%94%9F%E6%95%88-%E5%AF%B9%E5%8F%B0140%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%9B%E5%94%AE%E4%BB%8D%E5%BE%85%E6%89%B9/a-80325269?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2026-12-31T12:48:00.000Z",
+      "day": "2026-12-31",
+      "impactScore": 74,
+      "heatScore": 50,
+      "compositeScore": 64,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "DW中文",
+          "lang": "zh",
+          "url": "https://www.dw.com/zh/%E8%B1%AA%E7%8C%AA%E6%B3%95%E6%A1%88%E7%94%9F%E6%95%88-%E5%AF%B9%E5%8F%B0140%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%9B%E5%94%AE%E4%BB%8D%E5%BE%85%E6%89%B9/a-80325269?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2026-12-31T12:48:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "DW中文"
     },
     {
       "id": "gb-6d9oeq",
@@ -309,49 +343,6 @@
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-1849mac",
-      "category": "politics",
-      "titleZh": "豪猪法案生效 对台140亿美元军售仍待批",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "美国总统特朗普签署“豪猪法案”，简化对台军售程序，使台湾在部分军售审批中享有与北约成员国同等的待遇。不过，这并不意味着特朗普已经批准搁置数月、价值约140亿美元的新一批对台军售。",
-      "summaryOriginal": "",
-      "primarySource": "DW中文",
-      "primaryUrl": "https://www.dw.com/zh/%E8%B1%AA%E7%8C%AA%E6%B3%95%E6%A1%88%E7%94%9F%E6%95%88-%E5%AF%B9%E5%8F%B0140%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%9B%E5%94%AE%E4%BB%8D%E5%BE%85%E6%89%B9/a-80325269?maca=chi-rss-chi-all-1127-xml-mrss",
-      "publishedAt": "2026-12-31T12:48:00.000Z",
-      "day": "2026-12-31",
-      "impactScore": 72,
-      "heatScore": 50,
-      "compositeScore": 63,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "全球峰会/选举与政局",
-        "牵涉 2 个主要经济体/热点地区",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "DW中文",
-          "lang": "zh",
-          "url": "https://www.dw.com/zh/%E8%B1%AA%E7%8C%AA%E6%B3%95%E6%A1%88%E7%94%9F%E6%95%88-%E5%AF%B9%E5%8F%B0140%E4%BA%BF%E7%BE%8E%E5%85%83%E5%86%9B%E5%94%AE%E4%BB%8D%E5%BE%85%E6%89%B9/a-80325269?maca=chi-rss-chi-all-1127-xml-mrss",
-          "publishedAt": "2026-12-31T12:48:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "DW中文"
     },
     {
       "id": "gb-jjg217",
@@ -452,9 +443,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%9B%BC%E8%B0%B7%E4%B8%93%E6%A0%8F/20261231-2027%E5%A6%82%E6%9C%9F%E8%80%8C%E8%87%B3-%E5%85%A8%E7%90%83%E5%B1%80%E5%8A%BF%E6%B3%A2%E8%AF%A1%E4%BA%91%E8%B0%B2",
       "publishedAt": "2026-12-31T11:27:03.000Z",
       "day": "2026-12-31",
-      "impactScore": 64,
+      "impactScore": 66,
       "heatScore": 46,
-      "compositeScore": 57,
+      "compositeScore": 58,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -494,9 +485,9 @@
       "primaryUrl": "https://www.dw.com/zh/%E5%BE%B7%E8%AF%AD%E5%AA%92%E4%BD%93%EF%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E7%89%BA%E7%89%B2%E5%8F%B0%E6%B9%BE-%E5%BE%B7%E5%9B%BD%E6%97%A0%E5%8A%9B%E5%BA%94%E5%AF%B9/a-80325645?maca=chi-rss-chi-all-1127-xml-mrss",
       "publishedAt": "2026-12-31T12:52:00.000Z",
       "day": "2026-12-31",
-      "impactScore": 61,
+      "impactScore": 63,
       "heatScore": 50,
-      "compositeScore": 57,
+      "compositeScore": 58,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -524,49 +515,6 @@
       "bodySource": "DW中文"
     },
     {
-      "id": "gb-1nzlewc",
-      "category": "finance",
-      "titleZh": "1-11月中国发行地方政府债券合计103865亿元",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社北京12月31日电 (记者 赵建华)中国财政部12月31日公布的数据显示，2026年1-11月，全国发行新增地方政府债券50589亿元(人民币，下同)，其中一般债券7251亿元、专项债券43338亿元。全国发行再融资债券53276亿元，全国发行地方政府债券合计103865亿元。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10758177.shtml",
-      "publishedAt": "2026-12-31T12:19:47.000Z",
-      "day": "2026-12-31",
-      "impactScore": 59,
-      "heatScore": 51,
-      "compositeScore": 56,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易",
-        "核心市场与重大并购",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网财经",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758177.shtml",
-          "publishedAt": "2026-12-31T12:19:47.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网财经"
-    },
-    {
       "id": "gb-vplf9x",
       "category": "politics",
       "titleZh": "2027年，乌克兰、伊朗、古巴……战争乌云挥之不去，那么中国会否入侵台湾？",
@@ -578,9 +526,9 @@
       "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261231-2027%E5%B9%B4%EF%BC%8C%E4%B9%8C%E5%85%8B%E5%85%B0-%E4%BC%8A%E6%9C%97-%E5%8F%A4%E5%B7%B4-%E6%88%98%E4%BA%89%E4%B9%8C%E4%BA%91%E6%8C%A5%E4%B9%8B%E4%B8%8D%E5%8E%BB%EF%BC%8C%E9%82%A3%E4%B9%88%E4%B8%AD%E5%9B%BD%E4%BC%9A%E5%90%A6%E5%85%A5%E4%BE%B5%E5%8F%B0%E6%B9%BE",
       "publishedAt": "2026-12-31T11:17:48.000Z",
       "day": "2026-12-31",
-      "impactScore": 61,
+      "impactScore": 63,
       "heatScore": 46,
-      "compositeScore": 55,
+      "compositeScore": 56,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -608,6 +556,48 @@
       "bodySource": "RFI中文"
     },
     {
+      "id": "gb-1nzlewc",
+      "category": "finance",
+      "titleZh": "1-11月中国发行地方政府债券合计103865亿元",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社北京12月31日电 (记者 赵建华)中国财政部12月31日公布的数据显示，2026年1-11月，全国发行新增地方政府债券50589亿元(人民币，下同)，其中一般债券7251亿元、专项债券43338亿元。全国发行再融资债券53276亿元，全国发行地方政府债券合计103865亿元。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10758177.shtml",
+      "publishedAt": "2026-12-31T12:19:47.000Z",
+      "day": "2026-12-31",
+      "impactScore": 61,
+      "heatScore": 46,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "主权财政/关税与贸易",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758177.shtml",
+          "publishedAt": "2026-12-31T12:19:47.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
       "id": "gb-efyujg",
       "category": "finance",
       "titleZh": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
@@ -619,9 +609,9 @@
       "primaryUrl": "https://www.dw.com/zh/%E5%89%8D%E5%8D%81%E4%B8%AA%E6%9C%88%E5%8F%B0%E6%B9%BE%E5%AF%B9%E7%BE%8E%E5%87%BA%E5%8F%A3%E8%B6%85%E8%BF%87%E4%B8%AD%E5%9B%BD%EF%BC%8C%E7%BE%8E%E5%AF%B9%E5%8F%B0%E9%80%86%E5%B7%AE%E7%AA%81%E7%A0%B41980%E4%BA%BF%E7%BE%8E%E5%85%83/a-80300660?maca=chi-rss-chi-all-1127-xml-mrss",
       "publishedAt": "2026-12-31T11:14:00.000Z",
       "day": "2026-12-31",
-      "impactScore": 58,
+      "impactScore": 60,
       "heatScore": 46,
-      "compositeScore": 53,
+      "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -661,9 +651,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10758122.shtml",
       "publishedAt": "2026-12-31T11:28:18.000Z",
       "day": "2026-12-31",
-      "impactScore": 52,
-      "heatScore": 51,
-      "compositeScore": 52,
+      "impactScore": 54,
+      "heatScore": 46,
+      "compositeScore": 51,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -674,8 +664,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -692,6 +681,46 @@
       "bodySource": "中新网财经"
     },
     {
+      "id": "gb-1uslc95",
+      "category": "finance",
+      "titleZh": "华尔街2026年的最后考验",
+      "originalTitle": "Wall Street's last test of 2026",
+      "primaryLang": "en",
+      "summaryZh": "美联储12月会议纪要的发布凸显了政策制定者的鹰派立场。",
+      "summaryOriginal": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+      "publishedAt": "2026-12-31T11:22:00.000Z",
+      "day": "2026-12-31",
+      "impactScore": 54,
+      "heatScore": 46,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "央行/系统性政策信号"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+          "publishedAt": "2026-12-31T11:22:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
       "id": "gb-88n8gw",
       "category": "finance",
       "titleZh": "海南自贸港药械“零关税”政策落地两年 免税超9000万元",
@@ -703,9 +732,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2026/12-31/10758094.shtml",
       "publishedAt": "2026-12-31T10:23:12.000Z",
       "day": "2026-12-31",
-      "impactScore": 52,
-      "heatScore": 51,
-      "compositeScore": 52,
+      "impactScore": 54,
+      "heatScore": 46,
+      "compositeScore": 51,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -716,8 +745,7 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
@@ -884,46 +912,6 @@
           "lang": "en",
           "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
           "publishedAt": "2026-12-30T21:17:47.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
-    },
-    {
-      "id": "gb-1uslc95",
-      "category": "finance",
-      "titleZh": "华尔街2026年的最后考验",
-      "originalTitle": "Wall Street's last test of 2026",
-      "primaryLang": "en",
-      "summaryZh": "美联储12月会议纪要的发布凸显了政策制定者的鹰派立场。",
-      "summaryOriginal": "The release of the Federal Reserve's December meeting minutes highlighted the hawkish stance of policymakers.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
-      "publishedAt": "2026-12-31T11:22:00.000Z",
-      "day": "2026-12-31",
-      "impactScore": 50,
-      "heatScore": 46,
-      "compositeScore": 48,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
-          "publishedAt": "2026-12-31T11:22:00.000Z",
           "isOfficial": false
         }
       ],

@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2026-12-31T18:55:19.814Z",
+  "updatedAt": "2027-01-01T03:55:38.201Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -113,14 +113,14 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 42
+      "count": 43
     },
     {
       "id": "nyt-world",
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 56
+      "count": 55
     },
     {
       "id": "cnbc-top",
@@ -162,7 +162,7 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 34
+      "count": 37
     },
     {
       "id": "guardian-business",
@@ -253,7 +253,7 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 98
+      "count": 97
     },
     {
       "id": "dw-chinese",
@@ -299,7 +299,7 @@
       "storyCount": 20,
       "financeCount": 10,
       "politicsCount": 10,
-      "leadTitle": "特朗普对精炼铜进口征收15%关税"
+      "leadTitle": "美国对加拿大汽车加征关税，贸易战加剧"
     },
     {
       "date": "2026-12-31",
