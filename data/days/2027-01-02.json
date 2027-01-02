@@ -1,91 +1,28 @@
 {
   "date": "2027-01-02",
-  "edition": "morning",
-  "editionLabel": "晨报",
-  "updatedAt": "2027-01-02T03:37:26.074Z",
-  "candidateCount": 161,
-  "clusterCount": 140,
-  "financeCount": 7,
-  "politicsCount": 13,
+  "edition": "archive",
+  "editionLabel": "归档",
+  "updatedAt": "2027-01-02T17:28:33.754Z",
+  "candidateCount": 230,
+  "clusterCount": 197,
+  "financeCount": 10,
+  "politicsCount": 10,
   "stories": [
     {
-      "id": "gb-1wyx6o",
+      "id": "gb-n3wegn",
       "category": "politics",
-      "titleZh": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
-      "originalTitle": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+      "titleZh": "中东冲突实况：美国和以色列对伊朗发动打击",
+      "originalTitle": "Middle East conflict as it happened: US and Israel launch strikes against Iran",
       "primaryLang": "en",
-      "summaryZh": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-      "summaryOriginal": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
-      "publishedAt": "2027-01-02T02:47:00.000Z",
-      "day": "2027-01-02",
-      "impactScore": 76,
-      "heatScore": 98,
-      "compositeScore": 85,
-      "sourceCount": 4,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "4 家独立信源印证",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
-          "publishedAt": "2027-01-01T23:19:46.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa0VsZ25Sdm1DQXdLWktHaDdFWDQ0eVphaXlqWTVZMndPdlJVNHdzcEVZT28wWTEwX0hmU1FhdlpkQjJhQk5pUDNfc1NqRzhwbG9Wc2JybmxLQktSVkdOaWFqTEw3Z1RVOGtzVlFKcHRDOE85YjVGc1NxLXRKSGtxMTdRZmdGczFYWkhVZTZBR0pnbmdrbC1z?oc=5",
-          "publishedAt": "2027-01-02T02:47:00.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "联合早报",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzBKQ3R6MEV0cFZDVkhJRnlvUUxhcWY0Y0hRUlkxeHNMLWNiZnZxc3Q4cm9aMVlCTThlMnB1a2ZDXzFPUkppRllFZlNIX3RQMnVPdl82a0RUNFk5clRLQ1BDOGxoMFhtcmxOT1lZYk1MeTdyUklpOGFDcFRLX3VpWlpiMUFyc1lMNk94WEo1bU5pZ21KdndnZ2FqZks1ZVJfdk5uWjJIYTlvTmRG?oc=5",
-          "publishedAt": "2027-01-01T23:42:31.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-          "publishedAt": "2027-01-02T01:30:16.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "Reuters"
-    },
-    {
-      "id": "gb-1btyol0",
-      "category": "politics",
-      "titleZh": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
-      "originalTitle": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
-      "primaryLang": "en",
-      "summaryZh": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
-      "summaryOriginal": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
-      "primarySource": "AP News",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5",
-      "publishedAt": "2027-01-02T03:32:00.000Z",
+      "summaryZh": "最高领袖哈梅内伊成为目标后，德黑兰对以色列和海湾国家进行报复",
+      "summaryOriginal": "Tehran retaliates with strikes against Israel and Gulf countries after Supreme Leader Mojtaba Khamenei is targeted",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+      "publishedAt": "2027-01-02T15:22:08.000Z",
       "day": "2027-01-02",
       "impactScore": 74,
-      "heatScore": 92,
-      "compositeScore": 81,
+      "heatScore": 87,
+      "compositeScore": 79,
       "sourceCount": 3,
       "crossLang": false,
       "isOfficial": false,
@@ -96,6 +33,62 @@
       ],
       "heatReasons": [
         "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+          "publishedAt": "2027-01-02T09:38:19.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+          "publishedAt": "2027-01-02T15:22:08.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+          "publishedAt": "2027-01-02T02:14:50.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1btyol0",
+      "category": "politics",
+      "titleZh": "随着不受欢迎的战争再次加剧，美国和以色列对伊朗发起联合行动",
+      "originalTitle": "US and Israel launch joint campaign against Iran as unpopular war intensifies anew",
+      "primaryLang": "en",
+      "summaryZh": "伊朗最高领袖哈梅内伊成为袭击目标，导致该地区陷入混乱",
+      "summaryOriginal": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5",
+      "publishedAt": "2027-01-02T14:48:19.000Z",
+      "day": "2027-01-02",
+      "impactScore": 67,
+      "heatScore": 80,
+      "compositeScore": 72,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
         "近 3 小时最新进展",
         "多频道头条推荐"
       ],
@@ -108,39 +101,239 @@
           "isOfficial": false
         },
         {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+          "publishedAt": "2027-01-02T14:48:19.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-1nqfjr1",
+      "category": "politics",
+      "titleZh": "特朗普对伊朗的新打击考验民主党遏制其军事野心的能力",
+      "originalTitle": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions",
+      "primaryLang": "en",
+      "summaryZh": "从伊朗到弹劾：民主党和总统之间迫在眉睫的争端",
+      "summaryOriginal": "From Iran to impeachment: the looming disputes between the Democrats and the president",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
+      "publishedAt": "2027-01-02T14:43:40.000Z",
+      "day": "2027-01-02",
+      "impactScore": 59,
+      "heatScore": 92,
+      "compositeScore": 72,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "全球峰会/选举与政局"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
+          "publishedAt": "2027-01-02T12:34:25.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "FT",
           "lang": "en",
-          "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-          "publishedAt": "2027-01-01T23:14:46.000Z",
+          "url": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
+          "publishedAt": "2027-01-02T03:53:24.000Z",
           "isOfficial": false
         },
         {
           "name": "Al Jazeera",
           "lang": "en",
-          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-          "publishedAt": "2027-01-02T00:00:00.000Z",
+          "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+          "publishedAt": "2027-01-02T14:43:40.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
-      "hasFullText": false,
+      "translationStatus": "translated",
+      "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "AP News"
+      "bodySource": "Al Jazeera"
     },
     {
-      "id": "gb-p4ioyf",
+      "id": "gb-avirfd",
       "category": "politics",
-      "titleZh": "Trump says the U.S. has launched airstrikes against Iran",
-      "originalTitle": "Trump says the U.S. has launched airstrikes against Iran",
+      "titleZh": "伊朗最新袭击后交易恢复后，油价预计将上涨",
+      "originalTitle": "Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes",
       "primaryLang": "en",
-      "summaryZh": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "summaryOriginal": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "publishedAt": "2027-01-02T02:14:50.000Z",
+      "summaryZh": "自战争开始以来，伊朗经常袭击波斯湾的油轮，扰乱能源流动。",
+      "summaryOriginal": "Since the start of the war, Iran has regularly attacked tankers in the Persian Gulf, disrupting energy flows.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+      "publishedAt": "2027-01-02T14:39:18.000Z",
       "day": "2027-01-02",
-      "impactScore": 64,
-      "heatScore": 75,
+      "impactScore": 71,
+      "heatScore": 70,
+      "compositeScore": 71,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "核心市场与重大并购",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+          "publishedAt": "2027-01-02T13:33:32.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T14:39:18.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-1vkhghx",
+      "category": "politics",
+      "titleZh": "通过对古巴和伊朗的打击，特朗普审视了他的政治遗产面临的风险",
+      "originalTitle": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+      "primaryLang": "en",
+      "summaryZh": "总统已明确表示，要抑制他轰炸美国对手美国和以色列对伊朗发动袭击的热情，光靠选民的否认是不够的。如果有人怀疑唐纳德·特朗普在国内的跛脚鸭身份会让他在世界舞台上变得更加善变和危险，那么他已经在同一周对古巴和伊朗进行空袭，打消了人们的疑虑。特朗普对历史性事件做出了回应……",
+      "summaryOriginal": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage, he has put them to rest with airstrikes on Cuba and Iran in the same week. Trump has responded to historic…",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+      "publishedAt": "2027-01-02T15:11:30.000Z",
+      "day": "2027-01-02",
+      "impactScore": 54,
+      "heatScore": 92,
+      "compositeScore": 69,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+          "publishedAt": "2027-01-02T12:35:10.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "联合早报",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR0l1clZPNWRYUkJKbVI5dGVDckkxd0pzZng2TmdJdG56T3oxVkJOX0tqQ0ZHNVpnckxkNnpHdENNWTRXdVlBV2hjd0Naakd0WTFLVEZvd0lYUzVQeWhvRDVqWW8wLXM2S1hRbkVNNG1FaURhdEZGNnpqU0J6ZWNqYUp4MXJPendPYmM2UFhkaTdDc216WEFoYzBaenpBak4zVHdtLVp4RnYtb1QwTWc?oc=5",
+          "publishedAt": "2027-01-02T15:11:30.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+          "publishedAt": "2027-01-02T09:01:35.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-1jao6r9",
+      "category": "politics",
+      "titleZh": "随着特朗普与加拿大的贸易战升级，卡尼考虑予以反击",
+      "originalTitle": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "primaryLang": "en",
+      "summaryZh": "白宫决定提高对加拿大汽车的关税之际，许多加拿大人表示，他们宁愿坚守，也不愿屈服于胁迫。",
+      "summaryOriginal": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "publishedAt": "2027-01-02T01:47:25.000Z",
+      "day": "2027-01-02",
+      "impactScore": 68,
+      "heatScore": 67,
+      "compositeScore": 68,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "主权财政/关税与贸易"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+          "publishedAt": "2027-01-01T21:28:27.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T01:47:25.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-90724u",
+      "category": "politics",
+      "titleZh": "关于美国和以色列对伊朗的新袭击需要了解什么",
+      "originalTitle": "What to Know About the New U.S.-Israeli Attacks on Iran",
+      "primaryLang": "en",
+      "summaryZh": "周六的袭击发生在以色列和美国开战约 10 个月后。伊朗进行报复，袭击了该地区的国家。",
+      "summaryOriginal": "The strikes on Saturday came about 10 months after Israel and the United States began the war. Iran retaliated, attacking countries across the region.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+      "publishedAt": "2027-01-02T15:40:39.000Z",
+      "day": "2027-01-02",
+      "impactScore": 67,
+      "heatScore": 70,
       "compositeScore": 68,
       "sourceCount": 2,
       "crossLang": false,
@@ -152,45 +345,99 @@
       ],
       "heatReasons": [
         "2 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "近 3 小时最新进展"
       ],
       "sources": [
         {
-          "name": "CNBC",
+          "name": "NYT",
           "lang": "en",
-          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-          "publishedAt": "2027-01-02T01:47:44.000Z",
+          "url": "https://www.nytimes.com/2027/01/02/world/europe/iran-war-us-israel-strikes.html",
+          "publishedAt": "2027-01-02T15:25:03.000Z",
           "isOfficial": false
         },
         {
-          "name": "Guardian",
+          "name": "Al Jazeera",
           "lang": "en",
-          "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-          "publishedAt": "2027-01-02T02:14:50.000Z",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+          "publishedAt": "2027-01-02T15:40:39.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "CNBC"
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-1u3rw4g",
+      "category": "politics",
+      "titleZh": "特朗普以化学武器和雾化芬太尼的威胁为新的伊朗袭击辩护",
+      "originalTitle": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+      "primaryLang": "en",
+      "summaryZh": "周五，美国总统唐纳德·特朗普指责德黑兰“快速发展化学武器”，并计划“在大型人口中心使用雾化芬太尼”，为恢复针对伊朗的重大军事行动提供了部分理由。",
+      "summaryOriginal": "President Donald Trump partially justified a return to major military operations against Iran on Friday by accusing Tehran of undertaking \"a rapid development of chemical weapons\" and having plans to use \"aerosolized fentanyl over large population centers.\"",
+      "primarySource": "AP News",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3?oc=5",
+      "publishedAt": "2027-01-02T15:32:11.000Z",
+      "day": "2027-01-02",
+      "impactScore": 52,
+      "heatScore": 92,
+      "compositeScore": 68,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEU5Uzl3OHRuc2xNQ0JVNGsyaHZQNVNPLUZwS3ZVZHhGSTBnaGFDMkl2Yy1pMmduSmZ6WnMzZGpZb0xUeFZXZFhlTWFEcmJvUXdVTE9LSVM1LVFCSEk5SF8xTWF1dWZXNnpEbzNOTXhiWVpnVzRrN2VtZ2pyckVVc0VDVHZZRWNwRDZwNHI1SFJtQmNVV2JqVUxYbXh0N1pWTEZ0bkN3?oc=5",
+          "publishedAt": "2027-01-02T12:05:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
+          "publishedAt": "2027-01-02T13:39:22.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+          "publishedAt": "2027-01-02T15:32:11.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-ftkq5q",
       "category": "politics",
-      "titleZh": "Russia-Ukraine 48-hour New Year ceasefire ends",
+      "titleZh": "俄罗斯与乌克兰48小时新年停火结束",
       "originalTitle": "Russia-Ukraine 48-hour New Year ceasefire ends",
       "primaryLang": "en",
-      "summaryZh": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+      "summaryZh": "俄罗斯和乌克兰都互相指责对方数千次违反美国斡旋的停火协议。",
       "summaryOriginal": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
       "primarySource": "联合早报",
       "primaryUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRHh0VEN2YXVqb3ROMTE5SmIzRW9sLU1VSFI0VTNwMnZ0TTk4a2dnNmFaQUZuVGJpelBwN1B3aGxkdElYWnZoTHUzWkJhaVVjQ01HYS1oOUlxdE5LWEZWVzRycTF5T0FYbDhHZWxjWTh1LXp6NTJYaEEzZEhDZHN4ckxIQVFKRWVhaURna1o3bw?oc=5",
       "publishedAt": "2027-01-01T23:47:03.000Z",
       "day": "2027-01-02",
-      "impactScore": 64,
-      "heatScore": 71,
-      "compositeScore": 67,
+      "impactScore": 67,
+      "heatScore": 62,
+      "compositeScore": 65,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -200,9 +447,7 @@
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "2 家独立信源印证",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "2 家独立信源印证"
       ],
       "sources": [
         {
@@ -220,65 +465,10 @@
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
+      "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
       "bodySource": "Al Jazeera"
-    },
-    {
-      "id": "gb-1kvxil2",
-      "category": "politics",
-      "titleZh": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-      "originalTitle": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-      "primaryLang": "en",
-      "summaryZh": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-      "summaryOriginal": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "publishedAt": "2027-01-02T02:25:34.000Z",
-      "day": "2027-01-02",
-      "impactScore": 49,
-      "heatScore": 87,
-      "compositeScore": 64,
-      "sourceCount": 3,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "3 家独立信源印证",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-          "publishedAt": "2027-01-01T20:11:27.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "PBS/AP",
-          "lang": "en",
-          "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-after-new-u-s-israel-strikes-on-iran",
-          "publishedAt": "2027-01-02T02:25:34.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-          "publishedAt": "2027-01-01T21:01:48.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "PBS/AP"
     },
     {
       "id": "gb-gkob2r",
@@ -293,8 +483,8 @@
       "publishedAt": "2027-01-01T17:41:00.000Z",
       "day": "2027-01-02",
       "impactScore": 57,
-      "heatScore": 72,
-      "compositeScore": 63,
+      "heatScore": 69,
+      "compositeScore": 62,
       "sourceCount": 2,
       "crossLang": false,
       "isOfficial": false,
@@ -328,304 +518,45 @@
       "bodySource": "PBS/AP"
     },
     {
-      "id": "gb-ujo24p",
-      "category": "politics",
-      "titleZh": "Trump says US struck Iran in missile, aerial and drone attack",
-      "originalTitle": "Trump says US struck Iran in missile, aerial and drone attack",
+      "id": "gb-x93bgx",
+      "category": "finance",
+      "titleZh": "经济学家警告称，中东冲突可能使世界更接近衰退",
+      "originalTitle": "Middle East conflict could tip world closer to recession, economist warns",
       "primaryLang": "en",
-      "summaryZh": "",
-      "summaryOriginal": "",
-      "primarySource": "Reuters",
-      "primaryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
-      "publishedAt": "2027-01-01T23:31:43.000Z",
+      "summaryZh": "穆罕默德·埃里安表示，如果美国、以色列和伊朗之间最近的紧张局势继续升级，能源成本和抵押贷款利率上升“几乎不可避免”。",
+      "summaryOriginal": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T10:51:56.000Z",
       "day": "2027-01-02",
-      "impactScore": 67,
-      "heatScore": 51,
-      "compositeScore": 61,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "一线权威信源首发",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
-          "publishedAt": "2027-01-01T23:31:43.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "Reuters"
-    },
-    {
-      "id": "gb-19rxyl8",
-      "category": "politics",
-      "titleZh": "特朗普宣布对伊朗发动新一轮打击",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "新华社华盛顿1月1日电(记者黄强 徐剑梅)美国总统特朗普1日在社交媒体发文说，美国对伊朗发动了导弹、无人机等袭击。他威胁称，伊朗如果报复，其能源设施和基础设施将被摧毁。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2027/01-02/10758819.shtml",
-      "publishedAt": "2027-01-02T00:48:59.000Z",
-      "day": "2027-01-02",
-      "impactScore": 57,
-      "heatScore": 60,
-      "compositeScore": 58,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "多频道头条推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758819.shtml",
-          "publishedAt": "2027-01-02T00:48:59.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-lvqw9",
-      "category": "politics",
-      "titleZh": "弗吉尼亚州州长宣布进入紧急状态以应对网络威胁",
-      "originalTitle": "Virginia governor declares state of emergency to tackle cyber threats",
-      "primaryLang": "en",
-      "summaryZh": "阿比盖尔·斯潘伯格 (Abigail Spanberger) 使弗吉尼亚州成为上个月第五个采取行动打击针对机构的人工智能攻击的州。弗吉尼亚州州长阿比盖尔·斯潘伯格 (Abigail Spanberger) 宣布进入紧急状态，以应对“不断升级的网络威胁”，使其成为美国上个月第五个采取行动打击针对政府机构的人工智能攻击的州。民主党于 12 月 31 日发表声明，并在新闻稿中表示……",
-      "summaryOriginal": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month. The Democrat issued the declaration on 31 December, and stated in a press release…",
-      "primarySource": "Guardian",
-      "primaryUrl": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-      "publishedAt": "2027-01-01T17:41:06.000Z",
-      "day": "2027-01-02",
-      "impactScore": 66,
-      "heatScore": 42,
-      "compositeScore": 56,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "央行/系统性政策信号",
-        "重大地缘/战争与条约"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-          "publishedAt": "2027-01-01T17:41:06.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Guardian"
-    },
-    {
-      "id": "gb-zj0bpv",
-      "category": "politics",
-      "titleZh": "特朗普发声明：美国对伊朗发动导弹、空中和无人机袭击，“规模罕见”",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新网1月2日电 美国总统特朗普1日在社交媒体发文宣布，美国对伊朗发动了新一轮导弹和无人机打击。",
-      "summaryOriginal": "",
-      "primarySource": "中新网国际",
-      "primaryUrl": "https://www.chinanews.com.cn/gj/2027/01-02/10758825.shtml",
-      "publishedAt": "2027-01-02T01:15:39.000Z",
-      "day": "2027-01-02",
-      "impactScore": 57,
-      "heatScore": 55,
-      "compositeScore": 56,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
-      ],
-      "sources": [
-        {
-          "name": "中新网国际",
-          "lang": "zh",
-          "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758825.shtml",
-          "publishedAt": "2027-01-02T01:15:39.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "native",
-      "hasFullText": true,
-      "bodyLang": "zh",
-      "bodySource": "中新网国际"
-    },
-    {
-      "id": "gb-or0pma",
-      "category": "politics",
-      "titleZh": "Early strikes appear to have targeted Iran’s supreme leader.",
-      "originalTitle": "Early strikes appear to have targeted Iran’s supreme leader.",
-      "primaryLang": "en",
-      "summaryZh": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran…",
-      "summaryOriginal": "US president claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran…",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
-      "publishedAt": "2027-01-02T03:10:07.000Z",
-      "day": "2027-01-02",
-      "impactScore": 45,
-      "heatScore": 70,
-      "compositeScore": 55,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
-          "publishedAt": "2027-01-02T00:04:17.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Guardian",
-          "lang": "en",
-          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-          "publishedAt": "2027-01-02T03:10:07.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Guardian"
-    },
-    {
-      "id": "gb-ppf9h4",
-      "category": "politics",
-      "titleZh": "The Israeli military announce a joint U.S. operation against Iran.",
-      "originalTitle": "The Israeli military announce a joint U.S. operation against Iran.",
-      "primaryLang": "en",
-      "summaryZh": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
-      "summaryOriginal": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
-      "primarySource": "NYT",
-      "primaryUrl": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
-      "publishedAt": "2027-01-02T00:41:15.000Z",
-      "day": "2027-01-02",
-      "impactScore": 45,
-      "heatScore": 70,
-      "compositeScore": 55,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "牵涉 2 个主要经济体/热点地区"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "NYT",
-          "lang": "en",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
-          "publishedAt": "2027-01-02T00:41:15.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "Al Jazeera",
-          "lang": "en",
-          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-          "publishedAt": "2027-01-01T23:14:56.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "Al Jazeera"
-    },
-    {
-      "id": "gb-pvgmlj",
-      "category": "politics",
-      "titleZh": "美国情报称古巴、尼加拉瓜依赖中国的无人机系统",
-      "originalTitle": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-      "primaryLang": "en",
-      "summaryZh": "在特朗普本周下令对他所说的哈瓦那的“进攻性无人机和导弹计划”进行打击后，民主党人质疑古巴构成的威胁。",
-      "summaryOriginal": "Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's \"offensive drone and missile program.\"",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
-      "publishedAt": "2027-01-01T17:29:19.000Z",
-      "day": "2027-01-02",
-      "impactScore": 62,
-      "heatScore": 42,
+      "impactScore": 59,
+      "heatScore": 46,
       "compositeScore": 54,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体",
-        "重大地缘/战争与条约",
+        "主权财政/关税与贸易",
         "牵涉 2 个主要经济体/热点地区"
       ],
       "heatReasons": [
-        "单一首发信源追踪"
+        "单一首发信源追踪",
+        "近 8 小时动态"
       ],
       "sources": [
         {
-          "name": "CNBC",
+          "name": "BBC",
           "lang": "en",
-          "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
-          "publishedAt": "2027-01-01T17:29:19.000Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T10:51:56.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "translated",
       "hasFullText": true,
       "bodyLang": "en",
-      "bodySource": "CNBC"
+      "bodySource": "BBC"
     },
     {
       "id": "gb-15dpco6",
@@ -639,9 +570,9 @@
       "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml",
       "publishedAt": "2027-01-02T01:19:39.000Z",
       "day": "2027-01-02",
-      "impactScore": 45,
-      "heatScore": 55,
-      "compositeScore": 49,
+      "impactScore": 47,
+      "heatScore": 42,
+      "compositeScore": 45,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -650,9 +581,7 @@
         "主权财政/关税与贸易"
       ],
       "heatReasons": [
-        "单一首发信源追踪",
-        "近 3 小时最新进展",
-        "频道要闻推荐"
+        "单一首发信源追踪"
       ],
       "sources": [
         {
@@ -669,56 +598,16 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-11buh60",
+      "id": "gb-1djuqmw",
       "category": "finance",
-      "titleZh": "Homebuilder sentiment about the housing market has reached a 15-year low",
-      "originalTitle": "Homebuilder sentiment about the housing market has reached a 15-year low",
+      "titleZh": "特斯拉报告第四季度交付量为 511,000 辆，2026 年交付量为 184 万辆",
+      "originalTitle": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
       "primaryLang": "en",
-      "summaryZh": "Homebuilders are feeling the most pessimistic about the housing market since the Great Recession. That includes those building custom luxury houses as well as the ones making smaller homes for rent.",
-      "summaryOriginal": "Homebuilders are feeling the most pessimistic about the housing market since the Great Recession. That includes those building custom luxury houses as well as the ones making smaller homes for rent.",
-      "primarySource": "NPR",
-      "primaryUrl": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
-      "publishedAt": "2027-01-01T21:52:35.000Z",
-      "day": "2027-01-02",
-      "impactScore": 47,
-      "heatScore": 46,
-      "compositeScore": 47,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "主权财政/关税与贸易"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪",
-        "近 8 小时动态"
-      ],
-      "sources": [
-        {
-          "name": "NPR",
-          "lang": "en",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
-          "publishedAt": "2027-01-01T21:52:35.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "fallback",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "NPR"
-    },
-    {
-      "id": "gb-1wm5oq2",
-      "category": "finance",
-      "titleZh": "（经济观察）国际美妆品牌入华 海南试点辟新路",
-      "originalTitle": "",
-      "primaryLang": "zh",
-      "summaryZh": "中新社海口1月2日电 (记者 王子谦)自2027年1月1日起，海南自贸港开展为期两年的优化离岛免税进口化妆品注册备案试点。业内人士认为，此举为国际美妆品牌进入中国市场开辟新路径，也释放出海南加速培育首发经济的强烈信号。",
-      "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
-      "publishedAt": "2027-01-02T02:52:21.000Z",
+      "summaryZh": "随着电动汽车竞争持续加剧，尤其是在中国，特斯拉股价正摆脱 2022 年以来的首次年度下跌。",
+      "summaryOriginal": "Tesla's stock is coming off its first annual drop since 2022 as EV competition continues to intensify, particularly in China.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+      "publishedAt": "2027-01-02T14:44:45.000Z",
       "day": "2027-01-02",
       "impactScore": 36,
       "heatScore": 55,
@@ -728,6 +617,47 @@
       "isOfficial": false,
       "impactReasons": [
         "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
+          "publishedAt": "2027-01-02T14:44:45.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-kixkiy",
+      "category": "finance",
+      "titleZh": "连续多月保持两位数增长 我国区域外贸成绩亮眼",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "海关最新统计显示，2026年前11个月，黄河流域九省区进出口总值6.99万亿元，已超2025年全年黄河流域外贸规模，同比增长19.3%，占全国外贸进出口总值达14%，连续7个月保持两位数增长。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-02/10759107.shtml",
+      "publishedAt": "2027-01-02T13:27:15.000Z",
+      "day": "2027-01-02",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "含明确量化金额或幅度"
       ],
       "heatReasons": [
         "单一首发信源追踪",
@@ -738,8 +668,8 @@
         {
           "name": "中新网财经",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
-          "publishedAt": "2027-01-02T02:52:21.000Z",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759107.shtml",
+          "publishedAt": "2027-01-02T13:27:15.000Z",
           "isOfficial": false
         }
       ],
@@ -749,20 +679,20 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-19pbqbb",
+      "id": "gb-16xmxpr",
       "category": "finance",
-      "titleZh": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-      "originalTitle": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-      "primaryLang": "en",
-      "summaryZh": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
-      "summaryOriginal": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
-      "primarySource": "MarketWatch",
-      "primaryUrl": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-      "publishedAt": "2027-01-02T02:26:00.000Z",
+      "titleZh": "广西千年六堡茶加速布局新茶饮市场 瞄准年轻消费群体",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网梧州1月2日电 (张广权 孙洪)2026新茶饮供应链大会—2026梧州六堡茶文化节—第23届梧州宝石节眼下正在广西梧州举行。会场内外，瓶装即饮六堡茶、六堡茶奶茶、冷水即冲的固态茶膏等新品集中亮相，千年六堡茶正跳出传统茶桌，以“开盖即饮”的新形态切入新茶饮赛道，瞄准年轻消费群体。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-02/10759074.shtml",
+      "publishedAt": "2027-01-02T12:23:21.000Z",
       "day": "2027-01-02",
       "impactScore": 36,
-      "heatScore": 55,
-      "compositeScore": 44,
+      "heatScore": 51,
+      "compositeScore": 42,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
@@ -771,136 +701,221 @@
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 3 小时最新进展",
+        "近 8 小时动态",
         "频道要闻推荐"
       ],
       "sources": [
         {
-          "name": "MarketWatch",
-          "lang": "en",
-          "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-          "publishedAt": "2027-01-02T02:26:00.000Z",
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759074.shtml",
+          "publishedAt": "2027-01-02T12:23:21.000Z",
           "isOfficial": false
         }
       ],
-      "translationStatus": "fallback",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "MarketWatch"
-    },
-    {
-      "id": "gb-bia56j",
-      "category": "finance",
-      "titleZh": "6只因税收损失抛售而显得有吸引力的股票",
-      "originalTitle": "6 stocks that look attractive because they are beaten down by tax-loss selling",
-      "primaryLang": "en",
-      "summaryZh": "一月可能是投资者获得优质股票健康折扣的好时机",
-      "summaryOriginal": "January can be a good time for investors to get healthy discounts on quality stocks",
-      "primarySource": "MarketWatch",
-      "primaryUrl": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-      "publishedAt": "2027-01-01T18:04:00.000Z",
-      "day": "2027-01-02",
-      "impactScore": 36,
-      "heatScore": 42,
-      "compositeScore": 38,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "lang": "en",
-          "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-          "publishedAt": "2027-01-01T18:04:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "MarketWatch"
-    },
-    {
-      "id": "gb-r7shcl",
-      "category": "finance",
-      "titleZh": "“这让我彻夜难眠”：流氓人工智能代理会掏空我的银行账户和毕生积蓄吗？",
-      "originalTitle": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "primaryLang": "en",
-      "summaryZh": "美国国家安全局警告称，人工智能的自我改进能力可能会压倒当前的安全防御。",
-      "summaryOriginal": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "primarySource": "MarketWatch",
-      "primaryUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "publishedAt": "2027-01-01T17:45:00.000Z",
-      "day": "2027-01-02",
-      "impactScore": 36,
-      "heatScore": 42,
-      "compositeScore": 38,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "lang": "en",
-          "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "publishedAt": "2027-01-01T17:45:00.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": false,
-      "bodyLang": "en",
-      "bodySource": "MarketWatch"
-    },
-    {
-      "id": "gb-1e1py1l",
-      "category": "finance",
-      "titleZh": "OpenAI、Anthropic、Google、Meta 和其他人工智能公司将受到纽约 RAISE 法案的监管，该法案于 1 月 1 日生效",
-      "originalTitle": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-      "primaryLang": "en",
-      "summaryZh": "2025 年通过的人工智能安全法《RAISE 法案》于周五生效。六大人工智能实验室将有更严格的安全事件报告要求。",
-      "summaryOriginal": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
-      "primarySource": "CNBC",
-      "primaryUrl": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-      "publishedAt": "2027-01-01T17:22:10.000Z",
-      "day": "2027-01-02",
-      "impactScore": 36,
-      "heatScore": 42,
-      "compositeScore": 38,
-      "sourceCount": 1,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体"
-      ],
-      "heatReasons": [
-        "单一首发信源追踪"
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "lang": "en",
-          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-          "publishedAt": "2027-01-01T17:22:10.000Z",
-          "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
+      "translationStatus": "native",
       "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "CNBC"
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-12bxj0k",
+      "category": "finance",
+      "titleZh": "元旦假期“川超”再燃战火 赛事流量化作消费增量",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社成都1月2日电 (单鹏)2027年元旦假期，四川圆通速递的残疾人快递员殷远波拉着一千多斤柑橘来到成都双流体育中心外，希望借“川超”的人气打开销路。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-02/10759019.shtml",
+      "publishedAt": "2027-01-02T10:21:47.000Z",
+      "day": "2027-01-02",
+      "impactScore": 36,
+      "heatScore": 51,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759019.shtml",
+          "publishedAt": "2027-01-02T10:21:47.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-e2nrql",
+      "category": "finance",
+      "titleZh": "“生肖经济”持续升温 融入中国民众日常消费",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社长沙1月2日电 (记者 唐小晴)距离2027年羊年春节还有一个多月，羊主题消费已提前升温。记者元旦假期走访发现，众多商家集中推出各类羊元素商品，“生肖经济”正逐渐融入中国民众日常消费。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-02/10759010.shtml",
+      "publishedAt": "2027-01-02T10:09:26.000Z",
+      "day": "2027-01-02",
+      "impactScore": 36,
+      "heatScore": 51,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759010.shtml",
+          "publishedAt": "2027-01-02T10:09:26.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-1g6r2mh",
+      "category": "finance",
+      "titleZh": "《河南省市场监管现代化“十五五”规划》印发实施",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网郑州1月2日电 (记者 王宇)记者2日从河南省市场监督管理局获悉，近日印发的《河南省市场监管现代化“十五五”规划》(简称《规划》)，对“十五五”时期河南市场监管现代化建设作出系统部署。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-02/10759005.shtml",
+      "publishedAt": "2027-01-02T09:30:36.000Z",
+      "day": "2027-01-02",
+      "impactScore": 36,
+      "heatScore": 51,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10759005.shtml",
+          "publishedAt": "2027-01-02T09:30:36.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-whtmzm",
+      "category": "finance",
+      "titleZh": "澳洲车厘子空运抵蓉 海关快速验放守护“鲜”味",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新网成都1月2日电 (记者 张浪)2日，一批重约1.2吨的澳大利亚车厘子抵达成都天府国际机场。经成都海关所属成都双流机场海关监管放行后，这批车厘子将发往成都及周边市场，为消费者带来南半球的新鲜滋味。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-02/10758971.shtml",
+      "publishedAt": "2027-01-02T07:58:42.000Z",
+      "day": "2027-01-02",
+      "impactScore": 36,
+      "heatScore": 51,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 8 小时动态",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758971.shtml",
+          "publishedAt": "2027-01-02T07:58:42.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-129psn4",
+      "category": "finance",
+      "titleZh": "（经济观察）福建古雷加快建设世界一流石化基地",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "中新社福建漳州1月2日电 (记者 张金川)作为中国七大石化基地之一的福建漳州古雷开发区，正锚定建设世界一流高端智慧绿色石化基地的目标推进。古雷开发区相关负责人近日接受中新社记者采访时表示，当前，古雷围绕精细化工开展链式招商，不断延伸“油头化尾”链条，实现产业“聚变”。",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-02/10758926.shtml",
+      "publishedAt": "2027-01-02T05:33:23.000Z",
+      "day": "2027-01-02",
+      "impactScore": 36,
+      "heatScore": 47,
+      "compositeScore": 40,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758926.shtml",
+          "publishedAt": "2027-01-02T05:33:23.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
     }
   ]
 }

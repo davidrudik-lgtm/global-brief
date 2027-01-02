@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2027-01-02T03:37:26.074Z",
+  "updatedAt": "2027-01-02T17:28:33.754Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -113,14 +113,14 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 41
+      "count": 45
     },
     {
       "id": "nyt-world",
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 59
+      "count": 62
     },
     {
       "id": "cnbc-top",
@@ -162,14 +162,14 @@
       "name": "BBC",
       "lang": "en",
       "tier": 2,
-      "count": 41
+      "count": 30
     },
     {
       "id": "guardian-business",
       "name": "Guardian",
       "lang": "en",
       "tier": 2,
-      "count": 18
+      "count": 19
     },
     {
       "id": "guardian-world",
@@ -260,7 +260,7 @@
       "name": "DW中文",
       "lang": "zh",
       "tier": 2,
-      "count": 61
+      "count": 63
     },
     {
       "id": "rfi-chinese",
@@ -293,13 +293,22 @@
   ],
   "days": [
     {
-      "date": "2027-01-02",
+      "date": "2027-01-03",
       "edition": "morning",
       "editionLabel": "晨报",
       "storyCount": 20,
-      "financeCount": 7,
-      "politicsCount": 13,
-      "leadTitle": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports"
+      "financeCount": 5,
+      "politicsCount": 15,
+      "leadTitle": "特朗普称伊朗袭击“将继续”直至目标实现"
+    },
+    {
+      "date": "2027-01-02",
+      "edition": "archive",
+      "editionLabel": "归档",
+      "storyCount": 20,
+      "financeCount": 10,
+      "politicsCount": 10,
+      "leadTitle": "中东冲突实况：美国和以色列对伊朗发动打击"
     },
     {
       "date": "2027-01-01",
@@ -309,15 +318,6 @@
       "financeCount": 10,
       "politicsCount": 10,
       "leadTitle": "特朗普将提高对加拿大汽车的关税，重燃贸易战"
-    },
-    {
-      "date": "2026-12-31",
-      "edition": "archive",
-      "editionLabel": "归档",
-      "storyCount": 20,
-      "financeCount": 10,
-      "politicsCount": 10,
-      "leadTitle": "特朗普签署立法至少到2042年禁止中国汽车"
     }
   ]
 }

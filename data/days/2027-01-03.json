@@ -1,0 +1,859 @@
+{
+  "date": "2027-01-03",
+  "edition": "morning",
+  "editionLabel": "晨报",
+  "updatedAt": "2027-01-02T17:28:33.754Z",
+  "candidateCount": 43,
+  "clusterCount": 37,
+  "financeCount": 5,
+  "politicsCount": 15,
+  "stories": [
+    {
+      "id": "gb-1r3sdcx",
+      "category": "politics",
+      "titleZh": "特朗普称伊朗袭击“将继续”直至目标实现",
+      "originalTitle": "Trump says Iran strikes ‘will continue’ until objectives achieved",
+      "primaryLang": "en",
+      "summaryZh": "在最高领导人成为目标后，德黑兰对以色列和海湾地区发动袭击进行报复",
+      "summaryOriginal": "Tehran has retaliated with attacks against Israel and Gulf after supreme leader targeted",
+      "primarySource": "FT",
+      "primaryUrl": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+      "publishedAt": "2027-01-02T17:17:10.000Z",
+      "day": "2027-01-03",
+      "impactScore": 74,
+      "heatScore": 92,
+      "compositeScore": 81,
+      "sourceCount": 3,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "3 家独立信源印证",
+        "近 3 小时最新进展",
+        "多频道头条推荐"
+      ],
+      "sources": [
+        {
+          "name": "FT",
+          "lang": "en",
+          "url": "https://www.ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56",
+          "publishedAt": "2027-01-02T16:54:16.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+          "publishedAt": "2027-01-02T16:47:40.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+          "publishedAt": "2027-01-02T17:17:10.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-1rsuiz",
+      "category": "politics",
+      "titleZh": "我们对美国和以色列最近对伊朗的袭击了解多少",
+      "originalTitle": "What we know about US and Israel's latest strikes on Iran",
+      "primaryLang": "en",
+      "summaryZh": "美国称其向伊朗投下了“炸弹之母”，据报道这是伊朗最强大的非核弹药。",
+      "summaryOriginal": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T17:18:38.000Z",
+      "day": "2027-01-03",
+      "impactScore": 66,
+      "heatScore": 75,
+      "compositeScore": 70,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T17:18:38.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+          "publishedAt": "2027-01-02T17:07:59.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-cdjlty",
+      "category": "politics",
+      "titleZh": "为什么特朗普现在重新点燃对伊朗的战争？",
+      "originalTitle": "Why has Trump reignited the war on Iran now?",
+      "primaryLang": "en",
+      "summaryZh": "研究员阿里·阿克巴尔·达雷尼（Ali Akbar Dareini）分析了美以重新对伊朗发动袭击的时机背后的四个原因。",
+      "summaryOriginal": "Researcher Ali Akbar Dareini breaks down the four reasons behind the timing of the renewed US-Israeli strikes on Iran.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
+      "publishedAt": "2027-01-02T17:03:04.000Z",
+      "day": "2027-01-03",
+      "impactScore": 61,
+      "heatScore": 70,
+      "compositeScore": 65,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
+          "publishedAt": "2027-01-02T16:06:00.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "The Hill",
+          "lang": "en",
+          "url": "https://thehill.com/homenews/administration/6312920-trump-defends-iran-strikes/",
+          "publishedAt": "2027-01-02T17:03:04.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-1rcwq3j",
+      "category": "politics",
+      "titleZh": "美國以色列對伊朗新一輪攻擊：中東戰火重燃，目前已知什麼？",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美國表示已對伊朗投下「炸彈之母」，據稱這是美方威力最強大的非核武器。",
+      "summaryOriginal": "",
+      "primarySource": "BBC中文",
+      "primaryUrl": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2027-01-02T16:40:35.000Z",
+      "day": "2027-01-03",
+      "impactScore": 60,
+      "heatScore": 55,
+      "compositeScore": 58,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "BBC中文",
+          "lang": "zh",
+          "url": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2027-01-02T16:40:35.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "BBC中文"
+    },
+    {
+      "id": "gb-1loge5x",
+      "category": "politics",
+      "titleZh": "世界领导人谴责对伊朗的袭击，担心引发更广泛的冲突",
+      "originalTitle": "World Leaders Condemn Strikes on Iran, Fearing Wider Conflict",
+      "primaryLang": "en",
+      "summaryZh": "美国和以色列领导的最新一轮袭击以及伊朗的反击引发了人们对全球经济将受到干扰的担忧。",
+      "summaryOriginal": "The latest round of U.S. and Israeli-led strikes and Iranian counterattacks have raised concerns that the global economy will be disrupted.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-strikes-global-reaction.html",
+      "publishedAt": "2027-01-02T16:53:06.000Z",
+      "day": "2027-01-03",
+      "impactScore": 49,
+      "heatScore": 70,
+      "compositeScore": 57,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "牵涉 3 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-strikes-global-reaction.html",
+          "publishedAt": "2027-01-02T16:05:48.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2027/jan/02/world-leaders-urge-us-israel-and-iran-to-return-to-diplomacy-as-conflict-spirals",
+          "publishedAt": "2027-01-02T16:53:06.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-x0e5uc",
+      "category": "politics",
+      "titleZh": "特朗普誓言推动新一轮战争，伊朗发起反击浪潮",
+      "originalTitle": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "publishedAt": "2027-01-02T17:02:08.000Z",
+      "day": "2027-01-03",
+      "impactScore": 57,
+      "heatScore": 55,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+          "publishedAt": "2027-01-02T17:02:08.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Reuters"
+    },
+    {
+      "id": "gb-15h8apb",
+      "category": "politics",
+      "titleZh": "随着中东战争升级，法国总统马克龙下令向塞浦路斯部署军舰",
+      "originalTitle": "French President Macron orders warship to deploy to Cyprus as Middle East war escalates",
+      "primaryLang": "en",
+      "summaryZh": "",
+      "summaryOriginal": "",
+      "primarySource": "Reuters",
+      "primaryUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXg4U3RReURVMjF1US1ENFRCcHJydlp5M04tQXEyMGNCbUJKWVpveXRnb3AzWTVGRERDYVV3cUZLbmpVX09zTTRET3NlbndfamlFWXR2WThXUVVpR2ZJZDg0OEt0M01CZkdPQ3kzQkNSTExsdU5Ma3JOZHFMM2piZkF4eG1yWkxtUzk0VlRHemZZV00tUDZkTzgyeXB0X0xIYXJlWmVjVlVGZWZVNEtXbFhSR1lQVUZEaW40Ti1ZcGpuQ0szOTVVMGZ5ZERtUHV5RGpSRlRrN20?oc=5",
+      "publishedAt": "2027-01-02T16:05:11.000Z",
+      "day": "2027-01-03",
+      "impactScore": 57,
+      "heatScore": 55,
+      "compositeScore": 56,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "一线权威信源首发",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "lang": "en",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXg4U3RReURVMjF1US1ENFRCcHJydlp5M04tQXEyMGNCbUJKWVpveXRnb3AzWTVGRERDYVV3cUZLbmpVX09zTTRET3NlbndfamlFWXR2WThXUVVpR2ZJZDg0OEt0M01CZkdPQ3kzQkNSTExsdU5Ma3JOZHFMM2piZkF4eG1yWkxtUzk0VlRHemZZV00tUDZkTzgyeXB0X0xIYXJlWmVjVlVGZWZVNEtXbFhSR1lQVUZEaW40Ti1ZcGpuQ0szOTVVMGZ5ZERtUHV5RGpSRlRrN20?oc=5",
+          "publishedAt": "2027-01-02T16:05:11.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Reuters"
+    },
+    {
+      "id": "gb-1ap0enx",
+      "category": "politics",
+      "titleZh": "特朗普试图消灭伊朗领导层的新尝试似乎是同一目标的第二次尝试",
+      "originalTitle": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+      "primaryLang": "en",
+      "summaryZh": "美国总统没有阐明具体的打击目标，但重复了去年美国和以色列发动史诗愤怒行动袭击伊朗后的一连串抱怨——最新的更新带有重新审视政权更迭的标志——以及对伊朗改组领导层的一次未遂的元旦大屠杀。发动一场他认为将预示德黑兰垮台的战争十个月后……",
+      "summaryOriginal": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year US and Israel attack Iran – latest updates It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre. Ten months after launching a war that he believed would herald the downfall of Tehran’s…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+      "publishedAt": "2027-01-02T17:03:41.000Z",
+      "day": "2027-01-03",
+      "impactScore": 58,
+      "heatScore": 50,
+      "compositeScore": 55,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+          "publishedAt": "2027-01-02T17:03:41.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-29gb3b",
+      "category": "politics",
+      "titleZh": "美以对伊朗战争重启，伊拉克各地袭击造成至少42人死亡",
+      "originalTitle": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+      "primaryLang": "en",
+      "summaryZh": "伊拉克军方表示，10 个省份的袭击造成平民和安全人员伤亡。",
+      "summaryOriginal": "Civilians and security personnel were among the casualties of attacks in 10 provinces, Iraqi army said.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+      "publishedAt": "2027-01-02T16:28:14.000Z",
+      "day": "2027-01-03",
+      "impactScore": 56,
+      "heatScore": 50,
+      "compositeScore": 54,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+          "publishedAt": "2027-01-02T16:28:14.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-g63hkv",
+      "category": "politics",
+      "titleZh": "美国和以色列以伊朗领导人为目标，德黑兰的报复行动造成海湾地区至少 16 人死亡",
+      "originalTitle": "U.S. and Israel target Iran's leaders as Tehran's retaliation kills at least 16 across the Gulf",
+      "primaryLang": "en",
+      "summaryZh": "在美国和以色列袭击德黑兰及其领导层后，伊朗周六在波斯湾周围发动了袭击进行报复，在长达10个月的战争平静了数月后，伊朗恢复了主要行动。",
+      "summaryOriginal": "Iran retaliated Saturday with strikes around the Persian Gulf after the U.S. and Israel attacked Tehran and its leadership in a return to major operations after a monthslong lull in the 10-month-old war.",
+      "primarySource": "PBS/AP",
+      "primaryUrl": "https://www.pbs.org/newshour/world/u-s-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf",
+      "publishedAt": "2027-01-02T16:32:30.000Z",
+      "day": "2027-01-03",
+      "impactScore": 50,
+      "heatScore": 55,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "PBS/AP",
+          "lang": "en",
+          "url": "https://www.pbs.org/newshour/world/u-s-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf",
+          "publishedAt": "2027-01-02T16:32:30.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "PBS/AP"
+    },
+    {
+      "id": "gb-1u6wiu0",
+      "category": "politics",
+      "titleZh": "“赤裸裸的保护主义” 美国对华汽车禁令将反噬自身",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "美国总统特朗普近日签署《2026年网联汽车安全法案》。根据该法案，自2027年起，与中国相关的机动车及相关软件将被禁止进入美国市场，禁令期限长达15年且可延长。",
+      "summaryOriginal": "",
+      "primarySource": "中新网国际",
+      "primaryUrl": "https://www.chinanews.com.cn/gj/2027/01-03/10759136.shtml",
+      "publishedAt": "2027-01-02T16:32:16.000Z",
+      "day": "2027-01-03",
+      "impactScore": 50,
+      "heatScore": 55,
+      "compositeScore": 52,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "全球峰会/选举与政局",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网国际",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/gj/2027/01-03/10759136.shtml",
+          "publishedAt": "2027-01-02T16:32:16.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网国际"
+    },
+    {
+      "id": "gb-1fdqhfb",
+      "category": "politics",
+      "titleZh": "最近的袭击目标包括核设施和大使馆",
+      "originalTitle": "Targets of Recent Strikes Include Nuclear Complexes and Embassies",
+      "primaryLang": "en",
+      "summaryZh": "在美国和以色列对伊朗发动猛烈袭击后，德黑兰表示对该地区的美国军事目标发动了报复性打击。至少有六个国家报告称有导弹袭击，至少两个美国大使馆受到攻击。",
+      "summaryOriginal": "After a heavy U.S.-Israeli attack on Iran, Tehran said it launched retaliatory strikes on American military targets in the region. At least six countries reported incoming missile fire, and at least two U.S. embassies came under attack.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+      "publishedAt": "2027-01-02T17:13:42.000Z",
+      "day": "2027-01-03",
+      "impactScore": 52,
+      "heatScore": 50,
+      "compositeScore": 51,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "重大地缘/战争与条约"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+          "publishedAt": "2027-01-02T17:13:42.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "NYT"
+    },
+    {
+      "id": "gb-xq0j4c",
+      "category": "finance",
+      "titleZh": "VIX 处于 10 月份以来的最低水平，这可能会给新的一年的股市带来麻烦",
+      "originalTitle": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
+      "primaryLang": "en",
+      "summaryZh": "随着大量经济数据的临近，华尔街的“恐惧指数”闪现出自满情绪",
+      "summaryOriginal": "Wall Street’s ‘fear index’ is flashing complacency just as a flood of economic data approaches",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+      "publishedAt": "2027-01-02T17:20:00.000Z",
+      "day": "2027-01-03",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+          "publishedAt": "2027-01-02T17:20:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "MarketWatch"
+    },
+    {
+      "id": "gb-19pbqbb",
+      "category": "finance",
+      "titleZh": "由于伊朗威胁海湾石油码头，油价在周末交易中短暂触及 100 美元",
+      "originalTitle": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+      "primaryLang": "en",
+      "summaryZh": "尽管美国市场因元旦假期休市，但 Hyperliquid 等离岸平台的原油价格仍大幅上涨。",
+      "summaryOriginal": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "primarySource": "MarketWatch",
+      "primaryUrl": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "publishedAt": "2027-01-02T16:38:00.000Z",
+      "day": "2027-01-03",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "lang": "en",
+          "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+          "publishedAt": "2027-01-02T16:38:00.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "MarketWatch"
+    },
+    {
+      "id": "gb-1fj9ls8",
+      "category": "finance",
+      "titleZh": "伯克希尔将于 2026 年以四年来最大涨幅击败标准普尔 500 指数",
+      "originalTitle": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+      "primaryLang": "en",
+      "summaryZh": "在格雷格·阿贝尔 (Greg Abel) 担任首席执行官的第一年，伯克希尔哈撒韦公司 (Berkshire Hathaway) 的 A 类股票（含股息）跑赢标准普尔 500 指数 9.1 个百分点。",
+      "summaryOriginal": "In Greg Abel's first year as CEO, Berkshire Hathaway's Class A shares outperformed the S&P 500 index, with dividends included, by 9.1 percentage points.",
+      "primarySource": "CNBC",
+      "primaryUrl": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+      "publishedAt": "2027-01-02T16:18:39.000Z",
+      "day": "2027-01-03",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "lang": "en",
+          "url": "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
+          "publishedAt": "2027-01-02T16:18:39.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "CNBC"
+    },
+    {
+      "id": "gb-13htfpn",
+      "category": "finance",
+      "titleZh": "特稿丨以开放促发展 以合作谋共赢——RCEP生效五周年激活区域经济新动能",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "新华社曼谷1月1日电 特稿｜以开放促发展 以合作谋共赢——RCEP生效五周年激活区域经济新动能",
+      "summaryOriginal": "",
+      "primarySource": "中新网财经",
+      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-03/10759134.shtml",
+      "publishedAt": "2027-01-02T16:12:31.000Z",
+      "day": "2027-01-03",
+      "impactScore": 36,
+      "heatScore": 55,
+      "compositeScore": 44,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展",
+        "频道要闻推荐"
+      ],
+      "sources": [
+        {
+          "name": "中新网财经",
+          "lang": "zh",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-03/10759134.shtml",
+          "publishedAt": "2027-01-02T16:12:31.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "中新网财经"
+    },
+    {
+      "id": "gb-thv6lk",
+      "category": "politics",
+      "titleZh": "马克龙派遣防空护卫舰助力保护塞浦路斯 意大利、希腊亦将派舰",
+      "originalTitle": "",
+      "primaryLang": "zh",
+      "summaryZh": "法国总统马克龙周六宣布，将向东地中海派遣一艘防空护卫舰，以确保塞浦路斯——该国“直接面临伊朗的打击风险”——以及更广泛意义上的欧洲安全。塞浦路斯表示，欧盟盟友法国、意大利和希腊正派遣援助力量，协助保卫其领土。此前，在位于地中海岛国塞浦路斯境内的英国阿克罗蒂里空军基地上空，有两枚飞行物被拦截；此次事件发生之际，伊朗正就美国与以色列发起的最新袭击采取报复行动。",
+      "summaryOriginal": "",
+      "primarySource": "RFI中文",
+      "primaryUrl": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E9%A9%AC%E5%85%8B%E9%BE%99%E6%B4%BE%E9%81%A3%E9%98%B2%E7%A9%BA%E6%8A%A4%E5%8D%AB%E8%88%B0%E5%8A%A9%E5%8A%9B%E4%BF%9D%E6%8A%A4%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF-%E6%84%8F%E5%A4%A7%E5%88%A9%E5%B8%8C%E8%85%8A%E4%BA%A6%E5%B0%86%E6%B4%BE%E8%88%B0",
+      "publishedAt": "2027-01-02T16:32:10.000Z",
+      "day": "2027-01-03",
+      "impactScore": 39,
+      "heatScore": 50,
+      "compositeScore": 43,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "牵涉 4 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "RFI中文",
+          "lang": "zh",
+          "url": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20270102-%E9%A9%AC%E5%85%8B%E9%BE%99%E6%B4%BE%E9%81%A3%E9%98%B2%E7%A9%BA%E6%8A%A4%E5%8D%AB%E8%88%B0%E5%8A%A9%E5%8A%9B%E4%BF%9D%E6%8A%A4%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF-%E6%84%8F%E5%A4%A7%E5%88%A9%E5%B8%8C%E8%85%8A%E4%BA%A6%E5%B0%86%E6%B4%BE%E8%88%B0",
+          "publishedAt": "2027-01-02T16:32:10.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "native",
+      "hasFullText": true,
+      "bodyLang": "zh",
+      "bodySource": "RFI中文"
+    },
+    {
+      "id": "gb-1vwy6qq",
+      "category": "politics",
+      "titleZh": "为什么特朗普对伊朗领导层的重新攻击是一场豪赌",
+      "originalTitle": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+      "primaryLang": "en",
+      "summaryZh": "美国领导人瞄准了因之前的袭击而变得更加强大的伊朗军队，并让海湾国家再次面临美国和以色列对伊朗的袭击——最新更新完整报告：美国和以色列对伊朗发动空袭唐纳德·特朗普在19个月内第三次试图消灭伊朗的领导层时，他将整个伊斯兰革命卫队比作必须根除的癌症。判断依据...",
+      "summaryOriginal": "The US leader has targeted an Iranian military only strengthened by previous attacks, and put Gulf states at risk again US-Israel attacks on Iran – latest updates Full report: US and Israel launch airstrikes against Iran As Donald Trump launched his third attempt in 19 months to wipe out Iran’s leadership, he likened the entire Islamic Revolutionary Guards Corps to a cancer that had to be eradicated. Judging by…",
+      "primarySource": "Guardian",
+      "primaryUrl": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+      "publishedAt": "2027-01-02T16:57:35.000Z",
+      "day": "2027-01-03",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "牵涉 2 个主要经济体/热点地区"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+          "publishedAt": "2027-01-02T16:57:35.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Guardian"
+    },
+    {
+      "id": "gb-14v6y6g",
+      "category": "politics",
+      "titleZh": "由于民主党将领导国会，共和党人缓慢支持新的伊朗袭击",
+      "originalTitle": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+      "primaryLang": "en",
+      "summaryZh": "随着民主党承诺挑战总统的军事行动，特朗普所在的政党在新一轮罢工问题上的分歧日益加剧。",
+      "summaryOriginal": "Trump's party increasingly divided over renewed strikes as Democrats pledge to challenge president's military campaign.",
+      "primarySource": "Al Jazeera",
+      "primaryUrl": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss",
+      "publishedAt": "2027-01-02T16:47:11.000Z",
+      "day": "2027-01-03",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "lang": "en",
+          "url": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss",
+          "publishedAt": "2027-01-02T16:47:11.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "Al Jazeera"
+    },
+    {
+      "id": "gb-1ktpyeg",
+      "category": "finance",
+      "titleZh": "随着电动汽车在美国以外的地区流行，特斯拉销量上升",
+      "originalTitle": "Tesla Sales Rise as E.V.s Gain Popularity Outside the U.S.",
+      "primaryLang": "en",
+      "summaryZh": "燃油价格上涨导致欧洲和许多其他地区电动汽车销量增加，抵消了美国销量疲软的影响。",
+      "summaryOriginal": "Higher fuel prices have led to increased sales of electric vehicles in Europe and many other regions, offsetting weak sales in the United States.",
+      "primarySource": "NYT",
+      "primaryUrl": "https://www.nytimes.com/2027/01/02/business/tesla-sales-elon-musk.html",
+      "publishedAt": "2027-01-02T16:34:33.000Z",
+      "day": "2027-01-03",
+      "impactScore": 36,
+      "heatScore": 50,
+      "compositeScore": 42,
+      "sourceCount": 1,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体"
+      ],
+      "heatReasons": [
+        "单一首发信源追踪",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "NYT",
+          "lang": "en",
+          "url": "https://www.nytimes.com/2027/01/02/business/tesla-sales-elon-musk.html",
+          "publishedAt": "2027-01-02T16:34:33.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": false,
+      "bodyLang": "en",
+      "bodySource": "NYT"
+    }
+  ]
+}

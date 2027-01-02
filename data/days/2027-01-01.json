@@ -2,9 +2,9 @@
   "date": "2027-01-01",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2027-01-02T03:37:26.074Z",
-  "candidateCount": 136,
-  "clusterCount": 108,
+  "updatedAt": "2027-01-02T17:28:33.754Z",
+  "candidateCount": 99,
+  "clusterCount": 72,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -337,6 +337,13 @@
           "isOfficial": false
         },
         {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T20:15:31.000Z",
+          "isOfficial": false
+        },
+        {
           "name": "AP News",
           "lang": "en",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
@@ -348,13 +355,6 @@
           "lang": "en",
           "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
           "publishedAt": "2026-12-31T16:05:31.000Z",
-          "isOfficial": false
-        },
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T20:15:31.000Z",
           "isOfficial": false
         },
         {
@@ -946,44 +946,44 @@
       "bodySource": "中新网财经"
     },
     {
-      "id": "gb-ckwpd5",
+      "id": "gb-dgdkaq",
       "category": "finance",
-      "titleZh": "旺市大集华南首展登陆深圳 点亮深港跨年消费",
+      "titleZh": "恒大地产正式破产 碧桂园暂停外债偿还",
       "originalTitle": "",
       "primaryLang": "zh",
-      "summaryZh": "中新网深圳1月1日电 (记者 索有为)“旺市大集”华南首展1日在深圳领展中心城启幕，活动为期三天，以“逛旺市，有旺事”为核心，联动广府“行花街、行大运”传统民俗，不仅为深圳市民带来了一场集吃、喝、玩、乐于一体的综合性消费体验，更为粤港澳大湾区注入了浓浓的“旺”气。",
+      "summaryZh": "中国的普通家庭会将很大一部分资产用于购房，因此房地产危机严重影响他们的生活，消费疲软是后果之一。2026年的最后一天，中国房地产领域又传出坏消息。",
       "summaryOriginal": "",
-      "primarySource": "中新网财经",
-      "primaryUrl": "https://www.chinanews.com.cn/cj/2027/01-01/10758703.shtml",
-      "publishedAt": "2027-01-01T12:13:34.000Z",
+      "primarySource": "DW中文",
+      "primaryUrl": "https://www.dw.com/zh/%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E6%AD%A3%E5%BC%8F%E7%A0%B4%E4%BA%A7-%E7%A2%A7%E6%A1%82%E5%9B%AD%E6%9A%82%E5%81%9C%E5%A4%96%E5%80%BA%E5%81%BF%E8%BF%98/a-80330435?maca=chi-rss-chi-all-1127-xml-mrss",
+      "publishedAt": "2027-01-01T10:44:00.000Z",
       "day": "2027-01-01",
-      "impactScore": 36,
-      "heatScore": 51,
-      "compositeScore": 42,
+      "impactScore": 37,
+      "heatScore": 46,
+      "compositeScore": 41,
       "sourceCount": 1,
       "crossLang": false,
       "isOfficial": false,
       "impactReasons": [
-        "主流财经/时政媒体"
+        "主流财经/时政媒体",
+        "核心市场与重大并购"
       ],
       "heatReasons": [
         "单一首发信源追踪",
-        "近 8 小时动态",
-        "频道要闻推荐"
+        "近 8 小时动态"
       ],
       "sources": [
         {
-          "name": "中新网财经",
+          "name": "DW中文",
           "lang": "zh",
-          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758703.shtml",
-          "publishedAt": "2027-01-01T12:13:34.000Z",
+          "url": "https://www.dw.com/zh/%E6%81%92%E5%A4%A7%E5%9C%B0%E4%BA%A7%E6%AD%A3%E5%BC%8F%E7%A0%B4%E4%BA%A7-%E7%A2%A7%E6%A1%82%E5%9B%AD%E6%9A%82%E5%81%9C%E5%A4%96%E5%80%BA%E5%81%BF%E8%BF%98/a-80330435?maca=chi-rss-chi-all-1127-xml-mrss",
+          "publishedAt": "2027-01-01T10:44:00.000Z",
           "isOfficial": false
         }
       ],
       "translationStatus": "native",
       "hasFullText": true,
       "bodyLang": "zh",
-      "bodySource": "中新网财经"
+      "bodySource": "DW中文"
     }
   ]
 }
