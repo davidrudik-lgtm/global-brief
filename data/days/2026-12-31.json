@@ -2,9 +2,9 @@
   "date": "2026-12-31",
   "edition": "archive",
   "editionLabel": "归档",
-  "updatedAt": "2027-01-01T18:57:11.611Z",
-  "candidateCount": 120,
-  "clusterCount": 102,
+  "updatedAt": "2027-01-02T03:37:26.074Z",
+  "candidateCount": 88,
+  "clusterCount": 72,
   "financeCount": 10,
   "politicsCount": 10,
   "stories": [
@@ -185,66 +185,17 @@
           "isOfficial": false
         },
         {
-          "name": "AP News",
-          "lang": "en",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-          "publishedAt": "2026-12-30T18:54:00.000Z",
-          "isOfficial": false
-        },
-        {
           "name": "PBS/AP",
           "lang": "en",
           "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire",
           "publishedAt": "2026-12-30T23:40:09.000Z",
           "isOfficial": false
-        }
-      ],
-      "translationStatus": "translated",
-      "hasFullText": true,
-      "bodyLang": "en",
-      "bodySource": "BBC"
-    },
-    {
-      "id": "gb-ev2xs3",
-      "category": "politics",
-      "titleZh": "据报道，特朗普正在权衡美国的重大打击，伊朗警告称其已“上膛”",
-      "originalTitle": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "primaryLang": "en",
-      "summaryZh": "有报道称美国总统在周三的会议上讨论恢复重大作战行动，油价上涨逾 6%。",
-      "summaryOriginal": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "primarySource": "BBC",
-      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-31T12:33:17.000Z",
-      "day": "2026-12-31",
-      "impactScore": 74,
-      "heatScore": 70,
-      "compositeScore": 72,
-      "sourceCount": 2,
-      "crossLang": false,
-      "isOfficial": false,
-      "impactReasons": [
-        "主流财经/时政媒体",
-        "重大地缘/战争与条约",
-        "牵涉 2 个主要经济体/热点地区",
-        "含明确量化金额或幅度"
-      ],
-      "heatReasons": [
-        "2 家独立信源印证",
-        "近 3 小时最新进展"
-      ],
-      "sources": [
-        {
-          "name": "BBC",
-          "lang": "en",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-31T12:33:17.000Z",
-          "isOfficial": false
         },
         {
-          "name": "Guardian",
+          "name": "AP News",
           "lang": "en",
-          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-          "publishedAt": "2026-12-31T11:43:09.000Z",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+          "publishedAt": "2026-12-30T18:54:00.000Z",
           "isOfficial": false
         }
       ],
@@ -382,6 +333,54 @@
           "lang": "en",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
           "publishedAt": "2026-12-30T17:46:28.000Z",
+          "isOfficial": false
+        }
+      ],
+      "translationStatus": "translated",
+      "hasFullText": true,
+      "bodyLang": "en",
+      "bodySource": "BBC"
+    },
+    {
+      "id": "gb-ev2xs3",
+      "category": "politics",
+      "titleZh": "据报道，特朗普正在权衡美国的重大打击，伊朗警告称其已“上膛”",
+      "originalTitle": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "primaryLang": "en",
+      "summaryZh": "有报道称美国总统在周三的会议上讨论恢复重大作战行动，油价上涨逾 6%。",
+      "summaryOriginal": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "primarySource": "BBC",
+      "primaryUrl": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-31T12:33:17.000Z",
+      "day": "2026-12-31",
+      "impactScore": 52,
+      "heatScore": 70,
+      "compositeScore": 59,
+      "sourceCount": 2,
+      "crossLang": false,
+      "isOfficial": false,
+      "impactReasons": [
+        "主流财经/时政媒体",
+        "牵涉 2 个主要经济体/热点地区",
+        "含明确量化金额或幅度"
+      ],
+      "heatReasons": [
+        "2 家独立信源印证",
+        "近 3 小时最新进展"
+      ],
+      "sources": [
+        {
+          "name": "BBC",
+          "lang": "en",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-31T12:33:17.000Z",
+          "isOfficial": false
+        },
+        {
+          "name": "Guardian",
+          "lang": "en",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+          "publishedAt": "2026-12-31T11:43:09.000Z",
           "isOfficial": false
         }
       ],

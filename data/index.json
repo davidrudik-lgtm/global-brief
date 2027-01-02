@@ -1,6 +1,6 @@
 {
   "app": "全球前沿简报",
-  "updatedAt": "2027-01-01T18:57:11.611Z",
+  "updatedAt": "2027-01-02T03:37:26.074Z",
   "edition": "morning",
   "editionLabel": "晨报",
   "timezone": "Asia/Shanghai",
@@ -120,7 +120,7 @@
       "name": "NYT",
       "lang": "en",
       "tier": 1,
-      "count": 54
+      "count": 59
     },
     {
       "id": "cnbc-top",
@@ -253,7 +253,7 @@
       "name": "联合早报",
       "lang": "zh",
       "tier": 2,
-      "count": 99
+      "count": 100
     },
     {
       "id": "dw-chinese",
@@ -297,9 +297,9 @@
       "edition": "morning",
       "editionLabel": "晨报",
       "storyCount": 20,
-      "financeCount": 3,
-      "politicsCount": 17,
-      "leadTitle": "乌克兰称俄罗斯袭击造成六人死亡，双方互相指责违反停火"
+      "financeCount": 7,
+      "politicsCount": 13,
+      "leadTitle": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports"
     },
     {
       "date": "2027-01-01",
